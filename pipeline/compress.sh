@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Kompresja build/raw/<system>.glb → public/models/<system>.glb (Meshopt, bez łączenia węzłów).
+# Jeśli jest build/raw/<system>.vp.glb (pipeline/vertex_pass.mjs: spawanie, okluzja), bierzemy go.
 # Użycie: pipeline/compress.sh [system ...]   (domyślnie wszystkie)
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -10,7 +11,8 @@ declare -A RATIO=( [muscles]=0.5 [nerves]=0.6 )
 for s in "${SYSTEMS[@]}"; do
   extra=()
   if [ -n "${RATIO[$s]:-}" ]; then extra=(--simplify-ratio "${RATIO[$s]}"); fi
-  npx gltf-transform optimize "build/raw/$s.glb" "public/models/$s.glb" \
+  src="build/raw/$s.glb"; [ -f "build/raw/$s.vp.glb" ] && src="build/raw/$s.vp.glb"
+  npx gltf-transform optimize "$src" "public/models/$s.glb" \
     --compress meshopt --join false --instance false --flatten false \
     --texture-compress false --palette false --simplify-error 0.0005 "${extra[@]}"
   ls -l "public/models/$s.glb"

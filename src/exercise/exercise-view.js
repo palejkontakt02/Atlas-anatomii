@@ -3,7 +3,6 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { fetchModel } from '../model-file.js';
 import { normalizeStructureMeshes } from '../parts.js';
 import { resolveMeshName } from '../structures.js';
@@ -13,6 +12,11 @@ import { poseAngles, phaseAt, musclesNow } from './exercise-data.js';
 import { createPlayer } from './player.js';
 import { findJoints, buildSkeleton, segmentLines, skinWeights, applyPose, worldVerts } from './rig.js';
 import { heatColor, ROLE_COLORS, ESTIMATE_OPACITY } from './heat.js';
+import { dqsAttribute, bellyAttribute, patchDeform, bulgeFor, BULGE_RE } from './deform.js';
+import { createStudio, createFloor } from '../render/studio.js';
+import { createTissueMaterial, ensureTissueAttributes } from '../render/tissue.js';
+import { addFiberAttributes } from '../render/fibers.js';
+import { currentQuality } from '../render/quality.js';
 
 const ACCENT = '#45e0c2';
 const FASCIA_ID = /(^fascia_|_fascia(_|$))/;
@@ -22,28 +26,20 @@ const FASCIA_ID = /(^fascia_|_fascia(_|$))/;
  * onSelect({id, side, fallbackEn} | null) on tap.
  */
 export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFrame = () => {} }) {
+  const quality = currentQuality();
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 0.95;
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, quality === 'low' ? 1.5 : 2));
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color('#14171c');
-  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
-  scene.environmentIntensity = 0.3;
   const camera = new THREE.PerspectiveCamera(32, 1, 0.01, 50);
   camera.position.set(1.9, 1.0, 2.1);
-  const sun = new THREE.DirectionalLight(0xfff4e8, 2.2);
-  sun.position.set(1.2, 3, 2);
-  scene.add(sun, new THREE.HemisphereLight(0xdfe8ff, 0x302820, 0.6));
-  const ground = new THREE.Mesh(new THREE.CircleGeometry(1.6, 64), new THREE.MeshStandardMaterial({ color: '#1c2129', roughness: 0.95 }));
-  ground.rotation.x = -Math.PI / 2;
-  scene.add(ground);
+  const studio = createStudio(renderer, scene, camera);
+  scene.add(createFloor());
   // Miękki cień kontaktowy pod stopami zamiast mapy cieni: połowa kosztu rysowania na każdym urządzeniu.
   const blob = document.createElement('canvas');
   blob.width = blob.height = 128;
   const g2 = blob.getContext('2d');
   const grad = g2.createRadialGradient(64, 64, 4, 64, 64, 64);
-  grad.addColorStop(0, 'rgba(0,0,0,0.55)');
+  grad.addColorStop(0, 'rgba(0,0,0,0.7)');
   grad.addColorStop(1, 'rgba(0,0,0,0)');
   g2.fillStyle = grad;
   g2.fillRect(0, 0, 128, 128);
@@ -74,15 +70,16 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
   resize();
 
   // ---- materiały ----
-  const mat = (color, extra = {}) => new THREE.MeshPhysicalMaterial({ color, roughness: 0.58, side: THREE.DoubleSide, ...extra });
-  const boneMat = mat('#d9ccb2', { roughness: 0.55, clearcoat: 0.15 });
-  const tendonMat = mat('#cfc5b2', { roughness: 0.38, clearcoat: 0.5 });
-  const restMuscleMats = ['#5e2723', '#66302a', '#582420'].map((c) => mat(c, { sheen: 0.5, sheenColor: '#c86a5c' }));
-  const highlight = mat(ACCENT, { emissive: ACCENT, emissiveIntensity: 0.6 });
+  // Materiały tkanek (src/render/tissue.js) z łatką deformacji: DQS na nogach i zgrubienie brzuśca.
+  const mat = (kind, color, extra = {}) => patchDeform(createTissueMaterial(kind, { color, quality, extra }));
+  const boneMat = mat('bone', '#d9ccb2');
+  const tendonMat = mat('tendon', '#cfc5b2');
+  const restMuscleMats = ['#7a3129', '#83372e', '#743027'].map((c) => mat('muscle', c));
+  const highlight = mat('generic', ACCENT, { emissive: ACCENT, emissiveIntensity: 0.6 });
   const entryMats = new Map(); // wpis mięśnia ćwiczenia → materiał (kolor co klatkę)
   const entryOf = new Map(); // id struktury → wpis
   for (const m of exercise.muscles) {
-    const em = mat('#888888', { sheen: 0.4, sheenColor: '#ffd0c0', emissive: '#000000' });
+    const em = mat('muscle', '#888888', { emissive: '#000000' });
     entryMats.set(m, em);
     for (const id of m.ids) entryOf.set(id, m);
   }
@@ -99,6 +96,8 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     scene.updateMatrixWorld(true);
     const boneMeshes = normalizeStructureMeshes(roots[0]);
     const muscleMeshes = normalizeStructureMeshes(roots[1]);
+    if (quality === 'high') addFiberAttributes(muscleMeshes); // w pozie spoczynkowej, przed skórowaniem
+    for (const m of [...boneMeshes, ...muscleMeshes]) ensureTissueAttributes(m.geometry);
     const J = findJoints(boneMeshes);
     const rig = buildSkeleton(J);
     bones = rig.bones;
@@ -107,9 +106,16 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     const hipY = (J.hipl.y + J.hipr.y) / 2;
     const skin = (mesh, isBone) => {
       const { id, side } = resolveMeshName(mesh.name);
-      const { indices, weights } = skinWeights(worldVerts(mesh), { name: mesh.name, side, isBone, lines, hipY });
+      const wv = worldVerts(mesh);
+      const { indices, weights } = skinWeights(wv, { name: mesh.name, side, isBone, lines, hipY });
       mesh.geometry.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(indices, 4));
       mesh.geometry.setAttribute('skinWeight', new THREE.Float32BufferAttribute(weights, 4));
+      mesh.geometry.setAttribute('aDqs', new THREE.Float32BufferAttribute(dqsAttribute(indices, weights), 1));
+      if (!isBone && mesh.userData.part !== 'tendon' && entryOf.has(id) && BULGE_RE.test(id)) {
+        const { belly, dir } = bellyAttribute(mesh.geometry, wv, 1 / mesh.matrixWorld.getMaxScaleOnAxis());
+        mesh.geometry.setAttribute('aBelly', new THREE.Float32BufferAttribute(belly, 1));
+        mesh.geometry.setAttribute('aBulgeDir', new THREE.Float32BufferAttribute(dir, 3));
+      }
       const sm = new THREE.SkinnedMesh(mesh.geometry, mesh.material);
       sm.name = mesh.name;
       sm.userData = { ...mesh.userData, id, side };
@@ -142,6 +148,7 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
       const entry = exercise.muscles.find((x) => x.ids === m.ids);
       const em = entryMats.get(entry);
       const role = ROLE_COLORS[m.role];
+      em.userData.uBulge.value = bulgeFor(m.mvic);
       if (colorMode === 'activity') {
         if (m.mvic === null) {
           em.color.set(role); em.emissive.set('#000000');
@@ -211,6 +218,7 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     const muscles = musclesNow(exercise, t);
     paint(muscles);
     const t1 = performance.now();
+    studio.update(controls.target);
     renderer.render(scene, camera);
     const t2 = performance.now();
     onFrame({ t, playing: player.playing, speed: player.speed, phase: phaseAt(exercise, t), angles, muscles });
@@ -229,8 +237,10 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     select(id) {
       setHighlight(id ? meshes.filter((m) => m.userData.id === id) : []);
     },
-    stats: () => ({ ...stats, drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles }),
+    stats: () => ({ ...stats, quality, drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles }),
     cameraState: () => ({ position: camera.position.toArray(), target: controls.target.toArray(), t: player.progress() }),
+    /** Ustawienie kamery (testy, zrzuty porównawcze). */
+    setCamera(position, target) { camera.position.set(...position); controls.target.set(...target); controls.update(); markDirty(); },
     dispose() { running = false; renderer.dispose(); },
   };
 }

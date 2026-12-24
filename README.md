@@ -56,6 +56,7 @@ Wymaga Pythona 3.13. Pliki źródłowe (ok. 400 MB) trafiają do `build/` i nie 
 python3 -m venv .venv && .venv/bin/pip install -r pipeline/requirements.txt
 pipeline/fetch_source.sh                                                    # pobiera Z-Anatomy
 .venv/bin/python -I pipeline/export_systems.py build/source/Z-Anatomy/Startup.blend
+npm run vertex-pass                                                         # spawanie siatek, okluzja (ok. 10 min)
 pipeline/compress.sh                                                        # → public/models/*.glb
 python3 -I pipeline/build_csv.py                                            # dopisuje nowe struktury, nie rusza istniejących
 npm run check-data

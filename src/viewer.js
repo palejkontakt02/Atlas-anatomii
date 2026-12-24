@@ -8,25 +8,24 @@ import { createVisibility } from './visibility.js';
 import { resolveMeshName } from './structures.js';
 import { fetchModel } from './model-file.js';
 import { normalizeStructureMeshes } from './parts.js';
-
-const BACKGROUND = '#14171c';
+import { createStudio } from './render/studio.js';
+import { createTissueMaterial, ensureTissueAttributes, tissueKind } from './render/tissue.js';
+import { addFiberAttributes } from './render/fibers.js';
+import { currentQuality } from './render/quality.js';
 
 /**
  * 3D scene: on-demand layers, tap-to-select with tolerance, highlight, hide/isolate.
  * onSelect({id, side, fallbackEn, system}) or onSelect(null) for a tap on empty space.
  */
 export function createViewer(canvas, { onSelect = () => {} } = {}) {
+  const quality = currentQuality();
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, quality === 'low' ? 1.5 : 2));
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(BACKGROUND);
   const camera = new THREE.PerspectiveCamera(35, 1, 0.01, 50);
   camera.position.set(0, 1, 4);
   scene.add(camera);
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x2a3340, 1.6));
-  const keyLight = new THREE.DirectionalLight(0xffffff, 1.6);
-  keyLight.position.set(0.5, 0.6, 1);
-  camera.add(keyLight);
+  const studio = createStudio(renderer, scene, camera);
 
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
@@ -52,6 +51,7 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
   function render() {
     frameRequested = false;
     const moving = controls.update();
+    studio.update(controls.target);
     renderer.render(scene, camera);
     if (moving) requestRender();
   }
@@ -75,11 +75,12 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
   new ResizeObserver(resize).observe(canvas);
   resize();
 
-  function materialFor(color) {
-    let m = materials.get(color);
+  function materialFor(kind, color) {
+    const key = `${kind}|${color}`;
+    let m = materials.get(key);
     if (!m) {
-      m = new THREE.MeshStandardMaterial({ color, roughness: 0.72, metalness: 0, side: THREE.DoubleSide });
-      materials.set(color, m);
+      m = createTissueMaterial(kind, { color, quality });
+      materials.set(key, m);
     }
     return m;
   }
@@ -118,9 +119,13 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     const root = gltf.scene;
     root.name = `layer:${system}`;
     const added = normalizeStructureMeshes(root);
+    root.updateMatrixWorld(true);
+    if (system === 'muscles' && quality === 'high') addFiberAttributes(added);
     for (const o of added) {
       o.userData.system = system;
-      o.material = materialFor(colorFor(system, o.userData.tissue, o.userData.name, o.userData.part));
+      ensureTissueAttributes(o.geometry);
+      const { tissue, part } = o.userData;
+      o.material = materialFor(tissueKind(system, part, tissue), colorFor(system, tissue, o.userData.name, part));
       o.userData.baseMaterial = o.material;
     }
     meshes.push(...added);
@@ -219,7 +224,14 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
       requestRender();
     },
     frame,
+    /** Ustawienie kamery (testy, zrzuty porównawcze). */
+    setCamera(position, target) {
+      camera.position.set(...position);
+      controls.target.set(...target);
+      controls.update();
+      requestRender();
+    },
     cameraState: () => ({ position: camera.position.toArray(), target: controls.target.toArray() }),
-    stats: () => ({ meshes: meshes.length, selected: selected.map((m) => m.name) }),
+    stats: () => ({ meshes: meshes.length, selected: selected.map((m) => m.name), quality, drawCalls: renderer.info.render.calls }),
   };
 }

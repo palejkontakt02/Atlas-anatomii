@@ -81,3 +81,14 @@ test('phone: bottom sheet and no horizontal scroll', async ({ browser }) => {
   await page.screenshot({ path: 'test-results/phone.png' });
   await ctx.close();
 });
+
+test('quality: ?quality=low is honoured and renders without shader errors', async ({ page }) => {
+  const errors = errorsOf(page);
+  await page.goto('/?quality=low');
+  await expect(page.getByTestId('layer-bones')).toHaveAttribute('data-status', 'ready', { timeout: 30_000 });
+  await page.getByTestId('layer-muscles').locator('input').check();
+  await expect(page.getByTestId('layer-muscles')).toHaveAttribute('data-status', 'ready', { timeout: 30_000 });
+  await expect.poll(() => page.evaluate(() => window.__atlas.viewer.stats().drawCalls), { timeout: 30_000 }).toBeGreaterThan(1000);
+  expect(await page.evaluate(() => window.__atlas.viewer.stats().quality)).toBe('low');
+  expect(errors).toEqual([]);
+});
