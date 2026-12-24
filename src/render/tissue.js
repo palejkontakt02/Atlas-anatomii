@@ -75,6 +75,7 @@ export function createTissueMaterial(kind, { color = '#cccccc', quality = 'high'
   const fibers = quality === 'high' && (kind === 'muscle' || kind === 'tendon');
   m.defines = { ...(m.defines || {}) };
   if (fibers) m.defines.FIBERS = '';
+  if (fibers && kind === 'tendon') m.defines.FIBER_TENDON = '';
   if (o.pores) m.defines.PORES = '';
   const u = {
     uWrap: { value: o.wrap }, uSSS: { value: new THREE.Color(o.sss) }, uBack: { value: o.back },
@@ -90,7 +91,7 @@ export function createTissueMaterial(kind, { color = '#cccccc', quality = 'high'
   m.onBeforeCompile = (sh) => {
     Object.assign(sh.uniforms, u);
     patchTissue(sh);
-    if (fibers) patchFibers(sh, kind === 'tendon');
+    if (fibers) patchFibers(sh);
   };
   return m;
 }
@@ -98,7 +99,7 @@ export function createTissueMaterial(kind, { color = '#cccccc', quality = 'high'
 function patchTissue(sh) {
   sh.vertexShader = sh.vertexShader
     .replace('#include <common>', '#include <common>\nattribute float aAO; attribute float aTDist;\nvarying float vAO; varying float vTDist; varying vec3 vObjPos;')
-    .replace('#include <begin_vertex>', '#include <begin_vertex>\nvObjPos = position; vAO = aAO; vTDist = aTDist;');
+    .replace('#include <begin_vertex>', '#include <begin_vertex>\nvObjPos = ( modelMatrix * vec4( position, 1.0 ) ).xyz; vAO = aAO; vTDist = aTDist;');
   const direct = THREE.ShaderChunk.lights_physical_pars_fragment.replace(
     'vec3 irradiance = dotNL * directLight.color;',
     `vec3 irradiance = dotNL * directLight.color;
@@ -131,7 +132,7 @@ ${NOISE}`)
     tsFade = 1.0 - smoothstep( 0.3, 1.2, length( fwidth( q ) ) );
     tsH = mix( 0.5, tsFbm( q ), tsFade );
     float spot = smoothstep( 0.55, 0.8, tsNoise( vObjPos * uPoreFreq * 0.11 ) );
-    diffuseColor.rgb *= 1.0 - uPoreCol * ( 0.6 * ( 0.5 - tsH ) + 0.35 * spot );
+    diffuseColor.rgb *= 1.0 - uPoreCol * ( 0.6 * ( 0.5 - tsH ) + 0.35 * spot * tsFade );
   }
 #endif`)
     .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
@@ -144,7 +145,7 @@ ${NOISE}`)
     vec3 dpx = dFdx( -vViewPosition ), dpy = dFdy( -vViewPosition );
     float hx = dFdx( tsH ), hy = dFdy( tsH );
     vec3 r1 = cross( dpy, normal ), r2 = cross( normal, dpx );
-    float det = dot( dpx, r1 );
+    float det = dot( dpx, r1 ) * faceDirection;
     vec3 grad = sign( det ) * ( hx * r1 + hy * r2 );
     normal = normalize( abs( det ) * normal - grad * uPoreBump );
   }

@@ -166,6 +166,12 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     }
   }
 
+  /** Zaznaczony mięsień ma to samo zgrubienie co jego materiał bazowy (inaczej „klęśnie” po kliknięciu). */
+  function syncHighlightBulge() {
+    const base = selected.length ? selected[0].userData.baseMaterial : null;
+    highlight.userData.uBulge.value = base && base.userData.uBulge ? base.userData.uBulge.value : 0;
+  }
+
   function setHighlight(list) {
     for (const m of selected) m.material = m.userData.baseMaterial;
     selected = list;
@@ -217,6 +223,7 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     applyPose(bones, angles);
     const muscles = musclesNow(exercise, t);
     paint(muscles);
+    syncHighlightBulge();
     const t1 = performance.now();
     studio.update(controls.target);
     renderer.render(scene, camera);

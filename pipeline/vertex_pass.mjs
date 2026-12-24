@@ -2,7 +2,8 @@
 //   node pipeline/vertex_pass.mjs            → build/raw/{bones,muscles}.vp.glb
 // 1) siatki z płaskim cieniowaniem (rozspawane; w mięśniach już od 1,3 kopii na pozycję) → spawane,
 //    gładkie normalne (kąt 60°: ostre krawędzie cienkich pasm i troczków zostają);
-// 2) _AO: okluzja otoczenia per wierzchołek (kości + mięśnie razem, bez domyślnie ukrytych powięzi);
+// 2) _AO: okluzja otoczenia per wierzchołek (mięśnie: względem kości i mięśni, bez domyślnie ukrytych
+//    powięzi; kości: tylko względem kości);
 // 3) _TDIST: w brzuścu odległość od ścięgna tej samej struktury (0 przy ścięgnie, 1 od 3 cm).
 import { NodeIO } from '@gltf-transform/core';
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
@@ -10,7 +11,8 @@ import { MeshoptDecoder, MeshoptEncoder } from 'meshoptimizer';
 import { isFlatShaded, weldSmooth, tendonDistance, ambientOcclusion, buildBvh, normalsPointInward } from './vertex-lib.mjs';
 
 const RAW = 'build/raw';
-const LAYERS = ['bones', 'muscles'];
+// ONLY=bones przelicza same kości (ich okluzja nie zależy od mięśni).
+const LAYERS = process.env.ONLY ? [process.env.ONLY] : ['bones', 'muscles'];
 const HIDDEN = /(^|:)(fascia|peritoneum)$/;
 const TENDON = /tendon|aponeuros|ligament|articular capsule|bursa|cartilage/;
 const AO = { rays: Number(process.env.AO_RAYS || 20), maxDist: 0.04 };
@@ -57,20 +59,26 @@ for (const layer of LAYERS) {
 }
 console.log(`spawane siatki: ${welded}`);
 
-// jeden BVH z wszystkich widocznych domyślnie trójkątów
-let nPos = 0, nIdx = 0;
-const occluders = prims.filter((p) => !HIDDEN.test(p.tissue));
-for (const p of occluders) { nPos += p.pos.length; nIdx += p.idx.length; }
-const allPos = new Float32Array(nPos), allIdx = new Uint32Array(nIdx);
-let op = 0, oi = 0;
-for (const p of occluders) {
-  allPos.set(p.pos, op);
-  for (let i = 0; i < p.idx.length; i++) allIdx[oi + i] = p.idx[i] + op / 3;
-  op += p.pos.length; oi += p.idx.length;
+// BVH przesłon. Mięśnie: wszystko, co widać domyślnie (kości i mięśnie). Kości: tylko kości,
+// bo po ukryciu warstwy mięśni szkielet nie może zostać przyciemniony („cień-duch”).
+function bvhOf(list) {
+  let nPos = 0, nIdx = 0;
+  for (const p of list) { nPos += p.pos.length; nIdx += p.idx.length; }
+  const allPos = new Float32Array(nPos), allIdx = new Uint32Array(nIdx);
+  let op = 0, oi = 0;
+  for (const p of list) {
+    allPos.set(p.pos, op);
+    for (let i = 0; i < p.idx.length; i++) allIdx[oi + i] = p.idx[i] + op / 3;
+    op += p.pos.length; oi += p.idx.length;
+  }
+  const t0 = performance.now();
+  const bvh = buildBvh(allPos, allIdx);
+  console.log(`BVH: ${allIdx.length / 3} trójkątów, ${Math.round(performance.now() - t0)} ms`);
+  return bvh;
 }
-const t0 = performance.now();
-const bvh = buildBvh(allPos, allIdx);
-console.log(`BVH: ${allIdx.length / 3} trójkątów, ${Math.round(performance.now() - t0)} ms`);
+const visible = prims.filter((p) => !HIDDEN.test(p.tissue));
+const BVH = { bones: bvhOf(visible.filter((p) => p.layer === 'bones')) };
+if (LAYERS.includes('muscles')) BVH.muscles = bvhOf(visible);
 
 const u8 = (f) => Uint8Array.from(f, (x) => Math.round(Math.min(Math.max(x, 0), 1) * 255));
 let done = 0, flipped = 0;
@@ -78,6 +86,7 @@ const total = prims.reduce((a, p) => a + p.pos.length / 3, 0);
 const t1 = performance.now();
 for (const p of prims) {
   const doc = docs[p.layer], buffer = doc.getRoot().listBuffers()[0];
+  const bvh = BVH[p.layer];
   // normalne do środka bryły: okluzję liczymy w stronę przeciwną (samych normalnych nie zmieniamy)
   if (normalsPointInward(p.pos, p.nrm, [bvh], { maxDist: AO.maxDist })) { p.nrm = p.nrm.map((x) => -x); flipped++; }
   const ao = ambientOcclusion(p.pos, p.nrm, [bvh], AO);

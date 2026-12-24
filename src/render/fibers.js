@@ -250,7 +250,7 @@ export function fiberUniforms(tendon) {
 
 /**
  * Łatka shadera (wywoływana z onBeforeCompile materiału tkanki): atrybut fiberQ → pasma włókien
- * w kolorze, szorstkości i normalnej. Kolejność wstawek: po kodzie tkanki w tych samych miejscach.
+ * w kolorze, szorstkości i normalnej. Wstawki trafiają przed kod tkanki w tych samych miejscach.
  */
 export function patchFibers(sh) {
   sh.vertexShader = sh.vertexShader
