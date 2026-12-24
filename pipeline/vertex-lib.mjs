@@ -140,3 +140,25 @@ export function ambientOcclusion(points, normals, bvhs, { rays = 24, maxDist = 0
   }
   return out;
 }
+
+/**
+ * Część siatek źródła ma normalne skierowane do środka (przy DoubleSide nie widać tego w obrazie),
+ * a wtedy promienie okluzji idą w głąb bryły. Na próbce wierzchołków porównujemy odsłonięcie
+ * w stronę normalnej i przeciwną; zwraca true, jeśli normalne trzeba odwrócić.
+ */
+export function normalsPointInward(points, normals, bvhs, opts = {}, sample = 192) {
+  const n = points.length / 3;
+  if (!n) return false;
+  const step = Math.max(1, Math.floor(n / sample));
+  const P = [], N = [], M = [];
+  for (let i = 0; i < n; i += step) {
+    P.push(points[3 * i], points[3 * i + 1], points[3 * i + 2]);
+    N.push(normals[3 * i], normals[3 * i + 1], normals[3 * i + 2]);
+    M.push(-normals[3 * i], -normals[3 * i + 1], -normals[3 * i + 2]);
+  }
+  const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
+  const o = { rays: 12, maxDist: 0.04, ...opts };
+  const out = mean(ambientOcclusion(new Float32Array(P), new Float32Array(N), bvhs, o));
+  const inv = mean(ambientOcclusion(new Float32Array(P), new Float32Array(M), bvhs, o));
+  return inv > out + 0.05;
+}

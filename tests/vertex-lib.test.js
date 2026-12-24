@@ -47,3 +47,14 @@ test('ambient occlusion: inner corner is darker than an open floor', () => {
   expect(ao[0]).toBeLessThan(ao[1]);
   expect(ao[1]).toBeGreaterThan(0.9);
 });
+
+test('normalsPointInward detects a closed box with inward normals', async () => {
+  const { normalsPointInward } = await import('../pipeline/vertex-lib.mjs');
+  const w = weldSmooth(splitCube(), 60); // pudełko 1 m, normalne na zewnątrz
+  const s = 0.02; // małe pudełko 2 cm, jak brzusiec
+  const pos = w.pos.map((x) => x * s);
+  const bvh = buildBvh(pos, w.idx);
+  const inward = w.nrm.map((x) => -x);
+  expect(normalsPointInward(pos, w.nrm, [bvh], { maxDist: 0.04 })).toBe(false);
+  expect(normalsPointInward(pos, inward, [bvh], { maxDist: 0.04 })).toBe(true);
+});

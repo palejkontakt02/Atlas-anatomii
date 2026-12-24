@@ -7,7 +7,7 @@
 import { NodeIO } from '@gltf-transform/core';
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
 import { MeshoptDecoder, MeshoptEncoder } from 'meshoptimizer';
-import { isFlatShaded, weldSmooth, tendonDistance, ambientOcclusion, buildBvh } from './vertex-lib.mjs';
+import { isFlatShaded, weldSmooth, tendonDistance, ambientOcclusion, buildBvh, normalsPointInward } from './vertex-lib.mjs';
 
 const RAW = 'build/raw';
 const LAYERS = ['bones', 'muscles'];
@@ -73,11 +73,13 @@ const bvh = buildBvh(allPos, allIdx);
 console.log(`BVH: ${allIdx.length / 3} trójkątów, ${Math.round(performance.now() - t0)} ms`);
 
 const u8 = (f) => Uint8Array.from(f, (x) => Math.round(Math.min(Math.max(x, 0), 1) * 255));
-let done = 0;
+let done = 0, flipped = 0;
 const total = prims.reduce((a, p) => a + p.pos.length / 3, 0);
 const t1 = performance.now();
 for (const p of prims) {
   const doc = docs[p.layer], buffer = doc.getRoot().listBuffers()[0];
+  // normalne do środka bryły: okluzję liczymy w stronę przeciwną (samych normalnych nie zmieniamy)
+  if (normalsPointInward(p.pos, p.nrm, [bvh], { maxDist: AO.maxDist })) { p.nrm = p.nrm.map((x) => -x); flipped++; }
   const ao = ambientOcclusion(p.pos, p.nrm, [bvh], AO);
   p.prim.setAttribute('_AO', doc.createAccessor().setType('SCALAR').setArray(u8(ao)).setNormalized(true).setBuffer(buffer));
   if (p.layer === 'muscles' && !TENDON.test(p.tissue)) {
@@ -95,5 +97,6 @@ for (const p of prims) {
     console.log(`AO ${Math.round((done / total) * 100)}% (${Math.round((performance.now() - t1) / 1000)} s)`);
   }
 }
+console.log(`odwrócone normalne (tylko do okluzji): ${flipped}`);
 for (const layer of LAYERS) await io.write(`${RAW}/${layer}.vp.glb`, docs[layer]);
 console.log('zapisano', LAYERS.map((l) => `${RAW}/${l}.vp.glb`).join(', '));
