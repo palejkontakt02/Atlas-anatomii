@@ -127,3 +127,29 @@ test('a failed exercise load shows an error and retries on the next visit', asyn
   await page.getByTestId('tab-exercise').click();
   await ready(page);
 });
+
+test('exercise browser: search, pick another exercise, deep link', async ({ page }) => {
+  const errors = errorsOf(page);
+  await page.goto('/#cwiczenia');
+  await ready(page);
+  await page.getByTestId('ex-pick').click();
+  await expect(page.getByTestId('ex-browser')).toBeVisible();
+  await expect(page.getByTestId('ex-browser-item').first()).toBeVisible(slow);
+  expect(await page.getByTestId('ex-browser-item').count()).toBeGreaterThan(20);
+  await page.getByTestId('ex-search').fill('pompka');
+  const item = page.locator('[data-testid="ex-browser-item"][data-id="pompka"]');
+  await expect(item).toBeVisible();
+  await item.click();
+  await expect(page.getByTestId('ex-browser')).toBeHidden();
+  await expect(page).toHaveURL(/#cwiczenia\/pompka$/);
+  await expect(page.locator('#ex-title')).toHaveText('Pompka', slow);
+  await expect.poll(() => page.evaluate(() => window.__atlas.exercise.exerciseId()), slow).toBe('pompka');
+  await expect(page.getByTestId('ex-angles')).toContainText('Łokieć', slow);
+  await expect(page.getByTestId('ex-now-item').first()).toBeVisible(slow);
+  // bezpośredni adres ćwiczenia
+  await page.goto('/#cwiczenia/przysiad');
+  await page.reload();
+  await ready(page);
+  await expect(page.locator('#ex-title')).toHaveText('Przysiad', slow);
+  expect(errors).toEqual([]);
+});
