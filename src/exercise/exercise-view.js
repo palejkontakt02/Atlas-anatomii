@@ -18,7 +18,7 @@ import { createTissueMaterial, ensureTissueAttributes } from '../render/tissue.j
 import { addFiberAttributes } from '../render/fibers.js';
 import { currentQuality } from '../render/quality.js';
 
-const ACCENT = '#45e0c2';
+const ACCENT = '#f2f2f2'; // zaznaczenie: biel akcji Fitowa
 const FASCIA_ID = /(^fascia_|_fascia(_|$))/;
 
 /**
@@ -75,7 +75,7 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
   const boneMat = mat('bone', '#d9ccb2');
   const tendonMat = mat('tendon', '#cfc5b2');
   const restMuscleMats = ['#7a3129', '#83372e', '#743027'].map((c) => mat('muscle', c));
-  const highlight = mat('generic', ACCENT, { emissive: ACCENT, emissiveIntensity: 0.6 });
+  const highlight = mat('generic', ACCENT, { emissive: '#8e8e8e', emissiveIntensity: 0.8 });
   const entryMats = new Map(); // wpis mięśnia ćwiczenia → materiał (kolor co klatkę)
   const entryOf = new Map(); // id struktury → wpis
   for (const m of exercise.muscles) {

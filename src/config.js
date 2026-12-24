@@ -43,7 +43,7 @@ export function colorFor(system, tissue, name, part) {
 
 export const UI = {
   pl: {
-    title: 'Atlas anatomii',
+    title: 'atlas',
     search: 'Szukaj struktury (PL, ENG, łac.)…',
     layers: 'Warstwy',
     showMembranes: 'Pokaż błony (powięzie, otrzewna)',
@@ -54,6 +54,7 @@ export const UI = {
     unverifiedTip: 'Polska nazwa nie została jeszcze sprawdzona',
     loadError: 'Nie udało się wczytać, spróbuj ponownie',
     hint: 'Kliknij strukturę, aby zobaczyć jej nazwę',
+    missing: 'brak',
     noResults: 'Brak wyników',
     close: 'Zamknij',
     tabAtlas: 'Atlas',
@@ -79,7 +80,7 @@ export const UI = {
     exError: 'Nie udało się wczytać ćwiczenia. Odśwież stronę.',
   },
   en: {
-    title: 'Anatomy atlas',
+    title: 'atlas',
     search: 'Search structure (PL, EN, Latin)…',
     layers: 'Layers',
     showMembranes: 'Show membranes (fascia, peritoneum)',
@@ -90,6 +91,7 @@ export const UI = {
     unverifiedTip: 'The Polish name has not been checked yet',
     loadError: 'Failed to load, try again',
     hint: 'Click a structure to see its name',
+    missing: 'none',
     noResults: 'No results',
     close: 'Close',
     tabAtlas: 'Atlas',

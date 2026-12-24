@@ -38,7 +38,7 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
 
   const materials = new Map();
   const highlight = new THREE.MeshStandardMaterial({
-    color: '#45e0c2', emissive: '#0f6b5c', emissiveIntensity: 0.9, roughness: 0.5, side: THREE.DoubleSide,
+    color: '#f2f2f2', emissive: '#8e8e8e', emissiveIntensity: 0.8, roughness: 0.5, side: THREE.DoubleSide,
   });
   const meshes = [];
   const visibility = createVisibility({ hiddenTissues: HIDDEN_TISSUES });

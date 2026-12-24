@@ -116,7 +116,7 @@ export function createUI(handlers) {
     if (!current) return;
     const { structure: s, side, fallbackEn } = current;
     $('info-main').textContent = displayName(s, side, lang, fallbackEn);
-    const line = (field) => (s && s[field] ? displayName(s, side, field) : field === 'en' && fallbackEn ? fallbackEn : '—');
+    const line = (field) => (s && s[field] ? displayName(s, side, field) : field === 'en' && fallbackEn ? fallbackEn : t().missing);
     const pl = $('info-pl');
     pl.textContent = line('pl');
     if (s && s.pl && s.plStatus !== 'zweryfikowane') {

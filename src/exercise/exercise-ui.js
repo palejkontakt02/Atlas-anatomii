@@ -4,8 +4,11 @@ import { displayName } from '../structures.js';
 import { activationAt } from './exercise-data.js';
 import { ROLE_COLORS, heatColor } from './heat.js';
 
+const ICON_PLAY = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15L19 12z" fill="currentColor" stroke="none"/></svg>';
+const ICON_PAUSE = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>';
+
 const $ = (id) => document.getElementById(id);
-const PHASE_COLORS = { none: '#3a424d', eccentric: '#e8742a', isometric: '#45e0c2', concentric: '#ff4a2e' };
+const PHASE_COLORS = { none: '#4d4d4f', eccentric: '#e8742a', isometric: '#5aa9ff', concentric: '#ff4a2e' };
 const round = (x) => Math.round(x);
 
 /**
@@ -30,7 +33,7 @@ export function createExerciseUI({ exercise, structures, handlers }) {
   $('ex-play').addEventListener('click', () => handlers.onToggle());
   $('ex-speed').addEventListener('click', () => {
     const next = $('ex-speed').textContent.startsWith('1') ? 0.5 : 1;
-    $('ex-speed').textContent = next === 1 ? '1×' : '0,5×';
+    $('ex-speed').textContent = next === 1 ? '1x' : '0,5x';
     handlers.onSpeed(next);
   });
   for (const b of document.querySelectorAll('[data-testid="ex-colormode"] button')) {
@@ -124,7 +127,7 @@ export function createExerciseUI({ exercise, structures, handlers }) {
     const s = structures.get(card.id) || null;
     const strings = t();
     $('ex-card-main').textContent = displayName(s, card.side, lang, card.fallbackEn);
-    const line = (f) => (s && s[f] ? displayName(s, card.side, f) : f === 'en' ? card.fallbackEn : '—');
+    const line = (f) => (s && s[f] ? displayName(s, card.side, f) : f === 'en' ? card.fallbackEn : strings.missing);
     $('ex-card-pl').textContent = line('pl');
     $('ex-card-en').textContent = line('en');
     $('ex-card-la').textContent = line('la');
@@ -156,7 +159,10 @@ export function createExerciseUI({ exercise, structures, handlers }) {
     if (document.activeElement !== seek) seek.value = String(round(frame.t * 1000));
     const playBtn = $('ex-play');
     playBtn.setAttribute('aria-pressed', String(frame.playing));
-    playBtn.textContent = frame.playing ? '⏸' : '▶';
+    if (playBtn.dataset.state !== String(frame.playing)) { // ikony Fitowa: siatka 24, kreska 2,25, kąty proste
+      playBtn.dataset.state = String(frame.playing);
+      playBtn.innerHTML = frame.playing ? ICON_PAUSE : ICON_PLAY;
+    }
     playBtn.setAttribute('aria-label', frame.playing ? strings.pause : strings.play);
     const now = performance.now();
     if (!frame.playing || now - lastListAt > 120) { // lista co ~8 Hz, żeby nie przeciążać DOM

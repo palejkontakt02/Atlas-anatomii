@@ -8,7 +8,7 @@ function backgroundTexture() {
   c.width = c.height = 512;
   const g = c.getContext('2d');
   const gr = g.createRadialGradient(256, 210, 10, 256, 256, 380);
-  gr.addColorStop(0, '#3a3f47'); gr.addColorStop(0.45, '#23272e'); gr.addColorStop(1, '#0a0b0d');
+  gr.addColorStop(0, '#3a3a3c'); gr.addColorStop(0.45, '#1f1f21'); gr.addColorStop(1, '#000000'); // czerń Fitowa
   g.fillStyle = gr;
   g.fillRect(0, 0, 512, 512);
   const img = g.getImageData(0, 0, 512, 512); // szum ±2 przeciw pasmom gradientu

@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Atlas anatomii 3D</title>
+  <title>Fitowa / atlas anatomii 3D</title>
   <meta name="description" content="Darmowy atlas anatomii 3D z nazwami po polsku, angielsku i łacinie.">
-  <meta name="theme-color" content="#14171c">
+  <meta name="theme-color" content="#000000">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;1,7..72,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400..700;1,400..500&family=Barlow+Condensed:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="./src/style.css">
 </head>
 <body>
   <canvas id="scene" aria-label="Model 3D ciała człowieka"></canvas>
 
   <header class="top">
-    <h1 class="brand" data-i18n="title">Atlas anatomii</h1>
+    <h1 class="brand">Fitowa <span class="brand-sub" data-i18n="title">atlas</span></h1>
     <nav class="tabs" aria-label="Tryb">
       <button type="button" data-testid="tab-atlas" data-mode="atlas" data-i18n="tabAtlas">Atlas</button>
       <button type="button" data-testid="tab-exercise" data-mode="exercise" data-i18n="tabExercise">Ćwiczenia</button>
@@ -41,7 +41,7 @@
   <p class="hint" id="hint" data-i18n="hint"></p>
 
   <section class="info" id="info" data-testid="info-panel" hidden aria-live="polite">
-    <button type="button" class="info-close" id="info-close" aria-label="Zamknij">×</button>
+    <button type="button" class="info-close" id="info-close" aria-label="Zamknij"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
     <h2 class="info-main" data-testid="info-main" id="info-main"></h2>
     <dl class="names">
       <div><dt>PL</dt><dd data-testid="info-pl" id="info-pl"></dd></div>
@@ -60,7 +60,7 @@
     <aside class="ex-panel" id="ex-panel">
       <div class="ex-panel-head">
         <h2 id="ex-title"></h2>
-        <button type="button" class="ex-panel-toggle" id="ex-panel-toggle" data-testid="ex-panel-toggle" aria-expanded="true" aria-controls="ex-now" aria-label="Zwiń listę">▾</button>
+        <button type="button" class="ex-panel-toggle" id="ex-panel-toggle" data-testid="ex-panel-toggle" aria-expanded="true" aria-controls="ex-now" aria-label="Zwiń listę"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></button>
         <div class="seg" data-testid="ex-colormode" role="group">
           <button type="button" data-color="activity" aria-pressed="true" data-i18n="colorActivity"></button>
           <button type="button" data-color="role" aria-pressed="false" data-i18n="colorRole"></button>
@@ -71,7 +71,7 @@
       <p class="ex-status" data-testid="ex-status" id="ex-status" data-ready="false"></p>
     </aside>
     <section class="ex-card" id="ex-card" data-testid="ex-card" hidden aria-live="polite">
-      <button type="button" class="info-close" id="ex-card-close" aria-label="Zamknij">×</button>
+      <button type="button" class="info-close" id="ex-card-close" aria-label="Zamknij"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
       <h2 class="info-main" id="ex-card-main"></h2>
       <dl class="names">
         <div><dt>PL</dt><dd id="ex-card-pl"></dd></div>
@@ -92,7 +92,7 @@
           <input type="range" min="0" max="1000" value="0" data-testid="ex-seek" id="ex-seek">
           <div class="ex-phases" id="ex-phases" aria-hidden="true"></div>
         </div>
-        <button type="button" class="ex-speed" data-testid="ex-speed" id="ex-speed">1×</button>
+        <button type="button" class="ex-speed" data-testid="ex-speed" id="ex-speed">1x</button>
       </div>
     </div>
   </section>
