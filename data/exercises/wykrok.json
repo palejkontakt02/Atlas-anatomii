@@ -1,0 +1,231 @@
+{
+ "id": "wykrok",
+ "version": 2,
+ "name": {
+  "pl": "Wykrok",
+  "en": "Lunge"
+ },
+ "summary": {
+  "pl": "",
+  "en": ""
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "footl",
+ "level": [
+  {
+   "adjust": "knee_r",
+   "a": "balll",
+   "b": "toer"
+  }
+ ],
+ "show": [
+  "hip_l",
+  "knee_l",
+  "knee_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Start",
+    "en": "Start"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Lifting"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Koniec",
+    "en": "End"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "hip_l": [
+   [
+    0,
+    35
+   ],
+   [
+    0.1,
+    35
+   ],
+   [
+    0.5,
+    85
+   ],
+   [
+    0.9,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    35
+   ],
+   [
+    0.1,
+    35
+   ],
+   [
+    0.5,
+    95
+   ],
+   [
+    0.9,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    -25
+   ],
+   [
+    0.1,
+    -25
+   ],
+   [
+    0.5,
+    -5
+   ],
+   [
+    0.9,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    10
+   ],
+   [
+    0.1,
+    10
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.9,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -25
+   ],
+   [
+    0.1,
+    -25
+   ],
+   [
+    0.5,
+    -40
+   ],
+   [
+    0.9,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  }
+ ],
+ "sources": []
+}

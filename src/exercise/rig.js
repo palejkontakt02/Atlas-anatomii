@@ -2,11 +2,14 @@
 // mięśnie płynnie między odcinkami (wagi z odległości), reguły sprawdzone w próbie 2.
 import * as THREE from 'three';
 
-export const SEGMENTS = ['footl', 'shankl', 'thighl', 'pelvis', 'thorax', 'head', 'uarml', 'farml', 'uarmr', 'farmr', 'thighr', 'shankr', 'footr'];
+// farm = kość łokciowa (zgięcie łokcia), rad = kość promieniowa (obrót przedramienia), hand = ręka (nadgarstek)
+export const SEGMENTS = ['footl', 'shankl', 'thighl', 'pelvis', 'thorax', 'head', 'uarml', 'farml', 'uarmr', 'farmr', 'thighr', 'shankr', 'footr', 'radl', 'handl', 'radr', 'handr'];
 const IDX = Object.fromEntries(SEGMENTS.map((s, i) => [s, i]));
 
 /** Muscles that attach to the humerus, so their vertices may follow the upper arm. */
 export const SHOULDER_CROSSING = /(pector|latissimus|deltoid|teres_m|subscapularis|supraspinatus|infraspinatus|coracobrach|biceps_brachii|triceps|brachialis|brachioradialis|subacromial|subdeltoid|intertubercular|coracohumeral|glenohumeral|coraco_acromial)/;
+/** Trunk muscles that insert on the humerus: only the part near the insertion follows the arm. */
+export const TRUNK_TO_ARM = /(pector|latissimus|teres_m|subscapularis|supraspinatus|infraspinatus)/;
 const LEG_X = 0.198; // |x| granica nogi (≤ 0,16 m) i przedramienia (≥ 0,20 m) w modelu
 const ARM_MESH_X = 0.19;
 
@@ -16,7 +19,9 @@ const RIGID = [
   [/^(tibia|fibula|patella)__/, 'shank'],
   [/^(calcaneus|talus|navicular_bone|cuboid_bone|\w*cuneiform_bone|\w*metatarsal_bone|\w*_finger_of_foot|sesamoid_bones_of_foot)__/, 'foot'],
   [/^humerus__/, 'uarm'],
-  [/^(radius|ulna|scaphoid_bone|lunate_bone|triquetrum_bone|pisiform_bone|trapezium_bone|trapezoid_bone|capitate_bone|hamate_bone|\w*metacarpal_bone|\w*_finger_of_hand)__/, 'farm'],
+  [/^ulna__/, 'farm'],
+  [/^radius__/, 'rad'],
+  [/^(scaphoid_bone|lunate_bone|triquetrum_bone|pisiform_bone|trapezium_bone|trapezoid_bone|capitate_bone|hamate_bone|\w*metacarpal_bone|\w*_finger_of_hand|sesamoid_bones_of_hand)__/, 'hand'],
   [/^(hip_bone|sacrum|coccyx|vertebra_l[45])/, 'pelvis', true],
   [/^(occipital|parietal|frontal|temporal|sphenoid|ethmoid|nasal_bone|lacrimal|palatine|zygomatic|vomer|maxilla|mandible|inferior_nasal|\w*incisor|\w*canine|\w*premolar|\w*molar|malleus|incus|stapes|atlas_c1|axis_c2|\w*cells_of_ethmoid|sinus_of|arytenoid_cartilage|corniculate_cartilage|cricoid_cartilage|thyroid_cartilage|nasal_septal_cartilage|major_alar_cartilage|lateral_process_of_nasal)/, 'head', true],
 ];
@@ -72,7 +77,8 @@ export function segmentLines(J) {
     pelvis: [hipMid, J.l4], thorax: [J.l2, J.c7], head: [J.c1, J.c1.clone().add(new THREE.Vector3(0, 0.16, 0.02))],
     thighl: [J.hipl, J.kneel], shankl: [J.kneel, J.anklel], footl: [J.anklel, toe(J.anklel)],
     thighr: [J.hipr, J.kneer], shankr: [J.kneer, J.ankler], footr: [J.ankler, toe(J.ankler)],
-    uarml: [J.shoulderl, J.elbowl], farml: [J.elbowl, hand('l')], uarmr: [J.shoulderr, J.elbowr], farmr: [J.elbowr, hand('r')],
+    uarml: [J.shoulderl, J.elbowl], farml: [J.elbowl, J.wristl], uarmr: [J.shoulderr, J.elbowr], farmr: [J.elbowr, J.wristr],
+    handl: [J.wristl, hand('l')], handr: [J.wristr, hand('r')],
   };
 }
 
@@ -93,70 +99,50 @@ export function skinWeights(vertices, ctx) {
   const reachesThigh = Math.min(...vertices.map((p) => p.y)) < ctx.hipY - 0.06;
   const armMesh = Math.abs(centroid(vertices.map((p) => p.clone())).x) > ARM_MESH_X;
   const crossesShoulder = SHOULDER_CROSSING.test(ctx.name);
+  // Mięsień z tułowia na kość ramienną (najszerszy grzbietu, piersiowy, stożek rotatorów): za ramieniem idzie
+  // tylko okolica przyczepu, reszta zostaje na klatce i mięsień rozciąga się między nimi.
+  let insertion = null, reach = 0;
+  if (!armMesh && TRUNK_TO_ARM.test(ctx.name)) {
+    let best = Infinity, far = 0;
+    for (const v of vertices) {
+      const s = ctx.side || (v.x >= 0 ? 'l' : 'r');
+      const [a, b] = ctx.lines[`uarm${s}`];
+      const d = dist(v, [a, a.clone().lerp(b, 0.45)]);
+      if (d < best) { best = d; insertion = v; }
+    }
+    for (const v of vertices) if ((v.x >= 0) === (insertion.x >= 0)) far = Math.max(far, v.distanceTo(insertion));
+    reach = Math.min(Math.max(far * 0.45, 0.05), 0.13);
+  }
   vertices.forEach((v, i) => {
     const s = ctx.side || (v.x >= 0 ? 'l' : 'r');
     const legOk = !armMesh && reachesThigh && Math.abs(v.x) < LEG_X;
     const armOk = armMesh || crossesShoulder;
-    const cand = ['pelvis', 'thorax', 'head', `thigh${s}`, `shank${s}`, `foot${s}`, `uarm${s}`, `farm${s}`]
-      .filter((k) => (/^(thigh|shank|foot)/.test(k) ? legOk : /arm/.test(k) ? armOk : true))
-      .map((k) => ({ k, w: 1 / (dist(v, ctx.lines[k]) + 0.006) ** 4 }))
+    const cand = ['pelvis', 'thorax', 'head', `thigh${s}`, `shank${s}`, `foot${s}`, `uarm${s}`, `farm${s}`, `hand${s}`]
+      .filter((k) => (/^(thigh|shank|foot)/.test(k) ? legOk : /arm|hand/.test(k) ? armOk : true))
+      .map((k) => {
+        let w = 1 / (dist(v, ctx.lines[k]) + 0.006) ** 4;
+        if (insertion && /arm|hand/.test(k)) {
+          const u = Math.min(v.distanceTo(insertion) / reach, 1);
+          w *= (1 - u * u * (3 - 2 * u)) ** 2;
+        }
+        return { k, w };
+      })
       .sort((a, b) => b.w - a.w)
       .slice(0, 3);
     const tot = cand.reduce((a, c) => a + c.w, 0);
+    // obrót przedramienia narasta od łokcia do nadgarstka: część wagi przedramienia przechodzi na kość promieniową
+    const fa = cand.find((c) => c.k === `farm${s}`);
+    if (fa) {
+      const [a, b] = ctx.lines[fa.k];
+      line3.set(a, b);
+      const u = line3.closestPointToPointParameter(v, true);
+      const tw = u * u * (3 - 2 * u);
+      cand.push({ k: `rad${s}`, w: fa.w * tw });
+      fa.w *= 1 - tw;
+    }
     cand.forEach((c, j) => { indices[i * 4 + j] = IDX[c.k]; weights[i * 4 + j] = c.w / tot; });
   });
   return { indices, weights };
-}
-
-/** Bone chain rooted at the left ankle (foot on the ground): foot → shank → thigh → pelvis → {thorax → head, arms; right leg}. */
-export function buildSkeleton(J) {
-  const bones = {};
-  const mk = (name, parent, at, parentAt) => {
-    const b = new THREE.Bone();
-    b.name = name;
-    b.position.copy(at.clone().sub(parentAt));
-    parent.add(b);
-    bones[name] = b;
-    return b;
-  };
-  const root = new THREE.Bone();
-  root.name = 'footl';
-  root.position.copy(J.anklel);
-  bones.footl = root;
-  mk('shankl', root, J.anklel, J.anklel);
-  mk('thighl', bones.shankl, J.kneel, J.anklel);
-  mk('pelvis', bones.thighl, J.hipl, J.kneel);
-  mk('thorax', bones.pelvis, J.l2, J.hipl);
-  mk('head', bones.thorax, J.c1, J.l2);
-  mk('uarml', bones.thorax, J.shoulderl, J.l2);
-  mk('farml', bones.uarml, J.elbowl, J.shoulderl);
-  mk('uarmr', bones.thorax, J.shoulderr, J.l2);
-  mk('farmr', bones.uarmr, J.elbowr, J.shoulderr);
-  mk('thighr', bones.pelvis, J.hipr, J.hipl);
-  mk('shankr', bones.thighr, J.kneer, J.hipr);
-  mk('footr', bones.shankr, J.ankler, J.kneer);
-  root.updateMatrixWorld(true);
-  return { skeleton: new THREE.Skeleton(SEGMENTS.map((s) => bones[s])), bones, root };
-}
-
-/** Pose from joint angles in degrees (sampleAngles); "shoulder" is the arm's elevation in the world (90 = horizontal). */
-export function applyPose(bones, angles) {
-  const r = THREE.MathUtils.degToRad;
-  const a = r(angles.ankle || 0), k = r(angles.knee || 0), h = r(angles.hip || 0), lum = r(angles.lumbar || 0);
-  bones.shankl.rotation.x = a;
-  bones.thighl.rotation.x = -k;
-  bones.pelvis.rotation.x = h;
-  bones.thorax.rotation.x = lum;
-  bones.thighr.rotation.x = -h;
-  bones.shankr.rotation.x = k;
-  bones.footr.rotation.x = -a;
-  const trunkWorld = a - k + h + lum;
-  bones.head.rotation.x = -trunkWorld * 0.55; // wzrok przed siebie
-  const arm = -(r(angles.shoulder || 0) + trunkWorld);
-  bones.uarml.rotation.x = arm;
-  bones.uarmr.rotation.x = arm;
-  bones.farml.rotation.x = -r(angles.elbow || 0);
-  bones.farmr.rotation.x = -r(angles.elbow || 0);
 }
 
 export { worldVerts };

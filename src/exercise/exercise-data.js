@@ -1,5 +1,10 @@
 // Ćwiczenie jako dane: fazy, kąty w stawach i aktywność mięśni (% MVIC) w czasie cyklu t ∈ [0, 1].
-export const JOINTS = ['hip', 'knee', 'ankle', 'trunk', 'lumbar', 'shoulder', 'elbow'];
+// Klucze kątów, podparcie i pin opisuje pose.js.
+import { ANGLE_KEYS, PIN_NAMES, SUPPORT_TYPES, expandAngles } from './pose.js';
+
+export const CATEGORIES = ['nogi', 'posladki', 'plecy', 'klatka', 'barki', 'ramiona', 'brzuch', 'cale_cialo', 'mobilnosc'];
+/** Sprzęt: pierwsze siedem typów ma bryły w scenie (props.js), pozostałe są tylko informacją. */
+export const EQUIPMENT = ['barbell', 'bar', 'dumbbells', 'kettlebell', 'pullup_bar', 'parallel_bars', 'backrest', 'band', 'machine', 'cable', 'ball', 'wall'];
 const REQUIRED = ['id', 'name', 'duration', 'phases', 'angles', 'muscles', 'sources'];
 
 export function parseExercise(json) {
@@ -28,17 +33,26 @@ export function sampleCurve(points, t) {
   return points[points.length - 1][1];
 }
 
+/** Values of the curves present in the exercise at t. */
 export function sampleAngles(ex, t) {
-  return Object.fromEntries(JOINTS.map((j) => [j, sampleCurve(ex.angles[j], t)]));
+  const out = {};
+  for (const k of Object.keys(ex.angles)) out[k] = sampleCurve(ex.angles[k], t);
+  return out;
 }
 
-/**
- * Angles that drive the model. The trunk lean from the sources (data "trunk") is authoritative;
- * the hip is derived so that ankle − knee + hip + lumbar = trunk, keeping the shown lean equal to the model's.
- */
+/** Full angle set that drives the model (every limb joint per side, see pose.js expandAngles). */
 export function poseAngles(ex, t) {
-  const a = sampleAngles(ex, t);
-  return { ...a, hip: a.trunk - a.ankle + a.knee - a.lumbar };
+  return expandAngles(sampleAngles(ex, t));
+}
+
+/** Angles shown in the UI: [{key, value}] for ex.show (default: the limb/trunk curves the exercise defines). */
+export function shownAngles(ex, A) {
+  const keys = ex.show || Object.keys(ex.angles).filter((k) => !k.startsWith('root') && k !== 'neck').slice(0, 5);
+  return keys.map((key) => {
+    const [base, side] = key.split('_');
+    const value = A[key] ?? (side ? A[`${base}_${side}`] : A[`${base}_l`] ?? A[base]) ?? 0;
+    return { key, base, side: side || null, value };
+  });
 }
 
 export function phaseAt(ex, t) {
@@ -54,13 +68,18 @@ function contractionOf(muscle, phase) {
 function describeMuscle(ex, m, t) {
   const phase = phaseAt(ex, t);
   return {
-    ids: m.ids, role: m.role, mvic: m.curve ? sampleCurve(m.curve, t) : null, estimate: m.estimate,
+    entry: m, ids: m.ids, side: m.side || null, role: m.role, mvic: m.curve ? sampleCurve(m.curve, t) : null, estimate: m.estimate,
     contraction: contractionOf(m, phase), range: m.range ?? null, note: m.note, sources: m.sources,
   };
 }
 
-export function activationAt(ex, structureId, t) {
-  const m = ex.muscles.find((x) => x.ids.includes(structureId));
+/** Entry for a structure; with side, an entry limited to the other side does not match. */
+export function entryFor(ex, structureId, side = null) {
+  return ex.muscles.find((x) => x.ids.includes(structureId) && (!x.side || !side || x.side === side)) || null;
+}
+
+export function activationAt(ex, structureId, t, side = null) {
+  const m = entryFor(ex, structureId, side);
   return m ? describeMuscle(ex, m, t) : null;
 }
 
@@ -81,9 +100,18 @@ const increasing = (pts) => pts.every(([t], i) => t >= 0 && t <= 1 && (i === 0 |
 export function validateExercise(ex, structures) {
   const errors = [];
   for (const [joint, pts] of Object.entries(ex.angles)) {
-    if (!JOINTS.includes(joint)) errors.push(`angles.${joint}: nieznany staw`);
+    if (!ANGLE_KEYS.includes(joint)) errors.push(`angles.${joint}: nieznany klucz kąta`);
     else if (!increasing(pts)) errors.push(`angles.${joint}: czasy muszą rosnąć w zakresie 0–1`);
   }
+  if (ex.angles.trunk && (ex.angles.rootPitch || ex.angles.hip)) errors.push('angles.trunk: skrót „trunk” wyklucza rootPitch i hip (bez strony)');
+  for (const k of ex.show || []) if (!ANGLE_KEYS.includes(k)) errors.push(`show: nieznany klucz kąta "${k}"`);
+  if (ex.category !== undefined && !CATEGORIES.includes(ex.category)) errors.push(`category: nieznana kategoria "${ex.category}"`);
+  for (const e of ex.equipment || []) if (!EQUIPMENT.includes(e.type)) errors.push(`equipment: nieznany sprzęt "${e.type}"`);
+  if (ex.support) {
+    if (!SUPPORT_TYPES.includes(ex.support.type)) errors.push(`support: nieznany typ "${ex.support.type}"`);
+    else if (ex.support.type !== 'floor' && !(ex.support.height > 0)) errors.push('support: ławka i zwis wymagają height > 0');
+  }
+  if (ex.pin !== undefined && !PIN_NAMES.includes(ex.pin)) errors.push(`pin: nieznany punkt "${ex.pin}"`);
   for (const p of ex.phases) if (!CONTRACTIONS.includes(p.contraction)) errors.push(`faza "${p.id}": nieznany typ skurczu "${p.contraction}"`);
   const ph = [...ex.phases].sort((a, b) => a.from - b.from);
   if (ph[0]?.from !== 0 || ph[ph.length - 1]?.to !== 1 || ph.some((p, i) => i > 0 && p.from !== ph[i - 1].to)) {
@@ -97,9 +125,13 @@ export function validateExercise(ex, structures) {
     const name = m.ids[0];
     for (const id of m.ids) {
       if (!structures.has(id)) errors.push(`mięsień "${id}": brak w structures.csv`);
-      if (seen.has(id)) dup.add(id);
-      seen.add(id);
+      // ten sam mięsień może mieć dwa wpisy tylko wtedy, gdy każdy dotyczy innej strony
+      for (const key of m.side ? [`${id}|${m.side}`] : [`${id}|l`, `${id}|r`]) {
+        if (seen.has(key)) dup.add(id);
+        seen.add(key);
+      }
     }
+    if (m.side !== undefined && m.side !== 'l' && m.side !== 'r') errors.push(`mięsień "${name}": side musi być "l" albo "r"`);
     if (!ROLES.includes(m.role)) errors.push(`mięsień "${name}": nieznana rola "${m.role}"`);
     if (m.curve) {
       if (!increasing(m.curve)) errors.push(`mięsień "${name}": krzywa: czasy muszą rosnąć w zakresie 0–1`);

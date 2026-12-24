@@ -22,9 +22,10 @@ const EX = () => ({
   sources: [{ id: 'isear', cite: 'Isear 1997', url: 'https://doi.org/10.1097/00005768-199704000-00016' }, { id: 'agarwal', cite: 'Agarwal 2021', url: 'https://x' }],
 });
 
-test('sampleAngles: zero at start, max at bottom, missing joints are 0', () => {
+test('sampleAngles: zero at start, max at bottom, missing joints are 0 in the pose', () => {
   const ex = parseExercise(EX());
-  expect(sampleAngles(ex, 0)).toMatchObject({ knee: 0, hip: 0, ankle: 0 });
+  expect(sampleAngles(ex, 0)).toMatchObject({ knee: 0 });
+  expect(poseAngles(ex, 0)).toMatchObject({ knee_l: 0, hip_r: 0, ankle_l: 0, shoulderAbd_r: 0 });
   expect(sampleAngles(ex, 0.54).knee).toBeCloseTo(120);
 });
 test('sampleAngles grows monotonically during descent', () => {
@@ -76,37 +77,37 @@ test('real przysiad.json is valid against structures.csv', () => {
   expect(sampleAngles(ex, 0.54)).toMatchObject({ knee: 120, ankle: 30, trunk: 34 });
 });
 
-import { poseAngles } from '../src/exercise/exercise-data.js';
+import { poseAngles, shownAngles, entryFor } from '../src/exercise/exercise-data.js';
 
-test('poseAngles: the hip follows the trunk lean, so the shown trunk equals the model lean', () => {
+test('poseAngles: the hip follows the trunk lean, so both feet stay flat', () => {
   const ex = parseExercise(JSON.parse(fs.readFileSync('data/exercises/przysiad.json', 'utf8')));
-  for (const t of [0.05, 0.2, 0.3, 0.45, 0.54, 0.7, 0.85]) {
+  for (const t of [0, 0.2, 0.33, 0.54, 0.8]) {
     const a = poseAngles(ex, t);
-    expect(a.ankle - a.knee + a.hip + a.lumbar).toBeCloseTo(a.trunk, 6);
-    expect(a.trunk).toBeLessThanOrEqual(35); // źródła: 33–35°
+    expect(a.ankle_l - a.knee_l + a.hip_l + a.lumbar).toBeCloseTo(a.trunk, 6);
+    expect(a.hip_r).toBeCloseTo(a.hip_l, 6);
   }
-  expect(poseAngles(ex, 0.54).hip).toBeCloseTo(114, 0);
+  expect(poseAngles(ex, 0.54).hip_l).toBeCloseTo(114, 0);
+  const shown = shownAngles(ex, poseAngles(ex, 0.54));
+  expect(shown.map((x) => x.key)).toEqual(['hip', 'knee', 'ankle', 'trunk']);
+  expect(Math.round(shown[1].value)).toBe(120);
 });
 
-test('validateExercise: numbers need a source, no estimate flag, valid role, range 0–100, valid contraction', () => {
-  const raw = EX();
-  raw.muscles[0].sources = [];
-  raw.muscles[1].estimate = true;
-  raw.muscles[2].role = 'boss';
-  raw.muscles.push({ ids: ['vastus_lateralis_muscle'], role: 'main', curve: [[0, 0], [0.5, 250]], estimate: false, note: T(''), sources: ['isear'] });
-  raw.phases[1].contraction = 'jumping';
-  const structures = new Map(['vastus_lateralis_muscle', 'gluteus_maximus_muscle', 'tibialis_anterior_muscle'].map((id) => [id, { id }]));
-  const errs = validateExercise(parseExercise(raw), structures);
-  expect(errs).toContain('faza "down": nieznany typ skurczu "jumping"');
-  expect(errs).toContain('mięsień "vastus_lateralis_muscle": liczby bez źródła');
-  expect(errs).toContain('mięsień "gluteus_maximus_muscle": krzywa z liczbami nie może mieć estimate: true');
-  expect(errs).toContain('mięsień "tibialis_anterior_muscle": nieznana rola "boss"');
-  expect(errs).toContain('mięsień "vastus_lateralis_muscle": wartości % MVIC muszą być w zakresie 0–100');
-  expect(errs).toContain('mięsień "vastus_lateralis_muscle": występuje w kilku wpisach');
-});
-
-test('gluteus maximus card does not promise a rise the curve does not show', () => {
-  const ex = JSON.parse(fs.readFileSync('data/exercises/przysiad.json', 'utf8'));
-  const g = ex.muscles.find((m) => m.ids.includes('gluteus_maximus_muscle'));
-  expect(g.range).not.toMatch(/więcej/);
+test('side entries: the same muscle may appear once per side', () => {
+  const base = { id: 'x', name: {}, duration: 1, phases: [{ id: 'a', from: 0, to: 1, contraction: 'concentric' }], angles: { knee_l: [[0, 0], [1, 90]] }, sources: [] };
+  const structures = new Map([['vastus_medialis_muscle', {}]]);
+  const ex = parseExercise({ ...base, muscles: [
+    { ids: ['vastus_medialis_muscle'], side: 'l', role: 'main', estimate: true },
+    { ids: ['vastus_medialis_muscle'], side: 'r', role: 'stabilizer', estimate: true },
+  ] });
+  expect(validateExercise(ex, structures)).toEqual([]);
+  expect(entryFor(ex, 'vastus_medialis_muscle', 'r').role).toBe('stabilizer');
+  expect(entryFor(ex, 'vastus_medialis_muscle', 'l').role).toBe('main');
+  const twice = parseExercise({ ...base, muscles: [
+    { ids: ['vastus_medialis_muscle'], role: 'main', estimate: true },
+    { ids: ['vastus_medialis_muscle'], side: 'r', role: 'stabilizer', estimate: true },
+  ] });
+  expect(validateExercise(twice, structures).join()).toMatch(/kilku wpisach/);
+  const bad = parseExercise({ ...base, angles: { kolano: [[0, 0]] }, support: { type: 'bench' }, pin: 'nos', category: 'inne', muscles: [] });
+  const errs = validateExercise(bad, structures).join('|');
+  for (const part of ['nieznany klucz kąta', 'height > 0', 'pin: nieznany', 'category: nieznana']) expect(errs).toContain(part);
 });

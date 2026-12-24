@@ -137,12 +137,18 @@ export function bulgeFor(mvic) {
 export const BULGE_RE = /^(vastus_|rectus_femoris|gluteus_maximus|gluteus_medius)/;
 
 const LEG = new Set(['pelvis', 'thighl', 'shankl', 'footl', 'thighr', 'shankr', 'footr'].map((k) => IDX[k]));
+// przedramię: skręt (pronacja) w zwykłym skórowaniu zwęża kończynę, w DQS zachowuje objętość
+const DQS_SETS = [LEG, ...['l', 'r'].map((s) => new Set([`farm${s}`, `rad${s}`, `hand${s}`].map((k) => IDX[k])))];
 /** Per-vertex DQS share: only where (almost) all weight is on pelvis/leg segments — their joints share rotation centres. */
 export function dqsAttribute(indices, weights) {
   const n = weights.length / 4, out = new Float32Array(n);
   for (let i = 0; i < n; i++) {
     let s = 0;
-    for (let j = 0; j < 4; j++) if (LEG.has(indices[i * 4 + j])) s += weights[i * 4 + j];
+    for (const set of DQS_SETS) {
+      let x = 0;
+      for (let j = 0; j < 4; j++) if (set.has(indices[i * 4 + j])) x += weights[i * 4 + j];
+      s = Math.max(s, x);
+    }
     const t = THREE.MathUtils.clamp((s - 0.85) / 0.13, 0, 1);
     out[i] = t * t * (3 - 2 * t);
   }

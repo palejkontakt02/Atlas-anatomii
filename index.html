@@ -59,17 +59,26 @@
     <canvas id="ex-scene" aria-label="Model 3D w ruchu"></canvas>
     <aside class="ex-panel" id="ex-panel">
       <div class="ex-panel-head">
-        <h2 id="ex-title"></h2>
+        <button type="button" class="ex-pick" id="ex-pick" data-testid="ex-pick" aria-haspopup="dialog" aria-expanded="false"><h2 id="ex-title"></h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10l4-4 4 4M8 14l4 4 4-4"/></svg></button>
         <button type="button" class="ex-panel-toggle" id="ex-panel-toggle" data-testid="ex-panel-toggle" aria-expanded="true" aria-controls="ex-now" aria-label="Zwiń listę"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></button>
         <div class="seg" data-testid="ex-colormode" role="group">
           <button type="button" data-color="activity" aria-pressed="true" data-i18n="colorActivity"></button>
           <button type="button" data-color="role" aria-pressed="false" data-i18n="colorRole"></button>
         </div>
       </div>
+      <p class="ex-summary" id="ex-summary"></p>
       <h3 data-i18n="nowWorking"></h3>
       <ol class="ex-now" data-testid="ex-now" id="ex-now"></ol>
       <p class="ex-status" data-testid="ex-status" id="ex-status" data-ready="false"></p>
     </aside>
+    <section class="ex-browser" id="ex-browser" data-testid="ex-browser" role="dialog" aria-modal="true" hidden>
+      <div class="ex-browser-head">
+        <input type="search" id="ex-search" data-testid="ex-search" autocomplete="off">
+        <button type="button" class="info-close" id="ex-browser-close" aria-label="Zamknij"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
+      </div>
+      <p class="ex-browser-count" id="ex-browser-count"></p>
+      <div class="ex-browser-list" id="ex-browser-list" data-testid="ex-browser-list"></div>
+    </section>
     <section class="ex-card" id="ex-card" data-testid="ex-card" hidden aria-live="polite">
       <button type="button" class="info-close" id="ex-card-close" aria-label="Zamknij"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
       <h2 class="info-main" id="ex-card-main"></h2>

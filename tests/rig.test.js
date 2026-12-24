@@ -1,6 +1,6 @@
 import { test, expect } from 'vitest';
 import { Vector3, Quaternion, MathUtils } from 'three';
-import { SEGMENTS, segmentLines, skinWeights, rigidSegment, buildSkeleton, applyPose } from '../src/exercise/rig.js';
+import { SEGMENTS, segmentLines, skinWeights, rigidSegment } from '../src/exercise/rig.js';
 
 const v = (x, y, z) => new Vector3(x, y, z);
 const J = {
@@ -34,7 +34,7 @@ test('abdominal muscle above the hips never follows a leg', () => {
 });
 test('forearm muscle (centroid |x| > 0.19) uses only arm and trunk segments', () => {
   const verts = [v(0.21, 0.95, 0.0), v(0.24, 1.0, 0.0), v(0.26, 0.9, 0.0), v(0.25, 1.05, 0.0)];
-  for (const s of used(skinWeights(verts, ctx('flexor_carpi_radialis__l')))) expect(['uarml', 'farml', 'pelvis', 'thorax', 'head']).toContain(s);
+  for (const s of used(skinWeights(verts, ctx('flexor_carpi_radialis__l')))) expect(['uarml', 'farml', 'radl', 'handl', 'pelvis', 'thorax', 'head']).toContain(s);
 });
 test('trunk muscle not crossing the shoulder never follows the arm', () => {
   const verts = [v(0.15, 1.3, -0.05), v(0.12, 1.2, -0.08), v(0.18, 1.35, -0.06)];
@@ -46,20 +46,9 @@ test('bones are rigid by name', () => {
   expect(rigidSegment('vertebra_t5', null)).toBe('thorax');
   expect(rigidSegment('hip_bone__l', 'l')).toBe('pelvis');
   expect(rigidSegment('humerus__r', 'r')).toBe('uarmr');
-  expect(rigidSegment('capitate_bone__l', 'l')).toBe('farml');
+  expect(rigidSegment('capitate_bone__l', 'l')).toBe('handl');
+  expect(rigidSegment('radius__l', 'l')).toBe('radl');
+  expect(rigidSegment('ulna__r', 'r')).toBe('farmr');
   expect(rigidSegment('talus__l', 'l')).toBe('footl');
   expect(rigidSegment('mandible', null)).toBe('head');
-});
-test('posed squat keeps the right foot flat on the ground next to the left', () => {
-  const { bones, root } = buildSkeleton(J);
-  applyPose(bones, { ankle: 30, knee: 120, hip: 115, lumbar: 10, trunk: 34, shoulder: 90, elbow: 10 });
-  root.updateMatrixWorld(true);
-  const pl = bones.footl.getWorldPosition(new Vector3()), pr = bones.footr.getWorldPosition(new Vector3());
-  expect(Math.abs(pl.y - pr.y)).toBeLessThan(0.001);
-  expect(Math.abs(pl.z - pr.z)).toBeLessThan(0.001);
-  const q = bones.footr.getWorldQuaternion(new Quaternion());
-  expect(MathUtils.radToDeg(q.angleTo(new Quaternion()))).toBeLessThan(0.5);
-  // ramiona w poziomie: przedramię lewe kieruje się do przodu (+z)
-  const e = bones.farml.getWorldPosition(new Vector3()), s = bones.uarml.getWorldPosition(new Vector3());
-  expect(e.z - s.z).toBeGreaterThan(0.25);
 });

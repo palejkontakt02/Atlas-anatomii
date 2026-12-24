@@ -1,0 +1,209 @@
+{
+ "id": "deska_bokiem",
+ "version": 2,
+ "name": {
+  "pl": "Deska bokiem",
+  "en": "Side plank"
+ },
+ "summary": {
+  "pl": "",
+  "en": ""
+ },
+ "category": "brzuch",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "footl",
+ "level": [
+  {
+   "adjust": "rootRoll",
+   "a": "elbowl",
+   "b": "heell"
+  }
+ ],
+ "show": [
+  "rootRoll"
+ ],
+ "phases": [
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "rootRoll": [
+   [
+    0,
+    60
+   ],
+   [
+    0.1,
+    60
+   ],
+   [
+    0.5,
+    60
+   ],
+   [
+    0.9,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    85
+   ],
+   [
+    0.1,
+    85
+   ],
+   [
+    0.5,
+    85
+   ],
+   [
+    0.9,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderRot_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -12
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbarSide": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  }
+ ],
+ "sources": []
+}

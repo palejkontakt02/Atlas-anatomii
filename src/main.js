@@ -98,13 +98,42 @@ let exLoading = null;
 let exWasPlaying = true;
 let exPlaying = true;
 
+const exCache = new Map();
+async function loadExercise(id) {
+  if (!exCache.has(id)) {
+    const res = await fetch(`data/exercises/${id}.json`);
+    if (!res.ok) throw new Error(`${id}.json: ${res.status}`);
+    exCache.set(id, parseExercise(await res.json()));
+  }
+  return exCache.get(id);
+}
+const DEFAULT_EXERCISE = 'przysiad';
+const exerciseFromHash = () => decodeURIComponent(location.hash.split('/')[1] || '') || DEFAULT_EXERCISE;
+const exFail = (e) => {
+  console.warn('Ćwiczenie:', e.message);
+  const status = document.getElementById('ex-status');
+  status.dataset.ready = 'false';
+  status.textContent = UI[ui.getLang() === 'en' ? 'en' : 'pl'].exError;
+};
+
+async function showExercise(id) {
+  if (!exView || exView.exerciseId() === id) return;
+  try {
+    const exercise = await loadExercise(id);
+    exUI.setExercise(exercise);
+    exView.setExercise(exercise);
+    exView.play();
+  } catch (e) { exFail(e); }
+}
+
 function ensureExercise() {
   if (exLoading) return exLoading;
   window.__atlas.exerciseLoads++;
   exLoading = (async () => {
-    const res = await fetch('data/exercises/przysiad.json');
-    if (!res.ok) throw new Error(`przysiad.json: ${res.status}`);
-    const exercise = parseExercise(await res.json());
+    const exercise = await loadExercise(exerciseFromHash()).catch((e) => {
+      if (exerciseFromHash() === DEFAULT_EXERCISE) throw e;
+      return loadExercise(DEFAULT_EXERCISE); // nieznane ćwiczenie w adresie: pokazujemy domyślne
+    });
     exUI = createExerciseUI({
       exercise,
       structures: { get: (id) => structures.get(id) },
@@ -113,13 +142,18 @@ function ensureExercise() {
         onSeek: (t01) => exView.seek(t01),
         onSpeed: (sp) => exView.setSpeed(sp),
         onColorMode: (mode) => exView.setColorMode(mode),
-        onPickMuscle: (id) => exView.select(id),
+        onPickMuscle: (id, side) => exView.select(id, side),
+        onPickExercise: (id) => { location.hash = `cwiczenia/${encodeURIComponent(id)}`; },
       },
     });
     exUI.setLang(ui.getLang());
+    fetch('data/exercises/index.json')
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`index.json: ${r.status}`))))
+      .then((list) => exUI.setIndex(list))
+      .catch((e) => console.warn('Lista ćwiczeń:', e.message));
     exView = createExerciseView(document.getElementById('ex-scene'), {
       exercise,
-      onFrame: (f) => { exPlaying = f.playing; exUI.render(f); },
+      onFrame: (f) => { exPlaying = f.playing; if (f.exercise.id === exView.exerciseId()) exUI.render(f); },
       onSelect: (sel) => (sel ? exUI.showCard(sel.id, sel.side, sel.fallbackEn) : exUI.hideCard()),
     });
     window.__atlas.exercise = exView;
@@ -128,10 +162,7 @@ function ensureExercise() {
     await exView.ready;
     exUI.setReady(true);
   })().catch((e) => {
-    console.warn('Ćwiczenie:', e.message);
-    const status = document.getElementById('ex-status');
-    status.dataset.ready = 'false';
-    status.textContent = UI[ui.getLang() === 'en' ? 'en' : 'pl'].exError;
+    exFail(e);
     if (!exView) exLoading = null; // plik ćwiczenia nie doszedł: spróbujemy przy następnym wejściu
   });
   return exLoading;
@@ -150,7 +181,7 @@ function setMode(mode) {
     exView.pause();
   }
 }
-const modeFromHash = () => (location.hash === '#cwiczenia' ? 'exercise' : 'atlas');
+const modeFromHash = () => (location.hash.startsWith('#cwiczenia') ? 'exercise' : 'atlas');
 for (const b of document.querySelectorAll('.tabs button')) {
   b.addEventListener('click', () => {
     if (b.dataset.mode === 'exercise') location.hash = 'cwiczenia';
@@ -158,7 +189,10 @@ for (const b of document.querySelectorAll('.tabs button')) {
     setMode(b.dataset.mode);
   });
 }
-addEventListener('hashchange', () => setMode(modeFromHash()));
+addEventListener('hashchange', () => {
+  setMode(modeFromHash());
+  if (modeFromHash() === 'exercise') showExercise(exerciseFromHash());
+});
 setMode(modeFromHash());
 
 for (const system of DEFAULT_ON) layers.setVisible(system, true);

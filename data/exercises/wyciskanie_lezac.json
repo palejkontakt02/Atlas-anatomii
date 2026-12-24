@@ -1,0 +1,268 @@
+{
+ "id": "wyciskanie_lezac",
+ "version": 2,
+ "name": {
+  "pl": "Wyciskanie sztangi leżąc",
+  "en": "Barbell bench press"
+ },
+ "summary": {
+  "pl": "",
+  "en": ""
+ },
+ "category": "klatka",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.42
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "scapulal",
+   "b": "feet",
+   "offset": 0.42,
+   "range": 60
+  }
+ ],
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Start",
+    "en": "Start"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Lifting"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Koniec",
+    "en": "End"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    0.1,
+    -90
+   ],
+   [
+    0.5,
+    -90
+   ],
+   [
+    0.9,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -15
+   ],
+   [
+    0.1,
+    -15
+   ],
+   [
+    0.5,
+    -15
+   ],
+   [
+    0.9,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    95
+   ],
+   [
+    0.1,
+    95
+   ],
+   [
+    0.5,
+    95
+   ],
+   [
+    0.9,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    5
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.5,
+    20
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    10
+   ],
+   [
+    0.1,
+    10
+   ],
+   [
+    0.5,
+    70
+   ],
+   [
+    0.9,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    95
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  }
+ ],
+ "sources": []
+}

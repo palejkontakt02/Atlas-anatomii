@@ -1,0 +1,129 @@
+{
+ "id": "wznosy_bokiem",
+ "version": 2,
+ "name": {
+  "pl": "Wznosy hantli bokiem",
+  "en": "Dumbbell lateral raise"
+ },
+ "summary": {
+  "pl": "",
+  "en": ""
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "grip": "neutral"
+  }
+ ],
+ "show": [
+  "shoulderAbd"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Start",
+    "en": "Start"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Lifting"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Koniec",
+    "en": "End"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "shoulderAbd": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    10
+   ],
+   [
+    0.1,
+    10
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.9,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle",
+    "clavicular_part_of_deltoid_muscle",
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  }
+ ],
+ "sources": []
+}

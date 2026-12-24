@@ -37,7 +37,7 @@ const r = validate(structures, nodeNames, SYSTEMS.map((s) => s.key));
 errors.push(...r.errors);
 for (const w of r.warnings) console.warn(`uwaga: ${w}`);
 let exercises = 0;
-for (const f of fs.existsSync(exDir) ? fs.readdirSync(exDir).filter((x) => x.endsWith('.json')) : []) {
+for (const f of fs.existsSync(exDir) ? fs.readdirSync(exDir).filter((x) => x.endsWith('.json') && x !== 'index.json') : []) {
   try {
     const ex = parseExercise(JSON.parse(fs.readFileSync(`${exDir}/${f}`, 'utf8')));
     errors.push(...validateExercise(ex, structures).map((e) => `${f}: ${e}`));

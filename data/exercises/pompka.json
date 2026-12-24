@@ -1,0 +1,295 @@
+{
+ "id": "pompka",
+ "version": 2,
+ "name": {
+  "pl": "Pompka",
+  "en": "Push-up"
+ },
+ "summary": {
+  "pl": "",
+  "en": ""
+ },
+ "category": "klatka",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "hands",
+   "b": "toes"
+  },
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Start",
+    "en": "Start"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Lifting"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Koniec",
+    "en": "End"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    75
+   ],
+   [
+    0.1,
+    75
+   ],
+   [
+    0.5,
+    84
+   ],
+   [
+    0.9,
+    75
+   ],
+   [
+    1,
+    75
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    80
+   ],
+   [
+    0.1,
+    80
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.9,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    45
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    95
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -15
+   ],
+   [
+    0.1,
+    -15
+   ],
+   [
+    0.5,
+    -15
+   ],
+   [
+    0.9,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -25
+   ],
+   [
+    0.1,
+    -25
+   ],
+   [
+    0.5,
+    -30
+   ],
+   [
+    0.9,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    0.1,
+    170
+   ],
+   [
+    0.5,
+    170
+   ],
+   [
+    0.9,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -75
+   ],
+   [
+    0.1,
+    -75
+   ],
+   [
+    0.5,
+    -85
+   ],
+   [
+    0.9,
+    -75
+   ],
+   [
+    1,
+    -75
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  }
+ ],
+ "sources": []
+}

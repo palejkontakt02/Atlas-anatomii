@@ -1,0 +1,210 @@
+{
+ "id": "podciaganie",
+ "version": 2,
+ "name": {
+  "pl": "Podciąganie na drążku",
+  "en": "Pull-up"
+ },
+ "summary": {
+  "pl": "",
+  "en": ""
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "hang",
+  "height": 2.25
+ },
+ "equipment": [
+  {
+   "type": "pullup_bar"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Start",
+    "en": "Start"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Podciąganie",
+    "en": "Pulling"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Koniec",
+    "en": "End"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "shoulder": [
+   [
+    0,
+    60
+   ],
+   [
+    0.1,
+    60
+   ],
+   [
+    0.5,
+    170
+   ],
+   [
+    0.9,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    75
+   ],
+   [
+    0.1,
+    75
+   ],
+   [
+    0.5,
+    15
+   ],
+   [
+    0.9,
+    75
+   ],
+   [
+    1,
+    75
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    140
+   ],
+   [
+    0.1,
+    140
+   ],
+   [
+    0.5,
+    5
+   ],
+   [
+    0.9,
+    140
+   ],
+   [
+    1,
+    140
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    40
+   ],
+   [
+    0.1,
+    40
+   ],
+   [
+    0.5,
+    40
+   ],
+   [
+    0.9,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -20
+   ],
+   [
+    0.1,
+    -20
+   ],
+   [
+    0.5,
+    -5
+   ],
+   [
+    0.9,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "",
+    "en": ""
+   },
+   "sources": []
+  }
+ ],
+ "sources": []
+}

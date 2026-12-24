@@ -1,0 +1,65 @@
+[
+ {
+  "id": "deska_bokiem",
+  "name": {
+   "pl": "Deska bokiem",
+   "en": "Side plank"
+  },
+  "category": "brzuch",
+  "measured": false
+ },
+ {
+  "id": "podciaganie",
+  "name": {
+   "pl": "Podciąganie na drążku",
+   "en": "Pull-up"
+  },
+  "category": "plecy",
+  "measured": false
+ },
+ {
+  "id": "pompka",
+  "name": {
+   "pl": "Pompka",
+   "en": "Push-up"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "przysiad",
+  "name": {
+   "pl": "Przysiad",
+   "en": "Squat"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "wyciskanie_lezac",
+  "name": {
+   "pl": "Wyciskanie sztangi leżąc",
+   "en": "Barbell bench press"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "wykrok",
+  "name": {
+   "pl": "Wykrok",
+   "en": "Lunge"
+  },
+  "category": "nogi",
+  "measured": false
+ },
+ {
+  "id": "wznosy_bokiem",
+  "name": {
+   "pl": "Wznosy hantli bokiem",
+   "en": "Dumbbell lateral raise"
+  },
+  "category": "barki",
+  "measured": false
+ }
+]

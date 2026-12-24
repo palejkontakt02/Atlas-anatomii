@@ -4,15 +4,17 @@
   "description": "Tworzymy atlas do nauki anatomii",
   "scripts": {
     "test": "vitest run",
-    "copy-data": "mkdir -p public/data/exercises && cp data/structures.csv public/data/structures.csv && cp data/exercises/*.json public/data/exercises/",
+    "copy-data": "node scripts/build-exercise-index.mjs && mkdir -p public/data/exercises && cp data/structures.csv public/data/structures.csv && cp data/exercises/*.json public/data/exercises/",
     "predev": "npm run copy-data",
     "prebuild": "npm run copy-data",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
     "test:e2e": "playwright test --trace off",
-    "check-data": "node scripts/check-data.mjs",
-    "vertex-pass": "node pipeline/vertex_pass.mjs"
+    "check-data": "node scripts/check-data.mjs && node scripts/build-exercise-index.mjs --check",
+    "vertex-pass": "node pipeline/vertex_pass.mjs",
+    "exercises-index": "node scripts/build-exercise-index.mjs",
+    "build-rig": "node scripts/build-rig.mjs"
   },
   "repository": {
     "type": "git",

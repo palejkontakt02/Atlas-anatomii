@@ -8,9 +8,12 @@ import { normalizeStructureMeshes } from '../parts.js';
 import { resolveMeshName } from '../structures.js';
 import { HIDDEN_TISSUES } from '../config.js';
 import { isTap, pickWithTolerance } from '../pick.js';
-import { poseAngles, phaseAt, musclesNow } from './exercise-data.js';
+import { poseAngles, phaseAt, musclesNow, entryFor } from './exercise-data.js';
 import { createPlayer } from './player.js';
-import { findJoints, buildSkeleton, segmentLines, skinWeights, applyPose, worldVerts } from './rig.js';
+import { segmentLines, skinWeights, worldVerts } from './rig.js';
+import { createRig, createSupport, applyPose, contactWorld } from './pose.js';
+import { createProps } from './props.js';
+import REST from './rig-rest.json';
 import { heatColor, ROLE_COLORS, ESTIMATE_OPACITY } from './heat.js';
 import { dqsAttribute, bellyAttribute, patchDeform, bulgeFor, BULGE_RE } from './deform.js';
 import { createStudio, createFloor } from '../render/studio.js';
@@ -22,10 +25,11 @@ const ACCENT = '#f2f2f2'; // zaznaczenie: biel akcji Fitowa
 const FASCIA_ID = /(^fascia_|_fascia(_|$))/;
 
 /**
- * onFrame({t, playing, speed, phase, angles, muscles}) every rendered frame;
- * onSelect({id, side, fallbackEn} | null) on tap.
+ * onFrame({exercise, t, playing, speed, phase, angles, muscles}) every rendered frame;
+ * onSelect({id, side, fallbackEn} | null) on tap. The model loads once; setExercise switches the motion.
  */
-export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFrame = () => {} }) {
+export function createExerciseView(canvas, { exercise: firstExercise, onSelect = () => {}, onFrame = () => {} }) {
+  let exercise = firstExercise;
   const quality = currentQuality();
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, quality === 'low' ? 1.5 : 2));
@@ -48,11 +52,16 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
   contact.rotation.x = -Math.PI / 2;
   contact.position.set(0, 0.002, 0.03);
   scene.add(contact);
+  const propsRoot = new THREE.Group();
+  scene.add(propsRoot);
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
   controls.target.set(0, 0.75, 0.05);
 
-  const player = createPlayer({ duration: exercise.duration });
+  let player = createPlayer({ duration: exercise.duration });
+  let support = null; // stan podparcia bieżącego ćwiczenia (pose.js)
+  let props = null;
+  let rig = null;
   let colorMode = 'activity';
   let dirty = 3;
   const markDirty = () => { dirty = 2; };
@@ -77,16 +86,56 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
   const restMuscleMats = ['#7a3129', '#83372e', '#743027'].map((c) => mat('muscle', c));
   const highlight = mat('generic', ACCENT, { emissive: '#8e8e8e', emissiveIntensity: 0.8 });
   const entryMats = new Map(); // wpis mięśnia ćwiczenia → materiał (kolor co klatkę)
-  const entryOf = new Map(); // id struktury → wpis
-  for (const m of exercise.muscles) {
-    const em = mat('muscle', '#888888', { emissive: '#000000' });
-    entryMats.set(m, em);
-    for (const id of m.ids) entryOf.set(id, m);
-  }
+  const matPool = []; // materiały wpisów używane ponownie między ćwiczeniami (bez kompilacji shaderów przy zmianie)
 
   const meshes = [];
-  let bones = null;
+  const muscleBellies = []; // siatki brzuśców, którym ćwiczenie może nadać kolor
   let selected = [];
+
+  /** Przypisuje materiały wpisów bieżącego ćwiczenia do mięśni (z uwzględnieniem strony ciała). */
+  function assignMaterials() {
+    for (const m of selected) m.material = m.userData.baseMaterial;
+    selected = [];
+    entryMats.clear();
+    exercise.muscles.forEach((m, i) => {
+      if (!matPool[i]) matPool[i] = mat('muscle', '#888888', { emissive: '#000000' });
+      entryMats.set(m, matPool[i]);
+    });
+    for (const sm of muscleBellies) {
+      const entry = entryFor(exercise, sm.userData.id, sm.userData.side);
+      sm.material = entry ? entryMats.get(entry) : sm.userData.restMaterial;
+    }
+  }
+
+  const camFrom = new THREE.Vector3(), tmpA = new THREE.Vector3(), tmpB = new THREE.Box3();
+  /** Kamera na całe ćwiczenie: obejmuje ciało we wszystkich fazach ruchu. */
+  function frameCamera() {
+    tmpB.makeEmpty();
+    const st = createSupport(exercise);
+    for (let i = 0; i <= 8; i++) {
+      applyPose(rig, poseAngles(exercise, i / 8), st);
+      for (const n of Object.keys(rig.contacts)) tmpB.expandByPoint(contactWorld(rig, n, tmpA));
+    }
+    const c = tmpB.getCenter(new THREE.Vector3()), size = tmpB.getSize(tmpA);
+    const r = Math.max(size.x, size.y, size.z, 1.1);
+    const cam = exercise.camera || {};
+    controls.target.copy(cam.target ? camFrom.fromArray(cam.target) : c);
+    // domyślnie widok z przodu z boku, lekko z góry; przy leżeniu trochę wyżej
+    const dir = cam.position ? camFrom.fromArray(cam.position).sub(controls.target) : camFrom.set(0.62, size.y < 0.8 ? 0.42 : 0.16, 0.68).normalize().multiplyScalar(r * 1.72);
+    camera.position.copy(controls.target).add(dir);
+    controls.update();
+  }
+
+  function setExercise(next) {
+    exercise = next;
+    player = createPlayer({ duration: exercise.duration });
+    support = createSupport(exercise);
+    if (props) props.dispose();
+    props = createProps(exercise, support);
+    propsRoot.add(props.group);
+    if (rig) { assignMaterials(); frameCamera(); }
+    dirty = 3;
+  }
 
   async function load() {
     const loader = new GLTFLoader();
@@ -98,10 +147,9 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     const muscleMeshes = normalizeStructureMeshes(roots[1]);
     if (quality === 'high') addFiberAttributes(muscleMeshes); // w pozie spoczynkowej, przed skórowaniem
     for (const m of [...boneMeshes, ...muscleMeshes]) ensureTissueAttributes(m.geometry);
-    const J = findJoints(boneMeshes);
-    const rig = buildSkeleton(J);
-    bones = rig.bones;
-    scene.add(rig.root);
+    const built = createRig(REST);
+    const J = built.J;
+    scene.add(built.root);
     const lines = segmentLines(J);
     const hipY = (J.hipl.y + J.hipr.y) / 2;
     const skin = (mesh, isBone) => {
@@ -111,7 +159,7 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
       mesh.geometry.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(indices, 4));
       mesh.geometry.setAttribute('skinWeight', new THREE.Float32BufferAttribute(weights, 4));
       mesh.geometry.setAttribute('aDqs', new THREE.Float32BufferAttribute(dqsAttribute(indices, weights), 1));
-      if (!isBone && mesh.userData.part !== 'tendon' && entryOf.has(id) && BULGE_RE.test(id)) {
+      if (!isBone && mesh.userData.part !== 'tendon' && BULGE_RE.test(id)) {
         const { belly, dir } = bellyAttribute(mesh.geometry, wv, 1 / mesh.matrixWorld.getMaxScaleOnAxis());
         mesh.geometry.setAttribute('aBelly', new THREE.Float32BufferAttribute(belly, 1));
         mesh.geometry.setAttribute('aBulgeDir', new THREE.Float32BufferAttribute(dir, 3));
@@ -124,7 +172,7 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
       mesh.parent.add(sm);
       mesh.parent.remove(mesh);
       sm.updateMatrixWorld(true);
-      sm.bind(rig.skeleton, sm.matrixWorld.clone());
+      sm.bind(built.skeleton, sm.matrixWorld.clone());
       meshes.push(sm);
       return sm;
     };
@@ -133,20 +181,21 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     for (const m of muscleMeshes) {
       const { id } = resolveMeshName(m.name);
       const hidden = HIDDEN_TISSUES.includes(m.userData.tissue) || FASCIA_ID.test(id);
-      const entry = entryOf.get(id);
-      m.material = m.userData.part === 'tendon' ? tendonMat
-        : entry ? entryMats.get(entry)
-          : restMuscleMats[i++ % restMuscleMats.length];
+      const tendon = m.userData.part === 'tendon';
+      m.material = tendon ? tendonMat : restMuscleMats[i++ % restMuscleMats.length];
       const sm = skin(m, false);
       sm.visible = !hidden;
+      if (!tendon) { sm.userData.restMaterial = sm.material; muscleBellies.push(sm); }
     }
+    rig = built;
+    setExercise(exercise);
     markDirty();
   }
 
   function paint(muscles) {
     for (const m of muscles) {
-      const entry = exercise.muscles.find((x) => x.ids === m.ids);
-      const em = entryMats.get(entry);
+      const em = entryMats.get(m.entry);
+      if (!em) continue;
       const role = ROLE_COLORS[m.role];
       em.userData.uBulge.value = bulgeFor(m.mvic);
       if (colorMode === 'activity') {
@@ -213,14 +262,17 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     const dt = Math.min((now - last) / 1000, 0.1);
     last = now;
     controls.update();
-    if (!bones) return;
+    if (!rig) return;
     if (!player.playing && dirty <= 0) return;
     dirty--;
     const t0 = performance.now();
     player.tick(dt);
     const t = player.progress();
-    const angles = poseAngles(exercise, t);
-    applyPose(bones, angles);
+    const angles = applyPose(rig, poseAngles(exercise, t), support);
+    props.update(rig);
+    // cień kontaktowy pod środkiem ciała
+    contactWorld(rig, 'sacrum', tmpA);
+    contact.position.set(tmpA.x, 0.002, tmpA.z);
     const muscles = musclesNow(exercise, t);
     paint(muscles);
     syncHighlightBulge();
@@ -228,7 +280,7 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     studio.update(controls.target);
     renderer.render(scene, camera);
     const t2 = performance.now();
-    onFrame({ t, playing: player.playing, speed: player.speed, phase: phaseAt(exercise, t), angles, muscles });
+    onFrame({ exercise, t, playing: player.playing, speed: player.speed, phase: phaseAt(exercise, t), angles, muscles });
     stats.logic = t1 - t0; stats.render = t2 - t1; stats.ui = performance.now() - t2; stats.frames++;
   }
   requestAnimationFrame(frame);
@@ -241,8 +293,10 @@ export function createExerciseView(canvas, { exercise, onSelect = () => {}, onFr
     seek(t01) { player.seek(t01); markDirty(); },
     setSpeed(s) { player.setSpeed(s); markDirty(); },
     setColorMode(mode) { colorMode = mode; markDirty(); },
-    select(id) {
-      setHighlight(id ? meshes.filter((m) => m.userData.id === id) : []);
+    setExercise,
+    exerciseId: () => exercise.id,
+    select(id, side = null) {
+      setHighlight(id ? meshes.filter((m) => m.userData.id === id && (!side || m.userData.side === side)) : []);
     },
     stats: () => ({ ...stats, quality, drawCalls: renderer.info.render.calls, triangles: renderer.info.render.triangles }),
     cameraState: () => ({ position: camera.position.toArray(), target: controls.target.toArray(), t: player.progress() }),
