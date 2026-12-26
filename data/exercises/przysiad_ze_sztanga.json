@@ -1,0 +1,816 @@
+{
+ "id": "przysiad_ze_sztanga",
+ "version": 2,
+ "name": {
+  "pl": "Przysiad ze sztangą na plecach",
+  "en": "Barbell back squat"
+ },
+ "summary": {
+  "pl": "Sztanga na górnej części grzbietu, stopy nieco szerzej niż biodra i lekko na zewnątrz. Zejście poniżej równoległej z kolanami nad stopami i tułowiem pochylonym ok. 40°, potem wyprost bioder i kolan.",
+  "en": "Bar on the upper back, feet slightly wider than the hips and turned out a little. Descend below parallel with knees tracking over the feet and the trunk leaning about 40°, then extend hips and knees."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5.0,
+ "pin": "feet",
+ "level": [
+  {
+   "adjust": "ankle",
+   "a": "toel",
+   "b": "heell"
+  }
+ ],
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "back"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "ankle",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Zejście",
+    "en": "Descent"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół przysiadu",
+    "en": "Bottom"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wstawanie",
+    "en": "Ascent"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    120
+   ],
+   [
+    0.58,
+    120
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    30
+   ],
+   [
+    0.58,
+    30
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    6
+   ],
+   [
+    0.58,
+    6
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    40
+   ],
+   [
+    0.58,
+    40
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.2,
+    14.1
+   ],
+   [
+    0.3,
+    17.5
+   ],
+   [
+    0.4,
+    17.7
+   ],
+   [
+    0.5,
+    15.2
+   ],
+   [
+    0.58,
+    15.2
+   ],
+   [
+    0.66,
+    17.7
+   ],
+   [
+    0.74,
+    17.5
+   ],
+   [
+    0.82,
+    14.1
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "hipRot": [
+   [
+    0,
+    15
+   ],
+   [
+    0.1,
+    15
+   ],
+   [
+    0.2,
+    12
+   ],
+   [
+    0.3,
+    3.9
+   ],
+   [
+    0.4,
+    -8
+   ],
+   [
+    0.5,
+    -16
+   ],
+   [
+    0.58,
+    -16
+   ],
+   [
+    0.66,
+    -8
+   ],
+   [
+    0.74,
+    3.9
+   ],
+   [
+    0.82,
+    12
+   ],
+   [
+    0.9,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    55
+   ],
+   [
+    1,
+    55
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    135
+   ],
+   [
+    1,
+    135
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -22
+   ],
+   [
+    0.58,
+    -22
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesSources": [
+  "yavuz2017"
+ ],
+ "anglesNote": {
+  "pl": "Zakres do głębokiego przysiadu (kolano ok. 120°); badanie EMG rejestrowało zejście do 90° zgięcia kolana. Rotacja i odwiedzenie biodra są dobrane tak, żeby stopy nie przesuwały się po podłodze, dlatego w dole rotacja ma w zapisie silnika znak ujemny.",
+  "en": "Range goes to a deep squat (knee about 120°); the EMG study recorded squats to 90° of knee flexion. Hip rotation and abduction are solved so the feet do not slide on the floor, which is why rotation is negative at the bottom in the engine's notation."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_medialis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     52.8
+    ],
+    [
+     0.5,
+     52.8
+    ],
+    [
+     0.58,
+     57.2
+    ],
+    [
+     0.7,
+     61.7
+    ],
+    [
+     0.8,
+     49.4
+    ],
+    [
+     0.9,
+     12.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "52,8–61,7% MVIC (80% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik kolana: 52,8% MVIC w zejściu i 61,7% we wstawaniu przy 80% 1RM (przysiad do 90° zgięcia kolana). W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Main knee extensor: 52.8% MVIC in the descent and 61.7% in the ascent at 80% 1RM (squat to 90° of knee flexion). Standing set to 0 (not measured)."
+   },
+   "sources": [
+    "yavuz2017"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     52.4
+    ],
+    [
+     0.5,
+     52.4
+    ],
+    [
+     0.58,
+     55.7
+    ],
+    [
+     0.7,
+     59.0
+    ],
+    [
+     0.8,
+     47.2
+    ],
+    [
+     0.9,
+     11.8
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "52,4–59,0% MVIC (80% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik kolana: 52,4% MVIC w zejściu, 59,0% we wstawaniu przy 80% 1RM. W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Main knee extensor: 52.4% MVIC in the descent, 59.0% in the ascent at 80% 1RM. Standing set to 0 (not measured)."
+   },
+   "sources": [
+    "yavuz2017"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Głęboka głowa czworogłowego, niedostępna dla EMG powierzchniowego; rola jak pozostałe głowy obszerne.",
+    "en": "Deep head of quadriceps, not reachable by surface EMG; role as the other vasti."
+   },
+   "sources": [
+    "yavuz2017"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     35.8
+    ],
+    [
+     0.5,
+     35.8
+    ],
+    [
+     0.58,
+     35.9
+    ],
+    [
+     0.7,
+     36.0
+    ],
+    [
+     0.8,
+     28.8
+    ],
+    [
+     0.9,
+     7.2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "35,8–36,0% MVIC (80% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Dwustawowy prostownik kolana; pracuje słabiej niż głowy obszerne, bo jednocześnie zgina biodro: 35,8–36,0% MVIC w obu fazach. W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Two-joint knee extensor; works less than the vasti because it also flexes the hip: 35.8–36.0% MVIC in both phases. Standing set to 0 (not measured)."
+   },
+   "sources": [
+    "yavuz2017"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     19.7
+    ],
+    [
+     0.5,
+     19.7
+    ],
+    [
+     0.58,
+     28.5
+    ],
+    [
+     0.7,
+     37.2
+    ],
+    [
+     0.8,
+     29.8
+    ],
+    [
+     0.9,
+     7.4
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "19,7–37,2% MVIC (80% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik biodra: 19,7% MVIC w zejściu i 37,2% we wstawaniu; aktywność rośnie z obciążeniem (do 50% przy 1RM). W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Hip extensor: 19.7% MVIC in the descent and 37.2% in the ascent; activity rises with load (up to 50% at 1RM). Standing set to 0 (not measured)."
+   },
+   "sources": [
+    "yavuz2017"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_magnus",
+    "adductor_longus",
+    "adductor_brevis"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciele, zwłaszcza wielki, pomagają prostować biodro z głębokiego zgięcia i prowadzą uda. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The adductors, mainly adductor magnus, help extend the hip out of deep flexion and guide the thighs. No % MVIC values in the sources opened."
+   },
+   "sources": [
+    "coratella2021"
+   ],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     18
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     0.58,
+     23.5
+    ],
+    [
+     0.7,
+     29
+    ],
+    [
+     0.8,
+     23.2
+    ],
+    [
+     0.9,
+     5.8
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "17–29% MVIC (80% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Współpracują przy wyproście biodra i stabilizują kolano: dwugłowy uda 19,6/29,0%, półścięgnisty 17,0/29,1% MVIC (zejście/wstawanie). W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Assist hip extension and stabilise the knee: biceps femoris 19.6/29.0%, semitendinosus 17.0/29.1% MVIC (descent/ascent). Standing set to 0 (not measured)."
+   },
+   "sources": [
+    "yavuz2017"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     35.8
+    ],
+    [
+     0.5,
+     35.8
+    ],
+    [
+     0.58,
+     38.8
+    ],
+    [
+     0.7,
+     41.9
+    ],
+    [
+     0.8,
+     33.5
+    ],
+    [
+     0.9,
+     8.4
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "35,8–41,9% MVIC (80% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik grzbietu utrzymuje pochylony, obciążony tułów: 35,8% MVIC w zejściu, 41,9% we wstawaniu. W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Erector spinae holds the inclined, loaded trunk: 35.8% MVIC in the descent, 41.9% in the ascent. Standing set to 0 (not measured)."
+   },
+   "sources": [
+    "yavuz2017"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha usztywniają tułów pod sztangą; skośne są aktywniejsze w zejściu. Brak wartości % MVIC.",
+    "en": "Abdominal muscles brace the trunk under the bar; the obliques are more active in the descent. No % MVIC values."
+   },
+   "sources": [
+    "mccormick2023"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje miednicę i ustawienie kolan nad stopami.",
+    "en": "Stabilises the pelvis and keeps the knees over the feet."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie łydki kontrolują pochylenie goleni nad stopą.",
+    "en": "Calf muscles control the forward tilt of the shank over the foot."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "yavuz2017",
+   "cite": "Yavuz HU, Erdag D. Kinematic and Electromyographic Activity Changes during Back Squat with Submaximal and Maximal Loading. Appl Bionics Biomech 2017;2017:9084725.",
+   "url": "https://doi.org/10.1155/2017/9084725",
+   "evidence": "Przysiad ze sztangą na plecach, 80% 1RM, zejście/wstawanie (% MVIC): VM 52,8/61,7; VL 52,4/59,0; RF 35,8/36,0; prostownik grzbietu 35,8/41,9; pośladkowy wielki 19,7/37,2; dwugłowy uda 19,6/29,0; półścięgnisty 17,0/29,1."
+  },
+  {
+   "id": "coratella2021",
+   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders. Int J Environ Res Public Health 2021;18(2):772.",
+   "url": "https://doi.org/10.3390/ijerph18020772",
+   "evidence": "80% 1RM: w przysiadzie przednim pośladkowy wielki ok. 70% maksymalnej aktywacji w zejściu (więcej niż w przysiadach tylnych, różnica 40–47 pkt proc.); w przysiadach sumo większa aktywność obszernego bocznego i przywodziciela długiego we wstawaniu niż w przysiadzie przednim."
+  },
+  {
+   "id": "mccormick2023",
+   "cite": "McCormick JB, Drusch AS, Lynch DJ, Seeber GH i in. The Effect of Volitional Preemptive Abdominal Contraction on Biomechanical Measures During A Front Versus Back Loaded Barbell Squat. Int J Sports Phys Ther 2023;18(4).",
+   "url": "https://doi.org/10.26603/001c.84306",
+   "evidence": "Przysiad przedni: istotnie większa aktywność skośnych brzucha (wewnętrznego p=0,018, zewnętrznego p<0,001) i biodrowo-żebrowego lędźwi (p<0,001) niż w tylnym; bez liczb % MVIC w tekście."
+  }
+ ]
+}

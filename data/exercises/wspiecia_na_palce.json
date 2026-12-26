@@ -1,0 +1,500 @@
+{
+ "id": "wspiecia_na_palce",
+ "version": 2,
+ "name": {
+  "pl": "Wspięcia na palce stojąc",
+  "en": "Standing calf raise"
+ },
+ "summary": {
+  "pl": "Stanie na całych stopach, kolana proste, dłoń lekko przy ścianie dla równowagi. Wspięcie na palce jak najwyżej, krótka pauza i powolne opuszczenie pięt. Wariant bez obciążenia, taki jak w badaniu EMG.",
+  "en": "Stand on flat feet with straight knees, one hand lightly on a wall for balance. Rise onto the toes as high as possible, pause briefly and lower the heels slowly. Unloaded variant, as in the EMG study."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 3.5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "toes",
+ "equipment": [
+  {
+   "type": "wall"
+  }
+ ],
+ "show": [
+  "ankle",
+  "knee"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wspięcie",
+    "en": "Rise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Szczyt",
+    "en": "Top"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie pięt",
+    "en": "Lowering the heels"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -35
+   ],
+   [
+    0.55,
+    -35
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Zakres zgięcia podeszwowego ok. 35° przyjęty z typowej ruchomości stawu skokowego; kolana i biodra prawie proste. Palce stóp w silniku są sztywne, więc stopa obraca się wokół czubków palców zamiast wokół stawów śródstopno-paliczkowych.",
+  "en": "About 35° of plantarflexion assumed from typical ankle range; knees and hips nearly straight. Toes are rigid in the engine, so the foot pivots on the toe tips instead of the metatarsophalangeal joints."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.27,
+     50
+    ],
+    [
+     0.45,
+     78
+    ],
+    [
+     0.55,
+     78
+    ],
+    [
+     0.72,
+     45
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 78% MVIC (86% na podwyższeniu 5 cm)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny zginacz podeszwowy przy prostym kolanie. Wartość to średni szczyt EMG we wspięciach obunóż na podłodze; narasta przy wspięciu, niższa przy opuszczaniu (kształt krzywej przyjęty).",
+    "en": "Main plantarflexor with a straight knee. The value is the mean EMG peak in two-leg raises on the floor; it builds during the rise and is lower while lowering (curve shape assumed)."
+   },
+   "sources": [
+    "ko2025"
+   ]
+  },
+  {
+   "ids": [
+    "lateral_head_of_gastrocnemius"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.27,
+     44
+    ],
+    [
+     0.45,
+     69
+    ],
+    [
+     0.55,
+     69
+    ],
+    [
+     0.72,
+     40
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 69% MVIC (84% na podwyższeniu 5 cm)",
+   "estimate": false,
+   "note": {
+    "pl": "Pracuje razem z głową przyśrodkową, w badaniu nieco słabiej (69% wobec 78% MVIC); na podwyższeniu różnica maleje.",
+    "en": "Works with the medial head, slightly less in the study (69% vs 78% MVIC); the gap narrows when standing on a block."
+   },
+   "sources": [
+    "ko2025"
+   ]
+  },
+  {
+   "ids": [
+    "soleus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Jednostawowy zginacz podeszwowy, pracuje niezależnie od ustawienia kolana. W badaniu wspięć obunóż nie był mierzony, więc bez liczb.",
+    "en": "Single-joint plantarflexor, works regardless of knee position. Not recorded in the two-leg study, so no numbers."
+   },
+   "sources": [
+    "hebertlosier2012"
+   ]
+  },
+  {
+   "ids": [
+    "tibialis_posterior_muscle",
+    "flexor_hallucis_longus",
+    "flexor_digitorum_longus",
+    "plantaris_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie zginacze (piszczelowy tylny, zginacze długie palców i palucha) oraz podeszwowy pomagają w zgięciu podeszwowym i trzymają łuk stopy.",
+    "en": "Deep flexors (tibialis posterior, long toe flexors) and plantaris assist plantarflexion and hold the arch of the foot."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie zginacze podeszwowe",
+    "en": "Deep plantarflexors"
+   }
+  },
+  {
+   "ids": [
+    "fibularis_longus_muscle",
+    "fibularis_brevis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie strzałkowe stabilizują staw skokowy na boki, gdy pięty są w górze.",
+    "en": "The fibularis muscles steady the ankle sideways while the heels are up."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie strzałkowe",
+    "en": "Fibularis muscles"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "antagonist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.27,
+     7.0
+    ],
+    [
+     0.45,
+     10
+    ],
+    [
+     0.55,
+     10
+    ],
+    [
+     0.72,
+     7.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 10% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Antagonista: lekki współskurcz stabilizujący staw skokowy (ok. 10% MVIC na podłodze, 24% na podwyższeniu).",
+    "en": "Antagonist: light co-contraction steadying the ankle (about 10% MVIC on the floor, 24% on a block)."
+   },
+   "sources": [
+    "ko2025"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.27,
+     10.5
+    ],
+    [
+     0.45,
+     15
+    ],
+    [
+     0.55,
+     15
+    ],
+    [
+     0.72,
+     10.5
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 15% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje wyprost kolana; niska aktywność.",
+    "en": "Keeps the knee straight; low activity."
+   },
+   "sources": [
+    "ko2025"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.27,
+     9.8
+    ],
+    [
+     0.45,
+     14
+    ],
+    [
+     0.55,
+     14
+    ],
+    [
+     0.72,
+     9.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 14% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Niski współskurcz przy prostym kolanie i biodrze.",
+    "en": "Low co-contraction with the knee and hip straight."
+   },
+   "sources": [
+    "ko2025"
+   ]
+  },
+  {
+   "ids": [
+    "flexor_digitorum_brevis",
+    "abductor_hallucis",
+    "quadratus_plantae_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Krótkie mięśnie stopy usztywniają przodostopie, na którym opiera się ciężar ciała.",
+    "en": "Intrinsic foot muscles stiffen the forefoot that carries body weight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Krótkie mięśnie stopy",
+    "en": "Intrinsic foot muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ko2025",
+   "cite": "Ko BW, Bae YH, Yoon BC, Shin JH. Comparative analysis of lower limb muscle activity between a passive-control foot press trainer and heel raise exercises in young adult women: A preliminary study. Isokinet Exerc Sci 2025;33(1):58–67.",
+   "url": "https://doi.org/10.3233/IES-230157",
+   "evidence": "Wspięcia obunóż bez obciążenia, 8 kobiet, średni szczyt EMG: na podłodze brzuchaty przyśrodkowy 78,2% MVIC, boczny 69,4%, piszczelowy przedni 10,3%, prosty uda 15,4%, dwugłowy uda 14,1%; na podwyższeniu 5 cm odpowiednio 86,0%, 84,4%, 23,7%, 19,5%, 13,1%."
+  },
+  {
+   "id": "hebertlosier2012",
+   "cite": "Hébert-Losier K, Schneiders AG, García JA, Sullivan SJ, Simoneau GG. Influence of knee flexion angle and age on triceps surae muscle activity during heel raises. J Strength Cond Res 2012;26(11):3124–3133.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22190157/",
+   "evidence": "Wspięcia jednonóż, 48 osób: średnia aktywność trójgłowego łydki 23% MVIC przy prostym kolanie i 21% przy kolanie zgiętym 45°; przy zgiętym kolanie płaszczkowaty o 4 punkty proc. wyżej, obie głowy brzuchatego o 5 niżej."
+  }
+ ]
+}

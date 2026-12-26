@@ -1,0 +1,627 @@
+{
+ "id": "wyprost_biodra_w_kleku",
+ "version": 2,
+ "name": {
+  "pl": "Wyprost biodra w klęku podpartym",
+  "en": "Quadruped hip extension"
+ },
+ "summary": {
+  "pl": "Klęk podparty: dłonie pod barkami, kolana pod biodrami, plecy płasko. Unieś prawą nogę ze zgiętym kolanem (90°), aż udo znajdzie się w linii tułowia, a podeszwa skieruje się w sufit. Nie wyginaj lędźwi i nie obracaj miednicy. Po serii zmień stronę.",
+  "en": "On hands and knees: hands under the shoulders, knees under the hips, back flat. Lift the right leg with the knee bent to 90° until the thigh is in line with the trunk and the sole faces the ceiling. Do not arch the lower back or rotate the pelvis. Switch sides after the set."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "hands",
+   "b": "kneel",
+   "range": 30
+  },
+  {
+   "adjust": "ankle",
+   "a": "toel",
+   "b": "kneel",
+   "range": 45
+  },
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl"
+  }
+ ],
+ "show": [
+  "hip_r",
+  "knee_r"
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -80
+   ],
+   [
+    1,
+    -80
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -45
+   ],
+   [
+    0.1,
+    -45
+   ],
+   [
+    0.45,
+    -5
+   ],
+   [
+    0.55,
+    -5
+   ],
+   [
+    0.9,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ]
+ },
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie nogi",
+    "en": "Leg lift"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w górze",
+    "en": "Top hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "anglesSources": [
+  "boren2011"
+ ],
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie: biodro nogi unoszonej od 90° zgięcia do 0° (udo w linii tułowia), kolano stale 90°. Zakres zgodny z opisem ćwiczenia u Boren i in. (wyprost do pozycji neutralnej).",
+  "en": "Angles set geometrically: the lifted hip moves from 90° of flexion to 0° (thigh in line with the trunk), knee held at 90°. The range follows the exercise description in Boren et al. (extension to neutral)."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     20.6
+    ],
+    [
+     0.45,
+     34.3
+    ],
+    [
+     0.55,
+     34.3
+    ],
+    [
+     0.72,
+     16.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "30–34% MVIC (średnio; szczytowo 60%)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje biodro nogi unoszonej; zgięte kolano skraca mięśnie kulszowo-goleniowe i przerzuca pracę na pośladek. Średnio 30% (część górna) i 34% (dolna) MVIC w pomiarze elektrodą igłową (podpór na łokciach); wartość szczytowa w EMG powierzchniowym 60%.",
+    "en": "Extends the hip of the lifted leg; the bent knee shortens the hamstrings and shifts work to the gluteus. Mean 30% (superior) and 34% (inferior part) MVIC with fine-wire electrodes (on elbows); peak value with surface EMG 60%."
+   },
+   "sources": [
+    "selkowitz2013",
+    "selkowitz2016",
+    "boren2011"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     5
+    ],
+    [
+     0.1,
+     5
+    ],
+    [
+     0.28,
+     14.6
+    ],
+    [
+     0.45,
+     21
+    ],
+    [
+     0.55,
+     21
+    ],
+    [
+     0.72,
+     12.8
+    ],
+    [
+     0.9,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "range": "21% MVIC (szczytowo)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: niska aktywność stabilizująca biodro, szczytowo 21% MVIC.",
+    "en": "Supporting leg: low activity stabilising the hip, peak 21% MVIC."
+   },
+   "sources": [
+    "boren2011"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     18.5
+    ],
+    [
+     0.45,
+     30.9
+    ],
+    [
+     0.55,
+     30.9
+    ],
+    [
+     0.72,
+     15.1
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "31% MVIC (średnio; szczytowo 47%)",
+   "estimate": false,
+   "note": {
+    "pl": "Trzyma udo w linii i nie pozwala mu opadać do środka. Średnio 31% MVIC (elektroda igłowa), szczytowo 47%.",
+    "en": "Keeps the thigh aligned and stops it falling inwards. Mean 31% MVIC (fine-wire), peak 47%."
+   },
+   "sources": [
+    "selkowitz2013",
+    "boren2011"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     5
+    ],
+    [
+     0.1,
+     5
+    ],
+    [
+     0.28,
+     15.2
+    ],
+    [
+     0.45,
+     22
+    ],
+    [
+     0.55,
+     22
+    ],
+    [
+     0.72,
+     13.3
+    ],
+    [
+     0.9,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "range": "22% MVIC (szczytowo)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: utrzymuje miednicę poziomo, gdy druga noga jest w powietrzu. Szczytowo 22% MVIC.",
+    "en": "Supporting leg: keeps the pelvis level while the other leg is in the air. Peak 22% MVIC."
+   },
+   "sources": [
+    "boren2011"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     11.2
+    ],
+    [
+     0.45,
+     18.7
+    ],
+    [
+     0.55,
+     18.7
+    ],
+    [
+     0.72,
+     9.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "19% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Niska aktywność (19% MVIC), niższa niż obu mięśni pośladkowych.",
+    "en": "Low activity (19% MVIC), below both gluteals."
+   },
+   "sources": [
+    "selkowitz2013"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Wspomagają wyprost biodra i utrzymują kolano zgięte pod kątem 90°. Dla wariantu z prostą nogą i uniesioną ręką podano 39% MVIC, dla tego wariantu brak pomiaru.",
+    "en": "Assist hip extension and hold the knee at 90°. A straight-leg variant with the arm lifted gave 39% MVIC; this variant was not measured."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują neutralny kręgosłup i przeciwdziałają skręceniu tułowia. W pokrewnym ćwiczeniu (uniesienie ręki i przeciwnej nogi) wielodzielny pracował na 46%, a najdłuższy na 36% MVIC; tutaj brak pomiaru.",
+    "en": "Keep the spine neutral and resist trunk rotation. In a related exercise (arm and opposite leg lift) multifidus worked at 46% and longissimus at 36% MVIC; not measured here."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu i wielodzielny",
+    "en": "Erector spinae and multifidus"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Nie pozwalają lędźwiom zapaść się w przeprost, gdy noga idzie w górę. Brak pomiaru dla tego wariantu.",
+    "en": "Stop the lumbar spine sagging into extension as the leg rises. Not measured for this variant."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii",
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Podpór na dłoniach: zębaty przedni, trójgłowy ramienia i przednia część naramiennego utrzymują obręcz barkową. Brak pomiarów.",
+    "en": "Hand support: serratus anterior, triceps and anterior deltoid hold the shoulder girdle. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie podporu",
+    "en": "Support muscles of the arms"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "selkowitz2013",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes. J Orthop Sports Phys Ther 2013;43(2):54–64.",
+   "url": "https://doi.org/10.2519/jospt.2013.4116",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (tensor fascia lata / gluteus medius / superior gluteus maximus). Bilateral bridge 8.2 ± 7.4 / 15.0 ± 10.5 / 17.4 ± 11.9; unilateral bridge 18.1 ± 12.9 / 30.9 ± 20.7 / 34.6 ± 16.8; clam with elastic resistance 11.4 ± 11.4 / 26.7 ± 18.0 / 43.6 ± 26.1; quadruped hip extension with knee flexed (on elbows) 18.7 ± 10.6 / 30.9 ± 15.2 / 30.1 ± 12.5 (PMID 23160432)."
+  },
+  {
+   "id": "selkowitz2016",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Comparison of Electromyographic Activity of the Superior and Inferior Portions of the Gluteus Maximus Muscle During Common Therapeutic Exercises. J Orthop Sports Phys Ther 2016;46(9):794–799.",
+   "url": "https://doi.org/10.2519/jospt.2016.6493",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (superior / inferior gluteus maximus). Bilateral bridge 17.4 ± 12.0 / 22.3 ± 10.1; unilateral bridge 34.6 ± 16.8 / 36.7 ± 10.0; clam 43.6 ± 26.1 / 14.3 ± 9.8; quadruped hip extension with knee flexed 30.1 ± 12.5 / 34.3 ± 16.3 (PMID 27494053)."
+  },
+  {
+   "id": "boren2011",
+   "cite": "Boren K, Conrey C, Le Coguic J, Paprocki L, Voight M, Robinson TK. Electromyographic analysis of gluteus medius and gluteus maximus during rehabilitation exercises. Int J Sports Phys Ther 2011;6(3):206–223.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201064/",
+   "evidence": "24 healthy subjects, surface EMG, average peak % MVIC (gluteus medius / gluteus maximus). Clamshell progression 1: 47.23 / 53.10; single limb bridge on stable surface: 54.99 / 54.24; quadruped hip extension with knee flexed 90°, moving leg: 46.67 / 59.70, supporting leg: 22.03 / 21.04 (PMID 22034614)."
+  },
+  {
+   "id": "ekstrom2007",
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther 2007;37(12):754–762.",
+   "url": "https://doi.org/10.2519/jospt.2007.2471",
+   "evidence": "30 healthy subjects, surface EMG, 5 s holds, mean ± SD % MVIC. Bridge: gluteus maximus 25 ± 14, gluteus medius 28 ± 17, hamstrings 24 ± 14, vastus medialis obliquus 3 ± 3, longissimus thoracis 39 ± 15, lumbar multifidus 39 ± 15, external oblique 22 ± 13, rectus abdominis 13 ± 11. Unilateral bridge: 40 ± 20, 47 ± 24, 40 ± 17, 18 ± 13, 40 ± 16, 44 ± 18, 23 ± 16, 14 ± 13. Quadruped arm and lower extremity lift: 56 ± 22, 42 ± 17, 39 ± 14, 16 ± 11, 36 ± 18, 46 ± 21, 30 ± 18, 8 ± 7 (PMID 18560185)."
+  }
+ ]
+}

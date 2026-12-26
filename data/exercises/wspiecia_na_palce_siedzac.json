@@ -1,0 +1,366 @@
+{
+ "id": "wspiecia_na_palce_siedzac",
+ "version": 2,
+ "name": {
+  "pl": "Wspięcia na palce siedząc",
+  "en": "Seated calf raise"
+ },
+ "summary": {
+  "pl": "Siad z kolanami zgiętymi ok. 90°, przodostopie na niskim podwyższeniu, opór na kolanach (maszyna albo sztanga, nierysowane). Pięty opadają poniżej podwyższenia, potem wspięcie jak najwyżej. Zgięte kolano skraca mięsień brzuchaty, więc więcej pracy przejmuje płaszczkowaty.",
+  "en": "Sit with knees bent about 90°, forefeet on a low block, resistance on the knees (machine pad or barbell, not drawn). Let the heels drop below the block, then rise as high as possible. The bent knee shortens gastrocnemius, so soleus takes more of the work."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 3.5,
+ "support": {
+  "type": "bench",
+  "height": 0.45,
+  "points": [
+   "seat"
+  ],
+  "platforms": [
+   {
+    "points": [
+     "toes"
+    ],
+    "height": 0.08
+   }
+  ]
+ },
+ "pin": "seat",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "seat",
+   "b": "toes",
+   "offset": 0.37
+  }
+ ],
+ "equipment": [
+  {
+   "type": "machine"
+  }
+ ],
+ "show": [
+  "ankle",
+  "knee"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wspięcie",
+    "en": "Rise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Szczyt",
+    "en": "Top"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie pięt",
+    "en": "Lowering the heels"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "ankle": [
+   [
+    0,
+    10
+   ],
+   [
+    0.1,
+    10
+   ],
+   [
+    0.45,
+    -32
+   ],
+   [
+    0.55,
+    -32
+   ],
+   [
+    0.9,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    92
+   ],
+   [
+    1,
+    92
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    86.0
+   ],
+   [
+    0.1,
+    86.0
+   ],
+   [
+    0.45,
+    98.0
+   ],
+   [
+    0.55,
+    98.0
+   ],
+   [
+    0.9,
+    86.0
+   ],
+   [
+    1,
+    86.0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    55
+   ],
+   [
+    1,
+    55
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Zakres od ok. 10° zgięcia grzbietowego do ok. 32° podeszwowego (przyjęty). Kolano dobiera silnik (level), żeby palce zostały na podwyższeniu, a biodro podąża za unoszącym się kolanem. Poduszka maszyny i obciążenie nie są rysowane; sztywne palce sprawiają, że w dolnej pozycji śródstopie jest ok. 1–2 cm poniżej krawędzi podwyższenia.",
+  "en": "Range from about 10° of dorsiflexion to about 32° of plantarflexion (assumed). The engine solves the knee (level) so the toes stay on the block, and the hip follows the rising knee. The machine pad and load are not drawn; rigid toes put the ball of the foot about 1–2 cm below the block edge in the bottom position."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "soleus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny mięsień ćwiczenia: jednostawowy, więc zgięcie kolana go nie osłabia. W badaniu maszyn jego aktywność siedząc nie różniła się od wspięć stojąc; wartości % MVIC są tam tylko na wykresie, dlatego bez krzywej.",
+    "en": "The main muscle here: single-joint, so knee flexion does not weaken it. In the machine study its activity seated did not differ from standing raises; % MVIC values are given only in a figure, hence no curve."
+   },
+   "sources": [
+    "azevedo2023",
+    "hebertlosier2012",
+    "pmc10753835"
+   ]
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przy zgiętym kolanie brzuchaty jest skrócony i pracuje słabiej niż stojąc (istotnie niższe EMG na maszynie siedzącej; po treningu siedząc prawie nie rośnie).",
+    "en": "With the knee bent gastrocnemius is shortened and works less than in standing (significantly lower EMG on the seated machine; almost no growth after seated training)."
+   },
+   "sources": [
+    "azevedo2023",
+    "hebertlosier2012",
+    "pmc10753835"
+   ],
+   "label": {
+    "pl": "Mięsień brzuchaty łydki",
+    "en": "Gastrocnemius"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_posterior_muscle",
+    "flexor_hallucis_longus",
+    "flexor_digitorum_longus",
+    "plantaris_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie zginacze i podeszwowy wspomagają zgięcie podeszwowe i trzymają łuk stopy.",
+    "en": "Deep flexors and plantaris assist plantarflexion and hold the arch."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie zginacze podeszwowe",
+    "en": "Deep plantarflexors"
+   }
+  },
+  {
+   "ids": [
+    "fibularis_longus_muscle",
+    "fibularis_brevis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie strzałkowe: słabe zginacze podeszwowe, pilnują, żeby stopa nie uciekała do środka.",
+    "en": "Fibularis muscles: weak plantarflexors that keep the foot from rolling inward."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie strzałkowe",
+    "en": "Fibularis muscles"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagonista: rozciągany na szczycie, kontroluje dolną pozycję z opuszczonymi piętami.",
+    "en": "Antagonist: stretched at the top, controls the bottom position with the heels dropped."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "flexor_digitorum_brevis",
+    "abductor_hallucis",
+    "quadratus_plantae_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Krótkie mięśnie stopy usztywniają przodostopie oparte na podwyższeniu.",
+    "en": "Intrinsic foot muscles stiffen the forefoot resting on the block."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Krótkie mięśnie stopy",
+    "en": "Intrinsic foot muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "azevedo2023",
+   "cite": "de Azevedo JB, Barros BM, dos Santos LEPR, Biasotto-Gonzalez DA, Gomes CAFP, Baker JS, Rica RL, Bocalini DS, Politti F. Activation of triceps surae during exercises on leg press, Smith and seated calf raise machines. J Phys Educ Sport 2023; art. 260.",
+   "url": "https://efsupit.ro/index.php/jpes/article/view/962",
+   "evidence": "15 mężczyzn, 50% obciążenia 10 RM: głowy brzuchatego istotnie mniej aktywne na maszynie do wspięć siedząc niż na suwnicy Smitha stojąc, płaszczkowaty bez różnic między maszynami; ustawienie stóp bez wpływu. Wartości % MVIC tylko na wykresie."
+  },
+  {
+   "id": "hebertlosier2012",
+   "cite": "Hébert-Losier K, Schneiders AG, García JA, Sullivan SJ, Simoneau GG. Influence of knee flexion angle and age on triceps surae muscle activity during heel raises. J Strength Cond Res 2012;26(11):3124–3133.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22190157/",
+   "evidence": "Wspięcia jednonóż, 48 osób: średnia aktywność trójgłowego łydki 23% MVIC przy prostym kolanie i 21% przy kolanie zgiętym 45°; przy zgiętym kolanie płaszczkowaty o 4 punkty proc. wyżej, obie głowy brzuchatego o 5 niżej."
+  },
+  {
+   "id": "pmc10753835",
+   "cite": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training, 2023 (PMC10753835).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835",
+   "evidence": "Po treningu przyrost objętości brzuchatego bocznego 12,4% (stojąc) wobec 1,7% (siedząc), przyśrodkowego 9,2% wobec 0,6%, płaszczkowatego 2,1% wobec 2,9% (bez różnicy)."
+  }
+ ]
+}

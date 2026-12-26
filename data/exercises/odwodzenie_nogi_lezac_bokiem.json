@@ -1,0 +1,688 @@
+{
+ "id": "odwodzenie_nogi_lezac_bokiem",
+ "version": 2,
+ "name": {
+  "pl": "Odwodzenie nogi w leżeniu bokiem",
+  "en": "Side-lying hip abduction"
+ },
+ "summary": {
+  "pl": "Leżenie na lewym boku, dolna noga ugięta dla stabilności, górna prosta noga unosi się w bok do ok. 30° i wraca. Miednica nie odchyla się w tył, palce stopy patrzą w przód, a biodro nie podciąga się do żeber.",
+  "en": "Lying on the left side with the bottom leg bent for stability, the straight top leg lifts sideways to about 30° and returns. The pelvis does not roll back, the toes point forward and the hip is not hiked towards the ribs."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "lumbarSide",
+   "a": "trochanterl",
+   "b": "shoulderSidel"
+  },
+  {
+   "adjust": "shoulderAbd_l",
+   "a": "handl",
+   "b": "shoulderSidel",
+   "offset": 0.03
+  },
+  {
+   "adjust": "shoulderRot_r",
+   "a": "fingersr",
+   "b": "shoulderSidel",
+   "range": 90,
+   "offset": 0.01
+  }
+ ],
+ "show": [
+  "hipAbd_r",
+  "hip_r",
+  "knee_l"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Odwodzenie",
+    "en": "Abduction"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootRoll": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    180
+   ],
+   [
+    1,
+    180
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "neckSide": [
+   [
+    0,
+    32
+   ],
+   [
+    1,
+    32
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    50
+   ],
+   [
+    1,
+    50
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "wrist_r": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    7
+   ],
+   [
+    1,
+    7
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    30
+   ],
+   [
+    0.55,
+    30
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -5
+   ],
+   [
+    0.55,
+    -5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ]
+ },
+ "anglesSources": [
+  "chan2017"
+ ],
+ "anglesNote": {
+  "pl": "Zakres 30° odwiedzenia jak w badaniu Chan i in. (2017); lekki wyprost biodra (5°) ogranicza udział napinacza powięzi szerokiej. Wartość hipAbd dolnej nogi i lumbarSide wynikają z ułożenia ciała na podłodze.",
+  "en": "30° of abduction as in Chan et al. (2017); slight hip extension (5°) limits tensor fasciae latae involvement. The bottom-leg hipAbd value and lumbarSide follow from how the body rests on the floor."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     40
+    ],
+    [
+     0.45,
+     42
+    ],
+    [
+     0.55,
+     42
+    ],
+    [
+     0.72,
+     22
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "27–81% MVIC (szczyt 42%)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny odwodziciel biodra: unosi nogę przeciw grawitacji. Krzywa: szczyt 42% (Bishop 2018), kształt faz według Chan 2017 (faza opuszczania ok. połowy unoszenia). Rozrzut między badaniami jest duży: od 27% do 81% MVIC.",
+    "en": "Main hip abductor: lifts the leg against gravity. Curve: peak 42% (Bishop 2018), phase shape after Chan 2017 (lowering about half of lifting). Studies differ widely: from 27% to 81% MVIC."
+   },
+   "sources": [
+    "bishop2018",
+    "chan2017",
+    "distefano2009",
+    "macadam2015"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_minimus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki odwodziciel, pracuje razem z pośladkowym średnim; niedostępny dla elektrod powierzchniowych.",
+    "en": "Deep abductor working together with gluteus medius; not reachable with surface electrodes."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     31
+    ],
+    [
+     0.45,
+     33
+    ],
+    [
+     0.55,
+     33
+    ],
+    [
+     0.72,
+     18.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "33 ± 15% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Pomaga odwodzić; jego udział rośnie, gdy noga ucieka w przód (zgięcie biodra).",
+    "en": "Assists abduction; its share grows when the leg drifts forward (hip flexion)."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     31
+    ],
+    [
+     0.45,
+     34
+    ],
+    [
+     0.55,
+     34
+    ],
+    [
+     0.72,
+     17
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21–51% MVIC (szczyt 34%)",
+   "estimate": false,
+   "note": {
+    "pl": "Pracują głównie górne włókna (odwodzące): 29–40% MVIC, dolne tylko ok. 4% (Chan 2017). Krzywa: szczyt 34% z elektrody na całym mięśniu (Bishop 2018).",
+    "en": "Mostly the upper (abducting) fibres work: 29–40% MVIC, the lower ones only about 4% (Chan 2017). Curve: peak 34% from a whole-muscle electrode (Bishop 2018)."
+   },
+   "sources": [
+    "bishop2018",
+    "chan2017",
+    "macadam2015"
+   ]
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     60
+    ],
+    [
+     0.45,
+     60
+    ],
+    [
+     0.55,
+     60
+    ],
+    [
+     0.78,
+     48.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "49–60% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje miednicę od góry. Wysoka aktywność oznacza podciąganie biodra do żeber zamiast czystego odwodzenia; pas miedniczny obniżał ją do 51% MVIC.",
+    "en": "Stabilises the pelvis from above. High activity means hiking the hip towards the ribs instead of pure abduction; a pelvic belt lowered it to 51% MVIC."
+   },
+   "sources": [
+    "park2010",
+    "nam2021"
+   ]
+  },
+  {
+   "ids": [
+    "multifidus_lumborum_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     30
+    ],
+    [
+     0.45,
+     30
+    ],
+    [
+     0.55,
+     30
+    ],
+    [
+     0.78,
+     24.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "30 ± 15% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje odcinek lędźwiowy po stronie unoszonej nogi.",
+    "en": "Stabilises the lumbar spine on the side of the lifted leg."
+   },
+   "sources": [
+    "park2010"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     11.1
+    ],
+    [
+     0.45,
+     11.3
+    ],
+    [
+     0.55,
+     11.3
+    ],
+    [
+     0.72,
+     8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "8–11% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Skośny wewnętrzny po stronie unoszonej nogi (elektroda obejmuje też poprzeczny brzucha) trzyma miednicę; po stronie przeciwnej tylko ok. 3% MVIC.",
+    "en": "Internal oblique on the side of the lifted leg (the electrode also covers transversus abdominis) holds the pelvis; on the opposite side only about 3% MVIC."
+   },
+   "sources": [
+    "chan2017"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują tułów w linii, żeby miednica nie obracała się w tył. Brak wartości dla tego ćwiczenia.",
+    "en": "Keep the trunk in line so the pelvis does not roll back. No values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Skośny zewnętrzny i poprzeczny brzucha",
+    "en": "External oblique and transversus abdominis"
+   }
+  },
+  {
+   "ids": [
+    "adductor_longus",
+    "adductor_magnus",
+    "gracilis_muscle"
+   ],
+   "side": "r",
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciele rozciągają się przy unoszeniu; opuszczaniem steruje ekscentrycznie pośladkowy średni, a nie przywodziciele.",
+    "en": "The adductors lengthen during the lift; lowering is controlled eccentrically by gluteus medius, not by the adductors."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "bishop2018",
+   "cite": "Bishop BN, Greenstein J, Etnoyer-Slaski JL, Sterling H, Topp R. Electromyographic analysis of gluteus maximus, gluteus medius, and tensor fascia latae during therapeutic exercises with and without elastic resistance. Int J Sports Phys Ther 2018;13(4):668-675.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30140560/",
+   "evidence": "11 zdrowych osób, szczyt EMG w % MVIC (GMax / GMed / TFL): odwodzenie w leżeniu bokiem bez oporu 34,4 / 42,2 / 33,2; wyprost biodra w leżeniu przodem bez oporu 31,0 / 23,5 / 15,6; odwodzenie w staniu z gumą, noga ruchoma 28,8 / 37,7 / 38,0, noga podporowa 20,3 / 45,1 / 41,6; wyprost w staniu z gumą, noga ruchoma 18,7 / 21,2 / 20,4, noga podporowa 16,4 / 26,9 / 20,7."
+  },
+  {
+   "id": "chan2017",
+   "cite": "Chan MK, Chow KW, Lai AY, Mak NK, Sze JC, Tsang SM. The effects of therapeutic hip exercise with abdominal core activation on recruitment of the hip muscles. BMC Musculoskelet Disord 2017;18:313.",
+   "url": "https://doi.org/10.1186/s12891-017-1674-2",
+   "evidence": "20 zdrowych osób, naturalne napięcie brzucha, fazy koncentryczna / izometryczna / ekscentryczna. Odwodzenie w leżeniu bokiem do 30°: GMed 27,5 / 28,9 / 14,9% MVIC, górna część GMax 29,1 / 39,6 / 18,0%, dolna część GMax 3,8 / 4,2 / 2,8%, skośny wewnętrzny po stronie nogi 11,1 / 11,3 / 8,0%. Wyprost biodra w leżeniu przodem do 20° z kolanem zgiętym 90°: górna część GMax 14,8 / 22,9 / 12,3%, dolna 20,1 / 26,6 / 11,7%, GMed 15,8 / 22,2 / 11,0%, dwugłowy uda 12,3 / 15,3 / 9,5%."
+  },
+  {
+   "id": "distefano2009",
+   "cite": "Distefano LJ, Blackburn JT, Marshall SW, Padua DA. Gluteal muscle activation during common therapeutic exercises. J Orthop Sports Phys Ther 2009;39(7):532-540.",
+   "url": "https://doi.org/10.2519/jospt.2009.2796",
+   "evidence": "21 zdrowych osób, średnia amplituda EMG: pośladkowy średni w odwodzeniu w leżeniu bokiem 81 ± 42% MVIC, istotnie więcej niż w muszelce, wykrokach i przeskokach."
+  },
+  {
+   "id": "macadam2015",
+   "cite": "Macadam P, Cronin J, Contreras B. An examination of the gluteal muscle activity associated with dynamic hip abduction and hip external rotation exercise: a systematic review. Int J Sports Phys Ther 2015;10(5):573-591.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26491608/",
+   "evidence": "Przegląd: odwodzenie w leżeniu bokiem (9 badań, 197 osób) GMax 21 do 51,1% MVIC (średnio 32,4), GMed 26,8 do 81,2% (średnio 45,2); odwodzenie w staniu bez oporu (2 badania, 29 osób) GMed 30 do 33% MVIC."
+  },
+  {
+   "id": "park2010",
+   "cite": "Park KM, Kim SY, Oh DW. Effects of the pelvic compression belt on gluteus medius, quadratus lumborum, and lumbar multifidus activities during side-lying hip abduction. J Electromyogr Kinesiol 2010;20(6):1141-1145.",
+   "url": "https://doi.org/10.1016/j.jelekin.2010.05.009",
+   "evidence": "31 zdrowych osób, odwodzenie w leżeniu bokiem bez pasa: czworoboczny lędźwi 60,2 ± 23,7% MVIC, pośladkowy średni 26,7 ± 12,9%, wielodzielny lędźwi 30,3 ± 14,6%."
+  },
+  {
+   "id": "nam2021",
+   "cite": "Nam SJ, Oh DW. Is it appropriate to use external loads during side-lying hip abduction exercise for weakened gluteus medius? J Back Musculoskelet Rehabil 2021;34(6):1057-1062.",
+   "url": "https://doi.org/10.3233/BMR-200108",
+   "evidence": "24 kobiety z osłabionym pośladkowym średnim: czworoboczny lędźwi bez obciążenia 48,9 ± 45,1% MVIC, z obciążeniem 3% i 5% masy ciała 82,5% i 92,1%."
+  }
+ ]
+}

@@ -1,0 +1,594 @@
+{
+ "id": "scyzoryk",
+ "version": 2,
+ "name": {
+  "pl": "Scyzoryk",
+  "en": "V-up"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, ręce wyprostowane za głową, nogi proste. Jednocześnie unieś tułów i proste nogi, sięgnij dłońmi do stóp i wróć wolno do leżenia. W górze ciało balansuje na pośladkach.",
+  "en": "Lying on the back, arms extended overhead, legs straight. Lift the trunk and the straight legs together, reach the hands toward the feet and return slowly. At the top the body balances on the buttocks."
+ },
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "show": [
+  "hip",
+  "lumbar",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Złożenie",
+    "en": "Fold up"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    0.1,
+    -90
+   ],
+   [
+    0.45,
+    -55
+   ],
+   [
+    0.55,
+    -55
+   ],
+   [
+    0.9,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    30
+   ],
+   [
+    0.55,
+    30
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -3
+   ],
+   [
+    0.1,
+    -3
+   ],
+   [
+    0.45,
+    80
+   ],
+   [
+    0.55,
+    80
+   ],
+   [
+    0.9,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -30
+   ],
+   [
+    1,
+    -30
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    10
+   ],
+   [
+    0.55,
+    10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    178
+   ],
+   [
+    0.1,
+    178
+   ],
+   [
+    0.45,
+    85
+   ],
+   [
+    0.55,
+    85
+   ],
+   [
+    0.9,
+    178
+   ],
+   [
+    1,
+    178
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     80
+    ],
+    [
+     0.45,
+     80
+    ],
+    [
+     0.55,
+     80
+    ],
+    [
+     0.75,
+     80
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "ok. 80% EMGmax",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina tułów i jednocześnie trzyma miednicę przeciw ciężarowi nóg. Wartość przybliżona, odczytana z wykresów Maeo 2013 (V-sits) w przeglądzie Oliva-Lozano 2020.",
+    "en": "Flexes the trunk and at the same time holds the pelvis against the weight of the legs. Approximate value, read from the figures of Maeo 2013 (V-sits) in the Oliva-Lozano 2020 review."
+   },
+   "sources": [
+    "maeo2013",
+    "olivalozano2020"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     66
+    ],
+    [
+     0.45,
+     66
+    ],
+    [
+     0.55,
+     66
+    ],
+    [
+     0.75,
+     66
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "ok. 66% EMGmax",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina tułów i stabilizuje go w chwiejnej pozycji na pośladkach. Wartość przybliżona, odczytana z wykresów Maeo 2013 (V-sits) w przeglądzie Oliva-Lozano 2020.",
+    "en": "Flexes the trunk and stabilises it in the unstable position on the buttocks. Approximate value, read from the figures of Maeo 2013 (V-sits) in the Oliva-Lozano 2020 review."
+   },
+   "sources": [
+    "maeo2013",
+    "olivalozano2020"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     52
+    ],
+    [
+     0.45,
+     52
+    ],
+    [
+     0.55,
+     52
+    ],
+    [
+     0.75,
+     52
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "ok. 52% EMGmax",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina tułów i napina ścianę brzucha. Wartość przybliżona, odczytana z wykresów Maeo 2013 (V-sits) w przeglądzie Oliva-Lozano 2020.",
+    "en": "Flexes the trunk and tightens the abdominal wall. Approximate value, read from the figures of Maeo 2013 (V-sits) in the Oliva-Lozano 2020 review."
+   },
+   "sources": [
+    "maeo2013",
+    "olivalozano2020"
+   ]
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny zginacz biodra: unosi proste nogi i przyciąga tułów do ud. Mięsień głęboki, brak liczb.",
+    "en": "Main hip flexor: lifts the straight legs and pulls the trunk toward the thighs. Deep muscle, no numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina biodro i trzyma kolano w wyproście. Brak liczb dla tego ćwiczenia.",
+    "en": "Flexes the hip and keeps the knee straight. No numbers for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae",
+    "sartorius_muscle",
+    "pectineus_muscle",
+    "adductor_longus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze biodra. Brak liczb.",
+    "en": "Accessory hip flexors. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pomocnicze zginacze biodra",
+    "en": "Accessory hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają kolana w wyproście. Brak liczb.",
+    "en": "Keep the knees straight. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki mięsień ściany brzucha. Brak liczb.",
+    "en": "Deep muscle of the abdominal wall. No numbers."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "sternocleidomastoid_muscle",
+    "longus_colli_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Unoszą głowę razem z tułowiem. Brak liczb.",
+    "en": "Lift the head together with the trunk. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze szyi",
+    "en": "Neck flexors"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     7
+    ],
+    [
+     0.45,
+     7
+    ],
+    [
+     0.55,
+     7
+    ],
+    [
+     0.75,
+     7
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "ok. 7% EMGmax",
+   "estimate": false,
+   "note": {
+    "pl": "Antagonista, prawie nieaktywny. Wartość przybliżona, odczytana z wykresów Maeo 2013 (V-sits) w przeglądzie Oliva-Lozano 2020.",
+    "en": "Antagonist, almost silent. Approximate value, read from the figures of Maeo 2013 (V-sits) in the Oliva-Lozano 2020 review."
+   },
+   "sources": [
+    "maeo2013",
+    "olivalozano2020"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Erector spinae (lumbar)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "maeo2013",
+   "cite": "Maeo S, Takahashi T, Takai Y, Kanehisa H. Trunk muscle activities during abdominal bracing: comparison among muscles and exercises. J Sports Sci Med 2013;12(3):467–474.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24149153/",
+   "evidence": "10 healthy young men, surface EMG as % EMGmax, dynamic exercises 10 repetitions with 1 s raising and 1 s lowering, mean of repetitions 3 to 7. V-sits: supine, arms extended over the head, legs extended, legs lifted to 45° and arms extended toward the ankles. Values are shown in figures; the systematic review by Oliva-Lozano and Muyor (2020) reads them as about 80% for rectus abdominis, 52% internal oblique, 66% external oblique and 7% erector spinae."
+  },
+  {
+   "id": "olivalozano2020",
+   "cite": "Oliva-Lozano JM, Muyor JM. Core muscle activity during physical fitness exercises: a systematic review. Int J Environ Res Public Health 2020;17(12):4306.",
+   "url": "https://doi.org/10.3390/ijerph17124306",
+   "evidence": "Table 3 (% MVIC, columns rectus abdominis / internal oblique / external oblique / erector spinae). Maeo et al. 2013: V-sits about 80 / 52 / 66 / 7, crunch about 45 / 26 / 35 / 5, sit-up about 43 / 38 / 47 / 8. Park and Park 2019: bilateral leg raise rectus abdominis 63.79 ± 16.95, internal oblique 47.21 ± 12.71, erector spinae 17.77 ± 8.14. Khaiyat and Norris 2018: double leg raise rectus abdominis 43.30 ± 4.40, erector spinae 9.50 ± 2.20 (PMID 32560185)."
+  }
+ ],
+ "anglesSources": [
+  "maeo2013"
+ ],
+ "anglesNote": {
+  "pl": "Maeo 2013 (V-sits): leżenie tyłem, ręce za głową, nogi unoszone do 45°, ręce sięgają do kostek. Tu nogi ok. 45° nad podłogą i tułów uniesiony do ok. 65°; w silniku całe zgięcie tułowia przypada na odcinek lędźwiowy.",
+  "en": "Maeo 2013 (V-sits): supine, arms overhead, legs lifted to 45°, arms reaching toward the ankles. Here the legs are about 45° above the floor and the trunk is raised to about 65°; in the engine all trunk flexion happens at the lumbar hinge."
+ },
+ "status": "do_weryfikacji",
+ "category": "brzuch"
+}

@@ -1,0 +1,565 @@
+{
+ "id": "wyprost_biodra_lezac_przodem",
+ "version": 2,
+ "name": {
+  "pl": "Wyprost biodra w leżeniu przodem",
+  "en": "Prone hip extension"
+ },
+ "summary": {
+  "pl": "Leżenie przodem z czołem na dłoniach. Prawa prosta noga unosi się w tył o ok. 15° i wraca; miednica zostaje na podłodze, a lędźwie nie wyginają się mocniej.",
+  "en": "Lying prone with the forehead on the hands. The straight right leg lifts backward about 15° and returns; the pelvis stays on the floor and the lower back does not arch further."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "pelvisFront",
+   "b": "chest"
+  },
+  {
+   "adjust": "hip_l",
+   "a": "toel",
+   "b": "chest"
+  }
+ ],
+ "show": [
+  "hip_r",
+  "knee_r",
+  "lumbar"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Unoszenie nogi",
+    "en": "Leg raise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie nogi",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    -7
+   ],
+   [
+    0.1,
+    -7
+   ],
+   [
+    0.45,
+    -22
+   ],
+   [
+    0.55,
+    -22
+   ],
+   [
+    0.9,
+    -7
+   ],
+   [
+    1,
+    -7
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -72
+   ],
+   [
+    1,
+    -72
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    135
+   ],
+   [
+    1,
+    135
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ]
+ },
+ "anglesSources": [
+  "chan2017",
+  "oh2007"
+ ],
+ "anglesNote": {
+  "pl": "Uniesienie o 15° mieści się w zakresie wyprostu biodra (w badaniu Chan 2017 do 20°). Wartości rootPitch 81° i -7° na starcie wynikają z ułożenia modelu na podłodze. W rzeczywistości miednica pochyla się przy tym w przód (Oh 2007: 10° bez napięcia brzucha, 3° z napięciem); model tego nie pokazuje.",
+  "en": "A 15° lift is within hip extension range (up to 20° in Chan 2017). The rootPitch of 81° and the -7° start value follow from how the model rests on the floor. In reality the pelvis tilts forward during the lift (Oh 2007: 10° without abdominal bracing, 3° with it); the model does not show this."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     24
+    ],
+    [
+     0.45,
+     31
+    ],
+    [
+     0.55,
+     31
+    ],
+    [
+     0.72,
+     14
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "16–31% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje biodro. Bez świadomego napięcia brzucha pracuje umiarkowanie: 16% (Jeon 2016), 24% (Oh 2007), szczyt 31% MVIC (Bishop 2018); z wciągnięciem brzucha rośnie do 52% MVIC (Oh 2007).",
+    "en": "Extends the hip. Without deliberate abdominal bracing it works moderately: 16% (Jeon 2016), 24% (Oh 2007), peak 31% MVIC (Bishop 2018); with abdominal drawing-in it rises to 52% MVIC (Oh 2007)."
+   },
+   "sources": [
+    "bishop2018",
+    "oh2007",
+    "jeon2016",
+    "macadam2019"
+   ]
+  },
+  {
+   "ids": [
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     40
+    ],
+    [
+     0.45,
+     47
+    ],
+    [
+     0.55,
+     47
+    ],
+    [
+     0.72,
+     25.9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "47 ± 14% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Przyśrodkowe mięśnie kulszowo-goleniowe: przy prostym kolanie pracują mocniej niż pośladkowy wielki (47% wobec 24% MVIC, Oh 2007).",
+    "en": "Medial hamstrings: with a straight knee they work harder than gluteus maximus (47% versus 24% MVIC, Oh 2007)."
+   },
+   "sources": [
+    "oh2007"
+   ],
+   "label": {
+    "pl": "Półścięgnisty i półbłoniasty",
+    "en": "Semitendinosus and semimembranosus"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodro razem z przyśrodkowymi kulszowo-goleniowymi. Dostępne liczby (12–15% MVIC, Chan 2017) dotyczą wariantu z kolanem zgiętym 90°, w którym mięsień jest skrócony, więc bez krzywej.",
+    "en": "Extends the hip with the medial hamstrings. The available numbers (12–15% MVIC, Chan 2017) are for the variant with the knee flexed 90°, where the muscle is shortened, so no curve is given."
+   },
+   "sources": [
+    "chan2017"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     49
+    ],
+    [
+     0.45,
+     49
+    ],
+    [
+     0.55,
+     49
+    ],
+    [
+     0.78,
+     39.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "17–49% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik grzbietu stabilizuje miednicę i lędźwie; bez napięcia brzucha pracuje najmocniej ze wszystkich (49% MVIC), z wciągnięciem brzucha spada do 17% (Oh 2007).",
+    "en": "Erector spinae stabilises the pelvis and lumbar spine; without abdominal bracing it works hardest of all (49% MVIC), with abdominal drawing-in it drops to 17% (Oh 2007)."
+   },
+   "sources": [
+    "oh2007"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje segmenty lędźwiowe przy unoszeniu nogi. Brak wartości w otwartych źródłach.",
+    "en": "Stabilises the lumbar segments during the lift. No values in the opened sources."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     20
+    ],
+    [
+     0.45,
+     23.5
+    ],
+    [
+     0.55,
+     23.5
+    ],
+    [
+     0.72,
+     11
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "23 ± 12% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Tylne włókna pomagają w wyproście i trzymają udo bez rotacji.",
+    "en": "The posterior fibres assist extension and keep the thigh from rotating."
+   },
+   "sources": [
+    "bishop2018",
+    "chan2017"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     15.5
+    ],
+    [
+     0.45,
+     15.5
+    ],
+    [
+     0.55,
+     15.5
+    ],
+    [
+     0.78,
+     12.4
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "16 ± 10% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Niskie współnapięcie stabilizujące biodro.",
+    "en": "Low co-contraction stabilising the hip."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle",
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ograniczają przodopochylenie miednicy. Naturalnie pracują słabo (skośny wewnętrzny 4–8% MVIC w wariancie z kolanem zgiętym, Chan 2017); świadome napięcie brzucha zwiększa pracę pośladkowego wielkiego.",
+    "en": "Limit anterior pelvic tilt. Naturally they work little (internal oblique 4–8% MVIC in the bent-knee variant, Chan 2017); deliberate bracing increases gluteus maximus work."
+   },
+   "sources": [
+    "chan2017",
+    "oh2007"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "bishop2018",
+   "cite": "Bishop BN, Greenstein J, Etnoyer-Slaski JL, Sterling H, Topp R. Electromyographic analysis of gluteus maximus, gluteus medius, and tensor fascia latae during therapeutic exercises with and without elastic resistance. Int J Sports Phys Ther 2018;13(4):668-675.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30140560/",
+   "evidence": "11 zdrowych osób, szczyt EMG w % MVIC (GMax / GMed / TFL): odwodzenie w leżeniu bokiem bez oporu 34,4 / 42,2 / 33,2; wyprost biodra w leżeniu przodem bez oporu 31,0 / 23,5 / 15,6; odwodzenie w staniu z gumą, noga ruchoma 28,8 / 37,7 / 38,0, noga podporowa 20,3 / 45,1 / 41,6; wyprost w staniu z gumą, noga ruchoma 18,7 / 21,2 / 20,4, noga podporowa 16,4 / 26,9 / 20,7."
+  },
+  {
+   "id": "oh2007",
+   "cite": "Oh JS, Cynn HS, Won JH, Kwon OY, Yi CH. Effects of performing an abdominal drawing-in maneuver during prone hip extension exercises on hip and back extensor muscle activity and amount of anterior pelvic tilt. J Orthop Sports Phys Ther 2007;37(6):320-324.",
+   "url": "https://doi.org/10.2519/jospt.2007.2435",
+   "evidence": "20 zdrowych osób, wyprost biodra w leżeniu przodem bez wciągania brzucha / z wciąganiem: prostownik grzbietu 49 ± 14 / 17 ± 12% MVIC, pośladkowy wielki 24 ± 8 / 52 ± 15%, przyśrodkowe kulszowo-goleniowe 47 ± 14 / 58 ± 20%; przodopochylenie miednicy 10° / 3°."
+  },
+  {
+   "id": "jeon2016",
+   "cite": "Jeon IC, Hwang UJ, Jung SH, Kwon OY. Comparison of gluteus maximus and hamstring electromyographic activity and lumbopelvic motion during three different prone hip extension exercises in healthy volunteers. Phys Ther Sport 2016;22:35-40.",
+   "url": "https://doi.org/10.1016/j.ptsp.2016.03.004",
+   "evidence": "16 zdrowych mężczyzn: pośladkowy wielki w zwykłym wyproście biodra w leżeniu przodem 16 ± 12% MVIC, na stole z biodrami zgiętymi 47 ± 25%, na stole z kolanem zgiętym 90° 55 ± 18%."
+  },
+  {
+   "id": "macadam2019",
+   "cite": "Macadam P, Feser EH. Examination of gluteus maximus electromyographic excitation associated with dynamic hip extension during body weight exercise: a systematic review. Int J Sports Phys Ther 2019;14(1):14-31.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30746289/",
+   "evidence": "Przegląd: wyprost biodra w leżeniu przodem z wyprostowanym kolanem (2 badania, 41 osób) pośladkowy wielki średnio 15,5 ± 2,8% MVIC (12,7 do 18,3)."
+  },
+  {
+   "id": "chan2017",
+   "cite": "Chan MK, Chow KW, Lai AY, Mak NK, Sze JC, Tsang SM. The effects of therapeutic hip exercise with abdominal core activation on recruitment of the hip muscles. BMC Musculoskelet Disord 2017;18:313.",
+   "url": "https://doi.org/10.1186/s12891-017-1674-2",
+   "evidence": "20 zdrowych osób, naturalne napięcie brzucha, fazy koncentryczna / izometryczna / ekscentryczna. Odwodzenie w leżeniu bokiem do 30°: GMed 27,5 / 28,9 / 14,9% MVIC, górna część GMax 29,1 / 39,6 / 18,0%, dolna część GMax 3,8 / 4,2 / 2,8%, skośny wewnętrzny po stronie nogi 11,1 / 11,3 / 8,0%. Wyprost biodra w leżeniu przodem do 20° z kolanem zgiętym 90°: górna część GMax 14,8 / 22,9 / 12,3%, dolna 20,1 / 26,6 / 11,7%, GMed 15,8 / 22,2 / 11,0%, dwugłowy uda 12,3 / 15,3 / 9,5%."
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "id": "unoszenie_nog_lezac",
+ "version": 2,
+ "name": {
+  "pl": "Unoszenie nóg w leżeniu",
+  "en": "Lying leg raise"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, ręce wzdłuż tułowia, nogi proste. Unieś obie nogi do pionu i wolno opuść tuż nad podłogę. Lędźwie cały czas dociśnięte do podłogi; gdy się odrywają, skróć zakres.",
+  "en": "Lying on the back, arms by the sides, legs straight. Raise both legs to vertical and lower them slowly to just above the floor. Keep the lower back pressed down; shorten the range if it lifts."
+ },
+ "duration": 5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "show": [
+  "hip",
+  "knee"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie nóg",
+    "en": "Leg raise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -3
+   ],
+   [
+    0.1,
+    -3
+   ],
+   [
+    0.45,
+    90
+   ],
+   [
+    0.55,
+    90
+   ],
+   [
+    0.9,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    0.1,
+    -20
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     17.6
+    ],
+    [
+     0.45,
+     18.5
+    ],
+    [
+     0.55,
+     18.5
+    ],
+    [
+     0.75,
+     18.5
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "18–19% MVIC (EMG powierzchniowe)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny zginacz biodra: unosi obie nogi. Wartości z elektrod powierzchniowych w pachwinie (18% w górę, 19% w dół); mięsień leży głęboko, więc pomiar jest przybliżony.",
+    "en": "Main hip flexor: lifts both legs. Values from surface electrodes in the groin (18% up, 19% down); the muscle is deep, so the measurement is approximate."
+   },
+   "sources": [
+    "kim2016"
+   ],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     21.7
+    ],
+    [
+     0.45,
+     23.6
+    ],
+    [
+     0.55,
+     23.6
+    ],
+    [
+     0.75,
+     23.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "22–24% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina biodro i jednocześnie trzyma kolano w wyproście (22% w górę, 24% w dół).",
+    "en": "Flexes the hip and keeps the knee straight at the same time (22% up, 24% down)."
+   },
+   "sources": [
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     21.7
+    ],
+    [
+     0.45,
+     24.7
+    ],
+    [
+     0.55,
+     24.7
+    ],
+    [
+     0.75,
+     24.7
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21–25% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Pracuje izometrycznie: trzyma miednicę i nie pozwala, żeby ciężar nóg wygiął lędźwie w łuk. U Kim 2016 21–25% MVIC; przegląd Oliva-Lozano 2020 podaje z innych badań 43–64%, więc wynik mocno zależy od wykonania.",
+    "en": "Works isometrically: holds the pelvis so that the weight of the legs does not arch the lower back. 21–25% MVIC in Kim 2016; the Oliva-Lozano 2020 review lists 43–64% from other studies, so the result depends strongly on execution."
+   },
+   "sources": [
+    "kim2016",
+    "olivalozano2020"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     14.5
+    ],
+    [
+     0.45,
+     15.7
+    ],
+    [
+     0.55,
+     15.7
+    ],
+    [
+     0.75,
+     15.7
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "15–16% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Razem z prostym brzucha trzyma miednicę w tyłopochyleniu (15% w górę, 16% w dół).",
+    "en": "Together with rectus abdominis holds the pelvis in posterior tilt (15% up, 16% down)."
+   },
+   "sources": [
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje miednicę i lędźwie. Bez pewnych liczb dla tego wariantu (przegląd Oliva-Lozano 2020 cytuje jedno badanie: 47% MVIC).",
+    "en": "Stabilises the pelvis and lower back. No reliable numbers for this variant (the Oliva-Lozano 2020 review cites one study: 47% MVIC)."
+   },
+   "sources": [
+    "olivalozano2020"
+   ]
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki mięsień ściany brzucha, napina ją i pomaga trzymać lędźwie przy podłodze. Brak liczb.",
+    "en": "Deep muscle of the abdominal wall, tightens it and helps keep the lower back on the floor. No numbers."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae",
+    "sartorius_muscle",
+    "pectineus_muscle",
+    "adductor_longus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze biodra. Brak liczb dla tego ćwiczenia.",
+    "en": "Accessory hip flexors. No numbers for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pomocnicze zginacze biodra",
+    "en": "Accessory hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają kolana w wyproście przez cały ruch. Brak liczb.",
+    "en": "Keep the knees straight throughout. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagonista; biodrowo-lędźwiowy ciągnie lędźwie w przód, a brzuch temu przeciwdziała. Brak liczb z otwartego źródła pierwotnego (przegląd podaje 10–18% MVIC).",
+    "en": "Antagonist; iliopsoas pulls the lumbar spine forward and the abdominals resist it. No numbers from a primary source that was opened (the review lists 10–18% MVIC)."
+   },
+   "sources": [
+    "olivalozano2020"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Erector spinae (lumbar)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "kim2016",
+   "cite": "Kim K, Lee T. Comparison of muscular activities in the abdomen and lower limbs while performing sit-up and leg-raise. J Phys Ther Sci 2016;28(2):491–494.",
+   "url": "https://doi.org/10.1589/jpts.28.491",
+   "evidence": "20 healthy students, surface EMG, 3 s concentric and 3 s eccentric phase, mean ± SD % MVIC as concentric / eccentric. Sit-up (knees 100°, hands crossed on the chest, ankles held): upper rectus abdominis 28.5 ± 12.0 / 31.6 ± 13.6, lower rectus abdominis 27.9 ± 9.8 / 34.1 ± 10.4, external oblique 23.1 ± 9.5 / 27.6 ± 11.0, iliopsoas 13.2 ± 7.4 / 15.8 ± 8.0, rectus femoris 10.8 ± 6.7 / 14.1 ± 9.1. Supine straight leg raise (both legs): upper rectus abdominis 20.7 ± 13.4 / 23.1 ± 15.2, lower rectus abdominis 21.7 ± 10.6 / 24.7 ± 14.7, external oblique 14.5 ± 9.0 / 15.7 ± 10.7, iliopsoas 17.6 ± 8.1 / 18.5 ± 10.4, rectus femoris 21.7 ± 11.3 / 23.6 ± 12.4 (PMID 27065536)."
+  },
+  {
+   "id": "olivalozano2020",
+   "cite": "Oliva-Lozano JM, Muyor JM. Core muscle activity during physical fitness exercises: a systematic review. Int J Environ Res Public Health 2020;17(12):4306.",
+   "url": "https://doi.org/10.3390/ijerph17124306",
+   "evidence": "Table 3 (% MVIC, columns rectus abdominis / internal oblique / external oblique / erector spinae). Maeo et al. 2013: V-sits about 80 / 52 / 66 / 7, crunch about 45 / 26 / 35 / 5, sit-up about 43 / 38 / 47 / 8. Park and Park 2019: bilateral leg raise rectus abdominis 63.79 ± 16.95, internal oblique 47.21 ± 12.71, erector spinae 17.77 ± 8.14. Khaiyat and Norris 2018: double leg raise rectus abdominis 43.30 ± 4.40, erector spinae 9.50 ± 2.20 (PMID 32560185)."
+  }
+ ],
+ "anglesSources": [
+  "kim2016"
+ ],
+ "anglesNote": {
+  "pl": "Wykonanie jak u Kim 2016: dłonie przy tułowiu, proste kolana, unoszenie i opuszczanie nóg. Zakres do 90° zgięcia bioder przyjęty jako typowy; miednica w modelu się nie rusza.",
+  "en": "Performed as in Kim 2016: hands by the trunk, straight knees, raising and lowering the legs. The range to 90° of hip flexion is assumed as typical; the pelvis does not move in the model."
+ },
+ "status": "do_weryfikacji",
+ "category": "brzuch"
+}

@@ -1,0 +1,651 @@
+{
+ "id": "wioslowanie_hantlem",
+ "version": 2,
+ "name": {
+  "pl": "Wiosłowanie hantlem jednorącz w opadzie",
+  "en": "One-arm dumbbell row"
+ },
+ "summary": {
+  "pl": "Lewe kolano i lewa dłoń oparte na ławce, prawa stopa na podłodze, tułów poziomo. Prawa ręka przyciąga hantel chwytem neutralnym od zwisu do boku tułowia, łokieć idzie w górę blisko ciała; barki i biodra nie skręcają się.",
+  "en": "Left knee and left hand on a bench, right foot on the floor, trunk horizontal. The right arm pulls the dumbbell in a neutral grip from a dead hang to the side of the trunk, the elbow rising close to the body; shoulders and hips do not rotate."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor",
+  "platforms": [
+   {
+    "points": [
+     "kneel",
+     "handl"
+    ],
+    "height": 0.34
+   }
+  ]
+ },
+ "pin": "kneel",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "handl",
+   "b": "kneel",
+   "offset": 0
+  },
+  {
+   "adjust": "knee_r",
+   "a": "kneel",
+   "b": "heelr",
+   "offset": 0.34
+  }
+ ],
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "side": "r"
+  }
+ ],
+ "show": [
+  "shoulder_r",
+  "elbow_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Przyciąganie",
+    "en": "Pull"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    86
+   ],
+   [
+    1,
+    86
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    -55
+   ],
+   [
+    1,
+    -55
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    88
+   ],
+   [
+    1,
+    88
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    13
+   ],
+   [
+    1,
+    13
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation_l": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist_l": [
+   [
+    0,
+    -80
+   ],
+   [
+    1,
+    -80
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    85
+   ],
+   [
+    0.1,
+    85
+   ],
+   [
+    0.45,
+    -25
+   ],
+   [
+    0.55,
+    -25
+   ],
+   [
+    0.9,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    3
+   ],
+   [
+    0.1,
+    3
+   ],
+   [
+    0.45,
+    12
+   ],
+   [
+    0.55,
+    12
+   ],
+   [
+    0.9,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.45,
+    115
+   ],
+   [
+    0.55,
+    115
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię w barku i przyciąga łokieć do tułowia. Brak wartości % MVIC dla tego ćwiczenia w otwartych źródłach.",
+    "en": "Extends the shoulder and pulls the elbow to the trunk. No % MVIC values for this exercise in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     43
+    ],
+    [
+     0.45,
+     79
+    ],
+    [
+     0.55,
+     79
+    ],
+    [
+     0.72,
+     36
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "79% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga łopatkę do kręgosłupa: 79 ± 23% MVIC. Wartość z wiosłowania jednorącz w leżeniu przodem na stole; przebieg w czasie przyjęty.",
+    "en": "Retracts the shoulder blade: 79 ± 23% MVIC. Value from a one-arm row lying prone on a table; time course assumed."
+   },
+   "sources": [
+    "ekstrom2003",
+    "andersen2012"
+   ]
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają łopatkę razem ze środkową częścią czworobocznego; EMG powierzchniowe ich nie rozdziela.",
+    "en": "Retract the shoulder blade with the middle trapezius; surface EMG cannot separate them."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     15
+    ],
+    [
+     0.1,
+     15
+    ],
+    [
+     0.25,
+     41
+    ],
+    [
+     0.45,
+     63
+    ],
+    [
+     0.55,
+     63
+    ],
+    [
+     0.72,
+     37
+    ],
+    [
+     0.9,
+     15
+    ],
+    [
+     1,
+     15
+    ]
+   ],
+   "range": "63% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Podtrzymuje obręcz barkową obciążoną hantlem: 63% MVIC. Wartość z wiosłowania jednorącz w leżeniu przodem na stole; przebieg w czasie przyjęty.",
+    "en": "Holds the shoulder girdle under the dumbbell load: 63% MVIC. Value from a one-arm row lying prone on a table; time course assumed."
+   },
+   "sources": [
+    "ekstrom2003"
+   ]
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     25
+    ],
+    [
+     0.45,
+     45
+    ],
+    [
+     0.55,
+     45
+    ],
+    [
+     0.72,
+     20
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "45% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga i obniża łopatkę: 45% MVIC. W wiosłowaniu jednorącz pracuje mocniej niż część górna względem własnego maksimum u Andersena i in. Wartość z wiosłowania jednorącz w leżeniu przodem na stole; przebieg w czasie przyjęty.",
+    "en": "Retracts and depresses the shoulder blade: 45% MVIC. In Andersen et al. it works harder than the upper part relative to its own maximum. Value from a one-arm row lying prone on a table; time course assumed."
+   },
+   "sources": [
+    "ekstrom2003",
+    "andersen2012"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle",
+    "teres_major_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Tylna część naramiennego i obły większy pomagają prostować ramię w barku.",
+    "en": "Posterior deltoid and teres major help extend the shoulder."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Naramienny tylny i obły większy",
+    "en": "Posterior deltoid and teres major"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginają łokieć; chwyt neutralny dobrze angażuje ramienno-promieniowy.",
+    "en": "Flex the elbow; the neutral grip engages brachioradialis well."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze łokcia",
+    "en": "Elbow flexors"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "multifidus_lumborum_muscle",
+    "iliocostalis_thoracis_muscle",
+    "longissimus_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje poziomy tułów. Podparcie ręką i praca jednorącz zmniejszają jego udział względem wiosłowania oburącz.",
+    "en": "Holds the horizontal trunk. Hand support and one-arm work reduce its share compared with a two-arm row."
+   },
+   "sources": [
+    "saeterbakken2015"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie skośne nie pozwalają tułowiowi skręcić się w stronę hantla. W wiosłowaniu jednorącz skośny zewnętrzny pracuje ponad dwa razy mocniej niż oburącz.",
+    "en": "The obliques stop the trunk from rotating towards the dumbbell. In one-arm rows the external oblique works more than twice as hard as in two-arm rows."
+   },
+   "sources": [
+    "saeterbakken2015"
+   ],
+   "label": {
+    "pl": "Mięśnie skośne brzucha",
+    "en": "Abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii",
+    "serratus_anterior_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ręka podporowa: trójgłowy trzyma łokieć, zębaty przedni dociska łopatkę do klatki.",
+    "en": "Support arm: triceps holds the elbow, serratus anterior keeps the shoulder blade on the rib cage."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Ręka podporowa: trójgłowy i zębaty przedni",
+    "en": "Support arm: triceps and serratus anterior"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ekstrom2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 2003;33(5):247–258.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "evidence": "30 osób: wiosłowanie jednorącz w leżeniu przodem: czworoboczny środkowy 79 ± 23, górny 63, dolny 45% MVIC; wyprost poziomy barku z rotacją zewnętrzną w leżeniu przodem: czworoboczny środkowy 87 ± 20% MVIC."
+  },
+  {
+   "id": "andersen2012",
+   "cite": "Andersen CH, Zebis MK, Saervoll C, Sundstrup E, Jakobsen MD, Sjøgaard G, Andersen LL. Scapular muscle activity from selected strengthening exercises performed at low and high intensities. J Strength Cond Res 2012;26(9):2408–2416.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22076101/",
+   "evidence": "17 kobiet: wiosłowanie jednorącz aktywuje czworoboczny środkowy i dolny mocniej niż górny (różnice 13–30 punktów procentowych znormalizowanego EMG)."
+  },
+  {
+   "id": "saeterbakken2015",
+   "cite": "Saeterbakken A, Andersen V, Brudeseth A, Lund H, Fimland MS. The Effect of Performing Bi- and Unilateral Row Exercises on Core Muscle Activation. Int J Sports Med 2015;36(11):900–905.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26134664/",
+   "evidence": "15 mężczyzn: w wiosłowaniu oburącz aktywność skośnego zewnętrznego brzucha to 37–41% aktywności z wariantu jednorącz; prostownik grzbietu w wiosłowaniu z wolnym ciężarem oburącz o 12% wyższy niż jednorącz i o 34% wyższy niż na maszynie."
+  }
+ ]
+}

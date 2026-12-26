@@ -1,0 +1,951 @@
+{
+ "id": "martwy_ciag_na_jednej_nodze",
+ "version": 2,
+ "name": {
+  "pl": "Martwy ciąg na jednej nodze",
+  "en": "Single-leg Romanian deadlift"
+ },
+ "summary": {
+  "pl": "Stanie na lewej nodze z hantlą w prawej dłoni: skłon z biodra z lekko ugiętym kolanem, prawa noga unosi się w tył w linii z tułowiem, miednica zostaje poziomo.",
+  "en": "Standing on the left leg with a dumbbell in the right hand: hinge at the hip with a slightly bent knee while the right leg rises behind in line with the trunk and the pelvis stays level."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5.0,
+ "pin": "footl",
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "side": "r"
+  }
+ ],
+ "show": [
+  "hip_l",
+  "knee_l",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dolne położenie",
+    "en": "Bottom position"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wyprost",
+    "en": "Ascent"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "knee_l": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    18
+   ],
+   [
+    0.58,
+    18
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    3
+   ],
+   [
+    0.58,
+    3
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    8
+   ],
+   [
+    0.58,
+    8
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    78
+   ],
+   [
+    0.58,
+    78
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    -5
+   ],
+   [
+    0.1,
+    -5
+   ],
+   [
+    0.5,
+    -8
+   ],
+   [
+    0.58,
+    -8
+   ],
+   [
+    0.9,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    30
+   ],
+   [
+    0.1,
+    30
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.58,
+    10
+   ],
+   [
+    0.9,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -25
+   ],
+   [
+    0.58,
+    -25
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    76
+   ],
+   [
+    0.58,
+    76
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    60
+   ],
+   [
+    0.58,
+    60
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    15
+   ],
+   [
+    0.58,
+    15
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    10
+   ],
+   [
+    0.1,
+    10
+   ],
+   [
+    0.5,
+    25
+   ],
+   [
+    0.58,
+    25
+   ],
+   [
+    0.9,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.58,
+    90
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -30
+   ],
+   [
+    0.58,
+    -30
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty przyjęte z opisu techniki i z Mo i in. 2023 (kolano ok. 15°, tułów w dole prawie poziomo). W pozycji wyjściowej prawa stopa opiera się palcami o podłogę.",
+  "en": "Angles follow the technique description and Mo et al. 2023 (knee about 15°, trunk nearly horizontal at the bottom). In the starting position the right foot rests on its toes."
+ },
+ "anglesSources": [
+  "mo2023"
+ ],
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "side": "l",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     49
+    ],
+    [
+     0.45,
+     82
+    ],
+    [
+     0.54,
+     91
+    ],
+    [
+     0.64,
+     100
+    ],
+    [
+     0.78,
+     80
+    ],
+    [
+     0.9,
+     15
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "57–167% MVIC (krzywa obcięta do 100)",
+   "estimate": false,
+   "note": {
+    "pl": "Pośladkowy wielki nogi podporowej prostuje biodro i trzyma miednicę poziomo. Źródło podaje 97–167% MVIC w fazie wyprostu (część dolna i górna) oraz 57–107% przy opuszczaniu; krzywa jest obcięta do 100. Badanie: hantla ok. 27 kg, powtórzenia z maksymalną szybkością, stąd bardzo wysokie wartości.",
+    "en": "Gluteus maximus of the stance leg extends the hip and keeps the pelvis level. The source reports 97–167% MVIC in the ascent (inferior and superior parts) and 57–107% while lowering; the curve is capped at 100. Study: dumbbell of about 27 kg, repetitions at maximal speed, hence the very high values."
+   },
+   "sources": [
+    "mo2023"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "role": "main",
+   "side": "l",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     42
+    ],
+    [
+     0.45,
+     70
+    ],
+    [
+     0.54,
+     85
+    ],
+    [
+     0.64,
+     100
+    ],
+    [
+     0.78,
+     80
+    ],
+    [
+     0.9,
+     15
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "70–113% MVIC (krzywa obcięta do 100)",
+   "estimate": false,
+   "note": {
+    "pl": "Dwugłowy uda nogi podporowej prostuje biodro i stabilizuje kolano. Źródło: 113% MVIC w fazie wyprostu (krzywa obcięta do 100), 70% przy opuszczaniu. Badanie: hantla ok. 27 kg, powtórzenia z maksymalną szybkością, stąd bardzo wysokie wartości.",
+    "en": "Biceps femoris of the stance leg extends the hip and stabilises the knee. Source: 113% MVIC in the ascent (curve capped at 100), 70% while lowering. Study: dumbbell of about 27 kg, repetitions at maximal speed, hence the very high values."
+   },
+   "sources": [
+    "mo2023"
+   ]
+  },
+  {
+   "ids": [
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "main",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przyśrodkowe mięśnie kulszowo-goleniowe nogi podporowej. Przegląd Martín-Fuentes 2020 podaje za Bourne 2017 ok. 62% MVIC koncentrycznie dla półścięgnistego w jednonożnym martwym ciągu na prostych nogach, czyli w nieco innym wariancie, dlatego bez krzywej.",
+    "en": "Medial hamstrings of the stance leg. The Martín-Fuentes 2020 review cites Bourne 2017 with about 62% MVIC concentrically for semitendinosus in the unilateral stiff-leg deadlift, a somewhat different variant, hence no curve."
+   },
+   "sources": [
+    "martinfuentes2020"
+   ],
+   "label": {
+    "pl": "Półścięgnisty i półbłoniasty",
+    "en": "Semitendinosus and semimembranosus"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     34
+    ],
+    [
+     0.45,
+     58
+    ],
+    [
+     0.54,
+     69
+    ],
+    [
+     0.64,
+     80
+    ],
+    [
+     0.78,
+     64
+    ],
+    [
+     0.9,
+     12
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "57–80% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Pośladkowy średni nogi podporowej nie pozwala miednicy opaść po stronie uniesionej nogi (80% MVIC w fazie wyprostu, 57% przy opuszczaniu). Badanie: hantla ok. 27 kg, powtórzenia z maksymalną szybkością, stąd bardzo wysokie wartości.",
+    "en": "Gluteus medius of the stance leg stops the pelvis dropping on the side of the lifted leg (80% MVIC in the ascent, 57% while lowering). Study: dumbbell of about 27 kg, repetitions at maximal speed, hence the very high values."
+   },
+   "sources": [
+    "mo2023"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     39
+    ],
+    [
+     0.45,
+     65
+    ],
+    [
+     0.54,
+     79
+    ],
+    [
+     0.64,
+     94
+    ],
+    [
+     0.78,
+     75
+    ],
+    [
+     0.9,
+     14
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "65–94% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik grzbietu po stronie nogi podporowej trzyma plecy prosto (94% MVIC w fazie wyprostu, 65% przy opuszczaniu). Badanie: hantla ok. 27 kg, powtórzenia z maksymalną szybkością, stąd bardzo wysokie wartości.",
+    "en": "Erector spinae on the stance-leg side keeps the back flat (94% MVIC in the ascent, 65% while lowering). Study: dumbbell of about 27 kg, repetitions at maximal speed, hence the very high values."
+   },
+   "sources": [
+    "mo2023"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     36
+    ],
+    [
+     0.45,
+     60
+    ],
+    [
+     0.54,
+     77
+    ],
+    [
+     0.64,
+     94
+    ],
+    [
+     0.78,
+     75
+    ],
+    [
+     0.9,
+     14
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "60–94% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik grzbietu po stronie hantli (94% MVIC w fazie wyprostu, 60% przy opuszczaniu). Badanie: hantla ok. 27 kg, powtórzenia z maksymalną szybkością, stąd bardzo wysokie wartości.",
+    "en": "Erector spinae on the dumbbell side (94% MVIC in the ascent, 60% while lowering). Study: dumbbell of about 27 kg, repetitions at maximal speed, hence the very high values."
+   },
+   "sources": [
+    "mo2023"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     15
+    ],
+    [
+     0.45,
+     25
+    ],
+    [
+     0.54,
+     25
+    ],
+    [
+     0.64,
+     26
+    ],
+    [
+     0.78,
+     20
+    ],
+    [
+     0.9,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "25–26% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Skośny zewnętrzny po stronie nogi podporowej hamuje skręt tułowia (ok. 25% MVIC w obu fazach).",
+    "en": "External oblique on the stance-leg side resists trunk rotation (about 25% MVIC in both phases)."
+   },
+   "sources": [
+    "mo2023"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     12
+    ],
+    [
+     0.45,
+     20
+    ],
+    [
+     0.54,
+     21
+    ],
+    [
+     0.64,
+     21
+    ],
+    [
+     0.78,
+     17
+    ],
+    [
+     0.9,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "20–21% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Skośny zewnętrzny po stronie hantli (ok. 20–21% MVIC w obu fazach).",
+    "en": "External oblique on the dumbbell side (about 20–21% MVIC in both phases)."
+   },
+   "sources": [
+    "mo2023"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_longus"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     8
+    ],
+    [
+     0.45,
+     14
+    ],
+    [
+     0.54,
+     18
+    ],
+    [
+     0.64,
+     21
+    ],
+    [
+     0.78,
+     17
+    ],
+    [
+     0.9,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "14–21% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Przywodziciel długi nogi podporowej stabilizuje biodro w płaszczyźnie czołowej (21% MVIC w fazie wyprostu, 14% przy opuszczaniu).",
+    "en": "Adductor longus of the stance leg stabilises the hip in the frontal plane (21% MVIC in the ascent, 14% while lowering)."
+   },
+   "sources": [
+    "mo2023"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki biodra uniesionej nogi trzymają ją w linii z tułowiem. Nie były mierzone w otwartym źródle.",
+    "en": "Hip extensors of the lifted leg hold it in line with the trunk. Not measured in the source opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki biodra nogi uniesionej",
+    "en": "Hip extensors of the lifted leg"
+   }
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze palców trzymają hantlę. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Finger flexors hold the dumbbell. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców (chwyt)",
+    "en": "Finger flexors (grip)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "mo2023",
+   "cite": "Mo RCY, Ngai DCW, Ng CCM, Sin KHS, Luk JTC, Ho IMK. Effects of loading positions on the activation of trunk and hip muscles during flywheel and dumbbell single-leg Romanian deadlift exercises. Front Physiol 2023;14:1264604.",
+   "url": "https://doi.org/10.3389/fphys.2023.1264604",
+   "evidence": "12 trenujących mężczyzn, hantla ok. 27 kg po stronie przeciwnej do nogi podporowej, 6 powtórzeń z maksymalną szybkością; % MVIC koncentrycznie / ekscentrycznie: pośladkowy wielki górny 167,3 / 106,8, dolny 97,2 / 56,6, pośladkowy średni 79,8 / 57,5, dwugłowy uda 113,0 / 70,4, prostownik grzbietu po stronie nogi podporowej 93,8 / 64,6 i po stronie przeciwnej 94,3 / 59,9, skośny zewnętrzny 25,5 / 24,6 i 21,3 / 20,0, przywodziciel długi 21,4 / 14,1."
+  },
+  {
+   "id": "martinfuentes2020",
+   "cite": "Martín-Fuentes I, Oliva-Lozano JM, Muyor JM. Electromyographic activity in deadlift exercise and its variants. A systematic review. PLoS One 2020;15(2):e0229507.",
+   "url": "https://doi.org/10.1371/journal.pone.0229507",
+   "evidence": "Tabela 2 przeglądu podaje za Escamilla i in. 2002 średnie % MVIC w martwym ciągu sumo (12RM): pośladkowy wielki 37±28, dwugłowy uda 29±19, półścięgnisty 31±23, obszerny boczny 48±24, obszerny przyśrodkowy 44±27, prosty uda 18±13; w klasycznym odpowiednio 35, 28, 27, 40, 36, 19."
+  }
+ ]
+}

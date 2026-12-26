@@ -1,0 +1,576 @@
+{
+ "id": "pompka_szeroka",
+ "version": 2,
+ "name": {
+  "pl": "Pompka szeroka",
+  "en": "Wide push-up"
+ },
+ "summary": {
+  "pl": "Podpór przodem z dłońmi rozstawionymi ok. 1,5 szerokości barków. Łokcie odchodzą szeroko w bok (ok. 60° od tułowia), zakres ruchu w łokciach jest krótszy niż w zwykłej pompce (ok. 80°); nie pozwól barkom unosić się do uszu.",
+  "en": "Front support with the hands about 1.5 shoulder widths apart. The elbows flare wide (about 60° from the trunk) and the elbow range is shorter than in the regular push-up (about 80°); do not let the shoulders shrug towards the ears."
+ },
+ "category": "klatka",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "hands",
+   "b": "toes"
+  },
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl"
+  }
+ ],
+ "equipment": [],
+ "show": [
+  "elbow",
+  "shoulder",
+  "shoulderAbd"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Podpór",
+    "en": "Top support"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół",
+    "en": "Bottom"
+   },
+   "from": 0.5,
+   "to": 0.56,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wypychanie",
+    "en": "Pressing up"
+   },
+   "from": 0.56,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Podpór",
+    "en": "Top support"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "shoulder": [
+   [
+    0,
+    74.3
+   ],
+   [
+    0.1,
+    74.3
+   ],
+   [
+    0.2,
+    65.6
+   ],
+   [
+    0.3,
+    49.7
+   ],
+   [
+    0.4,
+    29.4
+   ],
+   [
+    0.5,
+    12.6
+   ],
+   [
+    0.56,
+    12.6
+   ],
+   [
+    0.645,
+    29.4
+   ],
+   [
+    0.73,
+    49.7
+   ],
+   [
+    0.815,
+    65.6
+   ],
+   [
+    0.9,
+    74.3
+   ],
+   [
+    1,
+    74.3
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    15.3
+   ],
+   [
+    0.1,
+    15.3
+   ],
+   [
+    0.2,
+    19.5
+   ],
+   [
+    0.3,
+    29.8
+   ],
+   [
+    0.4,
+    42.1
+   ],
+   [
+    0.5,
+    49.5
+   ],
+   [
+    0.56,
+    49.5
+   ],
+   [
+    0.645,
+    42.1
+   ],
+   [
+    0.73,
+    29.8
+   ],
+   [
+    0.815,
+    19.5
+   ],
+   [
+    0.9,
+    15.3
+   ],
+   [
+    1,
+    15.3
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.2,
+    -9.3
+   ],
+   [
+    0.3,
+    -14.3
+   ],
+   [
+    0.4,
+    -8.0
+   ],
+   [
+    0.5,
+    1.7
+   ],
+   [
+    0.56,
+    1.7
+   ],
+   [
+    0.645,
+    -8.0
+   ],
+   [
+    0.73,
+    -14.3
+   ],
+   [
+    0.815,
+    -9.3
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.2,
+    12.5
+   ],
+   [
+    0.3,
+    39
+   ],
+   [
+    0.4,
+    65.5
+   ],
+   [
+    0.5,
+    78
+   ],
+   [
+    0.56,
+    78
+   ],
+   [
+    0.645,
+    65.5
+   ],
+   [
+    0.73,
+    39
+   ],
+   [
+    0.815,
+    12.5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -78
+   ],
+   [
+    1,
+    -78
+   ]
+  ]
+ },
+ "anglesSources": [
+  "kowalski2022"
+ ],
+ "anglesNote": {
+  "pl": "Zakres w łokciach przyjęty (klasyczna definicja pompki to zejście do ok. 90° zgięcia łokcia). Kąty barku wyliczono tak, żeby dłonie i punkty podparcia nóg nie przesuwały się po podłożu; nachylenie ciała dobiera silnik (level). Ruch łopatek nie jest pokazany.",
+  "en": "Elbow range assumed (the classic push-up definition is lowering to about 90° of elbow flexion). Shoulder angles were computed so that the hands and the leg support points do not slide; body inclination is solved by the engine (level). Scapular motion is not shown."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny mięsień ruchu: przywodzenie poziome ramienia z dużego rozciągnięcia. Kim i in.: 92,3% aktywności z pompki na szerokość barków (istotnie mniej); Cogley i in.: mniej niż przy wąskim rozstawie. Brak wartości % MVIC osobno dla szerokiego rozstawu.",
+    "en": "Prime mover: horizontal adduction of the arm from a large stretch. Kim et al.: 92.3% of the shoulder-width push-up activity (significantly less); Cogley et al.: less than with the narrow base. No % MVIC value specific to the wide base."
+   },
+   "sources": [
+    "kim2016",
+    "cogley2005",
+    "youdas2010"
+   ],
+   "label": {
+    "pl": "Mięsień piersiowy większy",
+    "en": "Pectoralis major"
+   }
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć przez krótszy zakres. Kim i in.: 86,0% aktywności z pompki na szerokość barków; Cogley i in.: mniej niż przy wąskim rozstawie.",
+    "en": "Extends the elbow through a shorter range. Kim et al.: 86.0% of the shoulder-width push-up activity; Cogley et al.: less than with the narrow base."
+   },
+   "sources": [
+    "kim2016",
+    "cogley2005",
+    "youdas2010"
+   ],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje łopatkę; przy szerokim rozstawie pracuje najmocniej. Kim i in.: 119,2% aktywności z pompki na szerokość barków.",
+    "en": "Stabilises the scapula; works hardest with the wide base. Kim et al.: 119.2% of the shoulder-width push-up activity."
+   },
+   "sources": [
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przednia część naramiennego pomaga w przywodzeniu poziomym. Brak liczb % MVIC w otwartych źródłach.",
+    "en": "Anterior deltoid assists horizontal adduction. No % MVIC values in the sources opened."
+   },
+   "sources": [
+    "marcolin2015"
+   ]
+  },
+  {
+   "ids": [
+    "pectoralis_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje łopatkę. Kim i in.: 84,3% aktywności z pompki na szerokość barków.",
+    "en": "Stabilises the scapula. Kim et al.: 84.3% of the shoulder-width push-up activity."
+   },
+   "sources": [
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje głowę kości ramiennej. Kim i in.: 75,7% aktywności z pompki na szerokość barków.",
+    "en": "Stabilises the humeral head. Kim et al.: 75.7% of the shoulder-width push-up activity."
+   },
+   "sources": [
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "transverse_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Czworoboczny ustala łopatkę na klatce piersiowej. Brak wartości dla tego rozstawu.",
+    "en": "Trapezius fixes the scapula on the rib cage. No values for this width."
+   },
+   "sources": [
+    "kowalski2022"
+   ],
+   "label": {
+    "pl": "Mięsień czworoboczny",
+    "en": "Trapezius"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Hamuje ramię w opuszczaniu. Youdas i in.: szczyt 11–21% MVIC łącznie dla trzech rozstawów dłoni.",
+    "en": "Brakes the arm during lowering. Youdas et al.: peak 11–21% MVIC pooled over three hand widths."
+   },
+   "sources": [
+    "youdas2010"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha utrzymują prostą linię tułowia. Brak wartości % MVIC.",
+    "en": "Abdominal muscles keep the trunk straight. No % MVIC values."
+   },
+   "sources": [
+    "marcolin2015"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "rectus_femoris_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają wyprostowane biodra i kolana. Brak danych EMG.",
+    "en": "Keep the hips and knees extended. No EMG data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy wielki i czworogłowy uda",
+    "en": "Gluteus maximus and quadriceps"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "kim2016",
+   "cite": "Kim YS, Kim DY, Ha MS. Effect of the push-up exercise at different palmar width on muscle activities. J Phys Ther Sci 2016;28(2):446–449.",
+   "url": "https://doi.org/10.1589/jpts.28.446",
+   "evidence": "Table 2, 12 men, activity relative to the shoulder-width push-up (= 100% RVC), narrow 50% / wide 150% width: pectoralis major 115.0 / 92.3, triceps 116.5 / 86.0, pectoralis minor 131.7 / 84.3, infraspinatus 162.7 / 75.7, serratus anterior 71.2 / 119.2, middle deltoid 89.3 / 97.5 (not significant)."
+  },
+  {
+   "id": "cogley2005",
+   "cite": "Cogley RM, Archambault TA, Fibeger JF, Koverman MM, Youdas JW, Hollman JH. Comparison of muscle activation using various hand positions during the push-up exercise. J Strength Cond Res 2005;19(3):628–633.",
+   "url": "https://doi.org/10.1519/15094.1",
+   "evidence": "Abstract: 40 subjects; EMG of pectoralis major and triceps was greater with the narrow base than with the wide base hand position (p < 0.05). No % MVIC values in the abstract."
+  },
+  {
+   "id": "youdas2010",
+   "cite": "Youdas JW, Budach BD, Ellerbusch JV, Stucky CM, Wait KR, Hollman JH. Comparison of muscle-activation patterns during the conventional push-up and Perfect Pushup exercises. J Strength Cond Res 2010;24(12):3352–3362.",
+   "url": "https://doi.org/10.1519/JSC.0b013e3181cc23b0",
+   "evidence": "Abstract: peak EMG over shoulder-width, wide and narrow hand positions: triceps 73–109% MVIC, pectoralis major 95–105%, serratus anterior 67–87%, posterior deltoid 11–21%; the narrow base was most effective for triceps and posterior deltoid."
+  },
+  {
+   "id": "marcolin2015",
+   "cite": "Marcolin G, Petrone N, Moro T, Battaglia G, Bianco A, Paoli A. Selective activation of shoulder, trunk, and arm muscles: a comparative analysis of different push-up variants. J Athl Train 2015;50(11):1126–1132.",
+   "url": "https://doi.org/10.4085/1062-6050-50.9.09",
+   "evidence": "Abstract: 8 subjects, 12 muscles; triceps and pectoralis major were most active in the narrow-base variant; the descending phase showed the least activity in all muscles, with smaller differences for abdominal and erector spinae muscles (stabilisers). No % MVIC values in the abstract."
+  },
+  {
+   "id": "kowalski2022",
+   "cite": "Kowalski KL, Connelly DM, Jakobi JM, Sadi J. Shoulder electromyography activity during push-up variations: a scoping review. Shoulder Elbow 2022;14(3):326–340.",
+   "url": "https://doi.org/10.1177/17585732211019373",
+   "evidence": "Table 1 (30 studies, % MVIC, means per study). Standard push-up: pectoralis major 23.6–63.6, triceps 14.0–101.3, serratus anterior 15.3–92.3, upper trapezius 3.4–51.2, middle/lower trapezius 6.3–58.7. Incline push-up (hands on a 65 cm box or bench): pectoralis major 21.4 and 25.5, triceps 22.2, serratus anterior 24.2, upper trapezius 5.2, lower trapezius 10.5."
+  }
+ ]
+}

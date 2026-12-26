@@ -1,0 +1,618 @@
+{
+ "id": "wymach_nogi_w_tyl",
+ "version": 2,
+ "name": {
+  "pl": "Wyprost biodra w staniu",
+  "en": "Standing hip extension"
+ },
+ "summary": {
+  "pl": "Stanie na lewej nodze z dłońmi opartymi o ścianę i tułowiem lekko pochylonym w przód. Prawa noga prostuje się w biodrze w tył o ok. 20° przeciw oporowi gumy i wraca powoli, bez wyginania lędźwi. Dane EMG dotyczą wariantu z gumą oporową.",
+  "en": "Standing on the left leg with the hands on a wall and the trunk leaning slightly forward. The right leg extends at the hip about 20° backward against an elastic band and returns slowly, without arching the lower back. The EMG data refer to the elastic-band variant."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "footl",
+ "equipment": [
+  {
+   "type": "band"
+  },
+  {
+   "type": "wall"
+  }
+ ],
+ "show": [
+  "hip_r",
+  "knee_r",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Wyprost biodra",
+    "en": "Hip extension"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "hip_r": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.45,
+    -14
+   ],
+   [
+    0.55,
+    -14
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    12
+   ],
+   [
+    0.55,
+    12
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -3
+   ],
+   [
+    0.55,
+    -3
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    55
+   ],
+   [
+    1,
+    55
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Miednica pochylona 8° w przód, więc noga pionowa to 8° zgięcia biodra. Ruch uda o ok. 22°, z czego czysty wyprost biodra to ok. 14° (zakres stawu to 10–20°); reszta pochodziłaby już z lędźwi.",
+  "en": "The pelvis is tilted 8° forward, so a vertical leg means 8° of hip flexion. The thigh travels about 22°, of which about 14° is true hip extension (joint range is 10–20°); anything more would come from the lumbar spine."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     16
+    ],
+    [
+     0.45,
+     19
+    ],
+    [
+     0.55,
+     19
+    ],
+    [
+     0.72,
+     10.5
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "19 ± 8% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje biodro nogi ruchomej. W staniu z gumą to niska aktywność (szczyt 19% MVIC), niższa niż w leżeniu przodem (31%).",
+    "en": "Extends the hip of the moving leg. In standing with a band the activity is low (peak 19% MVIC), lower than in prone lying (31%)."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie kulszowo-goleniowe prostują biodro razem z pośladkowym wielkim; w wyproście w staniu z gumą ich aktywność była wyższa niż pośladkowego wielkiego (Orishimo 2015, bez wartości % MVIC w streszczeniu).",
+    "en": "The hamstrings extend the hip together with gluteus maximus; in banded standing hip extension their activity exceeded that of gluteus maximus (Orishimo 2015, no % MVIC values in the abstract)."
+   },
+   "sources": [
+    "orishimo2015"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     18
+    ],
+    [
+     0.45,
+     21
+    ],
+    [
+     0.55,
+     21
+    ],
+    [
+     0.72,
+     11.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21 ± 8% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Tylne włókna pomagają w wyproście i kontrolują rotację uda.",
+    "en": "The posterior fibres assist extension and control thigh rotation."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.45,
+     20
+    ],
+    [
+     0.55,
+     20
+    ],
+    [
+     0.78,
+     16.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "20 ± 12% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Współnapięcie stabilizujące biodro nogi ruchomej.",
+    "en": "Co-contraction stabilising the hip of the moving leg."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     27
+    ],
+    [
+     0.45,
+     27
+    ],
+    [
+     0.55,
+     27
+    ],
+    [
+     0.78,
+     21.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "27 ± 13% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: trzyma miednicę poziomo w staniu na jednej nodze; pracuje mocniej niż po stronie nogi ruchomej (27% wobec 21%).",
+    "en": "Stance leg: keeps the pelvis level in single-leg stance; it works harder than on the moving side (27% versus 21%)."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     16
+    ],
+    [
+     0.45,
+     16
+    ],
+    [
+     0.55,
+     16
+    ],
+    [
+     0.78,
+     12.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "16 ± 9% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: stabilizuje biodro i przeciwdziała pochyleniu tułowia.",
+    "en": "Stance leg: stabilises the hip and resists the forward trunk lean."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     21
+    ],
+    [
+     0.45,
+     21
+    ],
+    [
+     0.55,
+     21
+    ],
+    [
+     0.78,
+     16.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21 ± 8% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: stabilizacja miednicy w płaszczyźnie czołowej.",
+    "en": "Stance leg: frontal-plane pelvic stabilisation."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu utrzymuje pochylony tułów; nadmierna praca oznacza wyginanie lędźwi zamiast wyprostu biodra. Brak wartości dla tego ćwiczenia.",
+    "en": "Erector spinae holds the inclined trunk; excessive work means arching the lower back instead of extending the hip. No values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha blokują przodopochylenie miednicy, żeby ruch zachodził w biodrze. Brak wartości dla tego ćwiczenia.",
+    "en": "The abdominals block anterior pelvic tilt so that the movement happens at the hip. No values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "bishop2018",
+   "cite": "Bishop BN, Greenstein J, Etnoyer-Slaski JL, Sterling H, Topp R. Electromyographic analysis of gluteus maximus, gluteus medius, and tensor fascia latae during therapeutic exercises with and without elastic resistance. Int J Sports Phys Ther 2018;13(4):668-675.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30140560/",
+   "evidence": "11 zdrowych osób, szczyt EMG w % MVIC (GMax / GMed / TFL): odwodzenie w leżeniu bokiem bez oporu 34,4 / 42,2 / 33,2; wyprost biodra w leżeniu przodem bez oporu 31,0 / 23,5 / 15,6; odwodzenie w staniu z gumą, noga ruchoma 28,8 / 37,7 / 38,0, noga podporowa 20,3 / 45,1 / 41,6; wyprost w staniu z gumą, noga ruchoma 18,7 / 21,2 / 20,4, noga podporowa 16,4 / 26,9 / 20,7."
+  },
+  {
+   "id": "orishimo2015",
+   "cite": "Orishimo KF, McHugh MP. Effect of an eccentrically biased hamstring strengthening home program on knee flexor strength and the length-tension relationship. J Strength Cond Res 2015;29(3):772-778.",
+   "url": "https://doi.org/10.1519/JSC.0000000000000666",
+   "evidence": "12 zdrowych osób: w wyproście biodra w staniu z gumą aktywność mięśni kulszowo-goleniowych była wyższa niż pośladkowego wielkiego (p < 0,001); streszczenie nie podaje wartości % MVIC."
+  }
+ ]
+}

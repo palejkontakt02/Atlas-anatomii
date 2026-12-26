@@ -1,0 +1,438 @@
+{
+ "id": "wspiecia_jednonoz_na_stopniu",
+ "version": 2,
+ "name": {
+  "pl": "Wspięcia jednonóż na stopniu",
+  "en": "Single-leg calf raise on a step"
+ },
+ "summary": {
+  "pl": "Stanie na przodostopiu lewej nogi na krawędzi stopnia, prawa noga ugięta w tył, prawa dłoń przy ścianie lub poręczy. Pięta opada poniżej stopnia, potem wspięcie jak najwyżej. Pokazana lewa noga; po serii zmiana strony.",
+  "en": "Stand on the left forefoot on the edge of a step, right leg bent behind, right hand on a wall or rail. Let the heel drop below the step, then rise as high as possible. Left leg shown; switch sides after the set."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor",
+  "platforms": [
+   {
+    "points": [
+     "toel"
+    ],
+    "height": 0.15
+   }
+  ]
+ },
+ "pin": "footl",
+ "equipment": [
+  {
+   "type": "wall"
+  }
+ ],
+ "show": [
+  "ankle_l",
+  "knee_l"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wspięcie",
+    "en": "Rise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Szczyt",
+    "en": "Top"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie pięty",
+    "en": "Lowering the heel"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "ankle_l": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.45,
+    -32
+   ],
+   [
+    0.55,
+    -32
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    75
+   ],
+   [
+    1,
+    75
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation_l": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Zakres od ok. 12° zgięcia grzbietowego do ok. 32° podeszwowego (przyjęty). Sztywne palce w silniku: stopa obraca się wokół czubków palców, a w dolnej pozycji śródstopie jest ok. 2 cm poniżej krawędzi stopnia.",
+  "en": "Range from about 12° of dorsiflexion to about 32° of plantarflexion (assumed). Rigid toes in the engine: the foot pivots on the toe tips and in the bottom position the ball of the foot sits about 2 cm below the step edge."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "main",
+   "side": "l",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.27,
+     15
+    ],
+    [
+     0.45,
+     23
+    ],
+    [
+     0.55,
+     23
+    ],
+    [
+     0.72,
+     13
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "średnio 23% MVIC (cały trójgłowy łydki)",
+   "estimate": false,
+   "note": {
+    "pl": "Cały ciężar ciała dźwiga jedna łydka. Liczba to średnia aktywność całego trójgłowego w czasie wspięć jednonóż z prostym kolanem (średnia z ruchu, nie szczyt; badanie nie podaje w streszczeniu wartości osobno dla głów). Dla porównania szczyty głów brzuchatego we wspięciach obunóż na podwyższeniu sięgały 84–86% MVIC.",
+    "en": "One calf lifts the whole body weight. The number is the mean activity of the whole triceps surae during single-leg raises with a straight knee (movement average, not a peak; the abstract gives no per-head values). For comparison, gastrocnemius peaks in two-leg raises on a block reached 84–86% MVIC."
+   },
+   "sources": [
+    "hebertlosier2012",
+    "ko2025"
+   ],
+   "label": {
+    "pl": "Mięsień trójgłowy łydki",
+    "en": "Triceps surae"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_posterior_muscle",
+    "flexor_hallucis_longus",
+    "flexor_digitorum_longus",
+    "plantaris_muscle"
+   ],
+   "role": "synergist",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie zginacze i podeszwowy wspomagają wspięcie i trzymają łuk stopy pod pełnym ciężarem ciała.",
+    "en": "Deep flexors and plantaris assist the rise and hold the arch under full body weight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie zginacze podeszwowe",
+    "en": "Deep plantarflexors"
+   }
+  },
+  {
+   "ids": [
+    "fibularis_longus_muscle",
+    "fibularis_brevis_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Na jednej nodze mięśnie strzałkowe mocno pracują nad równowagą boczną stawu skokowego.",
+    "en": "On one leg the fibularis muscles work hard to balance the ankle sideways."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie strzałkowe",
+    "en": "Fibularis muscles"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "antagonist",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagonista: współskurcz stabilizujący, wyraźniejszy w dolnej pozycji z opuszczoną piętą (we wspięciach obunóż na podwyższeniu szczyt ok. 24% MVIC).",
+    "en": "Antagonist: stabilising co-contraction, clearer in the bottom position with the heel dropped (peak about 24% MVIC in two-leg raises on a block)."
+   },
+   "sources": [
+    "ko2025"
+   ]
+  },
+  {
+   "ids": [
+    "flexor_digitorum_brevis",
+    "abductor_hallucis",
+    "quadratus_plantae_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Krótkie mięśnie stopy usztywniają przodostopie na krawędzi stopnia.",
+    "en": "Intrinsic foot muscles stiffen the forefoot on the step edge."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Krótkie mięśnie stopy",
+    "en": "Intrinsic foot muscles"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Czworogłowy trzyma kolano nogi podporowej w wyproście.",
+    "en": "Quadriceps keeps the stance knee straight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień czworogłowy uda",
+    "en": "Quadriceps"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "gluteus_minimus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odwodziciele biodra nogi podporowej trzymają miednicę poziomo w staniu na jednej nodze.",
+    "en": "Hip abductors of the stance leg keep the pelvis level in single-leg stance."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy średni i mały",
+    "en": "Gluteus medius and minimus"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują zgięte kolano nogi wolnej.",
+    "en": "Hold the free leg's knee bent."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "hebertlosier2012",
+   "cite": "Hébert-Losier K, Schneiders AG, García JA, Sullivan SJ, Simoneau GG. Influence of knee flexion angle and age on triceps surae muscle activity during heel raises. J Strength Cond Res 2012;26(11):3124–3133.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22190157/",
+   "evidence": "Wspięcia jednonóż, 48 osób: średnia aktywność trójgłowego łydki 23% MVIC przy prostym kolanie i 21% przy kolanie zgiętym 45°; przy zgiętym kolanie płaszczkowaty o 4 punkty proc. wyżej, obie głowy brzuchatego o 5 niżej."
+  },
+  {
+   "id": "ko2025",
+   "cite": "Ko BW, Bae YH, Yoon BC, Shin JH. Comparative analysis of lower limb muscle activity between a passive-control foot press trainer and heel raise exercises in young adult women: A preliminary study. Isokinet Exerc Sci 2025;33(1):58–67.",
+   "url": "https://doi.org/10.3233/IES-230157",
+   "evidence": "Wspięcia obunóż bez obciążenia, 8 kobiet, średni szczyt EMG: na podłodze brzuchaty przyśrodkowy 78,2% MVIC, boczny 69,4%, piszczelowy przedni 10,3%, prosty uda 15,4%, dwugłowy uda 14,1%; na podwyższeniu 5 cm odpowiednio 86,0%, 84,4%, 23,7%, 19,5%, 13,1%."
+  }
+ ]
+}

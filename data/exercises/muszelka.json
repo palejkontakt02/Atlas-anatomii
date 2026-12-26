@@ -1,0 +1,587 @@
+{
+ "id": "muszelka",
+ "version": 2,
+ "name": {
+  "pl": "Muszelka w leżeniu bokiem",
+  "en": "Clamshell"
+ },
+ "summary": {
+  "pl": "Leżenie na lewym boku, biodra zgięte ok. 45°, kolana 90°, stopy złączone, głowa na wyciągniętej ręce. Nie odrywając stóp od siebie, unieś prawe kolano (rotacja zewnętrzna i odwiedzenie biodra), zatrzymaj i opuść. Miednica zostaje pionowo i nie odchyla się do tyłu. Po serii zmień stronę.",
+  "en": "Lying on the left side, hips flexed about 45°, knees at 90°, feet together, head resting on the outstretched arm. Keeping the feet together, lift the right knee (hip external rotation and abduction), hold and lower. The pelvis stays vertical and does not roll backwards. Switch sides after the set."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 3.5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "show": [
+  "hipRot_r",
+  "hipAbd_r",
+  "hip"
+ ],
+ "level": [
+  {
+   "adjust": "lumbarSide",
+   "a": "shoulderSidel",
+   "b": "trochanterl",
+   "range": 20
+  },
+  {
+   "adjust": "hipAbd_l",
+   "a": "kneel",
+   "b": "trochanterl",
+   "range": 30
+  }
+ ],
+ "angles": {
+  "rootRoll": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hipRot_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    32
+   ],
+   [
+    0.55,
+    32
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    -20
+   ],
+   [
+    0.1,
+    -20
+   ],
+   [
+    0.45,
+    16
+   ],
+   [
+    0.55,
+    16
+   ],
+   [
+    0.9,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.45,
+    98
+   ],
+   [
+    0.55,
+    98
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    180
+   ],
+   [
+    1,
+    180
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    -12
+   ],
+   [
+    1,
+    -12
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neckSide": [
+   [
+    0,
+    20
+   ],
+   [
+    1,
+    20
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    -4
+   ],
+   [
+    1,
+    -4
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ]
+ },
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Otwieranie kolan",
+    "en": "Opening"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w górze",
+    "en": "Top hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Zamykanie",
+    "en": "Closing"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "anglesSources": [
+  "boren2011",
+  "selkowitz2013"
+ ],
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie: zgięcie bioder 45° (jak u Boren i in. oraz Selkowitz i in.), rotacja zewnętrzna do ok. 32° połączona z odwiedzeniem tak, żeby pięty zostały razem. Dolna noga leży na podłodze dzięki poprawce level; ostrzeżenie o stopie górnej nogi nad podłożem jest zamierzone (leży na dolnej stopie).",
+  "en": "Angles set geometrically: 45° of hip flexion (as in Boren et al. and Selkowitz et al.), external rotation to about 32° combined with abduction so the heels stay together. The bottom leg rests on the floor through a level correction; the warning about the top foot above the floor is intended (it rests on the bottom foot)."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     20.4
+    ],
+    [
+     0.45,
+     34
+    ],
+    [
+     0.55,
+     34
+    ],
+    [
+     0.72,
+     16.7
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "34–44% MVIC (część górna); 14% (część dolna)",
+   "estimate": false,
+   "note": {
+    "pl": "Rotuje udo na zewnątrz; pracują głównie włókna górne. Bez obciążenia 34% MVIC (EMG powierzchniowe); z taśmą 44% w części górnej i tylko 14% w dolnej (elektrody igłowe); wartość szczytowa 53%.",
+    "en": "Externally rotates the thigh; mostly the upper fibres work. Unloaded 34% MVIC (surface EMG); with a band 44% in the superior and only 14% in the inferior part (fine-wire); peak value 53%."
+   },
+   "sources": [
+    "distefano2009",
+    "mcbeth2012",
+    "selkowitz2016",
+    "boren2011"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     24.0
+    ],
+    [
+     0.45,
+     40
+    ],
+    [
+     0.55,
+     40
+    ],
+    [
+     0.72,
+     19.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "27–40% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Odwodzi i rotuje udo. Wyniki rozbieżne: 38–40% MVIC w EMG powierzchniowym, 27% elektrodą igłową (z taśmą), szczytowo 47%. Badanie segmentów igłowych oceniło muszelkę jako słabe ćwiczenie dla tego mięśnia. Neutralna miednica zwiększa jego udział.",
+    "en": "Abducts and rotates the thigh. Results vary: 38–40% MVIC with surface EMG, 27% fine-wire (with a band), peak 47%. A fine-wire study of its segments rated the clam a poor exercise for this muscle. A neutral pelvis increases its share."
+   },
+   "sources": [
+    "distefano2009",
+    "selkowitz2013",
+    "mcbeth2012",
+    "boren2011",
+    "moore2019",
+    "willcox2013"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     6.8
+    ],
+    [
+     0.45,
+     11.4
+    ],
+    [
+     0.55,
+     11.4
+    ],
+    [
+     0.72,
+     5.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "11–34% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Niska aktywność: 11% MVIC elektrodą igłową (z taśmą), dlatego muszelka uchodzi za ćwiczenie pośladków z małym udziałem napinacza. EMG powierzchniowe z obciążeniem pokazało 34%.",
+    "en": "Low activity: 11% MVIC fine-wire (with a band), which is why the clam counts as a gluteal exercise with little tensor involvement. Surface EMG with a load showed 34%."
+   },
+   "sources": [
+    "selkowitz2013",
+    "mcbeth2012",
+    "willcox2013"
+   ]
+  },
+  {
+   "ids": [
+    "piriformis_muscle",
+    "obturator_internus",
+    "superior_gemellus_muscle",
+    "inferior_gemellus_muscle",
+    "quadratus_femoris_muscle",
+    "obturator_externus"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie rotatory zewnętrzne biodra wykonują dużą część rotacji. Leżą zbyt głęboko dla EMG powierzchniowego; brak pomiarów.",
+    "en": "The deep external rotators perform much of the rotation. Too deep for surface EMG; not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie rotatory zewnętrzne biodra",
+    "en": "Deep hip external rotators"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_minimus_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Wspomaga odwodzenie i stabilizuje głowę kości udowej. Brak pomiarów dla tego ćwiczenia.",
+    "en": "Assists abduction and stabilises the femoral head. Not measured for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major",
+    "sartorius_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują zgięcie biodra nogi górnej. Elektroda powierzchniowa nad przednimi zginaczami biodra pokazała 54% MVIC w muszelce z obciążeniem, ale nie rozróżnia poszczególnych mięśni.",
+    "en": "Hold the hip flexion of the top leg. A surface electrode over the anterior hip flexors showed 54% MVIC in a loaded clam, but it cannot separate individual muscles."
+   },
+   "sources": [
+    "mcbeth2012"
+   ],
+   "label": {
+    "pl": "Zginacze biodra",
+    "en": "Hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "quadratus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają miednicę pionowo, żeby nie odchylała się do tyłu razem z kolanem. Brak pomiarów.",
+    "en": "Keep the pelvis vertical so it does not roll back with the knee. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie skośne brzucha i czworoboczny lędźwi",
+    "en": "Obliques and quadratus lumborum"
+   }
+  },
+  {
+   "ids": [
+    "adductor_longus",
+    "adductor_brevis",
+    "adductor_magnus"
+   ],
+   "side": "r",
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciele nogi górnej są rozciągane przy otwieraniu i hamują ruch przy zamykaniu. Brak pomiarów.",
+    "en": "The adductors of the top leg are stretched on opening and brake the closing phase. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "distefano2009",
+   "cite": "Distefano LJ, Blackburn JT, Marshall SW, Padua DA. Gluteal muscle activation during common therapeutic exercises. J Orthop Sports Phys Ther 2009;39(7):532–540.",
+   "url": "https://doi.org/10.2519/jospt.2009.2796",
+   "evidence": "21 healthy subjects, surface EMG, mean ± SD % MVIC: gluteus medius in the two hip clams 40 ± 38 and 38 ± 29, gluteus maximus in the hip clam 34 ± 27; side-lying hip abduction gave 81 ± 42 for gluteus medius (PMID 19574661)."
+  },
+  {
+   "id": "selkowitz2013",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes. J Orthop Sports Phys Ther 2013;43(2):54–64.",
+   "url": "https://doi.org/10.2519/jospt.2013.4116",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (tensor fascia lata / gluteus medius / superior gluteus maximus). Bilateral bridge 8.2 ± 7.4 / 15.0 ± 10.5 / 17.4 ± 11.9; unilateral bridge 18.1 ± 12.9 / 30.9 ± 20.7 / 34.6 ± 16.8; clam with elastic resistance 11.4 ± 11.4 / 26.7 ± 18.0 / 43.6 ± 26.1; quadruped hip extension with knee flexed (on elbows) 18.7 ± 10.6 / 30.9 ± 15.2 / 30.1 ± 12.5 (PMID 23160432)."
+  },
+  {
+   "id": "selkowitz2016",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Comparison of Electromyographic Activity of the Superior and Inferior Portions of the Gluteus Maximus Muscle During Common Therapeutic Exercises. J Orthop Sports Phys Ther 2016;46(9):794–799.",
+   "url": "https://doi.org/10.2519/jospt.2016.6493",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (superior / inferior gluteus maximus). Bilateral bridge 17.4 ± 12.0 / 22.3 ± 10.1; unilateral bridge 34.6 ± 16.8 / 36.7 ± 10.0; clam 43.6 ± 26.1 / 14.3 ± 9.8; quadruped hip extension with knee flexed 30.1 ± 12.5 / 34.3 ± 16.3 (PMID 27494053)."
+  },
+  {
+   "id": "mcbeth2012",
+   "cite": "McBeth JM, Earl-Boehm JE, Cobb SC, Huddleston WE. Hip muscle activity during 3 side-lying hip-strengthening exercises in distance runners. J Athl Train 2012;47(1):15–23.",
+   "url": "https://doi.org/10.4085/1062-6050-47.1.15",
+   "evidence": "20 runners, surface EMG, clamshell with an added load: anterior hip flexors 54.2 ± 25.2%, tensor fascia latae 34.4 ± 20.1%, gluteus maximus 34.2 ± 24.8%, gluteus medius 32.6 ± 16.9% MVIC (PMID 22488226)."
+  },
+  {
+   "id": "boren2011",
+   "cite": "Boren K, Conrey C, Le Coguic J, Paprocki L, Voight M, Robinson TK. Electromyographic analysis of gluteus medius and gluteus maximus during rehabilitation exercises. Int J Sports Phys Ther 2011;6(3):206–223.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201064/",
+   "evidence": "24 healthy subjects, surface EMG, average peak % MVIC (gluteus medius / gluteus maximus). Clamshell progression 1: 47.23 / 53.10; single limb bridge on stable surface: 54.99 / 54.24; quadruped hip extension with knee flexed 90°, moving leg: 46.67 / 59.70, supporting leg: 22.03 / 21.04 (PMID 22034614)."
+  },
+  {
+   "id": "willcox2013",
+   "cite": "Willcox EL, Burden AM. The influence of varying hip angle and pelvis position on muscle recruitment patterns of the hip abductor muscles during the clam exercise. J Orthop Sports Phys Ther 2013;43(5):325–331.",
+   "url": "https://doi.org/10.2519/jospt.2013.4004",
+   "evidence": "17 healthy volunteers, 6 clam variations: gluteus maximus and medius activation was greater with a neutral than with a reclined pelvis, gluteus medius was greatest at 60° of hip flexion, tensor fasciae latae was low and unaffected (PMID 23485733). No % MVIC values in the abstract."
+  },
+  {
+   "id": "moore2019",
+   "cite": "Moore D, Pizzari T, McClelland J, Semciw AI. Rehabilitation Exercises for the Gluteus Medius Muscle Segments: An Electromyography Study. J Sport Rehabil 2019;28(8).",
+   "url": "https://doi.org/10.1123/jsr.2018-0340",
+   "evidence": "10 healthy adults, fine-wire EMG of gluteus medius segments: single-leg bridge 44% MVIC in the anterior segment; the side-lie clam was significantly lower than other exercises for every segment (PMID 30747561)."
+  }
+ ]
+}

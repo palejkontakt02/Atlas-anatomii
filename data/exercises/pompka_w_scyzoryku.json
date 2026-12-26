@@ -1,0 +1,585 @@
+{
+ "id": "pompka_w_scyzoryku",
+ "version": 2,
+ "name": {
+  "pl": "Pompka w pozycji scyzoryka",
+  "en": "Pike push-up"
+ },
+ "summary": {
+  "pl": "Podpór z biodrami wysoko (odwrócone V); łokcie uginają się, a czubek głowy schodzi do podłogi przed dłońmi, potem wypchnięcie do wyprostu.",
+  "en": "Support with the hips high (inverted V); the elbows bend and the top of the head lowers to the floor in front of the hands, then press back to lockout."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4.5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "hands",
+   "b": "toes"
+  },
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl"
+  }
+ ],
+ "equipment": [],
+ "show": [
+  "elbow",
+  "shoulder",
+  "hip"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Dół ruchu",
+    "en": "Bottom"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "press",
+   "name": {
+    "pl": "Wypychanie",
+    "en": "Press"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    106.4
+   ],
+   [
+    0.1,
+    106.4
+   ],
+   [
+    0.2,
+    101.8
+   ],
+   [
+    0.3,
+    96.7
+   ],
+   [
+    0.4,
+    91.1
+   ],
+   [
+    0.5,
+    85.1
+   ],
+   [
+    0.58,
+    85.1
+   ],
+   [
+    0.66,
+    91.1
+   ],
+   [
+    0.74,
+    96.7
+   ],
+   [
+    0.82,
+    101.8
+   ],
+   [
+    0.9,
+    106.4
+   ],
+   [
+    1,
+    106.4
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    165.0
+   ],
+   [
+    0.1,
+    165.0
+   ],
+   [
+    0.2,
+    136.2
+   ],
+   [
+    0.3,
+    115.8
+   ],
+   [
+    0.4,
+    92.6
+   ],
+   [
+    0.5,
+    60.0
+   ],
+   [
+    0.58,
+    60.0
+   ],
+   [
+    0.66,
+    92.6
+   ],
+   [
+    0.74,
+    115.8
+   ],
+   [
+    0.82,
+    136.2
+   ],
+   [
+    0.9,
+    165.0
+   ],
+   [
+    1,
+    165.0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    5.0
+   ],
+   [
+    0.1,
+    5.0
+   ],
+   [
+    0.2,
+    9.0
+   ],
+   [
+    0.3,
+    17.6
+   ],
+   [
+    0.4,
+    33.6
+   ],
+   [
+    0.5,
+    65.5
+   ],
+   [
+    0.58,
+    65.5
+   ],
+   [
+    0.66,
+    33.6
+   ],
+   [
+    0.74,
+    17.6
+   ],
+   [
+    0.82,
+    9.0
+   ],
+   [
+    0.9,
+    5.0
+   ],
+   [
+    1,
+    5.0
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0.0
+   ],
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.2,
+    -3.8
+   ],
+   [
+    0.3,
+    -7.5
+   ],
+   [
+    0.4,
+    -11.2
+   ],
+   [
+    0.5,
+    -15.0
+   ],
+   [
+    0.58,
+    -15.0
+   ],
+   [
+    0.66,
+    -11.2
+   ],
+   [
+    0.74,
+    -7.5
+   ],
+   [
+    0.82,
+    -3.8
+   ],
+   [
+    0.9,
+    0.0
+   ],
+   [
+    1,
+    0.0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0.0
+   ],
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.2,
+    49.5
+   ],
+   [
+    0.3,
+    72.4
+   ],
+   [
+    0.4,
+    86.6
+   ],
+   [
+    0.5,
+    92.6
+   ],
+   [
+    0.58,
+    92.6
+   ],
+   [
+    0.66,
+    86.6
+   ],
+   [
+    0.74,
+    72.4
+   ],
+   [
+    0.82,
+    49.5
+   ],
+   [
+    0.9,
+    0.0
+   ],
+   [
+    1,
+    0.0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    10.0
+   ],
+   [
+    0.1,
+    10.0
+   ],
+   [
+    0.2,
+    3.8
+   ],
+   [
+    0.3,
+    -2.5
+   ],
+   [
+    0.4,
+    -8.8
+   ],
+   [
+    0.5,
+    -15.0
+   ],
+   [
+    0.58,
+    -15.0
+   ],
+   [
+    0.66,
+    -8.8
+   ],
+   [
+    0.74,
+    -2.5
+   ],
+   [
+    0.82,
+    3.8
+   ],
+   [
+    0.9,
+    10.0
+   ],
+   [
+    1,
+    10.0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty dobrane tak, żeby dłonie i palce stóp nie przesuwały się po podłodze, a czubek głowy schodził do podłogi ok. 20 cm przed dłońmi. Nie pochodzą z badania kinematycznego.",
+  "en": "Angles were tuned so that the hands and toes do not slide on the floor and the top of the head lowers to the floor about 20 cm in front of the hands. They do not come from a kinematic study."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główny mięsień ruchu: tułów jest prawie odwrócony, więc ramię pracuje jak w wyciskaniu nad głowę. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Prime mover: the trunk is almost inverted, so the arm works as in an overhead press. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć przy wypychaniu. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Extends the elbow during the press. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga unosić ramię, gdy łokcie idą na boki. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Helps lift the arm as the elbows travel out. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga w dolnej części ruchu. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Assists in the bottom part of the movement. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle",
+    "serratus_anterior_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Obracają łopatkę ku górze i dociskają ją do klatki. Silnik nie pokazuje ruchu łopatki. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Rotate the scapula upward and hold it against the rib cage. The engine does not show scapular motion. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Rotatory łopatki (czworoboczny i zębaty przedni)",
+    "en": "Scapular upward rotators (trapezius and serratus anterior)"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Centrują głowę kości ramiennej pod ciężarem ciała. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Centre the humeral head under body weight. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają zgięte biodra i sztywny tułów w pozycji odwróconego V. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Hold the flexed hips and a stiff trunk in the inverted V. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "flexor_carpi_radialis",
+    "flexor_carpi_ulnaris"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizują mocno wyprostowany nadgarstek w podporze. Nie znaleziono badania EMG tej pompki; rola oceniona na podstawie ruchu.",
+    "en": "Stabilise the strongly extended wrist in support. No EMG study of this push-up was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze nadgarstka",
+    "en": "Wrist flexors"
+   }
+  }
+ ],
+ "sources": []
+}

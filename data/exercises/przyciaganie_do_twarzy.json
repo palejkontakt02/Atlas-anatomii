@@ -1,0 +1,385 @@
+{
+ "id": "przyciaganie_do_twarzy",
+ "version": 2,
+ "name": {
+  "pl": "Przyciąganie liny do twarzy",
+  "en": "Face pull"
+ },
+ "summary": {
+  "pl": "Stanie przodem do wyciągu górnego, lina trzymana przed twarzą na wyprostowanych ramionach. Łokcie idą szeroko w bok na wysokości barków, dłonie do skroni, przedramiona kończą pionowo; tułów się nie odchyla. Silnik nie pokazuje ściągania łopatek, które jest istotną częścią ruchu.",
+  "en": "Standing facing a high cable, rope held in front of the face with straight arms. The elbows travel wide at shoulder height, hands to the temples, forearms finishing vertical; the trunk does not lean back. The engine cannot show scapular retraction, which is an essential part of the movement."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "cable"
+  }
+ ],
+ "show": [
+  "shoulderAbd",
+  "elbow"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Przyciąganie",
+    "en": "Pull"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "trunk": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    100
+   ],
+   [
+    0.1,
+    100
+   ],
+   [
+    0.45,
+    95
+   ],
+   [
+    0.55,
+    95
+   ],
+   [
+    0.9,
+    100
+   ],
+   [
+    1,
+    100
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -12
+   ],
+   [
+    0.1,
+    -12
+   ],
+   [
+    0.45,
+    75
+   ],
+   [
+    0.55,
+    75
+   ],
+   [
+    0.9,
+    -12
+   ],
+   [
+    1,
+    -12
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -50
+   ],
+   [
+    0.1,
+    -50
+   ],
+   [
+    0.45,
+    -30
+   ],
+   [
+    0.55,
+    -30
+   ],
+   [
+    0.9,
+    -50
+   ],
+   [
+    1,
+    -50
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.45,
+    110
+   ],
+   [
+    0.55,
+    110
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty przyjęte z opisu techniki, bez źródła pomiarowego. Klucz shoulderRot jest tu liczony od ramienia uniesionego w przód, więc przedramię pionowo w górę odpowiada wartości bliskiej 0.",
+  "en": "Angles follow the technique description, with no measured source. The shoulderRot key is counted from the forward-raised arm here, so a forearm pointing straight up corresponds to a value near 0."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odwodzi ramię poziomo w tył. Nie znaleziono recenzowanego badania EMG tego ćwiczenia, więc sama rola.",
+    "en": "Horizontally abducts the arm backwards. No peer-reviewed EMG study of this exercise was found, so role only."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają łopatki do kręgosłupa w końcu ruchu.",
+    "en": "Retract the shoulder blades at the end of the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworoboczny środkowy i równoległoboczne",
+    "en": "Middle trapezius and rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "teres_minor_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rotują ramię na zewnątrz, gdy dłonie idą do skroni, a przedramiona do pionu.",
+    "en": "Externally rotate the arm as the hands move to the temples and the forearms to vertical."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Podgrzebieniowy i obły mniejszy",
+    "en": "Infraspinatus and teres minor"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściąga i obniża łopatki, nie pozwala barkom unieść się do uszu.",
+    "en": "Retracts and depresses the shoulder blades and stops the shoulders from shrugging."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga utrzymać łokcie na wysokości barków.",
+    "en": "Helps keep the elbows at shoulder height."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje ramię odwiedzione do poziomu.",
+    "en": "Keeps the arm abducted to horizontal."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginają łokcie podczas przyciągania liny.",
+    "en": "Flex the elbows as the rope is pulled."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze łokcia",
+    "en": "Elbow flexors"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Centruje głowę kości ramiennej w odwiedzeniu.",
+    "en": "Centres the humeral head in abduction."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "multifidus_lumborum_muscle",
+    "iliocostalis_thoracis_muscle",
+    "longissimus_thoracis_muscle",
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie tułowia utrzymują pionową postawę przeciw ciągowi linki.",
+    "en": "Trunk muscles hold the upright posture against the pull of the cable."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie tułowia",
+    "en": "Trunk muscles"
+   }
+  }
+ ],
+ "sources": []
+}

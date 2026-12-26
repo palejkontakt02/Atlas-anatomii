@@ -1,0 +1,770 @@
+{
+ "id": "mostek_biodrowy_jednonoz",
+ "version": 2,
+ "name": {
+  "pl": "Mostek biodrowy na jednej nodze",
+  "en": "Single-leg glute bridge"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, lewa stopa płasko na podłodze. Unieś biodra na lewej nodze, a prawą wyprostuj w kolanie w przedłużeniu uda; uda zostają równolegle. Miednica nie może opadać ani skręcać się w stronę wolnej nogi. Po serii zmień stronę.",
+  "en": "Lying on the back, left foot flat on the floor. Lift the hips on the left leg while straightening the right knee in line with the thigh; the thighs stay parallel. The pelvis must not drop or rotate towards the free leg. Switch sides after the set."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "footl",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "scapulal",
+   "b": "footl",
+   "range": 45
+  },
+  {
+   "adjust": "ankle_l",
+   "a": "heell",
+   "b": "toel",
+   "range": 40
+  }
+ ],
+ "show": [
+  "hip_l",
+  "knee_l",
+  "hip_r"
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    50
+   ],
+   [
+    0.1,
+    50
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    50
+   ],
+   [
+    1,
+    50
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    115
+   ],
+   [
+    0.1,
+    115
+   ],
+   [
+    0.45,
+    95
+   ],
+   [
+    0.55,
+    95
+   ],
+   [
+    0.9,
+    115
+   ],
+   [
+    1,
+    115
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    115
+   ],
+   [
+    0.1,
+    115
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    115
+   ],
+   [
+    1,
+    115
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -6
+   ],
+   [
+    0.1,
+    -6
+   ],
+   [
+    0.45,
+    38
+   ],
+   [
+    0.55,
+    38
+   ],
+   [
+    0.9,
+    -6
+   ],
+   [
+    1,
+    -6
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -8
+   ],
+   [
+    0.1,
+    -8
+   ],
+   [
+    0.45,
+    -30
+   ],
+   [
+    0.55,
+    -30
+   ],
+   [
+    0.9,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie bioder",
+    "en": "Hip lift"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w górze",
+    "en": "Top hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie jak w mostku obunóż; wolna noga prostuje się w kolanie w miarę unoszenia bioder. Wartości EMG dotyczą nogi podporowej (tutaj lewej). W badaniach pozycję trzymano 5 s albo wykonywano wariant z wyprostem kolana dopiero w górze.",
+  "en": "Angles set geometrically as in the two-leg bridge; the free knee straightens as the hips rise. EMG values refer to the supporting leg (left here). Studies used a 5 s hold or a variant where the knee extends only at the top."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     24.0
+    ],
+    [
+     0.45,
+     40
+    ],
+    [
+     0.55,
+     40
+    ],
+    [
+     0.72,
+     19.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "35–40% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik biodra nogi podporowej; cały ciężar miednicy spoczywa na jednej nodze. 40% MVIC (EMG powierzchniowe), elektrody igłowe 35% część górna i 37% dolna; wartość szczytowa w innym badaniu 54%.",
+    "en": "Main hip extensor of the supporting leg; the whole pelvis rests on one leg. 40% MVIC (surface EMG), fine-wire 35% superior and 37% inferior part; peak value in another study 54%."
+   },
+   "sources": [
+    "ekstrom2007",
+    "selkowitz2013",
+    "selkowitz2016",
+    "boren2011"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     24.0
+    ],
+    [
+     0.45,
+     40
+    ],
+    [
+     0.55,
+     40
+    ],
+    [
+     0.72,
+     19.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "40% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Wspomagają wyprost biodra i trzymają zgięte kolano nogi podporowej. Częste miejsce skurczów przy tym ćwiczeniu.",
+    "en": "Assist hip extension and hold the bent knee of the supporting leg. A common site of cramping in this exercise."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     28.2
+    ],
+    [
+     0.45,
+     47
+    ],
+    [
+     0.55,
+     47
+    ],
+    [
+     0.72,
+     23.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "31–47% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Nie pozwala miednicy opaść po stronie wolnej nogi. 47% MVIC (EMG powierzchniowe), 31% elektrodą igłową, 44% w części przedniej; szczytowo 55%.",
+    "en": "Stops the pelvis dropping on the free-leg side. 47% MVIC (surface EMG), 31% fine-wire, 44% in the anterior segment; peak 55%."
+   },
+   "sources": [
+    "ekstrom2007",
+    "selkowitz2013",
+    "moore2019",
+    "boren2011"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     26.4
+    ],
+    [
+     0.45,
+     44
+    ],
+    [
+     0.55,
+     44
+    ],
+    [
+     0.72,
+     21.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "40–44% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Trzymają tułów w linii i przeciwdziałają skręceniu miednicy. Najdłuższy klatki piersiowej 40%, wielodzielny lędźwi po stronie nogi podporowej 44% MVIC.",
+    "en": "Hold the trunk in line and resist pelvic rotation. Longissimus thoracis 40%, lumbar multifidus on the supporting side 44% MVIC."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu i wielodzielny",
+    "en": "Erector spinae and multifidus"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     13.8
+    ],
+    [
+     0.45,
+     23
+    ],
+    [
+     0.55,
+     23
+    ],
+    [
+     0.72,
+     11.3
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "23% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Przeciwdziała skręceniu miednicy w stronę wolnej nogi.",
+    "en": "Resists pelvic rotation towards the free leg."
+   },
+   "sources": [
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     8.4
+    ],
+    [
+     0.45,
+     14
+    ],
+    [
+     0.55,
+     14
+    ],
+    [
+     0.72,
+     6.9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "14% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Niska aktywność: pilnuje ustawienia żeber i lędźwi.",
+    "en": "Low activity: controls rib and lumbar position."
+   },
+   "sources": [
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     10.9
+    ],
+    [
+     0.45,
+     18.1
+    ],
+    [
+     0.55,
+     18.1
+    ],
+    [
+     0.72,
+     8.9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "18% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Umiarkowanie niska aktywność (elektroda igłowa), wyraźnie niższa niż mięśni pośladkowych.",
+    "en": "Fairly low activity (fine-wire), clearly below the gluteals."
+   },
+   "sources": [
+    "selkowitz2013"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     10.8
+    ],
+    [
+     0.45,
+     18
+    ],
+    [
+     0.55,
+     18
+    ],
+    [
+     0.72,
+     8.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "18% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje kolano nogi podporowej.",
+    "en": "Stabilises the knee of the supporting leg."
+   },
+   "sources": [
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle",
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Wolna noga: zginacze biodra trzymają udo równolegle do uda podporowego, a czworogłowy prostuje kolano. Brak pomiarów.",
+    "en": "Free leg: hip flexors hold the thigh parallel to the supporting thigh and the quadriceps straightens the knee. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze biodra wolnej nogi",
+    "en": "Hip flexors of the free leg"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ekstrom2007",
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther 2007;37(12):754–762.",
+   "url": "https://doi.org/10.2519/jospt.2007.2471",
+   "evidence": "30 healthy subjects, surface EMG, 5 s holds, mean ± SD % MVIC. Bridge: gluteus maximus 25 ± 14, gluteus medius 28 ± 17, hamstrings 24 ± 14, vastus medialis obliquus 3 ± 3, longissimus thoracis 39 ± 15, lumbar multifidus 39 ± 15, external oblique 22 ± 13, rectus abdominis 13 ± 11. Unilateral bridge: 40 ± 20, 47 ± 24, 40 ± 17, 18 ± 13, 40 ± 16, 44 ± 18, 23 ± 16, 14 ± 13. Quadruped arm and lower extremity lift: 56 ± 22, 42 ± 17, 39 ± 14, 16 ± 11, 36 ± 18, 46 ± 21, 30 ± 18, 8 ± 7 (PMID 18560185)."
+  },
+  {
+   "id": "selkowitz2013",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes. J Orthop Sports Phys Ther 2013;43(2):54–64.",
+   "url": "https://doi.org/10.2519/jospt.2013.4116",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (tensor fascia lata / gluteus medius / superior gluteus maximus). Bilateral bridge 8.2 ± 7.4 / 15.0 ± 10.5 / 17.4 ± 11.9; unilateral bridge 18.1 ± 12.9 / 30.9 ± 20.7 / 34.6 ± 16.8; clam with elastic resistance 11.4 ± 11.4 / 26.7 ± 18.0 / 43.6 ± 26.1; quadruped hip extension with knee flexed (on elbows) 18.7 ± 10.6 / 30.9 ± 15.2 / 30.1 ± 12.5 (PMID 23160432)."
+  },
+  {
+   "id": "selkowitz2016",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Comparison of Electromyographic Activity of the Superior and Inferior Portions of the Gluteus Maximus Muscle During Common Therapeutic Exercises. J Orthop Sports Phys Ther 2016;46(9):794–799.",
+   "url": "https://doi.org/10.2519/jospt.2016.6493",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (superior / inferior gluteus maximus). Bilateral bridge 17.4 ± 12.0 / 22.3 ± 10.1; unilateral bridge 34.6 ± 16.8 / 36.7 ± 10.0; clam 43.6 ± 26.1 / 14.3 ± 9.8; quadruped hip extension with knee flexed 30.1 ± 12.5 / 34.3 ± 16.3 (PMID 27494053)."
+  },
+  {
+   "id": "boren2011",
+   "cite": "Boren K, Conrey C, Le Coguic J, Paprocki L, Voight M, Robinson TK. Electromyographic analysis of gluteus medius and gluteus maximus during rehabilitation exercises. Int J Sports Phys Ther 2011;6(3):206–223.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201064/",
+   "evidence": "24 healthy subjects, surface EMG, average peak % MVIC (gluteus medius / gluteus maximus). Clamshell progression 1: 47.23 / 53.10; single limb bridge on stable surface: 54.99 / 54.24; quadruped hip extension with knee flexed 90°, moving leg: 46.67 / 59.70, supporting leg: 22.03 / 21.04 (PMID 22034614)."
+  },
+  {
+   "id": "moore2019",
+   "cite": "Moore D, Pizzari T, McClelland J, Semciw AI. Rehabilitation Exercises for the Gluteus Medius Muscle Segments: An Electromyography Study. J Sport Rehabil 2019;28(8).",
+   "url": "https://doi.org/10.1123/jsr.2018-0340",
+   "evidence": "10 healthy adults, fine-wire EMG of gluteus medius segments: single-leg bridge 44% MVIC in the anterior segment; the side-lie clam was significantly lower than other exercises for every segment (PMID 30747561)."
+  }
+ ]
+}

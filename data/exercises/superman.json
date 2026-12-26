@@ -1,0 +1,482 @@
+{
+ "id": "superman",
+ "version": 2,
+ "name": {
+  "pl": "Prostowanie tułowia w leżeniu przodem",
+  "en": "Superman"
+ },
+ "summary": {
+  "pl": "Leżenie przodem z rękami wyciągniętymi przed głowę: jednocześnie unieś klatkę piersiową, ręce i proste nogi kilkanaście centymetrów nad podłogę, zatrzymaj i opuść. Miednica zostaje na podłodze, głowa w przedłużeniu tułowia.",
+  "en": "Lying prone with the arms stretched beyond the head: lift the chest, arms and straight legs a hand's width off the floor together, pause and lower. The pelvis stays on the floor, head in line with the trunk."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "show": [
+  "lumbar",
+  "hip",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Lifting"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    84
+   ],
+   [
+    1,
+    84
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -15
+   ],
+   [
+    0.55,
+    -15
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -2
+   ],
+   [
+    0.1,
+    -2
+   ],
+   [
+    0.45,
+    -14
+   ],
+   [
+    0.55,
+    -14
+   ],
+   [
+    0.9,
+    -2
+   ],
+   [
+    1,
+    -2
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    157
+   ],
+   [
+    0.1,
+    157
+   ],
+   [
+    0.45,
+    172
+   ],
+   [
+    0.55,
+    172
+   ],
+   [
+    0.9,
+    157
+   ],
+   [
+    1,
+    157
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -8
+   ],
+   [
+    0.55,
+    -8
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Zakres dobrany poglądowo: ok. 15° wyprostu w odcinku lędźwiowym i ok. 12° wyprostu bioder. Silnik zgina kręgosłup w jednym miejscu i nie rusza łopatkami, więc uniesienie rąk pokazuje sam staw ramienny.",
+  "en": "Range chosen for illustration: about 15° of lumbar extension and about 12° of hip extension. The engine bends the spine at one point and does not move the scapulae, so the arm lift is shown at the glenohumeral joint only."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.275,
+     49
+    ],
+    [
+     0.45,
+     77
+    ],
+    [
+     0.5,
+     82
+    ],
+    [
+     0.55,
+     77
+    ],
+    [
+     0.7250000000000001,
+     37
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "77–82% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Główne prostowniki kręgosłupa: unoszą klatkę piersiową i utrzymują wyprost. W badaniu ćwiczenie Superman mieściło się w grupie 77–82% MVIC; w spoczynku przyjęto 0.",
+    "en": "Main spinal extensors: they lift the chest and hold the extension. In the study the Superman fell in the 77–82% MVIC group; rest is set to 0."
+   },
+   "sources": [
+    "ekstrom2008",
+    "kim2016"
+   ],
+   "label": {
+    "pl": "Najdłuższy klatki piersiowej i wielodzielny lędźwi",
+    "en": "Longissimus thoracis and lumbar multifidus"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "iliocostalis_thoracis_muscle",
+    "spinalis_thoracis_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pozostałe części prostownika grzbietu pracują razem z najdłuższym; brak osobnych pomiarów.",
+    "en": "The other parts of the erector spinae work with the longissimus; no separate measurements."
+   },
+   "sources": [
+    "ekstrom2008"
+   ],
+   "label": {
+    "pl": "Biodrowo-żebrowy i kolcowy",
+    "en": "Iliocostalis and spinalis"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodra i unosi nogi nad podłogę.",
+    "en": "Extends the hips and lifts the legs off the floor."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie kulszowo-goleniowe pomagają w wyproście bioder przy prostych kolanach.",
+    "en": "Hamstrings assist hip extension with the knees straight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle",
+    "transverse_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ustawiają łopatki przy rękach uniesionych przed głowę.",
+    "en": "Set the scapulae while the arms are lifted beyond the head."
+   },
+   "sources": [
+    "ekstrom2003"
+   ],
+   "label": {
+    "pl": "Czworoboczny (część środkowa i dolna) i równoległoboczne",
+    "en": "Middle and lower trapezius and rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle",
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Unoszą wyprostowane ramiona nad podłogę.",
+    "en": "Lift the straight arms off the floor."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Naramienny (część tylna i środkowa)",
+    "en": "Deltoid (posterior and middle parts)"
+   }
+  },
+  {
+   "ids": [
+    "splenius_capitis_muscle",
+    "semispinalis_colli_muscle",
+    "longissimus_capitis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki szyi trzymają głowę w przedłużeniu tułowia.",
+    "en": "Neck extensors hold the head in line with the trunk."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki szyi",
+    "en": "Neck extensors"
+   }
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje odcinek lędźwiowy i miednicę.",
+    "en": "Stabilises the lumbar spine and pelvis."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha hamują nadmierny wyprost lędźwi; ich lekkie napięcie chroni odcinek lędźwiowy.",
+    "en": "Abdominals limit excessive lumbar extension; light bracing protects the lumbar spine."
+   },
+   "sources": [
+    "kim2016"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ekstrom2008",
+   "cite": "Ekstrom RA, Osborn RW, Hauer PL. Surface electromyographic analysis of the low back muscles during rehabilitation exercises. J Orthop Sports Phys Ther 2008;38(12):736-745.",
+   "url": "https://doi.org/10.2519/jospt.2008.2865",
+   "evidence": "EMG powierzchniowe najdłuższego klatki piersiowej i wielodzielnego lędźwi (PMID 19195137): wyprost w leżeniu przodem z uniesieniem rąk i nóg (Superman), wyprost lędźwi do pozycji neutralnej i wyprost z oporem w siadzie dały średnio od 77 ± 13 do 82 ± 12% MVIC; unoszenia kończyn w leżeniu przodem i w klęku podpartym, mostki i deska bokiem poniżej 50% MVIC."
+  },
+  {
+   "id": "kim2016",
+   "cite": "Kim CR, Park DK, Lee ST, Ryu JS. Electromyographic Changes in Trunk Muscles During Graded Lumbar Stabilization Exercises. PM R 2016;8(10):979-989.",
+   "url": "https://doi.org/10.1016/j.pmrj.2016.05.017",
+   "evidence": "10 zdrowych mężczyzn, ćwiczenia w 5 stopniach trudności (PMID 27317910): w ptaku-psie szczytowa amplituda wielodzielnego i prostownika grzbietu rosła z poziomem trudności; dłuższe utrzymanie pozycji Superman zwiększało pole pod krzywą EMG wielodzielnego i prostownika grzbietu (streszczenie bez % MVIC)."
+  },
+  {
+   "id": "ekstrom2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 2003;33(5):247-258.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "evidence": "30 zdrowych osób, 10 ćwiczeń (PMID 12774999): część środkowa czworobocznego najaktywniejsza w wyproście poziomym barku z rotacją zewnętrzną i w unoszeniu ramienia nad głowę w linii włókien części dolnej w leżeniu przodem; część dolna najaktywniejsza w unoszeniu ramienia nad głowę w leżeniu przodem (streszczenie bez wartości liczbowych)."
+  }
+ ]
+}

@@ -1,0 +1,617 @@
+{
+ "id": "przysiad_przedni",
+ "version": 2,
+ "name": {
+  "pl": "Przysiad przedni ze sztangą",
+  "en": "Front squat"
+ },
+ "summary": {
+  "pl": "Sztanga leży z przodu na barkach, łokcie wysoko. Tułów zostaje bardziej pionowy niż w przysiadzie ze sztangą na plecach, kolana wychodzą daleko w przód nad stopy.",
+  "en": "The bar rests on the front of the shoulders with the elbows high. The trunk stays more upright than in the back squat and the knees travel well forward over the feet."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5.0,
+ "pin": "feet",
+ "level": [
+  {
+   "adjust": "ankle",
+   "a": "toel",
+   "b": "heell"
+  }
+ ],
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "front"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "ankle",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Zejście",
+    "en": "Descent"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół przysiadu",
+    "en": "Bottom"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wstawanie",
+    "en": "Ascent"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    125
+   ],
+   [
+    0.58,
+    125
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    35
+   ],
+   [
+    0.58,
+    35
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    4
+   ],
+   [
+    0.58,
+    4
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    22
+   ],
+   [
+    0.58,
+    22
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.2,
+    14.2
+   ],
+   [
+    0.3,
+    17.8
+   ],
+   [
+    0.4,
+    17.9
+   ],
+   [
+    0.5,
+    15.2
+   ],
+   [
+    0.58,
+    15.2
+   ],
+   [
+    0.66,
+    17.9
+   ],
+   [
+    0.74,
+    17.8
+   ],
+   [
+    0.82,
+    14.2
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "hipRot": [
+   [
+    0,
+    15
+   ],
+   [
+    0.1,
+    15
+   ],
+   [
+    0.2,
+    12
+   ],
+   [
+    0.3,
+    3.6
+   ],
+   [
+    0.4,
+    -9
+   ],
+   [
+    0.5,
+    -17.9
+   ],
+   [
+    0.58,
+    -17.9
+   ],
+   [
+    0.66,
+    -9
+   ],
+   [
+    0.74,
+    3.6
+   ],
+   [
+    0.82,
+    12
+   ],
+   [
+    0.9,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    75
+   ],
+   [
+    1,
+    75
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    155
+   ],
+   [
+    1,
+    155
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -12
+   ],
+   [
+    0.58,
+    -12
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Silnik nie unosi łopatek ani nie zgina palców, więc chwyt jest uproszczony: dłonie przy barkach, sztanga rysowana na przodzie klatki. Rotacja i odwiedzenie biodra dobrane tak, żeby stopy nie przesuwały się po podłodze.",
+  "en": "The engine cannot elevate the scapulae or bend the fingers, so the rack grip is simplified: hands by the shoulders, bar drawn on the front of the chest. Hip rotation and abduction are solved so the feet do not slide on the floor."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_medialis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główny prostownik kolana; przy obciążeniu maksymalnym aktywniejszy niż w przysiadzie ze sztangą na plecach. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Main knee extensor; at maximal load more active than in the back squat. No % MVIC values in the sources opened."
+   },
+   "sources": [
+    "yavuz2015",
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główny prostownik kolana, pracuje jak obszerny przyśrodkowy.",
+    "en": "Main knee extensor, works like vastus medialis."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Głęboka głowa czworogłowego, niedostępna dla EMG powierzchniowego; rola jak pozostałe głowy obszerne.",
+    "en": "Deep head of quadriceps, not reachable by surface EMG; role as the other vasti."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Przy pionowym tułowiu pracuje w większym wydłużeniu; we wstawaniu aktywniejszy niż w pełnym przysiadzie tylnym.",
+    "en": "With an upright trunk it works at a longer length; in the ascent more active than in the full back squat."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.3,
+     70
+    ],
+    [
+     0.5,
+     70
+    ],
+    [
+     0.58,
+     70.0
+    ],
+    [
+     0.7,
+     70
+    ],
+    [
+     0.8,
+     56.0
+    ],
+    [
+     0.9,
+     14.0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "ok. 70% MVIC (80% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik biodra: ok. 70% maksymalnej aktywacji w zejściu przy 80% 1RM u kulturystów; we wstawaniu wartość podobna (różnica nieistotna). W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Hip extensor: about 70% of maximal activation in the descent at 80% 1RM in bodybuilders; similar in the ascent (difference not significant). Standing set to 0 (not measured)."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu nie pozwala tułowiowi opaść w przód pod sztangą; biodrowo-żebrowy aktywniejszy niż w przysiadzie tylnym.",
+    "en": "Erector spinae keeps the trunk from dropping forward under the bar; iliocostalis is more active than in the back squat."
+   },
+   "sources": [
+    "coratella2021",
+    "mccormick2023"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha usztywniają tułów; skośne aktywniejsze niż w przysiadzie ze sztangą na plecach.",
+    "en": "Abdominal muscles brace the trunk; the obliques are more active than in the back squat."
+   },
+   "sources": [
+    "mccormick2023"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Współskurcz stabilizujący kolano; półścięgnisty słabiej niż w przysiadzie tylnym.",
+    "en": "Co-contraction stabilising the knee; semitendinosus less than in the back squat."
+   },
+   "sources": [
+    "yavuz2015"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje kolana nad stopami; w zejściu aktywniejszy niż w przysiadach tylnych.",
+    "en": "Keeps the knees over the feet; in the descent more active than in back squats."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle",
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Przednia część naramiennego i górna część czworobocznego tworzą półkę pod sztangę i trzymają łokcie wysoko.",
+    "en": "Anterior deltoid and upper trapezius form the shelf for the bar and keep the elbows high."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Barki (półka pod sztangę)",
+    "en": "Shoulders (bar shelf)"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Kontrolują duże pochylenie goleni w przód.",
+    "en": "Control the large forward tilt of the shank."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "coratella2021",
+   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders. Int J Environ Res Public Health 2021;18(2):772.",
+   "url": "https://doi.org/10.3390/ijerph18020772",
+   "evidence": "80% 1RM: w przysiadzie przednim pośladkowy wielki ok. 70% maksymalnej aktywacji w zejściu (więcej niż w przysiadach tylnych, różnica 40–47 pkt proc.); w przysiadach sumo większa aktywność obszernego bocznego i przywodziciela długiego we wstawaniu niż w przysiadzie przednim."
+  },
+  {
+   "id": "yavuz2015",
+   "cite": "Yavuz HU, Erdağ D, Amca AM, Aritan S. Kinematic and EMG activities during front and back squat variations in maximum loads. J Sports Sci 2015;33(10):1058–1066.",
+   "url": "https://doi.org/10.1080/02640414.2014.984240",
+   "evidence": "1RM: obszerny przyśrodkowy aktywniejszy w przysiadzie przednim, półścięgnisty w tylnym (wstawanie); w przysiadzie tylnym większe pochylenie tułowia."
+  },
+  {
+   "id": "mccormick2023",
+   "cite": "McCormick JB, Drusch AS, Lynch DJ, Seeber GH i in. The Effect of Volitional Preemptive Abdominal Contraction on Biomechanical Measures During A Front Versus Back Loaded Barbell Squat. Int J Sports Phys Ther 2023;18(4).",
+   "url": "https://doi.org/10.26603/001c.84306",
+   "evidence": "Przysiad przedni: istotnie większa aktywność skośnych brzucha (wewnętrznego p=0,018, zewnętrznego p<0,001) i biodrowo-żebrowego lędźwi (p<0,001) niż w tylnym; bez liczb % MVIC w tekście."
+  }
+ ]
+}

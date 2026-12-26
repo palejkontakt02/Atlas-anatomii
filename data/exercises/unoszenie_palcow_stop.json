@@ -1,0 +1,294 @@
+{
+ "id": "unoszenie_palcow_stop",
+ "version": 2,
+ "name": {
+  "pl": "Unoszenie palców stóp (piszczelowy przedni)",
+  "en": "Tibialis raise"
+ },
+ "summary": {
+  "pl": "Plecy i pośladki oparte o ścianę, proste nogi wysunięte ok. 30 cm w przód, ciało pochylone w tył. Unoszenie przodostopia jak najwyżej na piętach, krótka pauza i powolne opuszczenie. Im dalej stopy od ściany, tym trudniej.",
+  "en": "Back and hips against a wall, straight legs about 30 cm forward, body leaning back. Lift the forefeet as high as possible on the heels, pause briefly and lower slowly. The further the feet are from the wall, the harder it gets."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 3.5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "heels",
+ "equipment": [
+  {
+   "type": "backrest"
+  },
+  {
+   "type": "wall"
+  }
+ ],
+ "show": [
+  "ankle"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie palców",
+    "en": "Toe lift"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Szczyt",
+    "en": "Top"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -14
+   ],
+   [
+    1,
+    -14
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -14
+   ],
+   [
+    0.1,
+    -14
+   ],
+   [
+    0.45,
+    14
+   ],
+   [
+    0.55,
+    14
+   ],
+   [
+    0.9,
+    -14
+   ],
+   [
+    1,
+    -14
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Pochylenie ciała ok. 14° i zakres od 14° zgięcia podeszwowego (płaska stopa przy pochylonym ciele) do 14° grzbietowego przyjęte bez źródła pomiarowego.",
+  "en": "Body lean of about 14° and a range from 14° of plantarflexion (flat foot with the body leaning) to 14° of dorsiflexion are assumed without a measurement source."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny zginacz grzbietowy stopy, unosi przodostopie i hamuje jego opadanie. Nie znaleziono pomiarów EMG tego wariantu; dla zgięcia grzbietowego z gumą w leżeniu preprint podaje ok. 50% MVIC.",
+    "en": "The main ankle dorsiflexor: lifts the forefoot and brakes its lowering. No EMG data found for this variant; for banded dorsiflexion lying supine a preprint reports about 50% MVIC."
+   },
+   "sources": [
+    "rs3851380"
+   ]
+  },
+  {
+   "ids": [
+    "extensor_digitorum_longus",
+    "extensor_hallucis_longus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Długie prostowniki palców i palucha pomagają w zgięciu grzbietowym, zwłaszcza gdy palce też się unoszą.",
+    "en": "Long toe extensors assist dorsiflexion, especially when the toes lift as well."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Długie prostowniki palców",
+    "en": "Long toe extensors"
+   }
+  },
+  {
+   "ids": [
+    "fibularis_tertius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Słaby zginacz grzbietowy, równoważy odwracanie stopy przez piszczelowy przedni.",
+    "en": "A weak dorsiflexor that balances the inversion pull of tibialis anterior."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "extensor_digitorum_brevis",
+    "extensor_hallucis_brevis"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Krótkie prostowniki unoszą palce na szczycie ruchu.",
+    "en": "Short extensors lift the toes at the top."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Krótkie prostowniki palców",
+    "en": "Short toe extensors"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagonista: rozluźniony i rozciągany na szczycie; sztywna łydka ogranicza zakres.",
+    "en": "Antagonist: relaxed and stretched at the top; a stiff calf limits the range."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień trójgłowy łydki",
+    "en": "Triceps surae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Czworogłowy trzyma kolana proste, gdy ciało opiera się o ścianę na piętach.",
+    "en": "Quadriceps keeps the knees straight while the body leans on the wall over the heels."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień czworogłowy uda",
+    "en": "Quadriceps"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "rs3851380",
+   "cite": "Electromyographic Activity of the Ankle and Foot During Functional Exercises and Traditional Exercises. Research Square 2024 (preprint, wersja 1, bez recenzji).",
+   "url": "https://www.researchsquare.com/article/rs-3851380/v1",
+   "evidence": "Zgięcie grzbietowe stopy z gumą w leżeniu tyłem: piszczelowy przedni 49,8 ± 13,5% MVIC (inny wariant niż unoszenie palców przy ścianie)."
+  }
+ ]
+}

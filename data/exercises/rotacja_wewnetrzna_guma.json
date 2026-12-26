@@ -1,0 +1,650 @@
+{
+ "id": "rotacja_wewnetrzna_guma",
+ "version": 2,
+ "name": {
+  "pl": "Rotacja wewnętrzna barku z gumą",
+  "en": "Banded internal rotation"
+ },
+ "summary": {
+  "pl": "Stojąc bokiem do zaczepu gumy po stronie ćwiczącej ręki, łokieć zgięty 90° przy tułowiu; przedramię przechodzi z ustawienia na zewnątrz do brzucha, bez odrywania łokcia i bez skręcania tułowia. Pokazana prawa ręka.",
+  "en": "Standing side-on with the band anchor on the working side, elbow bent 90° at the side; the forearm moves from pointing outward to the belly, without the elbow leaving the side or the trunk turning. Right arm shown."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "band"
+  }
+ ],
+ "show": [
+  "shoulderRot_r",
+  "elbow_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "work",
+   "name": {
+    "pl": "Rotacja do wewnątrz",
+    "en": "Rotating inward"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "return",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "elbow_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation_l": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "shoulderRot_r": [
+   [
+    0,
+    40
+   ],
+   [
+    0.1,
+    40
+   ],
+   [
+    0.45,
+    -55
+   ],
+   [
+    0.55,
+    -55
+   ],
+   [
+    0.9,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ]
+ },
+ "anglesSources": [
+  "myers2005"
+ ],
+ "anglesNote": {
+  "pl": "Zakres od ok. 40° rotacji zewnętrznej do dłoni przy brzuchu, łokieć 90°, przedramię w pozycji neutralnej, jak w opisie ćwiczenia u Myersa i in. Wartości kątów przyjęte, bez pomiaru. Guma nie jest rysowana.",
+  "en": "Range from about 40° of external rotation to the hand at the belly, elbow at 90°, forearm neutral, as described by Myers et al. Angle values are assumed, not measured. The band is not drawn."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "subscapularis_muscle"
+   ],
+   "role": "main",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     33.3
+    ],
+    [
+     0.32,
+     59.2
+    ],
+    [
+     0.45,
+     74
+    ],
+    [
+     0.55,
+     66.6
+    ],
+    [
+     0.68,
+     44.4
+    ],
+    [
+     0.8,
+     22.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "74% MVIC (guma, średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny rotator wewnętrzny ramienia i przedni stabilizator stawu. Pomiar elektrodą igłową, średnia z całego powtórzenia.",
+    "en": "Main internal rotator of the arm and anterior stabiliser of the joint. Fine-wire measurement, mean over the whole repetition."
+   },
+   "sources": [
+    "myers2005",
+    "alizadehkhaiyat2015ir"
+   ]
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     16.2
+    ],
+    [
+     0.32,
+     28.8
+    ],
+    [
+     0.45,
+     36
+    ],
+    [
+     0.55,
+     32.4
+    ],
+    [
+     0.68,
+     21.6
+    ],
+    [
+     0.8,
+     10.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "36% MVIC (guma, średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Silny rotator wewnętrzny i przywodziciel. Zmierzono część mostkową.",
+    "en": "A strong internal rotator and adductor. The sternal part was measured."
+   },
+   "sources": [
+    "myers2005"
+   ],
+   "label": {
+    "pl": "Mięsień piersiowy większy",
+    "en": "Pectoralis major"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "synergist",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     15.3
+    ],
+    [
+     0.32,
+     27.2
+    ],
+    [
+     0.45,
+     34
+    ],
+    [
+     0.55,
+     30.6
+    ],
+    [
+     0.68,
+     20.4
+    ],
+    [
+     0.8,
+     10.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "34% MVIC (guma, średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Rotator wewnętrzny i przywodziciel ramienia.",
+    "en": "Internal rotator and adductor of the arm."
+   },
+   "sources": [
+    "myers2005"
+   ]
+  },
+  {
+   "ids": [
+    "teres_major_muscle"
+   ],
+   "role": "synergist",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rotator wewnętrzny działający razem z najszerszym grzbietu. Brak wartości % MVIC; w badaniu z inną normalizacją aktywność była niska.",
+    "en": "Internal rotator acting with latissimus dorsi. No % MVIC values; a study using a different normalisation found low activity."
+   },
+   "sources": [
+    "alizadehkhaiyat2015ir"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     2.7
+    ],
+    [
+     0.32,
+     4.8
+    ],
+    [
+     0.45,
+     6
+    ],
+    [
+     0.55,
+     5.4
+    ],
+    [
+     0.68,
+     3.6
+    ],
+    [
+     0.8,
+     1.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "6% MVIC (guma, średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Przednia część naramiennego ma tu niewielki udział.",
+    "en": "The anterior deltoid contributes little here."
+   },
+   "sources": [
+    "myers2005"
+   ]
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     19.8
+    ],
+    [
+     0.32,
+     35.2
+    ],
+    [
+     0.45,
+     44
+    ],
+    [
+     0.55,
+     39.6
+    ],
+    [
+     0.68,
+     26.4
+    ],
+    [
+     0.8,
+     13.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "44% MVIC (guma, średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Dolna część czworobocznego stabilizuje łopatkę.",
+    "en": "The lower trapezius stabilises the scapula."
+   },
+   "sources": [
+    "myers2005"
+   ]
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     18.0
+    ],
+    [
+     0.32,
+     32.0
+    ],
+    [
+     0.45,
+     40
+    ],
+    [
+     0.55,
+     36.0
+    ],
+    [
+     0.68,
+     24.0
+    ],
+    [
+     0.8,
+     12.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "40% MVIC (guma, średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Przytrzymują łopatkę, żeby nie wysuwała się w przód razem z ramieniem.",
+    "en": "Hold the scapula so it does not roll forward with the arm."
+   },
+   "sources": [
+    "myers2005"
+   ],
+   "label": {
+    "pl": "Mięśnie równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "antagonist",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     14.4
+    ],
+    [
+     0.32,
+     25.6
+    ],
+    [
+     0.45,
+     32
+    ],
+    [
+     0.55,
+     28.8
+    ],
+    [
+     0.68,
+     19.2
+    ],
+    [
+     0.8,
+     9.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "32% MVIC (guma, średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Rotator zewnętrzny: współskurcz centruje głowę kości ramiennej i hamuje ruch.",
+    "en": "External rotator: its co-contraction centres the humeral head and brakes the movement."
+   },
+   "sources": [
+    "myers2005"
+   ]
+  },
+  {
+   "ids": [
+    "teres_minor_muscle"
+   ],
+   "role": "antagonist",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rotator zewnętrzny działający jak podgrzebieniowy. Myers i in. podają zaskakująco wysoką średnią 93% MVIC (SD 41), dlatego krzywej nie rysujemy.",
+    "en": "External rotator acting like infraspinatus. Myers et al. report a surprisingly high mean of 93% MVIC (SD 41), so no curve is drawn."
+   },
+   "sources": [
+    "myers2005"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "myers2005",
+   "cite": "Myers JB, Pasquale MR, Laudner KG, Sell TC, Bradley JP, Lephart SM. On-the-field resistance-tubing exercises for throwers: an electromyographic analysis. J Athl Train 2005;40(1):15–22.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15902319/",
+   "evidence": "Średnie % MVIC z gumą (15 mężczyzn). Rotacja zewnętrzna przy 0°: obły mniejszy 84,3, podgrzebieniowy 46,2, nadgrzebieniowy 20,1, podłopatkowy 72,2, równoległoboczny 66,1, czworoboczny dolny 47,9, najszerszy grzbietu 33,3, piersiowy większy 10,2, naramienny przedni 5,7 i środkowy 8,0. Rotacja wewnętrzna przy 0°: podłopatkowy 74,2, piersiowy większy 36,1, najszerszy grzbietu 33,9, czworoboczny dolny 44,2, równoległoboczny 40,5, podgrzebieniowy 32,1, obły mniejszy 92,7, naramienny przedni 6,4."
+  },
+  {
+   "id": "alizadehkhaiyat2015ir",
+   "cite": "Alizadehkhaiyat O, Hawkes DH, Kemp GJ, Frostick SP. Electromyographic analysis of shoulder girdle muscles during common internal rotation exercises. Int J Sports Phys Ther 2015;10(5):645–654.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26491615/",
+   "evidence": "Średnia aktywność jako % EMG przy maksymalnej izometrycznej rotacji wewnętrznej (nie % MVIC danego mięśnia), rotacja wewnętrzna przy 0° z 1 kg: podłopatkowy 96,3, obły większy 22,4, najszerszy grzbietu 25–28, piersiowy większy 14–19."
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "id": "wioslowanie_sztanga",
+ "version": 2,
+ "name": {
+  "pl": "Wiosłowanie sztangą w opadzie",
+  "en": "Bent-over barbell row"
+ },
+ "summary": {
+  "pl": "Stanie w opadzie ok. 50° z lekko ugiętymi kolanami i prostymi plecami; sztanga nachwytem wisi pod barkami i jest przyciągana do dolnej części brzucha, łokcie idą w tył blisko tułowia. Tułów pozostaje nieruchomy przez całe powtórzenie.",
+  "en": "Standing hinged forward about 50° with slightly bent knees and a flat back; the barbell hangs under the shoulders in an overhand grip and is pulled to the lower abdomen, elbows travelling back close to the trunk. The trunk stays still for the whole repetition."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "shoulder",
+  "elbow",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Przyciąganie",
+    "en": "Pull"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "trunk": [
+   [
+    0,
+    50
+   ],
+   [
+    1,
+    50
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    50
+   ],
+   [
+    0.1,
+    50
+   ],
+   [
+    0.45,
+    -22
+   ],
+   [
+    0.55,
+    -22
+   ],
+   [
+    0.9,
+    50
+   ],
+   [
+    1,
+    50
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    3
+   ],
+   [
+    0.1,
+    3
+   ],
+   [
+    0.45,
+    18
+   ],
+   [
+    0.55,
+    18
+   ],
+   [
+    0.9,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -12
+   ],
+   [
+    0.55,
+    -12
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.45,
+    78
+   ],
+   [
+    0.55,
+    78
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "anglesSources": [
+  "garciajaen2021"
+ ],
+ "anglesNote": {
+  "pl": "Pochylenie tułowia ok. 50° (w badaniu EMG 45°); kąt bioder wynika z pochylenia i ugięcia kolan. Tor sztangi i kąty barku dobrane tak, żeby rozstaw dłoni na gryfie był stały.",
+  "en": "Trunk lean about 50° (45° in the EMG study); the hip angle follows from the lean and knee bend. Bar path and shoulder angles are set so that the grip width on the bar stays constant."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     24
+    ],
+    [
+     0.45,
+     44
+    ],
+    [
+     0.55,
+     44
+    ],
+    [
+     0.72,
+     20
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "43–44% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje ramię w barku i przyciąga łokieć do tułowia. 44% MVIC przy ramionach blisko tułowia, 43% przy łokciach szeroko. Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Extends the shoulder and pulls the elbow to the trunk. 44% MVIC with the arms close to the trunk, 43% with the elbows wide. Preliminary study of 3 people; mean value, time course assumed."
+   },
+   "sources": [
+    "garciajaen2021"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     28
+    ],
+    [
+     0.45,
+     50
+    ],
+    [
+     0.55,
+     50
+    ],
+    [
+     0.72,
+     22
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "50–52% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga łopatki do kręgosłupa w końcu przyciągania. 50% MVIC, przy łokciach szeroko 52%. Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Retracts the shoulder blades at the end of the pull. 50% MVIC, 52% with the elbows wide. Preliminary study of 3 people; mean value, time course assumed."
+   },
+   "sources": [
+    "garciajaen2021"
+   ]
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Razem ze środkową częścią czworobocznego ściągają łopatki. Leżą pod czworobocznym, więc EMG powierzchniowe ich nie rozdziela.",
+    "en": "Retract the shoulder blades together with the middle trapezius. They lie under the trapezius, so surface EMG cannot separate them."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     36
+    ],
+    [
+     0.45,
+     64.7
+    ],
+    [
+     0.55,
+     64.7
+    ],
+    [
+     0.72,
+     29
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "65–82% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje ramię w barku; im szerzej łokcie, tym pracuje mocniej (65% MVIC przy tułowiu, 82% przy odwiedzeniu 90°). Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Extends the shoulder; the wider the elbows, the harder it works (65% MVIC close to the trunk, 82% at 90° abduction). Preliminary study of 3 people; mean value, time course assumed."
+   },
+   "sources": [
+    "garciajaen2021"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     15
+    ],
+    [
+     0.1,
+     15
+    ],
+    [
+     0.25,
+     35
+    ],
+    [
+     0.45,
+     50.7
+    ],
+    [
+     0.55,
+     50.7
+    ],
+    [
+     0.72,
+     31
+    ],
+    [
+     0.9,
+     15
+    ],
+    [
+     1,
+     15
+    ]
+   ],
+   "range": "51–96% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Podtrzymuje obręcz barkową obciążoną sztangą i pomaga ściągać łopatki. 51% MVIC, przy łokciach szeroko nawet 96% (duży rozrzut między osobami). Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Holds the shoulder girdle under the bar load and helps retract the shoulder blades. 51% MVIC, up to 96% with the elbows wide (large spread between people). Preliminary study of 3 people; mean value, time course assumed."
+   },
+   "sources": [
+    "garciajaen2021"
+   ]
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściąga i obniża łopatki, stabilizuje je przy tułowiu. Brak wartości dla tego ćwiczenia w otwartych źródłach.",
+    "en": "Retracts and depresses the shoulder blades and holds them against the trunk. No values for this exercise in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "teres_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga najszerszemu grzbietu prostować ramię.",
+    "en": "Assists latissimus dorsi in extending the shoulder."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginają łokieć w przyciąganiu; nachwyt przenosi więcej pracy na ramienny i ramienno-promieniowy.",
+    "en": "Flex the elbow during the pull; the overhand grip shifts more work to brachialis and brachioradialis."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze łokcia",
+    "en": "Elbow flexors"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     55
+    ],
+    [
+     0.1,
+     55
+    ],
+    [
+     0.25,
+     66
+    ],
+    [
+     0.45,
+     74.7
+    ],
+    [
+     0.55,
+     74.7
+    ],
+    [
+     0.72,
+     64
+    ],
+    [
+     0.9,
+     55
+    ],
+    [
+     1,
+     55
+    ]
+   ],
+   "range": "71–75% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje izometrycznie pochylony tułów przez całe powtórzenie: 75% MVIC (71% przy łokciach szeroko). To najbardziej obciążona grupa w tym ćwiczeniu, stąd duże obciążenie odcinka lędźwiowego. Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Holds the inclined trunk isometrically for the whole repetition: 75% MVIC (71% with the elbows wide). This is the most loaded group in the exercise, hence the high lumbar spine load. Preliminary study of 3 people; mean value, time course assumed."
+   },
+   "sources": [
+    "garciajaen2021",
+    "fenwick2009",
+    "saeterbakken2015"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu, część lędźwiowa",
+    "en": "Erector spinae, lumbar part"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_thoracis_muscle",
+    "longissimus_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     38
+    ],
+    [
+     0.1,
+     38
+    ],
+    [
+     0.25,
+     46
+    ],
+    [
+     0.45,
+     52
+    ],
+    [
+     0.55,
+     52
+    ],
+    [
+     0.72,
+     44
+    ],
+    [
+     0.9,
+     38
+    ],
+    [
+     1,
+     38
+    ]
+   ],
+   "range": "52–67% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje wyprostowany odcinek piersiowy: 52% MVIC (67% przy łokciach szeroko). Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Keeps the thoracic spine extended: 52% MVIC (67% with the elbows wide). Preliminary study of 3 people; mean value, time course assumed."
+   },
+   "sources": [
+    "garciajaen2021",
+    "fenwick2009"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu, część piersiowa",
+    "en": "Erector spinae, thoracic part"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują izometrycznie zgięte biodra w opadzie.",
+    "en": "Hold the flexed hips isometrically in the hinge."
+   },
+   "sources": [
+    "fenwick2009"
+   ],
+   "label": {
+    "pl": "Pośladkowy wielki i kulszowo-goleniowe",
+    "en": "Gluteus maximus and hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów razem z prostownikiem grzbietu.",
+    "en": "Stiffen the trunk together with the erector spinae."
+   },
+   "sources": [
+    "fenwick2009"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "garciajaen2021",
+   "cite": "García-Jaén M, Sanchis-Soler G, Carrión-Adán A, Cortell-Tormo JM. Electromyographical responses of the lumbar, dorsal and shoulder musculature during the bent-over row exercise: a comparison between standing and bench postures (a preliminary study). J Phys Educ Sport 2021;21(4):1871–1877.",
+   "url": "https://doi.org/10.7752/jpes.2021.04236",
+   "evidence": "Badanie wstępne (n = 3): wiosłowanie stojąc w opadzie 45°, ramiona przy tułowiu / odwiedzione 90°: naramienny tylny 64,7 / 81,7, najszerszy grzbietu 44 / 43,3, czworoboczny górny 50,7 / 95,7, czworoboczny środkowy 50 / 52,3, prostownik lędźwiowy 74,7 / 70,7, prostownik piersiowy 52 / 67% MVIC."
+  },
+  {
+   "id": "fenwick2009",
+   "cite": "Fenwick CMJ, Brown SHM, McGill SM. Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness. J Strength Cond Res 2009;23(2):350–358.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/",
+   "evidence": "Siedmiu mężczyzn: wiosłowanie w opadzie dało dużą, symetryczną aktywność mięśni od górnej do dolnej części grzbietu oraz największe obciążenie i sztywność odcinka lędźwiowego spośród trzech wariantów wiosłowania (streszczenie bez wartości % MVIC)."
+  },
+  {
+   "id": "saeterbakken2015",
+   "cite": "Saeterbakken A, Andersen V, Brudeseth A, Lund H, Fimland MS. The Effect of Performing Bi- and Unilateral Row Exercises on Core Muscle Activation. Int J Sports Med 2015;36(11):900–905.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26134664/",
+   "evidence": "15 mężczyzn: w wiosłowaniu oburącz aktywność skośnego zewnętrznego brzucha to 37–41% aktywności z wariantu jednorącz; prostownik grzbietu w wiosłowaniu z wolnym ciężarem oburącz o 12% wyższy niż jednorącz i o 34% wyższy niż na maszynie."
+  }
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "id": "odwodzenie_w_kleku",
+ "version": 2,
+ "name": {
+  "pl": "Odwodzenie uda w klęku podpartym",
+  "en": "Fire hydrant"
+ },
+ "summary": {
+  "pl": "Klęk podparty: dłonie pod barkami, kolana pod biodrami. Nie zmieniając zgięcia kolana (90°), odwiedź prawe udo w bok do ok. 50°, zatrzymaj i opuść. Miednica i barki zostają równolegle do podłogi, tułów nie przechyla się na nogę podporową. Po serii zmień stronę.",
+  "en": "On hands and knees: hands under the shoulders, knees under the hips. Keeping the knee bent to 90°, lift the right thigh out to the side to about 50°, hold and lower. Pelvis and shoulders stay parallel to the floor and the trunk does not lean onto the supporting leg. Switch sides after the set."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "hands",
+   "b": "kneel",
+   "range": 30
+  },
+  {
+   "adjust": "ankle",
+   "a": "toel",
+   "b": "kneel",
+   "range": 45
+  },
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl"
+  }
+ ],
+ "show": [
+  "hipAbd_r",
+  "hip_r"
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -80
+   ],
+   [
+    1,
+    -80
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    50
+   ],
+   [
+    0.55,
+    50
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -45
+   ],
+   [
+    0.1,
+    -45
+   ],
+   [
+    0.45,
+    -15
+   ],
+   [
+    0.55,
+    -15
+   ],
+   [
+    0.9,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ]
+ },
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Odwodzenie",
+    "en": "Abduction"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w górze",
+    "en": "Top hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie: odwiedzenie do 50° przy biodrze i kolanie zgiętych do 90°. Nie znaleziono recenzowanego badania EMG ani kinematycznego tego ćwiczenia, dlatego wszystkie mięśnie mają tylko rolę, bez liczb.",
+  "en": "Angles set geometrically: abduction to 50° with hip and knee flexed to 90°. No peer-reviewed EMG or kinematic study of this exercise was found, so every muscle has a role only, without numbers."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny odwodziciel biodra; przy biodrze zgiętym do 90° najmocniej pracuje jego część tylna. Nie znaleziono badania EMG z % MVIC dla tego ćwiczenia.",
+    "en": "Main hip abductor; with the hip flexed to 90° its posterior part works hardest. No EMG study with % MVIC was found for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "gluteus_minimus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odwodzi udo razem z pośladkowym średnim i dociska głowę kości udowej do panewki. Brak pomiarów.",
+    "en": "Abducts the thigh with gluteus medius and seats the femoral head in the socket. Not measured."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przy zgiętym biodrze górne włókna odwodzą udo i rotują je na zewnątrz. Brak pomiarów.",
+    "en": "With the hip flexed the upper fibres abduct and externally rotate the thigh. Not measured."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "piriformis_muscle",
+    "obturator_internus",
+    "superior_gemellus_muscle",
+    "inferior_gemellus_muscle",
+    "quadratus_femoris_muscle",
+    "obturator_externus"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przy biodrze zgiętym do 90° głębokie rotatory zewnętrzne (zwłaszcza gruszkowaty) działają jak odwodziciele poziome. Brak pomiarów.",
+    "en": "With the hip flexed to 90° the deep external rotators (especially piriformis) act as horizontal abductors. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie rotatory zewnętrzne biodra",
+    "en": "Deep hip external rotators"
+   }
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odwodziciel i zginacz biodra; pomaga utrzymać udo zgięte podczas odwodzenia. Brak pomiarów.",
+    "en": "Hip abductor and flexor; helps keep the thigh flexed during abduction. Not measured."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "gluteus_minimus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga podporowa: utrzymują miednicę poziomo i nie pozwalają jej przesunąć się w bok. Brak pomiarów.",
+    "en": "Supporting leg: keep the pelvis level and stop it shifting sideways. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Odwodziciele nogi podporowej",
+    "en": "Abductors of the supporting leg"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle",
+    "quadratus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przeciwdziałają skręceniu i bocznemu przechyleniu tułowia, gdy ciężar nogi działa z boku. Brak pomiarów.",
+    "en": "Resist trunk rotation and side tilt as the weight of the leg acts from the side. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie skośne brzucha i czworoboczny lędźwi",
+    "en": "Obliques and quadratus lumborum"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują neutralne ustawienie kręgosłupa. Brak pomiarów.",
+    "en": "Keep the spine neutral. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu i wielodzielny",
+    "en": "Erector spinae and multifidus"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii",
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Podpór na dłoniach: zębaty przedni, trójgłowy ramienia i przednia część naramiennego utrzymują obręcz barkową. Brak pomiarów.",
+    "en": "Hand support: serratus anterior, triceps and anterior deltoid hold the shoulder girdle. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie podporu",
+    "en": "Support muscles of the arms"
+   }
+  }
+ ],
+ "sources": []
+}

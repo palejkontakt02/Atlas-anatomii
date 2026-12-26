@@ -6,12 +6,15 @@
   "en": "Push-up"
  },
  "summary": {
-  "pl": "",
-  "en": ""
+  "pl": "Podpór przodem na dłoniach nieco szerzej niż barki i na palcach stóp; ciało w jednej linii od pięt do głowy. Opuszczanie do zgięcia łokci ok. 100°, łokcie ok. 45° od tułowia, potem wyprost bez zapadania bioder.",
+  "en": "Front support on the hands slightly wider than the shoulders and on the toes; body in one line from heels to head. Lower to about 100° of elbow flexion with the elbows about 45° from the trunk, then press up without letting the hips sag."
  },
  "category": "klatka",
  "status": "do_weryfikacji",
  "duration": 4,
+ "support": {
+  "type": "floor"
+ },
  "pin": "hands",
  "level": [
   {
@@ -25,20 +28,22 @@
    "b": "wristl"
   }
  ],
+ "equipment": [],
  "show": [
   "elbow",
-  "shoulder"
+  "shoulder",
+  "shoulderAbd"
  ],
  "phases": [
   {
    "id": "start",
    "name": {
-    "pl": "Start",
-    "en": "Start"
+    "pl": "Podpór",
+    "en": "Top support"
    },
    "from": 0,
    "to": 0.1,
-   "contraction": "none"
+   "contraction": "isometric"
   },
   {
    "id": "down",
@@ -51,74 +56,140 @@
    "contraction": "eccentric"
   },
   {
-   "id": "up",
+   "id": "bottom",
    "name": {
-    "pl": "Unoszenie",
-    "en": "Lifting"
+    "pl": "Dół",
+    "en": "Bottom"
    },
    "from": 0.5,
+   "to": 0.56,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wypychanie",
+    "en": "Pressing up"
+   },
+   "from": 0.56,
    "to": 0.9,
    "contraction": "concentric"
   },
   {
    "id": "end",
    "name": {
-    "pl": "Koniec",
-    "en": "End"
+    "pl": "Podpór",
+    "en": "Top support"
    },
    "from": 0.9,
    "to": 1,
-   "contraction": "none"
+   "contraction": "isometric"
   }
  ],
  "angles": {
-  "rootPitch": [
-   [
-    0,
-    75
-   ],
-   [
-    0.1,
-    75
-   ],
-   [
-    0.5,
-    84
-   ],
-   [
-    0.9,
-    75
-   ],
-   [
-    1,
-    75
-   ]
-  ],
   "shoulder": [
    [
     0,
-    80
+    72.4
    ],
    [
     0.1,
-    80
+    72.4
+   ],
+   [
+    0.2,
+    62.4
+   ],
+   [
+    0.3,
+    45.6
+   ],
+   [
+    0.4,
+    27.4
    ],
    [
     0.5,
-    10
+    15.7
+   ],
+   [
+    0.56,
+    15.7
+   ],
+   [
+    0.645,
+    27.4
+   ],
+   [
+    0.73,
+    45.6
+   ],
+   [
+    0.815,
+    62.4
    ],
    [
     0.9,
-    80
+    72.4
    ],
    [
     1,
-    80
+    72.4
    ]
   ],
   "shoulderAbd": [
    [
     0,
+    -0.5
+   ],
+   [
+    0.1,
+    -0.5
+   ],
+   [
+    0.2,
+    3.9
+   ],
+   [
+    0.3,
+    14.5
+   ],
+   [
+    0.4,
+    25.8
+   ],
+   [
+    0.5,
+    31.6
+   ],
+   [
+    0.56,
+    31.6
+   ],
+   [
+    0.645,
+    25.8
+   ],
+   [
+    0.73,
+    14.5
+   ],
+   [
+    0.815,
+    3.9
+   ],
+   [
+    0.9,
+    -0.5
+   ],
+   [
+    1,
+    -0.5
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
     0
    ],
    [
@@ -126,8 +197,36 @@
     0
    ],
    [
+    0.2,
+    -13.1
+   ],
+   [
+    0.3,
+    -21.3
+   ],
+   [
+    0.4,
+    -20.4
+   ],
+   [
     0.5,
-    45
+    -17.4
+   ],
+   [
+    0.56,
+    -17.4
+   ],
+   [
+    0.645,
+    -20.4
+   ],
+   [
+    0.73,
+    -21.3
+   ],
+   [
+    0.815,
+    -13.1
    ],
    [
     0.9,
@@ -148,8 +247,36 @@
     0
    ],
    [
+    0.2,
+    16
+   ],
+   [
+    0.3,
+    50
+   ],
+   [
+    0.4,
+    84
+   ],
+   [
     0.5,
-    95
+    100
+   ],
+   [
+    0.56,
+    100
+   ],
+   [
+    0.645,
+    84
+   ],
+   [
+    0.73,
+    50
+   ],
+   [
+    0.815,
+    16
    ],
    [
     0.9,
@@ -160,21 +287,19 @@
     0
    ]
   ],
+  "rootPitch": [
+   [
+    0,
+    78
+   ],
+   [
+    1,
+    78
+   ]
+  ],
   "ankle": [
    [
     0,
-    -15
-   ],
-   [
-    0.1,
-    -15
-   ],
-   [
-    0.5,
-    -15
-   ],
-   [
-    0.9,
     -15
    ],
    [
@@ -185,40 +310,16 @@
   "neck": [
    [
     0,
-    -25
-   ],
-   [
-    0.1,
-    -25
-   ],
-   [
-    0.5,
-    -30
-   ],
-   [
-    0.9,
-    -25
+    -20
    ],
    [
     1,
-    -25
+    -20
    ]
   ],
   "pronation": [
    [
     0,
-    170
-   ],
-   [
-    0.1,
-    170
-   ],
-   [
-    0.5,
-    170
-   ],
-   [
-    0.9,
     170
    ],
    [
@@ -229,25 +330,20 @@
   "wrist": [
    [
     0,
-    -75
-   ],
-   [
-    0.1,
-    -75
-   ],
-   [
-    0.5,
-    -85
-   ],
-   [
-    0.9,
-    -75
+    -78
    ],
    [
     1,
-    -75
+    -78
    ]
   ]
+ },
+ "anglesSources": [
+  "kowalski2022"
+ ],
+ "anglesNote": {
+  "pl": "Zakres w łokciach przyjęty (klasyczna definicja pompki to zejście do ok. 90° zgięcia łokcia). Kąty barku wyliczono tak, żeby dłonie i punkty podparcia nóg nie przesuwały się po podłożu; nachylenie ciała dobiera silnik (level). Ruch łopatek nie jest pokazany.",
+  "en": "Elbow range assumed (the classic push-up definition is lowering to about 90° of elbow flexion). Shoulder angles were computed so that the hands and the leg support points do not slide; body inclination is solved by the engine (level). Scapular motion is not shown."
  },
  "muscles": [
   {
@@ -257,12 +353,58 @@
     "abdominal_part_of_pectoralis_major_muscle"
    ],
    "role": "main",
-   "estimate": true,
+   "curve": [
+    [
+     0,
+     8.6
+    ],
+    [
+     0.1,
+     8.6
+    ],
+    [
+     0.3,
+     21.5
+    ],
+    [
+     0.5,
+     31.0
+    ],
+    [
+     0.56,
+     34.4
+    ],
+    [
+     0.66,
+     43
+    ],
+    [
+     0.8,
+     27.9
+    ],
+    [
+     0.9,
+     8.6
+    ],
+    [
+     1,
+     8.6
+    ]
+   ],
+   "range": "24–64% MVIC (średnia ważona 43%)",
+   "estimate": false,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Główny mięsień ruchu: przywodzi poziomo i zgina ramię. Średnie w 5 badaniach 24–64% MVIC; szczyt krzywej 43% to średnia ważona liczebnością grup, policzona z tabeli 1 przeglądu. Kształt krzywej przyjęty (szczyt na początku wypychania, najmniej w opuszczaniu), wartość szczytowa ze źródła.",
+    "en": "Prime mover: horizontally adducts and flexes the arm. Study means 24–64% MVIC in 5 studies; the curve peak of 43% is the sample-size weighted mean calculated from Table 1 of the review. Curve shape assumed (peak early in the push, lowest while lowering), peak value from the source."
    },
-   "sources": []
+   "sources": [
+    "kowalski2022",
+    "marcolin2015"
+   ],
+   "label": {
+    "pl": "Mięsień piersiowy większy",
+    "en": "Pectoralis major"
+   }
   },
   {
    "ids": [
@@ -271,25 +413,344 @@
     "medial_head_of_triceps_brachii"
    ],
    "role": "main",
-   "estimate": true,
+   "curve": [
+    [
+     0,
+     9.2
+    ],
+    [
+     0.1,
+     9.2
+    ],
+    [
+     0.3,
+     23.0
+    ],
+    [
+     0.5,
+     33.1
+    ],
+    [
+     0.56,
+     36.8
+    ],
+    [
+     0.66,
+     46
+    ],
+    [
+     0.8,
+     29.9
+    ],
+    [
+     0.9,
+     9.2
+    ],
+    [
+     1,
+     9.2
+    ]
+   ],
+   "range": "14–101% MVIC (średnia ważona 46%)",
+   "estimate": false,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Prostuje łokieć. Średnie w 7 badaniach 14–101% MVIC (duży rozrzut metod); szczyt krzywej 46% to średnia ważona policzona z tabeli 1 przeglądu. Kształt krzywej przyjęty (szczyt na początku wypychania, najmniej w opuszczaniu), wartość szczytowa ze źródła.",
+    "en": "Extends the elbow. Study means 14–101% MVIC in 7 studies (methods differ widely); the curve peak of 46% is the weighted mean calculated from Table 1 of the review. Curve shape assumed (peak early in the push, lowest while lowering), peak value from the source."
    },
-   "sources": []
+   "sources": [
+    "kowalski2022",
+    "marcolin2015"
+   ],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
   },
   {
    "ids": [
-    "rectus_abdominis_muscle"
+    "serratus_anterior_muscle"
    ],
    "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     28.8
+    ],
+    [
+     0.1,
+     28.8
+    ],
+    [
+     0.3,
+     38.4
+    ],
+    [
+     0.5,
+     45.6
+    ],
+    [
+     0.6,
+     48
+    ],
+    [
+     0.8,
+     38.4
+    ],
+    [
+     0.9,
+     28.8
+    ],
+    [
+     1,
+     28.8
+    ]
+   ],
+   "range": "15–92% MVIC (średnia ważona 48%)",
+   "estimate": false,
+   "note": {
+    "pl": "Dociska łopatkę do klatki i wysuwa ją przy końcu wyprostu. Średnie w 12 badaniach 15–92% MVIC; krzywa do 48% (średnia ważona z tabeli 1 przeglądu), kształt przyjęty. Silnik nie pokazuje ruchu łopatki.",
+    "en": "Holds the scapula on the rib cage and protracts it at the end of the push. Study means 15–92% MVIC in 12 studies; curve up to 48% (weighted mean from Table 1 of the review), shape assumed. The engine does not show scapular motion."
+   },
+   "sources": [
+    "kowalski2022",
+    "tucker2011"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     16.2
+    ],
+    [
+     0.1,
+     16.2
+    ],
+    [
+     0.3,
+     21.6
+    ],
+    [
+     0.5,
+     25.6
+    ],
+    [
+     0.6,
+     27
+    ],
+    [
+     0.8,
+     21.6
+    ],
+    [
+     0.9,
+     16.2
+    ],
+    [
+     1,
+     16.2
+    ]
+   ],
+   "range": "6–59% MVIC (średnia ważona 27%)",
+   "estimate": false,
+   "note": {
+    "pl": "Środkowa i dolna część czworobocznego stabilizują łopatkę razem z zębatym przednim. Średnie w badaniach 6–59% MVIC; krzywa do 27% (średnia ważona z tabeli 1 przeglądu), kształt przyjęty.",
+    "en": "Middle and lower trapezius stabilise the scapula together with serratus anterior. Study means 6–59% MVIC; curve up to 27% (weighted mean from Table 1 of the review), shape assumed."
+   },
+   "sources": [
+    "kowalski2022",
+    "tucker2011"
+   ],
+   "label": {
+    "pl": "Czworoboczny: część poprzeczna i wstępująca",
+    "en": "Trapezius: transverse and ascending parts"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     10.2
+    ],
+    [
+     0.1,
+     10.2
+    ],
+    [
+     0.3,
+     13.6
+    ],
+    [
+     0.5,
+     16.1
+    ],
+    [
+     0.6,
+     17
+    ],
+    [
+     0.8,
+     13.6
+    ],
+    [
+     0.9,
+     10.2
+    ],
+    [
+     1,
+     10.2
+    ]
+   ],
+   "range": "3–51% MVIC (średnia ważona 17%)",
+   "estimate": false,
+   "note": {
+    "pl": "Górna część czworobocznego pracuje słabo, co jest korzystne przy ćwiczeniach łopatki. Średnie w 8 badaniach 3–51% MVIC; krzywa do 17% (średnia ważona z tabeli 1 przeglądu), kształt przyjęty.",
+    "en": "Upper trapezius works lightly, which is desirable in scapular training. Study means 3–51% MVIC in 8 studies; curve up to 17% (weighted mean from Table 1 of the review), shape assumed."
+   },
+   "sources": [
+    "kowalski2022",
+    "tucker2011"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
    "estimate": true,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Przednia część naramiennego pomaga zginać i przywodzić poziomo ramię przy wypychaniu. Brak liczb % MVIC w otwartych źródłach.",
+    "en": "Anterior deltoid assists shoulder flexion and horizontal adduction during the push. No % MVIC values in the sources opened."
    },
-   "sources": []
+   "sources": [
+    "marcolin2015"
+   ]
+  },
+  {
+   "ids": [
+    "pectoralis_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Piersiowy mniejszy współpracuje z zębatym przednim przy dociskaniu łopatki do klatki.",
+    "en": "Pectoralis minor works with serratus anterior to hold the scapula against the rib cage."
+   },
+   "sources": [
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Tylna część naramiennego hamuje ramię w opuszczaniu i stabilizuje staw. Youdas i in. podają szczyt 11–21% MVIC łącznie dla trzech rozstawów dłoni, bez rozbicia na rozstaw, dlatego bez krzywej.",
+    "en": "Posterior deltoid brakes the arm during lowering and stabilises the joint. Youdas et al. report a peak of 11–21% MVIC pooled over three hand widths, not split by width, so no curve is given."
+   },
+   "sources": [
+    "youdas2010"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha utrzymują prostą linię tułowia i nie pozwalają zapaść się biodrom. Liczby % MVIC znaleziono tylko dla wariantów ze stopami lub dłońmi na ławce.",
+    "en": "Abdominal muscles keep the trunk straight and stop the hips from sagging. % MVIC values were found only for the feet-elevated and hands-elevated variants."
+   },
+   "sources": [
+    "lehman2006",
+    "marcolin2015"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "rectus_femoris_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pośladkowy wielki i czworogłowy uda trzymają wyprostowane biodra i kolana. Brak danych EMG w otwartych źródłach.",
+    "en": "Gluteus maximus and quadriceps keep the hips and knees extended. No EMG data in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy wielki i czworogłowy uda",
+    "en": "Gluteus maximus and quadriceps"
+   }
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "id": "kowalski2022",
+   "cite": "Kowalski KL, Connelly DM, Jakobi JM, Sadi J. Shoulder electromyography activity during push-up variations: a scoping review. Shoulder Elbow 2022;14(3):326–340.",
+   "url": "https://doi.org/10.1177/17585732211019373",
+   "evidence": "Table 1 (30 studies, % MVIC, means per study). Standard push-up: pectoralis major 23.6–63.6, triceps 14.0–101.3, serratus anterior 15.3–92.3, upper trapezius 3.4–51.2, middle/lower trapezius 6.3–58.7. Incline push-up (hands on a 65 cm box or bench): pectoralis major 21.4 and 25.5, triceps 22.2, serratus anterior 24.2, upper trapezius 5.2, lower trapezius 10.5."
+  },
+  {
+   "id": "marcolin2015",
+   "cite": "Marcolin G, Petrone N, Moro T, Battaglia G, Bianco A, Paoli A. Selective activation of shoulder, trunk, and arm muscles: a comparative analysis of different push-up variants. J Athl Train 2015;50(11):1126–1132.",
+   "url": "https://doi.org/10.4085/1062-6050-50.9.09",
+   "evidence": "Abstract: 8 subjects, 12 muscles; triceps and pectoralis major were most active in the narrow-base variant; the descending phase showed the least activity in all muscles, with smaller differences for abdominal and erector spinae muscles (stabilisers). No % MVIC values in the abstract."
+  },
+  {
+   "id": "tucker2011",
+   "cite": "Tucker WS, Bruenger AJ, Doster CM, Hoffmeyer DR. Scapular muscle activity in overhead and nonoverhead athletes during closed chain exercises. Clin J Sport Med 2011;21(5):405–410.",
+   "url": "https://doi.org/10.1097/JSM.0b013e31822179e8",
+   "evidence": "Abstract: 30 athletes, standard push-up, mean % MVIC: serratus anterior 49.97, upper trapezius 27.89, middle trapezius 21.12, lower trapezius 34.80."
+  },
+  {
+   "id": "kim2016",
+   "cite": "Kim YS, Kim DY, Ha MS. Effect of the push-up exercise at different palmar width on muscle activities. J Phys Ther Sci 2016;28(2):446–449.",
+   "url": "https://doi.org/10.1589/jpts.28.446",
+   "evidence": "Table 2, 12 men, activity relative to the shoulder-width push-up (= 100% RVC), narrow 50% / wide 150% width: pectoralis major 115.0 / 92.3, triceps 116.5 / 86.0, pectoralis minor 131.7 / 84.3, infraspinatus 162.7 / 75.7, serratus anterior 71.2 / 119.2, middle deltoid 89.3 / 97.5 (not significant)."
+  },
+  {
+   "id": "youdas2010",
+   "cite": "Youdas JW, Budach BD, Ellerbusch JV, Stucky CM, Wait KR, Hollman JH. Comparison of muscle-activation patterns during the conventional push-up and Perfect Pushup exercises. J Strength Cond Res 2010;24(12):3352–3362.",
+   "url": "https://doi.org/10.1519/JSC.0b013e3181cc23b0",
+   "evidence": "Abstract: peak EMG over shoulder-width, wide and narrow hand positions: triceps 73–109% MVIC, pectoralis major 95–105%, serratus anterior 67–87%, posterior deltoid 11–21%; the narrow base was most effective for triceps and posterior deltoid."
+  },
+  {
+   "id": "lehman2006",
+   "cite": "Lehman GJ, MacMillan B, MacIntyre I, Chivers M, Fluter M. Shoulder muscle EMG activity during push up variations on and off a Swiss ball. Dyn Med 2006;5:7.",
+   "url": "https://doi.org/10.1186/1476-5918-5-7",
+   "evidence": "Table 1, 13 men, mean % MVC over the whole repetition (including 4 s holds). Hands on bench: triceps 22.2, pectoralis major 21.4, rectus abdominis 13.4, external oblique 20.9. Feet on bench: triceps 32.7, pectoralis major 30.4, rectus abdominis 19.2, external oblique 27.8."
+  }
+ ]
 }

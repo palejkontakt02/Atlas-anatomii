@@ -1,0 +1,590 @@
+{
+ "id": "ptak_pies",
+ "version": 2,
+ "name": {
+  "pl": "Ptak-pies",
+  "en": "Bird-dog"
+ },
+ "summary": {
+  "pl": "Klęk podparty: wyprostuj prawą nogę w tył i lewą rękę w przód do poziomu, zatrzymaj i wróć. Tułów i miednica nieruchome, bez wyginania lędźwi i skręcania bioder; potem zmiana stron.",
+  "en": "On hands and knees: extend the right leg back and the left arm forward to horizontal, pause and return. Trunk and pelvis stay still, no lumbar arching or hip rotation; then switch sides."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "handr",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "handr",
+   "b": "kneel",
+   "range": 30
+  },
+  {
+   "adjust": "ankle_l",
+   "a": "toel",
+   "b": "kneel",
+   "range": 45
+  },
+  {
+   "adjust": "wrist_r",
+   "a": "fingersr",
+   "b": "wristr"
+  }
+ ],
+ "show": [
+  "hip_r",
+  "knee_r",
+  "shoulder_l"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Wyprost ręki i nogi",
+    "en": "Reaching out"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -56
+   ],
+   [
+    0.1,
+    -56
+   ],
+   [
+    0.45,
+    -20
+   ],
+   [
+    0.55,
+    -20
+   ],
+   [
+    0.9,
+    -56
+   ],
+   [
+    1,
+    -56
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.45,
+    178
+   ],
+   [
+    0.55,
+    178
+   ],
+   [
+    0.9,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "pronation_l": [
+   [
+    0,
+    170
+   ],
+   [
+    0.1,
+    170
+   ],
+   [
+    0.45,
+    90
+   ],
+   [
+    0.55,
+    90
+   ],
+   [
+    0.9,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist_r": [
+   [
+    0,
+    -80
+   ],
+   [
+    1,
+    -80
+   ]
+  ],
+  "wrist_l": [
+   [
+    0,
+    -87
+   ],
+   [
+    0.1,
+    -87
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    -87
+   ],
+   [
+    1,
+    -87
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Pokazano jedną stronę: prawa noga i lewa ręka. Noga i ręka dochodzą do poziomu (biodro 0°, bark ok. 180°).",
+  "en": "One side is shown: right leg and left arm. The leg and arm reach horizontal (hip 0°, shoulder about 180°)."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodro uniesionej nogi. Według Ekstroma i in. to jedno z niewielu ćwiczeń bez obciążenia, które przekracza 45% MVIC w tym mięśniu (bez dokładnej wartości w streszczeniu).",
+    "en": "Extends the hip of the lifted leg. Ekstrom et al. report this as one of the few bodyweight exercises exceeding 45% MVIC in this muscle (no exact value in the abstract)."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "side": "r"
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomagają prostować biodro i trzymają wyprostowaną nogę w poziomie.",
+    "en": "Assist hip extension and hold the straight leg horizontal."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "side": "r",
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje neutralne ustawienie lędźwi i przeciwdziała skręceniu tułowia; w ptaku-psie ma największy względny udział wśród prostowników. Poniżej 50% MVIC według Ekstroma i in.",
+    "en": "Holds the lumbar spine neutral and resists trunk rotation; in the bird-dog it has the largest relative share among the extensors. Below 50% MVIC according to Ekstrom et al."
+   },
+   "sources": [
+    "lawrence2026",
+    "ekstrom2008",
+    "pirouzi2013"
+   ]
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu trzyma tułów poziomo; u pacjentów z bólem krzyża mediana 29% najwyższego EMG z sesji (inna normalizacja niż % MVIC, dlatego bez krzywej).",
+    "en": "Erector spinae holds the trunk horizontal; in low-back-pain patients a median of 29% of the session's maximal EMG (not % MVIC normalisation, hence no curve)."
+   },
+   "sources": [
+    "calatayud2019",
+    "ekstrom2008",
+    "mueller2018"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle",
+    "acromial_part_of_deltoid_muscle",
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Unosi lewe ramię w przód do poziomu i trzyma je przeciw grawitacji.",
+    "en": "Raises the left arm forward to horizontal and holds it against gravity."
+   },
+   "sources": [],
+   "side": "l",
+   "label": {
+    "pl": "Naramienny",
+    "en": "Deltoid"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle",
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje i rotuje łopatkę uniesionej ręki.",
+    "en": "Stabilises and upwardly rotates the scapula of the lifted arm."
+   },
+   "sources": [
+    "ekstrom2003"
+   ],
+   "side": "l",
+   "label": {
+    "pl": "Czworoboczny (część środkowa i dolna)",
+    "en": "Middle and lower trapezius"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Po stronie podporowej trzyma miednicę poziomo nad kolanem.",
+    "en": "On the support side it keeps the pelvis level over the knee."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "side": "l"
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle",
+    "external_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle",
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha blokują skręcanie i opadanie tułowia przy podporze na dwóch punktach; aktywność wyższa niż przy uniesieniu samej ręki.",
+    "en": "Abdominals stop the trunk from rotating and sagging on two points of support; activity is higher than when only the arm is lifted."
+   },
+   "sources": [
+    "pirouzi2013",
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ręka podporowa: zębaty przedni trzyma łopatkę przy klatce, trójgłowy utrzymuje wyprost łokcia.",
+    "en": "Support arm: serratus anterior holds the scapula on the rib cage, triceps keeps the elbow straight."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Zębaty przedni i trójgłowy ramienia",
+    "en": "Serratus anterior and triceps"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ekstrom2007",
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther 2007;37(12):754-762.",
+   "url": "https://doi.org/10.2519/jospt.2007.2471",
+   "evidence": "30 zdrowych osób, 9 ćwiczeń (PMID 18560185): unoszenie ręki i przeciwnej nogi w klęku podpartym należało do ćwiczeń, które przekraczały 45% MVIC w pośladkowym wielkim; pozostałe mięśnie tułowia poniżej 45% MVIC (streszczenie nie podaje dokładnych wartości)."
+  },
+  {
+   "id": "ekstrom2008",
+   "cite": "Ekstrom RA, Osborn RW, Hauer PL. Surface electromyographic analysis of the low back muscles during rehabilitation exercises. J Orthop Sports Phys Ther 2008;38(12):736-745.",
+   "url": "https://doi.org/10.2519/jospt.2008.2865",
+   "evidence": "EMG powierzchniowe najdłuższego klatki piersiowej i wielodzielnego lędźwi (PMID 19195137): wyprost w leżeniu przodem z uniesieniem rąk i nóg (Superman), wyprost lędźwi do pozycji neutralnej i wyprost z oporem w siadzie dały średnio od 77 ± 13 do 82 ± 12% MVIC; unoszenia kończyn w leżeniu przodem i w klęku podpartym, mostki i deska bokiem poniżej 50% MVIC."
+  },
+  {
+   "id": "lawrence2026",
+   "cite": "Lawrence MA, Swanson BT, Silfies SP, Winchester JB. Activation of the deep lumbar multifidus during common rehabilitation and resistance exercises. J Electromyogr Kinesiol 2026;89:103179.",
+   "url": "https://doi.org/10.1016/j.jelekin.2026.103179",
+   "evidence": "34 zdrowe osoby, elektrody igłowe (PMID 42320454): głęboka część wielodzielnego lędźwi aktywniejsza w odwrotnym wyproście niż w ptaku-psie (o 13,5% MVIC) i w prostowaniu tułowia (o 5,3% MVIC); w ptaku-psie największy względny udział głębokiego wielodzielnego; aktywność większa w fazie koncentrycznej i izometrycznej niż w ekscentrycznej."
+  },
+  {
+   "id": "calatayud2019",
+   "cite": "Calatayud J, Escriche-Escuder A, Cruz-Montecinos C, Andersen LL, Pérez-Alenda S, Aiguadé R, Casaña J. Tolerability and Muscle Activity of Core Muscle Exercises in Chronic Low-back Pain. Int J Environ Res Public Health 2019;16(19):3509.",
+   "url": "https://doi.org/10.3390/ijerph16193509",
+   "evidence": "13 pacjentów z przewlekłym bólem krzyża, ptak-pies utrzymany 5 s (PMID 31547140): prostownik grzbietu w odcinku lędźwiowym mediana 29% (27–46%) EMG znormalizowanego do najwyższej wartości z całej sesji, czyli nie ściśle % MVIC; ćwiczenie dobrze tolerowane."
+  },
+  {
+   "id": "mueller2018",
+   "cite": "Mueller J, Hadzic M, Mugele H, Stoll J, Mueller S, Mayer F. Effect of high-intensity perturbations during core-specific sensorimotor exercises on trunk muscle activation. J Biomech 2018;70:212-218.",
+   "url": "https://doi.org/10.1016/j.jbiomech.2017.12.013",
+   "evidence": "16 osób, 12 odprowadzeń EMG tułowia (PMID 29290418): w ptaku-psie średnia aktywność grup mięśni tułowia od 14 ± 3% (grupa brzuszna prawa) do 53 ± 4% MVC w całym cyklu ruchu; streszczenie nie rozdziela pojedynczych mięśni."
+  },
+  {
+   "id": "pirouzi2013",
+   "cite": "Pirouzi S, Emami F, Taghizadeh S, Ghanbari A. Is Abdominal Muscle Activity Different from Lumbar Muscle Activity during Four-Point Kneeling? Iran J Med Sci 2013;38(4):327-333.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24293787/",
+   "evidence": "30 zdrowych kobiet: w pozycji ptak-pies aktywność skośnego wewnętrznego, poprzecznego brzucha i wielodzielnego była wyższa niż przy samym uniesieniu ręki; wyniki podane w mV, nie w % MVIC."
+  },
+  {
+   "id": "ekstrom2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 2003;33(5):247-258.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "evidence": "30 zdrowych osób, 10 ćwiczeń (PMID 12774999): część środkowa czworobocznego najaktywniejsza w wyproście poziomym barku z rotacją zewnętrzną i w unoszeniu ramienia nad głowę w linii włókien części dolnej w leżeniu przodem; część dolna najaktywniejsza w unoszeniu ramienia nad głowę w leżeniu przodem (streszczenie bez wartości liczbowych)."
+  }
+ ]
+}

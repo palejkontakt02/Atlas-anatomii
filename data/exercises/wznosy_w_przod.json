@@ -1,0 +1,455 @@
+{
+ "id": "wznosy_w_przod",
+ "version": 2,
+ "name": {
+  "pl": "Wznosy hantli w przód",
+  "en": "Front raise"
+ },
+ "summary": {
+  "pl": "Stojąc, nachwyt; proste ramiona unoszone w przód do poziomu barków i powoli opuszczane, tułów nieruchomy.",
+  "en": "Standing with an overhand grip; straight arms are raised forward to shoulder height and lowered slowly, trunk still."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "dumbbells"
+  }
+ ],
+ "show": [
+  "shoulder",
+  "elbow"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "raise",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Raise"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie u góry",
+    "en": "Top hold"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "shoulder": [
+   [
+    0,
+    5.0
+   ],
+   [
+    0.1,
+    5.0
+   ],
+   [
+    0.2,
+    23.8
+   ],
+   [
+    0.3,
+    42.5
+   ],
+   [
+    0.4,
+    61.2
+   ],
+   [
+    0.5,
+    80.0
+   ],
+   [
+    0.58,
+    80.0
+   ],
+   [
+    0.66,
+    61.2
+   ],
+   [
+    0.74,
+    42.5
+   ],
+   [
+    0.82,
+    23.8
+   ],
+   [
+    0.9,
+    5.0
+   ],
+   [
+    1,
+    5.0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    4.0
+   ],
+   [
+    0.1,
+    4.0
+   ],
+   [
+    0.2,
+    3.5
+   ],
+   [
+    0.3,
+    3.0
+   ],
+   [
+    0.4,
+    2.5
+   ],
+   [
+    0.5,
+    2.0
+   ],
+   [
+    0.58,
+    2.0
+   ],
+   [
+    0.66,
+    2.5
+   ],
+   [
+    0.74,
+    3.0
+   ],
+   [
+    0.82,
+    3.5
+   ],
+   [
+    0.9,
+    4.0
+   ],
+   [
+    1,
+    4.0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    165
+   ],
+   [
+    1,
+    165
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0.0
+   ],
+   [
+    0.1,
+    0.0
+   ],
+   [
+    0.2,
+    -0.8
+   ],
+   [
+    0.3,
+    -1.5
+   ],
+   [
+    0.4,
+    -2.2
+   ],
+   [
+    0.5,
+    -3.0
+   ],
+   [
+    0.58,
+    -3.0
+   ],
+   [
+    0.66,
+    -2.2
+   ],
+   [
+    0.74,
+    -1.5
+   ],
+   [
+    0.82,
+    -0.8
+   ],
+   [
+    0.9,
+    0.0
+   ],
+   [
+    1,
+    0.0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Zakres do poziomu barków (ok. 80° zgięcia w silniku), łokieć stale ugięty ok. 10°. Badanie Coratelli: unoszenie do 90°, siedząc, chwyt neutralny.",
+  "en": "Range up to shoulder height (about 80° of flexion in the engine), elbow held at about 10°. Coratella et al.: raise to 90°, seated, neutral grip."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główny zginacz ramienia; we wznosach w przód najwyższa aktywność spośród wznosów. Wartość tylko na wykresie, bez liczby w tekście.",
+    "en": "Main flexor of the arm; the front raise gives its highest activity among the raises. The value is shown only in a figure, with no number in the text."
+   },
+   "sources": [
+    "coratella2020"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga zginać ramię; wyraźnie aktywniejsza niż we wznosach bokiem. Wartość tylko na wykresie.",
+    "en": "Helps flex the arm; clearly more active than in lateral raises. The value is shown only in a figure."
+   },
+   "sources": [
+    "coratella2020"
+   ]
+  },
+  {
+   "ids": [
+    "coracobrachialis_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Słaby zginacz ramienia. Mięsień głęboki, brak danych EMG.",
+    "en": "Weak arm flexor. Deep muscle, no EMG data."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga zginać ramię w barku i trzyma lekko ugięty łokieć. Brak danych EMG dla tego ćwiczenia.",
+    "en": "Helps flex the shoulder and holds the slightly bent elbow. No EMG data for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle",
+    "serratus_anterior_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Obracają łopatkę ku górze; górna część czworobocznego pracuje tu słabiej niż we wznosach bokiem. Silnik nie pokazuje ruchu łopatki.",
+    "en": "Rotate the scapula upward; the upper trapezius works less here than in lateral raises. The engine does not show scapular motion."
+   },
+   "sources": [
+    "coratella2020"
+   ],
+   "label": {
+    "pl": "Rotatory łopatki (czworoboczny i zębaty przedni)",
+    "en": "Scapular upward rotators (trapezius and serratus anterior)"
+   }
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle",
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Według badania rola pomijalna: niska aktywność obu części.",
+    "en": "Negligible role according to the study: low activity of both parts."
+   },
+   "sources": [
+    "coratella2020"
+   ],
+   "label": {
+    "pl": "Część barkowa i grzebieniowa naramiennego",
+    "en": "Acromial and spinal parts of deltoid"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Centrują głowę kości ramiennej. Brak danych EMG dla tego ćwiczenia.",
+    "en": "Centre the humeral head. No EMG data for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Równoważy ciężar wysunięty przed ciało, żeby tułów nie pochylał się w przód. Brak danych EMG.",
+    "en": "Balances the load held in front of the body so the trunk does not tip forward. No EMG data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów i hamują bujanie. Brak danych EMG.",
+    "en": "Stiffen the trunk and limit swinging. No EMG data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "extensor_carpi_radialis_longus",
+    "extensor_carpi_radialis_brevis"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają nadgarstek prosto w nachwycie. Brak danych EMG.",
+    "en": "Keep the wrist straight in the overhand grip. No EMG data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki nadgarstka",
+    "en": "Wrist extensors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "coratella2020",
+   "cite": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E. An electromyographic analysis of lateral raise variations and frontal raise in competitive bodybuilders. Int J Environ Res Public Health 2020;17(17):6015.",
+   "url": "https://doi.org/10.3390/ijerph17176015",
+   "evidence": "Full text (PMC7503819): 10 bodybuilders, seated, 8-RM load, RMS normalised to maximal isometric activation. Lateral raise with neutral humerus, concentric phase: medial deltoid about 55%, posterior deltoid about 52%, anterior deltoid about 36%; concentric above eccentric in most muscles. Frontal raise: highest anterior deltoid and clavicular pectoralis major of all tested exercises, medial and posterior deltoid negligible, upper trapezius and triceps low (frontal raise values shown only in a figure)."
+  }
+ ]
+}

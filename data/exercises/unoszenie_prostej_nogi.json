@@ -1,0 +1,497 @@
+{
+ "id": "unoszenie_prostej_nogi",
+ "version": 2,
+ "name": {
+  "pl": "Unoszenie prostej nogi w leżeniu tyłem",
+  "en": "Straight leg raise"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, lewa noga ugięta ze stopą na podłodze. Prawa noga z zablokowanym kolanem i stopą zadartą unosi się do wysokości uda drugiej nogi (ok. 45°) i powoli wraca; lędźwie nie odrywają się od podłogi.",
+  "en": "Lying supine with the left leg bent and its foot on the floor. The right leg, knee locked and foot pulled up, rises to the height of the other thigh (about 45°) and returns slowly; the lower back stays on the floor."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "knee_l",
+   "a": "heell",
+   "b": "sacrum"
+  },
+  {
+   "adjust": "ankle_l",
+   "a": "toel",
+   "b": "heell"
+  },
+  {
+   "adjust": "shoulder",
+   "a": "hands",
+   "b": "sacrum",
+   "offset": 0.02
+  }
+ ],
+ "show": [
+  "hip_r",
+  "knee_r",
+  "ankle_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Unoszenie nogi",
+    "en": "Leg raise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie nogi",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    -4
+   ],
+   [
+    0.1,
+    -4
+   ],
+   [
+    0.45,
+    45
+   ],
+   [
+    0.55,
+    45
+   ],
+   [
+    0.9,
+    -4
+   ],
+   [
+    1,
+    -4
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.1,
+    -10
+   ],
+   [
+    0.45,
+    10
+   ],
+   [
+    0.55,
+    10
+   ],
+   [
+    0.9,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    -30
+   ],
+   [
+    1,
+    -30
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Zgięcie biodra do 45°, czyli do linii uda nogi ugiętej, to typowy zakres ćwiczenia rehabilitacyjnego. Wartość -4° na starcie wynika z ułożenia pięty na podłodze.",
+  "en": "Hip flexion to 45°, level with the thigh of the bent leg, is the usual range of the rehabilitation exercise. The -4° start value follows from the heel resting on the floor."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     21.7
+    ],
+    [
+     0.45,
+     21.7
+    ],
+    [
+     0.55,
+     23.6
+    ],
+    [
+     0.75,
+     23.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "22–24% MVIC (wariant: obie nogi)",
+   "estimate": false,
+   "note": {
+    "pl": "Jedyna głowa czworogłowego, która zgina biodro: unosi nogę i jednocześnie trzyma wyprost kolana. Wartości z unoszenia obu nóg naraz (Kim 2016); przy jednej nodze obciążenie zginaczy tej nogi jest podobne. Aktywniejszy niż w napinaniu czworogłowego (Soderberg 1983).",
+    "en": "The only quadriceps head that flexes the hip: it lifts the leg and holds the knee straight at the same time. Values come from raising both legs together (Kim 2016); with one leg the load on that leg's flexors is similar. More active than in quadriceps setting (Soderberg 1983)."
+   },
+   "sources": [
+    "kim2016",
+    "soderberg1983",
+    "hu2012"
+   ]
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     14
+    ],
+    [
+     0.45,
+     17.6
+    ],
+    [
+     0.55,
+     18.5
+    ],
+    [
+     0.75,
+     18.5
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "18–19% MVIC (wariant: obie nogi)",
+   "estimate": false,
+   "note": {
+    "pl": "Biodrowo-lędźwiowy: główny zginacz biodra. Wartości z elektrod powierzchniowych przy unoszeniu obu nóg (Kim 2016). Według pomiarów igłowych aktywność lędźwiowego większego rośnie do końca zakresu (Okubo 2021).",
+    "en": "Iliopsoas: the main hip flexor. Values from surface electrodes during a double leg raise (Kim 2016). Fine-wire recordings show psoas major activity rising towards end range (Okubo 2021)."
+   },
+   "sources": [
+    "kim2016",
+    "okubo2021",
+    "hu2011"
+   ],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głowy obszerne trzymają kolano w wyproście izometrycznie. Pracują słabiej niż w napinaniu czworogłowego (Soderberg 1983); brak wartości % MVIC w otwartym źródle.",
+    "en": "The vasti hold the knee straight isometrically. They work less than in quadriceps setting (Soderberg 1983); no % MVIC values in the opened source."
+   },
+   "sources": [
+    "soderberg1983"
+   ],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego",
+    "en": "Vasti"
+   }
+  },
+  {
+   "ids": [
+    "sartorius_muscle",
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze biodra. Brak wartości dla tego ćwiczenia.",
+    "en": "Assisting hip flexors. No values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Krawiecki i napinacz powięzi szerokiej",
+    "en": "Sartorius and tensor fasciae latae"
+   }
+  },
+  {
+   "ids": [
+    "adductor_longus",
+    "pectineus_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciel długi włącza się po stronie unoszonej nogi razem ze zginaczami (Hu 2011); grzebieniowy pomaga w zgięciu. Bez wartości % MVIC.",
+    "en": "Adductor longus switches on on the side of the lifted leg together with the flexors (Hu 2011); pectineus assists flexion. No % MVIC values."
+   },
+   "sources": [
+    "hu2011"
+   ],
+   "label": {
+    "pl": "Przywodziciel długi i grzebieniowy",
+    "en": "Adductor longus and pectineus"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Blokuje przodopochylenie miednicy, którą ciągną zginacze biodra. Przy unoszeniu obu nóg 21–25% MVIC (Kim 2016); przy jednej nodze obciążenie jest mniejsze, więc bez krzywej.",
+    "en": "Blocks the anterior pelvic tilt produced by the hip flexors. In a double leg raise 21–25% MVIC (Kim 2016); with one leg the load is lower, so no curve is given."
+   },
+   "sources": [
+    "kim2016",
+    "hu2012"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Boczne mięśnie brzucha pracują obustronnie i dociskają talerze biodrowe do kości krzyżowej; skośny wewnętrzny i poprzeczny najmocniej od połowy unoszenia do początku opuszczania (Okubo 2021).",
+    "en": "The lateral abdominals work on both sides and press the ilia against the sacrum; internal oblique and transversus are most active from mid-raise to early lowering (Okubo 2021)."
+   },
+   "sources": [
+    "hu2012",
+    "okubo2021"
+   ],
+   "label": {
+    "pl": "Mięśnie skośne i poprzeczny brzucha",
+    "en": "Obliques and transversus abdominis"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przeciwna: dwugłowy uda dociska ją do podłoża i równoważy ciągnięcie zginaczy za miednicę (Hu 2012).",
+    "en": "Opposite leg: biceps femoris presses it into the floor and balances the pull of the flexors on the pelvis (Hu 2012)."
+   },
+   "sources": [
+    "hu2012"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "kim2016",
+   "cite": "Kim K, Lee T. Comparison of muscular activities in the abdomen and lower limbs while performing sit-up and leg-raise. J Phys Ther Sci 2016;28(2):491-494.",
+   "url": "https://doi.org/10.1589/jpts.28.491",
+   "evidence": "Unoszenie obu prostych nóg w leżeniu tyłem (3 s w górę, 3 s w dół), faza unoszenia / opuszczania: prosty uda 21,7 ± 11,3 / 23,6 ± 12,4% MVIC, biodrowo-lędźwiowy (elektrody powierzchniowe) 17,6 ± 8,1 / 18,5 ± 10,4%, prosty brzucha 20,7 do 24,7%, skośny zewnętrzny 14,5 / 15,7%."
+  },
+  {
+   "id": "okubo2021",
+   "cite": "Okubo Y, Kaneoka K, Hasebe K, Matsunaga N, Imai A, Hodges PW. Differential activation of psoas major and rectus femoris during active straight leg raise to end range. J Electromyogr Kinesiol 2021;60:102588.",
+   "url": "https://doi.org/10.1016/j.jelekin.2021.102588",
+   "evidence": "9 mężczyzn, elektrody igłowe w lędźwiowym większym: jego aktywność rośnie do końca zakresu zgięcia biodra i w końcowej fazie unoszenia, w zatrzymaniu i na początku opuszczania jest wyższa niż prostego uda; skośny wewnętrzny i poprzeczny brzucha najaktywniejsze od połowy unoszenia do początku opuszczania."
+  },
+  {
+   "id": "hu2012",
+   "cite": "Hu H, Meijer OG, Hodges PW, Bruijn SM, Strijers RL, Nanayakkara PW, van Royen BJ, Wu W, Xia C, van Dieën JH. Understanding the Active Straight Leg Raise (ASLR): an electromyographic study in healthy subjects. Man Ther 2012;17(6):531-537.",
+   "url": "https://doi.org/10.1016/j.math.2012.05.010",
+   "evidence": "W czynnym unoszeniu prostej nogi prosty uda pracuje po stronie unoszonej nogi, dwugłowy uda po stronie przeciwnej, a mięśnie brzucha obustronnie; streszczenie bez wartości % MVIC."
+  },
+  {
+   "id": "hu2011",
+   "cite": "Hu H, Meijer OG, van Dieën JH, Hodges PW, Bruijn SM, Strijers RL, Nanayakkara PW, van Royen BJ, Wu WH, Xia C. Is the psoas a hip flexor in the active straight leg raise? Eur Spine J 2011;20(5):759-765.",
+   "url": "https://doi.org/10.1007/s00586-010-1508-5",
+   "evidence": "17 zdrowych kobiet, elektrody igłowe: biodrowy, prosty uda i przywodziciel długi pracują po stronie unoszonej nogi, lędźwiowy większy po obu stronach; mięśnie włączają się przed początkiem ruchu."
+  },
+  {
+   "id": "soderberg1983",
+   "cite": "Soderberg GL, Cook TM. An electromyographic analysis of quadriceps femoris muscle setting and straight leg raising. Phys Ther 1983;63(9):1434-1438.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6611665/",
+   "evidence": "40 zdrowych osób: prosty uda istotnie aktywniejszy w unoszeniu prostej nogi niż w napinaniu czworogłowego, a obszerny przyśrodkowy, dwugłowy uda i pośladkowy średni aktywniejsze w napinaniu czworogłowego (p < 0,0001); streszczenie bez wartości % MVIC."
+  }
+ ]
+}

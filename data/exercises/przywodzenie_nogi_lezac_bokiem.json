@@ -1,0 +1,683 @@
+{
+ "id": "przywodzenie_nogi_lezac_bokiem",
+ "version": 2,
+ "name": {
+  "pl": "Przywodzenie nogi w leżeniu bokiem",
+  "en": "Side-lying hip adduction"
+ },
+ "summary": {
+  "pl": "Leżenie na lewym boku, górna noga zgięta i oparta stopą o podłogę przed dolną. Dolna prosta noga unosi się w górę (przywiedzenie) o kilkanaście stopni i wraca; miednica i tułów nie obracają się.",
+  "en": "Lying on the left side, the top leg bent with its foot on the floor in front of the bottom leg. The straight bottom leg lifts upward (adduction) by fifteen to twenty degrees and returns; the pelvis and trunk do not rotate."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "lumbarSide",
+   "a": "trochanterl",
+   "b": "shoulderSidel"
+  },
+  {
+   "adjust": "shoulderAbd_l",
+   "a": "handl",
+   "b": "shoulderSidel",
+   "offset": 0.03
+  },
+  {
+   "adjust": "shoulderRot_r",
+   "a": "fingersr",
+   "b": "shoulderSidel",
+   "range": 90,
+   "offset": 0.01
+  },
+  {
+   "adjust": "hipAbd_r",
+   "a": "footr",
+   "b": "trochanterl",
+   "range": 60
+  }
+ ],
+ "show": [
+  "hipAbd_l",
+  "hip_r",
+  "knee_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Przywodzenie",
+    "en": "Adduction"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootRoll": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    180
+   ],
+   [
+    1,
+    180
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "neckSide": [
+   [
+    0,
+    32
+   ],
+   [
+    1,
+    32
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    50
+   ],
+   [
+    1,
+    50
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "wrist_r": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    6
+   ],
+   [
+    0.1,
+    6
+   ],
+   [
+    0.45,
+    -13
+   ],
+   [
+    0.55,
+    -13
+   ],
+   [
+    0.9,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "hipRot_r": [
+   [
+    0,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ]
+ },
+ "anglesSources": [
+  "serner2014"
+ ],
+ "anglesNote": {
+  "pl": "Ułożenie jak w badaniu Serner i in. (2014): noga dolna prosta, górna zgięta ok. 90° w biodrze i kolanie (tu 70° i 90°, stopa na podłodze). Zakres przywiedzenia ok. 20° to typowe maksimum w tej pozycji; wartość dodatnia na starcie wynika z ułożenia nogi na podłodze.",
+  "en": "Set-up as in Serner et al. (2014): bottom leg straight, top leg flexed about 90° at hip and knee (here 70° and 90°, foot on the floor). About 20° of adduction is the usual maximum in this position; the positive start value follows from the leg resting on the floor."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "adductor_longus"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     55
+    ],
+    [
+     0.45,
+     64
+    ],
+    [
+     0.55,
+     64
+    ],
+    [
+     0.72,
+     35.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "60–64% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny mierzony przywodziciel: unosi dolną nogę przeciw grawitacji. Szczyt 60–64% MVIC w dwóch badaniach; średnia z całego powtórzenia to ok. 22% MVIC (Delmore 2014).",
+    "en": "The main measured adductor: lifts the bottom leg against gravity. Peak 60–64% MVIC in two studies; the mean over a whole repetition is about 22% MVIC (Delmore 2014)."
+   },
+   "sources": [
+    "serner2014",
+    "delmore2014"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_brevis",
+    "adductor_magnus"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pracują razem z przywodzicielem długim; leżą głębiej i nie były mierzone w tym ćwiczeniu.",
+    "en": "Work together with adductor longus; they lie deeper and were not measured in this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciel krótki i wielki",
+    "en": "Adductor brevis and magnus"
+   }
+  },
+  {
+   "ids": [
+    "gracilis_muscle",
+    "pectineus_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze przywodziciele biodra. Brak wartości dla tego ćwiczenia.",
+    "en": "Assisting hip adductors. No values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Smukły i grzebieniowy",
+    "en": "Gracilis and pectineus"
+   }
+  },
+  {
+   "ids": [
+    "adductor_longus"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     17
+    ],
+    [
+     0.45,
+     17
+    ],
+    [
+     0.55,
+     17
+    ],
+    [
+     0.78,
+     13.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "17 ± 6% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga górna nie wykonuje ruchu, jej przywodziciel tylko lekko ją stabilizuje (szczyt 17% MVC).",
+    "en": "The top leg does not move; its adductor only lightly stabilises it (peak 17% MVC)."
+   },
+   "sources": [
+    "serner2014"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     22
+    ],
+    [
+     0.45,
+     22
+    ],
+    [
+     0.55,
+     22
+    ],
+    [
+     0.78,
+     17.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "22 ± 3% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Po stronie pracującej nogi stabilizuje staw biodrowy podczas unoszenia.",
+    "en": "On the working side it stabilises the hip joint during the lift."
+   },
+   "sources": [
+    "serner2014"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     14
+    ],
+    [
+     0.45,
+     14
+    ],
+    [
+     0.55,
+     14
+    ],
+    [
+     0.78,
+     11.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "14 ± 3% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Po stronie górnej utrzymuje ustawienie miednicy i zgiętej nogi.",
+    "en": "On the top side it holds the pelvis and the bent leg in place."
+   },
+   "sources": [
+    "serner2014"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     21
+    ],
+    [
+     0.45,
+     21
+    ],
+    [
+     0.55,
+     21
+    ],
+    [
+     0.78,
+     16.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21 ± 3% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Strona górna tułowia pracuje mocniej (21%), bo zapobiega opadaniu miednicy w stronę podłogi.",
+    "en": "The top side of the trunk works harder (21%) because it stops the pelvis sagging towards the floor."
+   },
+   "sources": [
+    "serner2014"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     12
+    ],
+    [
+     0.45,
+     12
+    ],
+    [
+     0.55,
+     12
+    ],
+    [
+     0.78,
+     9.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12 ± 3% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Strona dolna, przy podłodze: niska aktywność.",
+    "en": "Bottom side, next to the floor: low activity."
+   },
+   "sources": [
+    "serner2014"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     13
+    ],
+    [
+     0.45,
+     13
+    ],
+    [
+     0.55,
+     13
+    ],
+    [
+     0.78,
+     10.4
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "5–13% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Niska aktywność stabilizująca: 5% po stronie dolnej, 13% po górnej; krzywa pokazuje wyższą z tych wartości.",
+    "en": "Low stabilising activity: 5% on the bottom side, 13% on the top side; the curve shows the higher value."
+   },
+   "sources": [
+    "serner2014"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "serner2014",
+   "cite": "Serner A, Jakobsen MD, Andersen LL, Hölmich P, Sundstrup E, Thorborg K. EMG evaluation of hip adduction exercises for soccer players: implications for exercise selection in prevention and treatment of groin injuries. Br J Sports Med 2014;48(14):1108-1114.",
+   "url": "https://doi.org/10.1136/bjsports-2012-091746",
+   "evidence": "40 piłkarzy, szczyt EMG w % MVC w przywodzeniu w leżeniu bokiem (noga dolna pracująca / strona górna): przywodziciel długi 64 / 17, pośladkowy średni 22 / 14, skośny zewnętrzny brzucha 12 / 21, prosty brzucha 5 / 13 (błąd standardowy 3 do 6)."
+  },
+  {
+   "id": "delmore2014",
+   "cite": "Delmore RJ, Laudner KG, Torry MR. Adductor longus activation during common hip exercises. J Sport Rehabil 2014;23(2):79-87.",
+   "url": "https://doi.org/10.1123/jsr.2012-0046",
+   "evidence": "24 aktywne osoby: przywodziciel długi w przywodzeniu w leżeniu bokiem, szczyt 60,1 ± 16,2% MVIC, średnia z powtórzenia 22,4 ± 5,5% MVIC; najwięcej spośród 6 ćwiczeń."
+  }
+ ]
+}

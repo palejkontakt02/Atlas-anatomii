@@ -1,0 +1,297 @@
+{
+ "id": "pompki_w_podporze_tylem",
+ "version": 2,
+ "name": {
+  "pl": "Pompki w podporze tyłem na ławce",
+  "en": "Bench dips"
+ },
+ "summary": {
+  "pl": "Podpór tyłem: dłonie na krawędzi ławki za plecami, nogi wyprostowane, pięty na podłodze. Ciało opuszcza się pionowo tuż przed ławką przez zgięcie łokci do ok. 90°, łokcie idą w tył, po czym wraca do wyprostu. Ruch wymaga dużego wyprostu w barkach, więc głębokość trzeba dobrać do ich ruchomości.",
+  "en": "Reverse support: hands on the edge of a bench behind the back, legs straight, heels on the floor. The body is lowered straight down just in front of the bench by bending the elbows to about 90° with the elbows pointing back, then pressed up to straight arms. The movement needs a lot of shoulder extension, so depth should match shoulder mobility."
+ },
+ "category": "ramiona",
+ "status": "do_weryfikacji",
+ "duration": 3.5,
+ "support": {
+  "type": "floor",
+  "platforms": [
+   {
+    "points": [
+     "hands"
+    ],
+    "height": 0.42
+   }
+  ]
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "hip",
+   "a": "handl",
+   "b": "heell",
+   "offset": 0.42
+  }
+ ],
+ "equipment": [],
+ "show": [
+  "elbow",
+  "shoulder",
+  "hip"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.55,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wypychanie",
+    "en": "Pressing up"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -6
+   ],
+   [
+    0.1,
+    -6
+   ],
+   [
+    0.33,
+    0.0
+   ],
+   [
+    0.55,
+    6
+   ],
+   [
+    0.72,
+    0.0
+   ],
+   [
+    0.9,
+    -6
+   ],
+   [
+    1,
+    -6
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    55
+   ],
+   [
+    0.1,
+    55
+   ],
+   [
+    0.33,
+    70.0
+   ],
+   [
+    0.55,
+    85
+   ],
+   [
+    0.72,
+    70.0
+   ],
+   [
+    0.9,
+    55
+   ],
+   [
+    1,
+    55
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -22
+   ],
+   [
+    0.1,
+    -22
+   ],
+   [
+    0.33,
+    -50.0
+   ],
+   [
+    0.55,
+    -78
+   ],
+   [
+    0.72,
+    -50.0
+   ],
+   [
+    0.9,
+    -22
+   ],
+   [
+    1,
+    -22
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    4
+   ],
+   [
+    0.1,
+    4
+   ],
+   [
+    0.33,
+    48.0
+   ],
+   [
+    0.55,
+    92
+   ],
+   [
+    0.72,
+    48.0
+   ],
+   [
+    0.9,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -75
+   ],
+   [
+    0.1,
+    -75
+   ],
+   [
+    0.33,
+    -77.5
+   ],
+   [
+    0.55,
+    -80
+   ],
+   [
+    0.72,
+    -77.5
+   ],
+   [
+    0.9,
+    -75
+   ],
+   [
+    1,
+    -75
+   ]
+  ]
+ },
+ "muscles": [],
+ "sources": []
+}

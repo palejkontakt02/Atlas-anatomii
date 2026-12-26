@@ -3,60 +3,74 @@
  "version": 2,
  "name": {
   "pl": "Wznosy hantli bokiem",
-  "en": "Dumbbell lateral raise"
+  "en": "Lateral raise"
  },
  "summary": {
-  "pl": "",
-  "en": ""
+  "pl": "Stojąc, lekko ugięte łokcie; ramiona unoszone bokiem do poziomu barków, kciuki w przód, bez bujania tułowiem i unoszenia barków.",
+  "en": "Standing with slightly bent elbows; arms are raised sideways to shoulder height, thumbs forward, no trunk swing and no shrugging."
  },
  "category": "barki",
  "status": "do_weryfikacji",
  "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
  "equipment": [
   {
-   "type": "dumbbells",
-   "grip": "neutral"
+   "type": "dumbbells"
   }
  ],
  "show": [
-  "shoulderAbd"
+  "shoulderAbd",
+  "elbow"
  ],
  "phases": [
   {
    "id": "start",
    "name": {
-    "pl": "Start",
-    "en": "Start"
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
    },
    "from": 0,
    "to": 0.1,
    "contraction": "none"
   },
   {
-   "id": "up",
+   "id": "raise",
    "name": {
     "pl": "Unoszenie",
-    "en": "Lifting"
+    "en": "Raise"
    },
    "from": 0.1,
    "to": 0.5,
    "contraction": "concentric"
   },
   {
-   "id": "down",
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie u góry",
+    "en": "Top hold"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
    "name": {
     "pl": "Opuszczanie",
     "en": "Lowering"
    },
-   "from": 0.5,
+   "from": 0.58,
    "to": 0.9,
    "contraction": "eccentric"
   },
   {
    "id": "end",
    "name": {
-    "pl": "Koniec",
-    "en": "End"
+    "pl": "Pozycja końcowa",
+    "en": "End position"
    },
    "from": 0.9,
    "to": 1,
@@ -67,63 +81,529 @@
   "shoulderAbd": [
    [
     0,
-    5
+    6.0
    ],
    [
     0.1,
-    5
+    6.0
+   ],
+   [
+    0.2,
+    24.5
+   ],
+   [
+    0.3,
+    43.0
+   ],
+   [
+    0.4,
+    61.5
    ],
    [
     0.5,
-    90
+    80.0
+   ],
+   [
+    0.58,
+    80.0
+   ],
+   [
+    0.66,
+    61.5
+   ],
+   [
+    0.74,
+    43.0
+   ],
+   [
+    0.82,
+    24.5
    ],
    [
     0.9,
-    5
+    6.0
    ],
    [
     1,
-    5
+    6.0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    4.0
+   ],
+   [
+    0.1,
+    4.0
+   ],
+   [
+    0.2,
+    5.5
+   ],
+   [
+    0.3,
+    7.0
+   ],
+   [
+    0.4,
+    8.5
+   ],
+   [
+    0.5,
+    10.0
+   ],
+   [
+    0.58,
+    10.0
+   ],
+   [
+    0.66,
+    8.5
+   ],
+   [
+    0.74,
+    7.0
+   ],
+   [
+    0.82,
+    5.5
+   ],
+   [
+    0.9,
+    4.0
+   ],
+   [
+    1,
+    4.0
    ]
   ],
   "elbow": [
    [
     0,
-    10
-   ],
-   [
-    0.1,
-    10
-   ],
-   [
-    0.5,
-    10
-   ],
-   [
-    0.9,
-    10
+    12
    ],
    [
     1,
-    10
+    12
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    95.0
+   ],
+   [
+    0.1,
+    95.0
+   ],
+   [
+    0.2,
+    96.2
+   ],
+   [
+    0.3,
+    97.5
+   ],
+   [
+    0.4,
+    98.8
+   ],
+   [
+    0.5,
+    100.0
+   ],
+   [
+    0.58,
+    100.0
+   ],
+   [
+    0.66,
+    98.8
+   ],
+   [
+    0.74,
+    97.5
+   ],
+   [
+    0.82,
+    96.2
+   ],
+   [
+    0.9,
+    95.0
+   ],
+   [
+    1,
+    95.0
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
    ]
   ]
+ },
+ "anglesNote": {
+  "pl": "Zakres do poziomu barków (ok. 80° odwiedzenia w silniku, bo ramię w spoczynku wisi lekko odwiedzione), łokieć stale ugięty ok. 12°. Badanie Coratelli: unoszenie do 90°, siedząc.",
+  "en": "Range up to shoulder height (about 80° of abduction in the engine, because the resting arm hangs slightly abducted), elbow held at about 12°. Coratella et al.: raise to 90°, seated."
  },
  "muscles": [
   {
    "ids": [
-    "acromial_part_of_deltoid_muscle",
-    "clavicular_part_of_deltoid_muscle",
-    "scapular_spinal_part_of_deltoid_muscle"
+    "acromial_part_of_deltoid_muscle"
    ],
    "role": "main",
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0
+    ],
+    [
+     0.2,
+     27.5
+    ],
+    [
+     0.35,
+     49.5
+    ],
+    [
+     0.5,
+     55
+    ],
+    [
+     0.58,
+     55
+    ],
+    [
+     0.66,
+     38
+    ],
+    [
+     0.8,
+     22.8
+    ],
+    [
+     0.9,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "range": "ok. 55% MVIC (faza koncentryczna)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny odwodziciel ramienia. Średnia z fazy unoszenia ok. 55% maksymalnej aktywacji (siedząc, 8RM, kulturyści); w opuszczaniu mniej. Kształt krzywej przyjęty.",
+    "en": "Main abductor of the arm. Mean over the lifting phase about 55% of maximal activation (seated, 8-RM, bodybuilders); lower while lowering. Curve shape assumed."
+   },
+   "sources": [
+    "coratella2020"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0
+    ],
+    [
+     0.2,
+     26.0
+    ],
+    [
+     0.35,
+     46.8
+    ],
+    [
+     0.5,
+     52
+    ],
+    [
+     0.58,
+     52
+    ],
+    [
+     0.66,
+     36
+    ],
+    [
+     0.8,
+     21.6
+    ],
+    [
+     0.9,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "range": "ok. 52% MVIC (faza koncentryczna)",
+   "estimate": false,
+   "note": {
+    "pl": "Pomaga odwodzić i trzyma ramię w płaszczyźnie czołowej; w badaniu ok. 52%, prawie tyle co część barkowa. Kształt krzywej przyjęty.",
+    "en": "Helps abduct and keeps the arm in the frontal plane; about 52% in the study, nearly as much as the acromial part. Curve shape assumed."
+   },
+   "sources": [
+    "coratella2020"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0
+    ],
+    [
+     0.2,
+     18.0
+    ],
+    [
+     0.35,
+     32.4
+    ],
+    [
+     0.5,
+     36
+    ],
+    [
+     0.58,
+     36
+    ],
+    [
+     0.66,
+     34
+    ],
+    [
+     0.8,
+     20.4
+    ],
+    [
+     0.9,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "range": "ok. 36% MVIC (faza koncentryczna)",
+   "estimate": false,
+   "note": {
+    "pl": "Pomaga odwodzić; ok. 36% przy neutralnej rotacji, więcej przy kciukach w górę (ok. 80%). Kształt krzywej przyjęty.",
+    "en": "Helps abduct; about 36% with neutral rotation, more with thumbs up (about 80%). Curve shape assumed."
+   },
+   "sources": [
+    "coratella2020"
+   ]
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle"
+   ],
+   "role": "synergist",
    "estimate": true,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Zaczyna odwodzenie i dociska głowę kości ramiennej. Mięsień głęboki, brak danych z EMG powierzchniowego.",
+    "en": "Starts abduction and compresses the humeral head. Deep muscle, no surface EMG data."
    },
    "sources": []
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     0.1,
+     0.0
+    ],
+    [
+     0.2,
+     48.5
+    ],
+    [
+     0.35,
+     87.3
+    ],
+    [
+     0.5,
+     97
+    ],
+    [
+     0.58,
+     97
+    ],
+    [
+     0.66,
+     68
+    ],
+    [
+     0.8,
+     40.8
+    ],
+    [
+     0.9,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "range": "97 ± 6% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Unosi i obraca łopatkę. Wartość z badania kobiet z bólem karku (3–10 kg): 97 ± 6% MVC, czyli bardzo wysoka; u osób wytrenowanych zwykle niższa. Kształt krzywej przyjęty.",
+    "en": "Elevates and rotates the scapula. Value from a study of women with neck pain (3–10 kg): 97 ± 6% MVC, which is very high; usually lower in trained lifters. Curve shape assumed."
+   },
+   "sources": [
+    "andersen2008",
+    "coratella2020"
+   ]
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Obracają łopatkę ku górze razem z górną częścią czworobocznego. Silnik nie pokazuje ruchu łopatki. Brak wartości liczbowych.",
+    "en": "Rotate the scapula upward together with the upper trapezius. The engine does not show scapular motion. No numeric values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zębaty przedni i dolna część czworobocznego",
+    "en": "Serratus anterior and lower trapezius"
+   }
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Centrują głowę kości ramiennej w panewce. Brak danych EMG dla tego ćwiczenia.",
+    "en": "Centre the humeral head in the socket. No EMG data for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzyma stały kąt łokcia. Badany, ale wartość tylko na wykresie.",
+    "en": "Holds the elbow angle. Measured, but the value is shown only in a figure."
+   },
+   "sources": [
+    "coratella2020"
+   ]
+  },
+  {
+   "ids": [
+    "extensor_carpi_radialis_longus",
+    "extensor_carpi_radialis_brevis"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają nadgarstek prosto pod ciężarem hantli. Brak danych EMG.",
+    "en": "Keep the wrist straight under the dumbbell. No EMG data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki nadgarstka",
+    "en": "Wrist extensors"
+   }
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "id": "coratella2020",
+   "cite": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E. An electromyographic analysis of lateral raise variations and frontal raise in competitive bodybuilders. Int J Environ Res Public Health 2020;17(17):6015.",
+   "url": "https://doi.org/10.3390/ijerph17176015",
+   "evidence": "Full text (PMC7503819): 10 bodybuilders, seated, 8-RM load, RMS normalised to maximal isometric activation. Lateral raise with neutral humerus, concentric phase: medial deltoid about 55%, posterior deltoid about 52%, anterior deltoid about 36%; concentric above eccentric in most muscles. Frontal raise: highest anterior deltoid and clavicular pectoralis major of all tested exercises, medial and posterior deltoid negligible, upper trapezius and triceps low (frontal raise values shown only in a figure)."
+  },
+  {
+   "id": "andersen2008",
+   "cite": "Andersen LL, Kjaer M, Andersen CH, Hansen PB, Zebis MK, Hansen K, Sjøgaard G. Muscle activation during selected strength exercises in women with chronic neck muscle pain. Phys Ther 2008;88(6):703–711.",
+   "url": "https://doi.org/10.2522/ptj.20070304",
+   "evidence": "Abstract: 12 women with trapezius myalgia, loads 3–10 kg; trapezius EMG in the lateral raise 97 ± 6% of MVC (shrug 102 ± 11%, upright row 85 ± 5%)."
+  }
+ ]
 }

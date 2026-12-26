@@ -1,0 +1,238 @@
+{
+ "id": "prostowanie_ramion_na_wyciagu",
+ "version": 2,
+ "name": {
+  "pl": "Prostowanie ramion na wyciągu",
+  "en": "Triceps pushdown"
+ },
+ "summary": {
+  "pl": "Stanie przodem do wyciągu górnego, tułów lekko pochylony, łokcie przy bokach. Drążek trzymany nachwytem idzie od wysokości klatki w dół do pełnego wyprostu łokci, ramiona pozostają nieruchome. Linka i wyciąg nie są rysowane, widać tylko drążek w dłoniach.",
+  "en": "Standing facing a high pulley, trunk slightly inclined, elbows at the sides. The bar, held overhand, travels from chest height down to full elbow extension while the upper arms stay still. The cable and machine are not drawn, only the bar in the hands."
+ },
+ "category": "ramiona",
+ "status": "do_weryfikacji",
+ "duration": 3.5,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "cable"
+  },
+  {
+   "type": "bar",
+   "length": 0.5
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Prostowanie łokci",
+    "en": "Pressing down"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w wyproście",
+    "en": "Lockout hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "trunk": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.45,
+    2
+   ],
+   [
+    0.55,
+    2
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    115
+   ],
+   [
+    0.1,
+    115
+   ],
+   [
+    0.45,
+    4
+   ],
+   [
+    0.55,
+    4
+   ],
+   [
+    0.9,
+    115
+   ],
+   [
+    1,
+    115
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ]
+ },
+ "muscles": [],
+ "sources": []
+}

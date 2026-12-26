@@ -1,0 +1,460 @@
+{
+ "id": "uginanie_kolan_lezac",
+ "version": 2,
+ "name": {
+  "pl": "Uginanie kolan leżąc przodem",
+  "en": "Prone leg curl"
+ },
+ "summary": {
+  "pl": "Leżenie przodem na ławce maszyny, kolana tuż za krawędzią, wałek nad piętami (maszyna nierysowana), dłonie na uchwytach z przodu. Uginanie kolan do ok. 120°, biodra cały czas dociśnięte do ławki, potem powolne opuszczenie prawie do wyprostu.",
+  "en": "Lie face down on the machine bench with the knees just past its edge, the roller above the heels (machine not drawn), hands on the front handles. Curl the knees to about 120° keeping the hips pressed into the bench, then lower slowly almost to full extension."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.55,
+  "points": [
+   "pelvisFront",
+   "chest",
+   "kneel",
+   "kneer"
+  ]
+ },
+ "pin": "pelvis",
+ "equipment": [
+  {
+   "type": "machine"
+  }
+ ],
+ "show": [
+  "knee",
+  "hip"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Uginanie",
+    "en": "Curl"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Szczyt",
+    "en": "Top"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    -6
+   ],
+   [
+    1,
+    -6
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.45,
+    120
+   ],
+   [
+    0.55,
+    120
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    50
+   ],
+   [
+    1,
+    50
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Zakres kolana 8°–120° i lekkie zgięcie bioder (12°) jak na typowej ławce łamanej, przyjęte bez źródła pomiarowego.",
+  "en": "Knee range 8°–120° and slight hip flexion (12°) as on a typical angled bench, assumed without a measurement source."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "semitendinosus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     47
+    ],
+    [
+     0.3,
+     86
+    ],
+    [
+     0.45,
+     69
+    ],
+    [
+     0.55,
+     64
+    ],
+    [
+     0.72,
+     52
+    ],
+    [
+     0.84,
+     31
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 77–86% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Najaktywniejszy z mierzonych zginaczy kolana w tym ćwiczeniu: szczyt 86% MVIC przy 8 RM (77–79% przy 16–24 RM). Faza ekscentryczna przyjęta jako ok. 60% koncentrycznej, zgodnie z proporcją z badania HD-EMG.",
+    "en": "The most active of the recorded knee flexors here: peak 86% MVIC at 8 RM (77–79% at 16–24 RM). The eccentric phase is set to about 60% of the concentric one, following the ratio in the HD-EMG study."
+   },
+   "sources": [
+    "krommes2021",
+    "hegyi2019",
+    "beuchat2019"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     37
+    ],
+    [
+     0.3,
+     68
+    ],
+    [
+     0.45,
+     54
+    ],
+    [
+     0.55,
+     51
+    ],
+    [
+     0.72,
+     41
+    ],
+    [
+     0.84,
+     25
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 64–68% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Szczyt 68% MVIC przy 8 RM (64–65% przy 16–24 RM), przy ok. 75° zgięcia kolana. Faza ekscentryczna przyjęta jako ok. 60% koncentrycznej.",
+    "en": "Peak 68% MVIC at 8 RM (64–65% at 16–24 RM), at about 75° of knee flexion. The eccentric phase is set to about 60% of the concentric one."
+   },
+   "sources": [
+    "krommes2021",
+    "hegyi2019"
+   ]
+  },
+  {
+   "ids": [
+    "semimembranosus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przyśrodkowy zginacz kolana pracujący razem z półścięgnistym; w otwartych badaniach nie był mierzony osobno. Rotacja stopy do wewnątrz zwiększa udział grupy przyśrodkowej.",
+    "en": "Medial knee flexor working with semitendinosus; not recorded separately in the studies opened. Turning the foot inward raises the share of the medial group."
+   },
+   "sources": [
+    "beuchat2019"
+   ]
+  },
+  {
+   "ids": [
+    "short_head_of_biceps_femoris"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Jednostawowy zginacz kolana, niezależny od ustawienia biodra; brak pomiarów w tym ćwiczeniu.",
+    "en": "Single-joint knee flexor, independent of hip position; no recordings for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Brzuchaty łydki przechodzi nad kolanem i pomaga je zginać, mocniej przy stopie zgiętej grzbietowo.",
+    "en": "Gastrocnemius crosses the knee and helps flex it, more so with the foot dorsiflexed."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień brzuchaty łydki",
+    "en": "Gastrocnemius"
+   }
+  },
+  {
+   "ids": [
+    "gracilis_muscle",
+    "sartorius_muscle",
+    "popliteus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Smukły, krawiecki i podkolanowy: pomocnicze zginacze kolana.",
+    "en": "Gracilis, sartorius and popliteus: accessory knee flexors."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pomocnicze zginacze kolana",
+    "en": "Accessory knee flexors"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagonista: rozciągany przy uginaniu; prosty uda napina się, gdy biodra odrywają się od ławki.",
+    "en": "Antagonist: stretched during the curl; rectus femoris tightens when the hips lift off the bench."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień czworogłowy uda",
+    "en": "Quadriceps"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pośladkowy wielki i prostownik grzbietu dociskają miednicę do ławki i trzymają odcinek lędźwiowy.",
+    "en": "Gluteus maximus and erector spinae press the pelvis into the bench and hold the lumbar spine."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy wielki i prostownik grzbietu",
+    "en": "Gluteus maximus and erector spinae"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "krommes2021",
+   "cite": "Krommes K, Jakobsen MD, Bandholm T, Andersen LL, Zebis M, Shield A, Hölmich P, Thorborg K. Cross-sectional Study of EMG and EMG Rise During Fast and Slow Hamstring Exercises. Int J Sports Phys Ther 2021;16(4):1033–1042.",
+   "url": "https://doi.org/10.26603/001c.25364",
+   "evidence": "Uginanie kolan leżąc przodem, szczyt EMG: głowa długa dwugłowego uda 68% MVIC przy 8 RM (95% CI 60–76), 64,8% przy 16 RM, 64% przy 24 RM; półścięgnisty 85,9% (67–105), 79,1%, 76,7%; szczyt głowy długiej przy ok. 75° zgięcia kolana."
+  },
+  {
+   "id": "hegyi2019",
+   "cite": "Hegyi A, Csala D, Péter A, Finni T, Cronin NJ. High-density electromyography activity in various hamstring exercises. Scand J Med Sci Sports 2019.",
+   "url": "https://doi.org/10.1111/sms.13303",
+   "evidence": "19 sportowców, 9 ćwiczeń: uginania kolan należały do ćwiczeń o najwyższej aktywności mięśni kulszowo-goleniowych, 40–54% MVIC w fazie ekscentrycznej i 69–85% w koncentrycznej; w uginaniu leżąc półścięgnisty nieco aktywniejszy od głowy długiej dwugłowego."
+  },
+  {
+   "id": "beuchat2019",
+   "cite": "Beuchat A, Maffiuletti NA. Foot rotation influences the activity of medial and lateral hamstrings during conventional rehabilitation exercises in patients following anterior cruciate ligament reconstruction. Phys Ther Sport 2019;39:69–75.",
+   "url": "https://doi.org/10.1016/j.ptsp.2019.06.010",
+   "evidence": "Uginanie kolan leżąc przodem, 20 pacjentów po rekonstrukcji ACL: rotacja wewnętrzna stopy zwiększa aktywność przyśrodkowych kulszowo-goleniowych o 8,7 punktu proc. MVC (koncentrycznie) i 5,9 (ekscentrycznie), rotacja zewnętrzna zmniejsza o 5,8 i 5,2."
+  }
+ ]
+}

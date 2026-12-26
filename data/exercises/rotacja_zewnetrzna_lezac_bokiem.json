@@ -1,0 +1,596 @@
+{
+ "id": "rotacja_zewnetrzna_lezac_bokiem",
+ "version": 2,
+ "name": {
+  "pl": "Rotacja zewnętrzna w leżeniu bokiem",
+  "en": "Side-lying external rotation"
+ },
+ "summary": {
+  "pl": "Leżenie na boku, górna ręka z hantlem: łokieć zgięty 90° oparty o bok tułowia, przedramię unosi się od brzucha w stronę sufitu i wolno wraca. Łokieć nie odrywa się od tułowia, tułów nie odchyla się w tył. Pokazana prawa ręka.",
+  "en": "Lying on the side, top arm holding a dumbbell: elbow bent 90° resting on the side of the trunk, the forearm lifts from the belly toward the ceiling and returns slowly. The elbow stays on the trunk and the trunk does not roll back. Right arm shown."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "lumbarSide",
+   "a": "trochanterl",
+   "b": "shoulderSidel"
+  }
+ ],
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "side": "r"
+  }
+ ],
+ "show": [
+  "shoulderRot_r",
+  "elbow_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "work",
+   "name": {
+    "pl": "Unoszenie przedramienia",
+    "en": "Lifting the forearm"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "return",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootRoll": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderRot_r": [
+   [
+    0,
+    -60
+   ],
+   [
+    0.1,
+    -60
+   ],
+   [
+    0.45,
+    35
+   ],
+   [
+    0.55,
+    35
+   ],
+   [
+    0.9,
+    -60
+   ],
+   [
+    1,
+    -60
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    180
+   ],
+   [
+    1,
+    180
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "neckSide": [
+   [
+    0,
+    32
+   ],
+   [
+    1,
+    32
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    7
+   ],
+   [
+    1,
+    7
+   ]
+  ]
+ },
+ "anglesSources": [
+  "reinold2004"
+ ],
+ "anglesNote": {
+  "pl": "Ramię przy 0° odwiedzenia jak w badaniu Reinolda i in.; zakres rotacji (od przedramienia przy brzuchu do ok. 35° ponad poziom) przyjęty, bez pomiaru. Dolna ręka wyciągnięta pod głową.",
+  "en": "Arm at 0° of abduction as in Reinold et al.; the rotation range (from forearm at the belly to about 35° above horizontal) is assumed, not measured. The bottom arm is stretched out under the head."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "main",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     27.9
+    ],
+    [
+     0.32,
+     49.6
+    ],
+    [
+     0.45,
+     62
+    ],
+    [
+     0.55,
+     55.8
+    ],
+    [
+     0.68,
+     37.2
+    ],
+    [
+     0.8,
+     18.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "62 ± 13% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny rotator zewnętrzny; w tym ćwiczeniu najwyższa aktywność spośród siedmiu badanych ćwiczeń rotacji zewnętrznej.",
+    "en": "Main external rotator; the highest activity among seven external rotation exercises tested."
+   },
+   "sources": [
+    "reinold2004"
+   ]
+  },
+  {
+   "ids": [
+    "teres_minor_muscle"
+   ],
+   "role": "main",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     30.2
+    ],
+    [
+     0.32,
+     53.6
+    ],
+    [
+     0.45,
+     67
+    ],
+    [
+     0.55,
+     60.3
+    ],
+    [
+     0.68,
+     40.2
+    ],
+    [
+     0.8,
+     20.1
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "67 ± 34% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Rotator zewnętrzny, tu również najwyższa aktywność spośród badanych ćwiczeń.",
+    "en": "External rotator, also the highest activity among the exercises tested."
+   },
+   "sources": [
+    "reinold2004"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     23.4
+    ],
+    [
+     0.32,
+     41.6
+    ],
+    [
+     0.45,
+     52
+    ],
+    [
+     0.55,
+     46.8
+    ],
+    [
+     0.68,
+     31.2
+    ],
+    [
+     0.8,
+     15.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "52 ± 42% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Tylna część naramiennego wspomaga rotację zewnętrzną i utrzymuje ramię przy tułowiu.",
+    "en": "The posterior deltoid assists external rotation and keeps the arm at the side."
+   },
+   "sources": [
+    "reinold2004"
+   ]
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     22.9
+    ],
+    [
+     0.32,
+     40.8
+    ],
+    [
+     0.45,
+     51
+    ],
+    [
+     0.55,
+     45.9
+    ],
+    [
+     0.68,
+     30.6
+    ],
+    [
+     0.8,
+     15.3
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "51 ± 47% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Dociska głowę kości ramiennej do panewki podczas rotacji.",
+    "en": "Presses the humeral head into the socket during rotation."
+   },
+   "sources": [
+    "reinold2004"
+   ]
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     16.2
+    ],
+    [
+     0.32,
+     28.8
+    ],
+    [
+     0.45,
+     36
+    ],
+    [
+     0.55,
+     32.4
+    ],
+    [
+     0.68,
+     21.6
+    ],
+    [
+     0.8,
+     10.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "36 ± 23% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Środkowa część naramiennego utrzymuje ramię przeciw sile ciężkości.",
+    "en": "The middle deltoid holds the arm against gravity."
+   },
+   "sources": [
+    "reinold2004"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają i przytrzymują łopatkę. Brak wartości % MVIC; w badaniu z inną normalizacją właśnie w leżeniu bokiem ich aktywność była najwyższa spośród ćwiczeń rotacji zewnętrznej.",
+    "en": "Retract and hold the scapula. No % MVIC values; a study using a different normalisation found their highest activity among external rotation exercises in side-lying."
+   },
+   "sources": [
+    "alizadehkhaiyat2015er"
+   ],
+   "label": {
+    "pl": "Czworoboczny środkowy i równoległoboczne",
+    "en": "Middle trapezius and rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dolna część czworobocznego stabilizuje łopatkę. Brak wartości % MVIC dla tego ćwiczenia.",
+    "en": "The lower trapezius stabilises the scapula. No % MVIC values for this exercise."
+   },
+   "sources": [
+    "alizadehkhaiyat2015er"
+   ]
+  },
+  {
+   "ids": [
+    "subscapularis_muscle"
+   ],
+   "role": "antagonist",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rotator wewnętrzny: współpracuje w centrowaniu głowy kości ramiennej i hamuje ruch w górnym położeniu. Brak wartości % MVIC.",
+    "en": "Internal rotator: helps centre the humeral head and brakes the movement at the top. No % MVIC values."
+   },
+   "sources": [
+    "alizadehkhaiyat2015er"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "reinold2004",
+   "cite": "Reinold MM, Wilk KE, Fleisig GS, Zheng N, Barrentine SW, Chmielewski T, Cody RC, Jameson GG, Andrews JR. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther 2004;34(7):385–394.",
+   "url": "https://doi.org/10.2519/jospt.2004.34.7.385",
+   "evidence": "Szczytowe % MVIC (elektrody igłowe, 10 osób): rotacja zewnętrzna w leżeniu bokiem: podgrzebieniowy 62 ± 13, obły mniejszy 67 ± 34, nadgrzebieniowy 51 ± 47, naramienny tylny 52 ± 42, środkowy 36 ± 23; stojąc przy 0° odwiedzenia bez wałka i z wałkiem: obły mniejszy 34 i 46, nadgrzebieniowy 41 i 41, naramienny tylny 27 i 31, środkowy 11 i 11; podgrzebieniowy w tych dwóch wariantach ok. 40 i 50 (pełna tabela 1 odczytana z przedruku)."
+  },
+  {
+   "id": "alizadehkhaiyat2015er",
+   "cite": "Alizadehkhaiyat O, Hawkes DH, Kemp GJ, Frostick SP. Electromyographic analysis of the shoulder girdle musculature during external rotation exercises. Orthop J Sports Med 2015;3(11):2325967115613988.",
+   "url": "https://doi.org/10.1177/2325967115613988",
+   "evidence": "Średnia aktywność jako % EMG przy maksymalnej izometrycznej rotacji zewnętrznej (nie % MVIC danego mięśnia), ciężarek 1 kg: w leżeniu bokiem z wałkiem czworoboczny środkowy 67,9, równoległoboczny 81,5, czworoboczny dolny 61,6, podłopatkowy 85,6; stojąc przy 0°: piersiowy większy 62–70, czworoboczny górny 32."
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "id": "wyciskanie_wasko",
+ "version": 2,
+ "name": {
+  "pl": "Wyciskanie sztangi wąsko leżąc",
+  "en": "Close-grip bench press"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem na ławce, sztanga trzymana nachwytem na szerokość barków. Sztanga opuszcza się do dolnej części mostka z łokciami prowadzonymi blisko tułowia i wraca do wyprostu łokci nad barkami.",
+  "en": "Lying supine on a bench, the bar held overhand at shoulder width. The bar is lowered to the lower sternum with the elbows kept close to the trunk and pressed back to straight elbows above the shoulders."
+ },
+ "category": "ramiona",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.42
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "scapulal",
+   "b": "feet",
+   "offset": 0.42,
+   "range": 60
+  }
+ ],
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder",
+  "shoulderAbd"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie sztangi",
+    "en": "Lowering the bar"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wyciskanie",
+    "en": "Pressing"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    88
+   ],
+   [
+    0.1,
+    88
+   ],
+   [
+    0.3,
+    40
+   ],
+   [
+    0.5,
+    -12
+   ],
+   [
+    0.7,
+    40
+   ],
+   [
+    0.9,
+    88
+   ],
+   [
+    1,
+    88
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    2
+   ],
+   [
+    0.1,
+    2
+   ],
+   [
+    0.3,
+    12
+   ],
+   [
+    0.5,
+    22
+   ],
+   [
+    0.7,
+    12
+   ],
+   [
+    0.9,
+    2
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.3,
+    0.0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.7,
+    0.0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.3,
+    62
+   ],
+   [
+    0.5,
+    105
+   ],
+   [
+    0.7,
+    62
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ]
+ },
+ "muscles": [],
+ "sources": []
+}

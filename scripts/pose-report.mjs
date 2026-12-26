@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import * as THREE from 'three';
 import { parseExercise, poseAngles, validateExercise, phaseAt } from '../src/exercise/exercise-data.js';
 import { parseStructures } from '../src/structures.js';
-import { createRig, createSupport, applyPose, contactHeights, contactWorld } from '../src/exercise/pose.js';
+import { createRig, createSupport, applyPose, contactHeights, contactWorld, groupY as poseGroupY } from '../src/exercise/pose.js';
 
 const file = process.argv[2];
 if (!file) { console.error('użycie: node scripts/pose-report.mjs data/exercises/<id>.json'); process.exit(2); }
@@ -61,10 +61,7 @@ for (const t of times) {
   frames.push({ t, phase: phaseAt(ex, Math.min(t, 0.9999)).id, joints });
 }
 function LIMB(A, k) { return A[k] ?? A[`${k}_l`]; }
-function groupY(name) {
-  const G = { feet: ['heell', 'heelr', 'balll', 'ballr'], footl: ['heell', 'balll'], footr: ['heelr', 'ballr'], toes: ['toel', 'toer'], hands: ['handl', 'handr'], knees: ['kneel', 'kneer'], pelvis: ['sacrum', 'pelvisFront'], seat: ['ischiuml', 'ischiumr'] }[name] || [name];
-  return G.reduce((a, n) => a + contactWorld(rig, n, v).y, 0) / G.length;
-}
+function groupY(name) { return poseGroupY(rig, name); }
 console.log(errors.length || warnings ? `RAZEM: ${errors.length} błędów danych, ${warnings} ostrzeżeń` : 'OK: brak błędów i ostrzeżeń');
 if (arg('--json')) fs.writeFileSync(arg('--json'), JSON.stringify({ id: ex.id, name: ex.name.pl, support: state.support, platforms: state.platforms, frames }));
 process.exit(errors.length ? 1 : 0);

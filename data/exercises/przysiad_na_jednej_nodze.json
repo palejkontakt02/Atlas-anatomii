@@ -1,0 +1,612 @@
+{
+ "id": "przysiad_na_jednej_nodze",
+ "version": 2,
+ "name": {
+  "pl": "Przysiad na jednej nodze (pistolet)",
+  "en": "Pistol squat"
+ },
+ "summary": {
+  "pl": "Pełny przysiad na jednej nodze (tu lewej): wolna noga wyprostowana przed sobą nad podłogą, ręce w przód dla równowagi. Wymaga dużego zgięcia grzbietowego stopy i zaokrąglenia odcinka lędźwiowego w dole.",
+  "en": "Full squat on one leg (here the left): the free leg stays straight in front above the floor, arms reach forward for balance. Needs large ankle dorsiflexion and some lumbar rounding at the bottom."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 6.0,
+ "pin": "footl",
+ "show": [
+  "hip_l",
+  "knee_l",
+  "ankle_l",
+  "hip_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Zejście",
+    "en": "Descent"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół przysiadu",
+    "en": "Bottom"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wstawanie",
+    "en": "Ascent"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.58,
+    10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    40
+   ],
+   [
+    0.58,
+    40
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    105
+   ],
+   [
+    0.58,
+    105
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    135
+   ],
+   [
+    0.58,
+    135
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    40
+   ],
+   [
+    0.58,
+    40
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    42
+   ],
+   [
+    0.1,
+    42
+   ],
+   [
+    0.5,
+    100
+   ],
+   [
+    0.58,
+    100
+   ],
+   [
+    0.9,
+    42
+   ],
+   [
+    1,
+    42
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    3
+   ],
+   [
+    0.58,
+    3
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.1,
+    -10
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.58,
+    0
+   ],
+   [
+    0.9,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    40
+   ],
+   [
+    0.1,
+    40
+   ],
+   [
+    0.5,
+    132
+   ],
+   [
+    0.58,
+    132
+   ],
+   [
+    0.9,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -35
+   ],
+   [
+    0.58,
+    -35
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kręgosłup zgina się w silniku tylko w odcinku lędźwiowym, więc zaokrąglenie pleców w dole pokazano jako 40° zgięcia lędźwi. Brak badań EMG pełnego pistoletu bez obciążenia w otwartych źródłach; role mięśni oparto na badaniach płytszych lub obciążonych przysiadów na jednej nodze.",
+  "en": "The engine's spine bends only at the lumbar segment, so the rounded back at the bottom is shown as 40° of lumbar flexion. No EMG study of the full bodyweight pistol was found in the sources opened; muscle roles follow studies of shallower or loaded single-leg squats."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle"
+   ],
+   "role": "main",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Główne prostowniki kolana nogi podporowej; w przysiadach na jednej nodze mają najwyższą aktywność ze wszystkich badanych mięśni. Brak wartości dla pełnego pistoletu.",
+    "en": "Main knee extensors of the stance leg; in single-leg squats they show the highest activity of all muscles measured. No values for the full pistol."
+   },
+   "sources": [
+    "muyor2020"
+   ],
+   "label": {
+    "pl": "Obszerny boczny i przyśrodkowy",
+    "en": "Vastus lateralis and medialis"
+   }
+  },
+  {
+   "ids": [
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Głęboka głowa czworogłowego, niedostępna dla EMG powierzchniowego; rola jak pozostałe głowy obszerne.",
+    "en": "Deep head of quadriceps, not reachable by surface EMG; role as the other vasti."
+   },
+   "sources": [
+    "muyor2020"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Noga podporowa: pomaga prostować kolano.",
+    "en": "Stance leg: assists knee extension."
+   },
+   "sources": [
+    "muyor2020"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodro nogi podporowej z bardzo głębokiego zgięcia.",
+    "en": "Extends the stance hip out of very deep flexion."
+   },
+   "sources": [
+    "muyor2020",
+    "khuu2022"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "gluteus_minimus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują poziomą miednicę i kolano nad stopą; w przysiadach na jednej nodze pracują wyraźnie mocniej niż w obunożnych (w wariancie ze sztangą szczyt ok. 82% MVIC).",
+    "en": "Keep the pelvis level and the knee over the foot; they work much harder in single-leg than in two-leg squats (peak about 82% MVIC in a barbell variant)."
+   },
+   "sources": [
+    "mausehund2019",
+    "muyor2020"
+   ],
+   "label": {
+    "pl": "Pośladkowy średni i mały",
+    "en": "Gluteus medius and minimus"
+   }
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Noga podporowa: aktywniejszy, gdy wolna noga jest trzymana z przodu.",
+    "en": "Stance leg: more active when the free leg is held in front."
+   },
+   "sources": [
+    "khuu2022"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_magnus",
+    "adductor_longus",
+    "adductor_brevis"
+   ],
+   "role": "synergist",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciel wielki pomaga prostować biodro, pozostałe stabilizują udo w płaszczyźnie czołowej.",
+    "en": "Adductor magnus helps extend the hip, the others stabilise the thigh in the frontal plane."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Współskurcz stabilizujący kolano nogi podporowej.",
+    "en": "Co-contraction stabilising the stance knee."
+   },
+   "sources": [
+    "muyor2020"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle",
+    "soleus_muscle",
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "estimate": true,
+   "note": {
+    "pl": "Piszczelowy przedni ciągnie goleń w przód w dole przysiadu, mięśnie łydki kontrolują równowagę na jednej stopie.",
+    "en": "Tibialis anterior pulls the shank forward at the bottom, the calf muscles control balance on one foot."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie goleni",
+    "en": "Lower-leg muscles"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle",
+    "iliacus_muscle",
+    "psoas_major",
+    "sartorius_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze biodra wolnej nogi trzymają ją izometrycznie nad podłogą, a czworogłowy utrzymuje wyprost kolana.",
+    "en": "Hip flexors of the free leg hold it isometrically above the floor while the quadriceps keeps the knee straight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze biodra wolnej nogi",
+    "en": "Free-leg hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha utrzymują zgięty tułów i równowagę.",
+    "en": "Abdominal muscles hold the flexed trunk and balance."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Kontroluje zaokrąglenie odcinka lędźwiowego w dole i prostuje tułów przy wstawaniu.",
+    "en": "Controls lumbar rounding at the bottom and extends the trunk on the way up."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "muyor2020",
+   "cite": "Muyor JM, Martín-Fuentes I, Rodríguez-Ridao D, Antequera-Vique JA. Electromyographic activity in the gluteus medius, gluteus maximus, biceps femoris, vastus lateralis, vastus medialis and rectus femoris during the Monopodal Squat, Forward Lunge and Lateral Step-Up exercises. PLoS One 2020;15(4):e0230841.",
+   "url": "https://doi.org/10.1371/journal.pone.0230841",
+   "evidence": "Przysiad na jednej nodze ze sztangą (60% 5RM, zgięcie kolana 75°): najwyższa aktywność obszernego bocznego i przyśrodkowego, pośladkowy średni i wielki ok. 60% MVIC; we wszystkich mięśniach faza koncentryczna wyższa niż ekscentryczna."
+  },
+  {
+   "id": "mausehund2019",
+   "cite": "Mausehund L, Skard AE, Krosshaug T. Muscle Activation in Unilateral Barbell Exercises: Implications for Strength Training and Rehabilitation. J Strength Cond Res 2019;33 Suppl 1:S85–S94.",
+   "url": "https://doi.org/10.1519/JSC.0000000000002617",
+   "evidence": "Ćwiczenia ze sztangą, 6–8RM, szczyt EMG: pośladkowy średni 81,9% MVIC w przysiadzie na jednej nodze, 54,9% w przysiadzie z tylną stopą na podwyższeniu; dwugłowy uda 76,1% w przysiadzie z tylną stopą na podwyższeniu."
+  },
+  {
+   "id": "khuu2022",
+   "cite": "Khuu A, Loverro KL, Lewis CL. Muscle Activation During Single-Legged Squat Is Affected by Position of the Nonstance Limb. J Athl Train 2022;57(2):170–176.",
+   "url": "https://doi.org/10.4085/1062-6050-0019.21",
+   "evidence": "Przysiad na jednej nodze z wolną nogą z przodu: większa aktywność mięśni pośladkowych w zejściu niż z nogą z tyłu oraz większa aktywność napinacza powięzi szerokiej w obu fazach (streszczenie bez wartości % MVIC)."
+  }
+ ]
+}

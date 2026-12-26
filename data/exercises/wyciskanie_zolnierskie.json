@@ -1,0 +1,662 @@
+{
+ "id": "wyciskanie_zolnierskie",
+ "version": 2,
+ "name": {
+  "pl": "Wyciskanie żołnierskie sztangi stojąc",
+  "en": "Overhead press"
+ },
+ "summary": {
+  "pl": "Stojąc, sztanga z wysokości obojczyków nad głowę do pełnego wyprostu łokci; pośladki i brzuch napięte, bez odchylania tułowia.",
+  "en": "Standing, the barbell is pressed from collarbone height to full elbow lockout overhead; glutes and abs braced, no leaning back."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4.5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "shoulder",
+  "elbow",
+  "shoulderAbd"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "press",
+   "name": {
+    "pl": "Wyciskanie",
+    "en": "Press"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Wyprost nad głową",
+    "en": "Lockout overhead"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "shoulder": [
+   [
+    0,
+    26.8
+   ],
+   [
+    0.1,
+    26.8
+   ],
+   [
+    0.2,
+    54.5
+   ],
+   [
+    0.3,
+    92.2
+   ],
+   [
+    0.4,
+    132.8
+   ],
+   [
+    0.5,
+    177.6
+   ],
+   [
+    0.58,
+    177.6
+   ],
+   [
+    0.66,
+    132.8
+   ],
+   [
+    0.74,
+    92.2
+   ],
+   [
+    0.82,
+    54.5
+   ],
+   [
+    0.9,
+    26.8
+   ],
+   [
+    1,
+    26.8
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    3.6
+   ],
+   [
+    0.1,
+    3.6
+   ],
+   [
+    0.2,
+    19.1
+   ],
+   [
+    0.3,
+    30.4
+   ],
+   [
+    0.4,
+    22.2
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.58,
+    0.0
+   ],
+   [
+    0.66,
+    22.2
+   ],
+   [
+    0.74,
+    30.4
+   ],
+   [
+    0.82,
+    19.1
+   ],
+   [
+    0.9,
+    3.6
+   ],
+   [
+    1,
+    3.6
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -3.4
+   ],
+   [
+    0.1,
+    -3.4
+   ],
+   [
+    0.2,
+    -5.9
+   ],
+   [
+    0.3,
+    -19.0
+   ],
+   [
+    0.4,
+    -26.0
+   ],
+   [
+    0.5,
+    -8.0
+   ],
+   [
+    0.58,
+    -8.0
+   ],
+   [
+    0.66,
+    -26.0
+   ],
+   [
+    0.74,
+    -19.0
+   ],
+   [
+    0.82,
+    -5.9
+   ],
+   [
+    0.9,
+    -3.4
+   ],
+   [
+    1,
+    -3.4
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    149.0
+   ],
+   [
+    0.1,
+    149.0
+   ],
+   [
+    0.2,
+    130.0
+   ],
+   [
+    0.3,
+    102.0
+   ],
+   [
+    0.4,
+    64.0
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.58,
+    0.0
+   ],
+   [
+    0.66,
+    64.0
+   ],
+   [
+    0.74,
+    102.0
+   ],
+   [
+    0.82,
+    130.0
+   ],
+   [
+    0.9,
+    149.0
+   ],
+   [
+    1,
+    149.0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -25.0
+   ],
+   [
+    0.1,
+    -25.0
+   ],
+   [
+    0.2,
+    -20.0
+   ],
+   [
+    0.3,
+    -15.0
+   ],
+   [
+    0.4,
+    -10.0
+   ],
+   [
+    0.5,
+    -5.0
+   ],
+   [
+    0.58,
+    -5.0
+   ],
+   [
+    0.66,
+    -10.0
+   ],
+   [
+    0.74,
+    -15.0
+   ],
+   [
+    0.82,
+    -20.0
+   ],
+   [
+    0.9,
+    -25.0
+   ],
+   [
+    1,
+    -25.0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    -4.0
+   ],
+   [
+    0.1,
+    -4.0
+   ],
+   [
+    0.2,
+    -6.0
+   ],
+   [
+    0.3,
+    -8.0
+   ],
+   [
+    0.4,
+    -5.0
+   ],
+   [
+    0.5,
+    -2.0
+   ],
+   [
+    0.58,
+    -2.0
+   ],
+   [
+    0.66,
+    -5.0
+   ],
+   [
+    0.74,
+    -8.0
+   ],
+   [
+    0.82,
+    -6.0
+   ],
+   [
+    0.9,
+    -4.0
+   ],
+   [
+    1,
+    -4.0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -8.0
+   ],
+   [
+    0.1,
+    -8.0
+   ],
+   [
+    0.2,
+    -11.0
+   ],
+   [
+    0.3,
+    -14.0
+   ],
+   [
+    0.4,
+    -7.0
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.58,
+    0.0
+   ],
+   [
+    0.66,
+    -7.0
+   ],
+   [
+    0.74,
+    -14.0
+   ],
+   [
+    0.82,
+    -11.0
+   ],
+   [
+    0.9,
+    -8.0
+   ],
+   [
+    1,
+    -8.0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty dobrane tak, żeby dłonie szły realistycznym torem (stały rozstaw chwytu, przedramiona blisko pionu); nie pochodzą z badania kinematycznego.",
+  "en": "Angles were tuned so that the hands follow a realistic path (constant grip width, forearms close to vertical); they do not come from a kinematic study."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główny mięsień ruchu: zgina i unosi ramię nad głowę. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Prime mover: flexes and lifts the arm overhead. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "coratella2022",
+    "saeterbakken2013"
+   ]
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Odwodzi ramię razem z częścią obojczykową; w wariancie stojącym pracuje mocniej niż w siedzącym. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Abducts the arm together with the clavicular part; works harder standing than seated. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "coratella2022",
+    "saeterbakken2013"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć, najmocniej w drugiej połowie wyciskania. Ze sztangą pracuje mocniej niż z hantlami. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Extends the elbow, hardest in the second half of the press. Works harder with a barbell than with dumbbells. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "coratella2022",
+    "saeterbakken2013"
+   ],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga zginać ramię na początku ruchu, gdy sztanga rusza z klatki. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Helps flex the arm at the start, when the bar leaves the chest. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "coratella2022"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle",
+    "serratus_anterior_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Obracają łopatkę ku górze, żeby ramię mogło wyjść nad głowę. Silnik nie pokazuje ruchu łopatki. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Rotate the scapula upward so the arm can reach overhead. The engine does not show scapular motion. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "coratella2022"
+   ],
+   "label": {
+    "pl": "Rotatory łopatki (czworoboczny i zębaty przedni)",
+    "en": "Scapular upward rotators (trapezius and serratus anterior)"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje głowę kości ramiennej i tor sztangi. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Stabilises the humeral head and the bar path. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "coratella2022",
+    "saeterbakken2013"
+   ]
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Dociskają głowę kości ramiennej do panewki podczas unoszenia. Brak danych EMG dla tego ćwiczenia.",
+    "en": "Keep the humeral head centred in the socket during elevation. No EMG data for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje wyprostowany tułów pod ciężarem nad głową. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Keeps the trunk upright under the overhead load. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "willardson2009"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Zapobiegają odchylaniu tułowia w tył i wypychaniu żeber. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Prevent leaning back and rib flare. No % MVIC values in the sources that were opened."
+   },
+   "sources": [
+    "willardson2009"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Napięte pośladki ustalają miednicę i chronią odcinek lędźwiowy przed przeprostem. Brak danych EMG.",
+    "en": "Braced glutes fix the pelvis and protect the lumbar spine from overextension. No EMG data."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "coratella2022",
+   "cite": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E. Front vs back and barbell vs machine overhead press: an electromyographic analysis and implications for resistance training. Front Physiol 2022;13:825880.",
+   "url": "https://doi.org/10.3389/fphys.2022.825880",
+   "evidence": "Full text (PMC9354811): 8 bodybuilders, seated front barbell press at 80% of 1RM; anterior, medial and posterior deltoid, upper trapezius, clavicular pectoralis major and lateral triceps were all active, more in the ascending than in the descending phase; the front press favoured pectoralis major, triceps excitation was close to maximum. Values are shown only in a figure."
+  },
+  {
+   "id": "saeterbakken2013",
+   "cite": "Saeterbakken AH, Fimland MS. Effects of body position and loading modality on muscle activity and strength in shoulder presses. J Strength Cond Res 2013;27(7):1824–1831.",
+   "url": "https://doi.org/10.1519/JSC.0b013e318276b873",
+   "evidence": "Abstract: 15 men, 80% of 1RM, anterior, medial and posterior deltoid, biceps and triceps; only relative differences are given: anterior deltoid about 11% lower seated barbell vs dumbbells and 15% lower standing barbell vs dumbbells, medial deltoid 15% lower seated vs standing dumbbells, posterior deltoid about 25% lower seated vs standing, triceps about 39% greater standing barbell vs dumbbells. No % MVIC values in the abstract."
+  },
+  {
+   "id": "willardson2009",
+   "cite": "Willardson JM, Fontana FE, Bressel E. Effect of surface stability on core muscle activity for dynamic resistance exercises. Int J Sports Physiol Perform 2009;4(1):97–109.",
+   "url": "https://doi.org/10.1123/ijspp.4.1.97",
+   "evidence": "Abstract: 12 trained men, standing overhead press at 50% and 75% of 1RM; rectus abdominis, external oblique, transversus abdominis/internal oblique and erector spinae were recorded as trunk stabilisers. No % MVIC values in the abstract."
+  }
+ ]
+}

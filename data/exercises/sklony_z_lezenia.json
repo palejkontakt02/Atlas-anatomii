@@ -1,0 +1,685 @@
+{
+ "id": "sklony_z_lezenia",
+ "version": 2,
+ "name": {
+  "pl": "Skłony tułowia z leżenia",
+  "en": "Sit-up"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, kolana ugięte, stopy na podłodze, ręce skrzyżowane na klatce. Najpierw zaokrąglij tułów, potem podnieś go do siadu i wolno wróć. Zginacze bioder pracują tu dużo mocniej niż w spięciach brzucha.",
+  "en": "Lying on the back, knees bent, feet on the floor, arms crossed on the chest. Curl the trunk first, then lift it to sitting and return slowly. The hip flexors work much harder here than in the crunch."
+ },
+ "duration": 5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "level": [
+  {
+   "adjust": "ankle",
+   "a": "toel",
+   "b": "heell"
+  }
+ ],
+ "show": [
+  "hip",
+  "lumbar"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie tułowia",
+    "en": "Sitting up"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    0.1,
+    -90
+   ],
+   [
+    0.45,
+    -28
+   ],
+   [
+    0.55,
+    -28
+   ],
+   [
+    0.9,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    45
+   ],
+   [
+    0.1,
+    45
+   ],
+   [
+    0.45,
+    107
+   ],
+   [
+    0.55,
+    107
+   ],
+   [
+    0.9,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    111
+   ],
+   [
+    0.1,
+    111
+   ],
+   [
+    0.25,
+    99
+   ],
+   [
+    0.45,
+    106
+   ],
+   [
+    0.55,
+    106
+   ],
+   [
+    0.75,
+    99
+   ],
+   [
+    0.9,
+    111
+   ],
+   [
+    1,
+    111
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.25,
+    30
+   ],
+   [
+    0.45,
+    22
+   ],
+   [
+    0.55,
+    22
+   ],
+   [
+    0.75,
+    30
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    10
+   ],
+   [
+    0.55,
+    10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    110
+   ],
+   [
+    1,
+    110
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     36
+    ],
+    [
+     0.45,
+     40
+    ],
+    [
+     0.55,
+     40
+    ],
+    [
+     0.75,
+     40
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "28–40% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Zaczyna ruch: zgina tułów, potem trzyma go zgięty, gdy biodra dźwigają tułów do siadu. 28–40% MVIC zależnie od badania; przy opuszczaniu nie mniej niż przy wstawaniu (Kim 2016: 28–29% w górę, 32–34% w dół).",
+    "en": "Starts the movement by flexing the trunk, then holds it flexed while the hips lift the trunk to sitting. 28–40% MVIC depending on the study; lowering is not lower than rising (Kim 2016: 28–29% up, 32–34% down)."
+   },
+   "sources": [
+    "escamilla2006",
+    "escamilla2016",
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     13.2
+    ],
+    [
+     0.45,
+     15.8
+    ],
+    [
+     0.55,
+     15.8
+    ],
+    [
+     0.75,
+     15.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "13–16% MVIC (EMG powierzchniowe)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny zginacz biodra: od chwili oderwania lędźwi dźwiga tułów do siadu. Wartości z elektrod powierzchniowych w pachwinie (13% w górę, 16% w dół); mięsień leży głęboko, więc pomiar jest przybliżony.",
+    "en": "Main hip flexor: once the lower back leaves the floor it lifts the trunk to sitting. Values from surface electrodes in the groin (13% up, 16% down); the muscle is deep, so the measurement is approximate."
+   },
+   "sources": [
+    "kim2016"
+   ],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     23
+    ],
+    [
+     0.45,
+     23
+    ],
+    [
+     0.55,
+     23
+    ],
+    [
+     0.75,
+     23
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "11–23% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina biodra razem z biodrowo-lędźwiowym. 11–14% MVIC przy wolnym tempie (Kim 2016), 22–23% przy szybszym (Escamilla). W spięciach brzucha tylko 3–6%.",
+    "en": "Flexes the hips together with iliopsoas. 11–14% MVIC at a slow tempo (Kim 2016), 22–23% at a faster one (Escamilla). Only 3–6% in the crunch."
+   },
+   "sources": [
+    "escamilla2006",
+    "escamilla2016",
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     50
+    ],
+    [
+     0.45,
+     50
+    ],
+    [
+     0.55,
+     50
+    ],
+    [
+     0.75,
+     50
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "23–50% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina tułów i stabilizuje go nad miednicą; pracuje mocniej niż w spięciach.",
+    "en": "Flexes the trunk and steadies it over the pelvis; works harder than in the crunch."
+   },
+   "sources": [
+    "escamilla2006",
+    "escamilla2016",
+    "kim2016"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     49
+    ],
+    [
+     0.45,
+     49
+    ],
+    [
+     0.55,
+     49
+    ],
+    [
+     0.75,
+     49
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "31–49% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina tułów i napina ścianę brzucha.",
+    "en": "Flexes the trunk and tightens the abdominal wall."
+   },
+   "sources": [
+    "escamilla2006",
+    "escamilla2016"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae",
+    "sartorius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze biodra. Brak liczb dla tego ćwiczenia.",
+    "en": "Accessory hip flexors. No numbers for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pomocnicze zginacze biodra",
+    "en": "Accessory hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki mięsień ściany brzucha. Niedostępny dla EMG powierzchniowego, brak liczb.",
+    "en": "Deep muscle of the abdominal wall. Not reachable by surface EMG, no numbers."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "sternocleidomastoid_muscle",
+    "longus_colli_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują głowę w linii tułowia na początku ruchu. Brak liczb.",
+    "en": "Keep the head in line with the trunk early in the movement. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze szyi",
+    "en": "Neck flexors"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     6
+    ],
+    [
+     0.45,
+     6
+    ],
+    [
+     0.55,
+     6
+    ],
+    [
+     0.75,
+     6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "6% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Antagonista zgięcia tułowia, aktywność niska (6% MVIC).",
+    "en": "Antagonist of trunk flexion, low activity (6% MVIC)."
+   },
+   "sources": [
+    "escamilla2006",
+    "escamilla2016"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Erector spinae (lumbar)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "escamilla2006",
+   "cite": "Escamilla RF, Babb E, DeWitt R, Jew P, Kelleher P, Burnham T, Busch J, D'Anna K, Mowbray R, Imamura RT. Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training. Phys Ther 2006;86(5):656–671.",
+   "url": "https://doi.org/10.1093/ptj/86.5.656",
+   "evidence": "21 healthy adults, surface EMG averaged over the whole repetition (1 s up, 1 s hold, 1 s down), mean ± SD % MVIC as upper rectus abdominis / lower rectus abdominis / external oblique / internal oblique / latissimus dorsi / lumbar paraspinals / rectus femoris. Crunch: 56 ± 17 / 48 ± 13 / 27 ± 16 / 42 ± 10 / 5 ± 3 / 3 ± 1 / 3 ± 3. Bent-knee sit-up: 39 ± 9 / 38 ± 11 / 50 ± 16 / 49 ± 22 / 6 ± 3 / 6 ± 3 / 22 ± 12. Hanging knee-up with straps: 69 ± 21 / 75 ± 16 / 79 ± 25 / 85 ± 40 / 21 ± 12 / 7 ± 3 / 15 ± 8 (PMID 16649890)."
+  },
+  {
+   "id": "escamilla2016",
+   "cite": "Escamilla RF, Lewis C, Pecson A, Imamura R, Andrews JR. Muscle activation among supine, prone, and side position exercises with and without a Swiss ball. Sports Health 2016;8(4):372–379.",
+   "url": "https://doi.org/10.1177/1941738116653931",
+   "evidence": "18 healthy adults, surface EMG averaged over a 3 s repetition, mean (SD) % MVIC as upper rectus abdominis / lower rectus abdominis / external oblique / internal oblique / lumbar paraspinals / latissimus dorsi / rectus femoris. Crunch: 53 (19) / 39 (16) / 28 (17) / 33 (13) / 5 (2) / 8 (3) / 6 (4). Bent-knee sit-up: 40 (13) / 35 (14) / 36 (14) / 31 (11) / 6 (2) / 8 (3) / 23 (12). The paper also states that lumbar spinal flexion is only about 3° in the crunch and about 30° in the bent-knee sit-up (PMID 27302152)."
+  },
+  {
+   "id": "kim2016",
+   "cite": "Kim K, Lee T. Comparison of muscular activities in the abdomen and lower limbs while performing sit-up and leg-raise. J Phys Ther Sci 2016;28(2):491–494.",
+   "url": "https://doi.org/10.1589/jpts.28.491",
+   "evidence": "20 healthy students, surface EMG, 3 s concentric and 3 s eccentric phase, mean ± SD % MVIC as concentric / eccentric. Sit-up (knees 100°, hands crossed on the chest, ankles held): upper rectus abdominis 28.5 ± 12.0 / 31.6 ± 13.6, lower rectus abdominis 27.9 ± 9.8 / 34.1 ± 10.4, external oblique 23.1 ± 9.5 / 27.6 ± 11.0, iliopsoas 13.2 ± 7.4 / 15.8 ± 8.0, rectus femoris 10.8 ± 6.7 / 14.1 ± 9.1. Supine straight leg raise (both legs): upper rectus abdominis 20.7 ± 13.4 / 23.1 ± 15.2, lower rectus abdominis 21.7 ± 10.6 / 24.7 ± 14.7, external oblique 14.5 ± 9.0 / 15.7 ± 10.7, iliopsoas 17.6 ± 8.1 / 18.5 ± 10.4, rectus femoris 21.7 ± 11.3 / 23.6 ± 12.4 (PMID 27065536)."
+  }
+ ],
+ "anglesSources": [
+  "kim2016",
+  "escamilla2016"
+ ],
+ "anglesNote": {
+  "pl": "Kolana ok. 100° i ręce skrzyżowane na klatce jak u Kim 2016. Zgięcie odcinka lędźwiowego do ok. 30° (Escamilla 2016), reszta ruchu to zgięcie bioder. Kąt kolana jest lekko korygowany, żeby stopy stały płasko, gdy miednica toczy się po podłodze.",
+  "en": "Knees about 100° and arms crossed on the chest as in Kim 2016. Lumbar flexion up to about 30° (Escamilla 2016), the rest of the movement is hip flexion. The knee angle is slightly corrected so that the feet stay flat while the pelvis rolls on the floor."
+ },
+ "status": "do_weryfikacji",
+ "category": "brzuch"
+}

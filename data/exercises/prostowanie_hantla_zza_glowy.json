@@ -1,0 +1,278 @@
+{
+ "id": "prostowanie_hantla_zza_glowy",
+ "version": 2,
+ "name": {
+  "pl": "Prostowanie ramion z hantlem zza głowy",
+  "en": "Overhead triceps extension"
+ },
+ "summary": {
+  "pl": "Siad na ławce, jeden hantel trzymany oburącz nad głową. Ramiona zostają przy głowie, łokcie zginają się i hantel opuszcza się za kark, po czym wraca nad głowę do wyprostu.",
+  "en": "Seated on a bench, one dumbbell held in both hands overhead. The upper arms stay beside the head, the elbows bend to lower the dumbbell behind the neck, then extend to bring it back overhead."
+ },
+ "category": "ramiona",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.4,
+  "points": [
+   "seat"
+  ]
+ },
+ "pin": "seat",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "seat",
+   "b": "feet",
+   "offset": 0.4,
+   "range": 40
+  }
+ ],
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "side": "l"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie hantla za głowę",
+    "en": "Lowering the dumbbell behind the head"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Prostowanie łokci",
+    "en": "Extending the elbows"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.3,
+    4.0
+   ],
+   [
+    0.5,
+    8
+   ],
+   [
+    0.7,
+    4.0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    172
+   ],
+   [
+    0.1,
+    172
+   ],
+   [
+    0.3,
+    168.5
+   ],
+   [
+    0.5,
+    165
+   ],
+   [
+    0.7,
+    168.5
+   ],
+   [
+    0.9,
+    172
+   ],
+   [
+    1,
+    172
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.3,
+    66.5
+   ],
+   [
+    0.5,
+    125
+   ],
+   [
+    0.7,
+    66.5
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "muscles": [],
+ "sources": []
+}

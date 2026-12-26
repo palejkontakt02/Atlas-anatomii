@@ -1,0 +1,562 @@
+{
+ "id": "przysiad_sumo",
+ "version": 2,
+ "name": {
+  "pl": "Przysiad sumo",
+  "en": "Sumo squat"
+ },
+ "summary": {
+  "pl": "Bardzo szeroki rozstaw, stopy i kolana skierowane ok. 35° na zewnątrz, kettlebell w opuszczonych rękach między nogami. Zejście do ud równoległych do podłogi przy niemal pionowym tułowiu.",
+  "en": "Very wide stance, feet and knees turned out about 35°, kettlebell held in straight arms between the legs. Descend until the thighs are parallel to the floor with a nearly upright trunk."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5.0,
+ "pin": "feet",
+ "level": [
+  {
+   "adjust": "ankle",
+   "a": "toel",
+   "b": "heell"
+  }
+ ],
+ "equipment": [
+  {
+   "type": "kettlebell"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "hipAbd",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Zejście",
+    "en": "Descent"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół przysiadu",
+    "en": "Bottom"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wstawanie",
+    "en": "Ascent"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    105
+   ],
+   [
+    0.58,
+    105
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    22
+   ],
+   [
+    0.58,
+    22
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    5
+   ],
+   [
+    0.58,
+    5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    22
+   ],
+   [
+    0.58,
+    22
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    24
+   ],
+   [
+    0.1,
+    24
+   ],
+   [
+    0.2,
+    28.3
+   ],
+   [
+    0.3,
+    36.6
+   ],
+   [
+    0.4,
+    40.8
+   ],
+   [
+    0.5,
+    39.5
+   ],
+   [
+    0.58,
+    39.5
+   ],
+   [
+    0.66,
+    40.8
+   ],
+   [
+    0.74,
+    36.6
+   ],
+   [
+    0.82,
+    28.3
+   ],
+   [
+    0.9,
+    24
+   ],
+   [
+    1,
+    24
+   ]
+  ],
+  "hipRot": [
+   [
+    0,
+    35
+   ],
+   [
+    0.1,
+    35
+   ],
+   [
+    0.2,
+    30.3
+   ],
+   [
+    0.3,
+    16.6
+   ],
+   [
+    0.4,
+    -5.3
+   ],
+   [
+    0.5,
+    -19.3
+   ],
+   [
+    0.58,
+    -19.3
+   ],
+   [
+    0.66,
+    -5.3
+   ],
+   [
+    0.74,
+    16.6
+   ],
+   [
+    0.82,
+    30.3
+   ],
+   [
+    0.9,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.5,
+    20
+   ],
+   [
+    0.58,
+    20
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -28
+   ],
+   [
+    1,
+    -28
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -14
+   ],
+   [
+    0.58,
+    -14
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Staw skokowy w silniku nie ma pronacji ani supinacji, więc przy szerokim rozstawie podeszwa w staniu jest lekko przechylona; zgięcie stawu skokowego dobiera funkcja level. Rotacja i odwiedzenie biodra dobrane tak, żeby stopy nie przesuwały się po podłodze.",
+  "en": "The engine's ankle has no inversion or eversion, so with the wide stance the sole is slightly tilted when standing; ankle flexion is set by the level function. Hip rotation and abduction are solved so the feet do not slide on the floor."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główne prostowniki kolana. W szerokim przysiadzie ze sztangą obszerny boczny był we wstawaniu aktywniejszy niż w przysiadzie przednim; liczb dla wersji z kettlebell brak.",
+    "en": "Main knee extensors. In the wide-stance barbell squat vastus lateralis was more active in the ascent than in the front squat; no numbers for the kettlebell version."
+   },
+   "sources": [
+    "coratella2021"
+   ],
+   "label": {
+    "pl": "Obszerny boczny i przyśrodkowy",
+    "en": "Vastus lateralis and medialis"
+   }
+  },
+  {
+   "ids": [
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Głęboka głowa czworogłowego, niedostępna dla EMG powierzchniowego; rola jak pozostałe głowy obszerne.",
+    "en": "Deep head of quadriceps, not reachable by surface EMG; role as the other vasti."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik i rotator zewnętrzny biodra; aktywniejszy przy najszerszym rozstawie stóp (badanie przysiadu ze sztangą, bez wartości % MVIC w streszczeniu).",
+    "en": "Hip extensor and external rotator; more active with the widest stance (barbell squat study, no % MVIC values in the abstract)."
+   },
+   "sources": [
+    "paoli2009"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_magnus",
+    "adductor_longus",
+    "adductor_brevis"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciele pracują w dużym wydłużeniu i pomagają prostować biodro; przywodziciel długi aktywniejszy w szerokim rozstawie niż w przysiadzie przednim.",
+    "en": "The adductors work at long length and help extend the hip; adductor longus is more active in the wide stance than in the front squat."
+   },
+   "sources": [
+    "coratella2021"
+   ],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "gracilis_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciel dwustawowy, rozciągany w szerokim rozstawie.",
+    "en": "Two-joint adductor, stretched in the wide stance."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga prostować kolano.",
+    "en": "Assists knee extension."
+   },
+   "sources": [
+    "coratella2021"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "piriformis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Odwodziciele i rotatory zewnętrzne utrzymują kolana nad stopami.",
+    "en": "Abductors and external rotators keep the knees over the feet."
+   },
+   "sources": [
+    "coratella2021"
+   ],
+   "label": {
+    "pl": "Pośladkowy średni i gruszkowaty",
+    "en": "Gluteus medius and piriformis"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Współskurcz stabilizujący kolano i pomoc przy wyproście biodra.",
+    "en": "Co-contraction stabilising the knee and assisting hip extension."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje prosty tułów; przy pionowej pozycji obciążony słabiej niż w przysiadzie ze sztangą.",
+    "en": "Keeps the trunk straight; with the upright posture it is loaded less than in the barbell squat."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów.",
+    "en": "Brace the trunk."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "coratella2021",
+   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders. Int J Environ Res Public Health 2021;18(2):772.",
+   "url": "https://doi.org/10.3390/ijerph18020772",
+   "evidence": "80% 1RM: w przysiadzie przednim pośladkowy wielki ok. 70% maksymalnej aktywacji w zejściu (więcej niż w przysiadach tylnych, różnica 40–47 pkt proc.); w przysiadach sumo większa aktywność obszernego bocznego i przywodziciela długiego we wstawaniu niż w przysiadzie przednim."
+  },
+  {
+   "id": "paoli2009",
+   "cite": "Paoli A, Marcolin G, Petrone N. The effect of stance width on the electromyographical activity of eight superficial thigh muscles during back squat with different bar loads. J Strength Cond Res 2009;23(1):246–250.",
+   "url": "https://doi.org/10.1519/jsc.0b013e3181876811",
+   "evidence": "Trzy szerokości rozstawu, 0/30/70% 1RM: istotna różnica tylko dla pośladkowego wielkiego (większa aktywność przy najszerszym rozstawie przy 0 i 70% 1RM)."
+  }
+ ]
+}

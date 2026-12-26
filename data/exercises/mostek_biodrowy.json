@@ -1,0 +1,704 @@
+{
+ "id": "mostek_biodrowy",
+ "version": 2,
+ "name": {
+  "pl": "Mostek biodrowy",
+  "en": "Glute bridge"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, kolana zgięte, stopy płasko na szerokość bioder, ręce wzdłuż tułowia. Unieś biodra do linii barki, biodra, kolana, zatrzymaj i opuść. Ruch pochodzi z bioder, a nie z wygięcia lędźwi.",
+  "en": "Lying on the back, knees bent, feet flat hip-width apart, arms by the sides. Lift the hips to a shoulder, hip, knee line, hold and lower. The movement comes from the hips, not from arching the lower back."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "scapulal",
+   "b": "feet",
+   "range": 45
+  },
+  {
+   "adjust": "ankle",
+   "a": "heell",
+   "b": "toel",
+   "range": 40
+  }
+ ],
+ "show": [
+  "hip",
+  "knee"
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    50
+   ],
+   [
+    0.1,
+    50
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    50
+   ],
+   [
+    1,
+    50
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    115
+   ],
+   [
+    0.1,
+    115
+   ],
+   [
+    0.45,
+    95
+   ],
+   [
+    0.55,
+    95
+   ],
+   [
+    0.9,
+    115
+   ],
+   [
+    1,
+    115
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -6
+   ],
+   [
+    0.1,
+    -6
+   ],
+   [
+    0.45,
+    38
+   ],
+   [
+    0.55,
+    38
+   ],
+   [
+    0.9,
+    -6
+   ],
+   [
+    1,
+    -6
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -8
+   ],
+   [
+    0.1,
+    -8
+   ],
+   [
+    0.45,
+    -30
+   ],
+   [
+    0.55,
+    -30
+   ],
+   [
+    0.9,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie bioder",
+    "en": "Hip lift"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w górze",
+    "en": "Top hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie: w górze biodra wyprostowane do 0°, kolana ok. 95°. Silnik sam pochyla tułów tak, żeby łopatki i stopy zostały na podłodze. W badaniach EMG pozycję trzymano 5 s, tutaj pokazano pełne powtórzenie.",
+  "en": "Angles set geometrically: hips extended to 0° at the top, knees about 95°. The engine tilts the trunk so the shoulder blades and feet stay on the floor. EMG studies used a 5 s hold; a full repetition is shown here."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     15.0
+    ],
+    [
+     0.45,
+     25
+    ],
+    [
+     0.55,
+     25
+    ],
+    [
+     0.72,
+     12.2
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "17–25% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik biodra. Bez obciążenia pracuje umiarkowanie: 25% MVIC (EMG powierzchniowe, zatrzymanie 5 s), elektrody igłowe 17% w części górnej i 22% w dolnej.",
+    "en": "Main hip extensor. Unloaded it works moderately: 25% MVIC (surface EMG, 5 s hold), fine-wire 17% in the superior and 22% in the inferior part."
+   },
+   "sources": [
+    "ekstrom2007",
+    "selkowitz2013",
+    "selkowitz2016"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     14.4
+    ],
+    [
+     0.45,
+     24
+    ],
+    [
+     0.55,
+     24
+    ],
+    [
+     0.72,
+     11.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "24% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Wspomagają wyprost biodra i dociskają pięty do podłoża. Pomiar jednej elektrody na tylnej grupie uda; stopy dalej od pośladków zwiększają ich udział.",
+    "en": "Assist hip extension and press the heels into the floor. One electrode over the hamstring group; feet further from the hips increase their share."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     16.8
+    ],
+    [
+     0.45,
+     28
+    ],
+    [
+     0.55,
+     28
+    ],
+    [
+     0.72,
+     13.7
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "15–28% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje miednicę i uda. 28% MVIC w EMG powierzchniowym, 15% w pomiarze elektrodą igłową.",
+    "en": "Stabilises the pelvis and thighs. 28% MVIC with surface EMG, 15% with fine-wire electrodes."
+   },
+   "sources": [
+    "ekstrom2007",
+    "selkowitz2013"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     23.4
+    ],
+    [
+     0.45,
+     39
+    ],
+    [
+     0.55,
+     39
+    ],
+    [
+     0.72,
+     19.1
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "39% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymują tułów w linii jako sztywny pomost. Najdłuższy klatki piersiowej 39%, wielodzielny lędźwi 39% MVIC.",
+    "en": "Hold the trunk in line as a rigid bridge. Longissimus thoracis 39%, lumbar multifidus 39% MVIC."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu i wielodzielny",
+    "en": "Erector spinae and multifidus"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     13.2
+    ],
+    [
+     0.45,
+     22
+    ],
+    [
+     0.55,
+     22
+    ],
+    [
+     0.72,
+     10.8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "22% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje miednicę względem klatki piersiowej.",
+    "en": "Stabilises the pelvis relative to the rib cage."
+   },
+   "sources": [
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     7.8
+    ],
+    [
+     0.45,
+     13
+    ],
+    [
+     0.55,
+     13
+    ],
+    [
+     0.72,
+     6.4
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Niska aktywność: pilnuje, żeby lędźwie nie wyginały się w górnej pozycji.",
+    "en": "Low activity: keeps the lumbar spine from arching at the top."
+   },
+   "sources": [
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     4.9
+    ],
+    [
+     0.45,
+     8.2
+    ],
+    [
+     0.55,
+     8.2
+    ],
+    [
+     0.72,
+     4.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "8% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Bardzo niska aktywność (elektroda igłowa); mostek angażuje pośladki bez napinacza powięzi szerokiej.",
+    "en": "Very low activity (fine-wire); the bridge recruits the gluteals without the tensor fascia lata."
+   },
+   "sources": [
+    "selkowitz2013"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     1.8
+    ],
+    [
+     0.45,
+     3
+    ],
+    [
+     0.55,
+     3
+    ],
+    [
+     0.72,
+     1.5
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "3% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prawie nieaktywny: kolana nie prostują się pod obciążeniem.",
+    "en": "Almost inactive: the knees do not extend under load."
+   },
+   "sources": [
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Część tylna wspomaga wyprost biodra. Brak pomiarów dla tego ćwiczenia.",
+    "en": "The posterior part assists hip extension. Not measured for this exercise."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "ekstrom2007",
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther 2007;37(12):754–762.",
+   "url": "https://doi.org/10.2519/jospt.2007.2471",
+   "evidence": "30 healthy subjects, surface EMG, 5 s holds, mean ± SD % MVIC. Bridge: gluteus maximus 25 ± 14, gluteus medius 28 ± 17, hamstrings 24 ± 14, vastus medialis obliquus 3 ± 3, longissimus thoracis 39 ± 15, lumbar multifidus 39 ± 15, external oblique 22 ± 13, rectus abdominis 13 ± 11. Unilateral bridge: 40 ± 20, 47 ± 24, 40 ± 17, 18 ± 13, 40 ± 16, 44 ± 18, 23 ± 16, 14 ± 13. Quadruped arm and lower extremity lift: 56 ± 22, 42 ± 17, 39 ± 14, 16 ± 11, 36 ± 18, 46 ± 21, 30 ± 18, 8 ± 7 (PMID 18560185)."
+  },
+  {
+   "id": "selkowitz2013",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Which exercises target the gluteal muscles while minimizing activation of the tensor fascia lata? Electromyographic assessment using fine-wire electrodes. J Orthop Sports Phys Ther 2013;43(2):54–64.",
+   "url": "https://doi.org/10.2519/jospt.2013.4116",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (tensor fascia lata / gluteus medius / superior gluteus maximus). Bilateral bridge 8.2 ± 7.4 / 15.0 ± 10.5 / 17.4 ± 11.9; unilateral bridge 18.1 ± 12.9 / 30.9 ± 20.7 / 34.6 ± 16.8; clam with elastic resistance 11.4 ± 11.4 / 26.7 ± 18.0 / 43.6 ± 26.1; quadruped hip extension with knee flexed (on elbows) 18.7 ± 10.6 / 30.9 ± 15.2 / 30.1 ± 12.5 (PMID 23160432)."
+  },
+  {
+   "id": "selkowitz2016",
+   "cite": "Selkowitz DM, Beneck GJ, Powers CM. Comparison of Electromyographic Activity of the Superior and Inferior Portions of the Gluteus Maximus Muscle During Common Therapeutic Exercises. J Orthop Sports Phys Ther 2016;46(9):794–799.",
+   "url": "https://doi.org/10.2519/jospt.2016.6493",
+   "evidence": "20 healthy subjects, fine-wire EMG, mean ± SD % MVIC (superior / inferior gluteus maximus). Bilateral bridge 17.4 ± 12.0 / 22.3 ± 10.1; unilateral bridge 34.6 ± 16.8 / 36.7 ± 10.0; clam 43.6 ± 26.1 / 14.3 ± 9.8; quadruped hip extension with knee flexed 30.1 ± 12.5 / 34.3 ± 16.3 (PMID 27494053)."
+  }
+ ]
+}

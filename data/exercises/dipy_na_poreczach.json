@@ -1,0 +1,482 @@
+{
+ "id": "dipy_na_poreczach",
+ "version": 2,
+ "name": {
+  "pl": "Pompki na poręczach",
+  "en": "Parallel bar dips"
+ },
+ "summary": {
+  "pl": "Podpór na prostych rękach na poręczach, chwyt neutralny, nogi ugięte w kolanach. Ciało opuszcza się przez zgięcie łokci i wyprost w barkach z pochyleniem tułowia w przód, aż ramiona będą mniej więcej poziomo, po czym wraca do wyprostu łokci. Silnik nie pokazuje obniżenia i uniesienia łopatek.",
+  "en": "Support on straight arms on parallel bars, neutral grip, knees bent. The body is lowered by bending the elbows and extending the shoulders with the trunk leaning forward until the upper arms are roughly horizontal, then pressed back to straight elbows. The engine does not show scapular depression and elevation."
+ },
+ "category": "klatka",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "hang",
+  "height": 1.3
+ },
+ "pin": "hands",
+ "equipment": [
+  {
+   "type": "parallel_bars"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Podpór",
+    "en": "Support"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.55,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wypychanie",
+    "en": "Pressing up"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Podpór",
+    "en": "Support"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.33,
+    18.0
+   ],
+   [
+    0.55,
+    28
+   ],
+   [
+    0.72,
+    18.0
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    6
+   ],
+   [
+    0.1,
+    6
+   ],
+   [
+    0.33,
+    -31.0
+   ],
+   [
+    0.55,
+    -68
+   ],
+   [
+    0.72,
+    -31.0
+   ],
+   [
+    0.9,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -2
+   ],
+   [
+    0.1,
+    -2
+   ],
+   [
+    0.33,
+    -3
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.72,
+    -3
+   ],
+   [
+    0.9,
+    -2
+   ],
+   [
+    1,
+    -2
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    4
+   ],
+   [
+    0.1,
+    4
+   ],
+   [
+    0.33,
+    52.0
+   ],
+   [
+    0.55,
+    100
+   ],
+   [
+    0.72,
+    52.0
+   ],
+   [
+    0.9,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    10
+   ],
+   [
+    0.1,
+    10
+   ],
+   [
+    0.33,
+    17.5
+   ],
+   [
+    0.55,
+    25
+   ],
+   [
+    0.72,
+    17.5
+   ],
+   [
+    0.9,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    75
+   ],
+   [
+    1,
+    75
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -5
+   ],
+   [
+    0.1,
+    -5
+   ],
+   [
+    0.33,
+    -12.5
+   ],
+   [
+    0.55,
+    -20
+   ],
+   [
+    0.72,
+    -12.5
+   ],
+   [
+    0.9,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ]
+ },
+ "anglesSources": [
+  "mckenzie2022"
+ ],
+ "anglesNote": {
+  "pl": "McKenzie i in.: dolna pozycja przypada na ok. 58% czasu powtórzenia, pionowa droga miednicy ok. 39 cm, tułów pochyla się w przód wyraźnie bardziej niż w pompkach na ławce, a wyprost w barku sięga ok. 88% zakresu maksymalnego. Dokładne kąty dobrano tak, żeby przedramiona zostały prawie pionowo nad dłońmi.",
+  "en": "McKenzie et al.: the bottom position falls at about 58% of the repetition, the pelvis travels about 39 cm vertically, the trunk leans forward clearly more than in bench dips, and shoulder extension reaches about 88% of maximal range. Exact angles were tuned so the forearms stay nearly vertical over the hands."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć i wypycha ciało w górę. Szczyt aktywności na poręczach 1,04 mV wobec 0,83 mV w pompkach na ławce; rośnie dalej ze zmęczeniem. Badania podają EMG w mV, bez % MVIC.",
+    "en": "Extends the elbow and presses the body up. Peak activity on bars is 1.04 mV versus 0.83 mV in bench dips; it rises further with fatigue. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022",
+    "mckenzie2022b"
+   ],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Zgina ramię z wyprostu i przywodzi je do tułowia; w dole pracuje w dużym rozciągnięciu. Szczyt aktywności istotnie wyższy niż w pompkach na ławce i rośnie ze zmęczeniem. Badania podają EMG w mV, bez % MVIC.",
+    "en": "Flexes the arm from extension and adducts it toward the trunk; at the bottom it works at long length. Peak activity is significantly higher than in bench dips and rises with fatigue. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022",
+    "mckenzie2022b"
+   ],
+   "label": {
+    "pl": "Piersiowy większy",
+    "en": "Pectoralis major"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Przednia część naramiennego zgina ramię z głębokiego wyprostu; szczyt aktywności wyższy niż w pompkach na ławce. Badania podają EMG w mV, bez % MVIC.",
+    "en": "The anterior deltoid flexes the arm out of deep extension; peak activity is higher than in bench dips. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022"
+   ]
+  },
+  {
+   "ids": [
+    "pectoralis_minor_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Obniżają łopatkę i nie pozwalają barkom podjechać do uszu pod ciężarem ciała. Dolna część czworobocznego pracuje podobnie we wszystkich odmianach dipów (McKenzie i in.); piersiowego mniejszego nie mierzono.",
+    "en": "Depress the scapula and stop the shoulders from shrugging up under body weight. The lower trapezius works similarly in all dip variants (McKenzie et al.); the pectoralis minor was not measured."
+   },
+   "sources": [
+    "mckenzie2022"
+   ],
+   "label": {
+    "pl": "Piersiowy mniejszy i dolna część czworobocznego",
+    "en": "Pectoralis minor and lower trapezius"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzyma łopatkę przy klatce piersiowej; szczyt aktywności wyższy niż w pompkach na ławce. Badania podają EMG w mV, bez % MVIC.",
+    "en": "Holds the scapula against the rib cage; peak activity is higher than in bench dips. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Górna część czworobocznego stabilizuje obręcz barkową; szczyt aktywności wyższy niż w pompkach na ławce. Badania podają EMG w mV, bez % MVIC.",
+    "en": "The upper trapezius stabilises the shoulder girdle; peak activity is higher than in bench dips. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022"
+   ]
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Przywodzi ramię i stabilizuje staw ramienny w podporze; szczyt aktywności wyższy niż w pompkach na ławce, najwyższy na kółkach. Badania podają EMG w mV, bez % MVIC.",
+    "en": "Adducts the arm and stabilises the shoulder joint in support; peak activity is higher than in bench dips and highest on rings. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "supraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stożek rotatorów centruje głowę kości ramiennej w głębokim wyproście. Mierzono tylko podgrzebieniowy: bez różnicy między poręczami a ławką. Badania podają EMG w mV, bez % MVIC.",
+    "en": "The rotator cuff centres the humeral head in deep extension. Only the infraspinatus was measured: no difference between bars and bench. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022"
+   ],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Usztywnia łokieć i dociska głowę kości ramiennej; na poręczach bez różnicy wobec ławki, wyraźnie więcej dopiero na kółkach. Badania podają EMG w mV, bez % MVIC.",
+    "en": "Stiffens the elbow and holds the humeral head in place; on bars no different from the bench, clearly more only on rings. Studies report EMG in mV, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022"
+   ],
+   "label": {
+    "pl": "Dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają tułów i podkurczone nogi w jednej pozycji, żeby ciało się nie bujało. Nie mierzono w badaniach dipów.",
+    "en": "Hold the trunk and the tucked legs in one position so the body does not swing. Not measured in the dip studies."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "mckenzie2022",
+   "cite": "McKenzie A, Crowley-McHattan Z i in. Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ? Int J Environ Res Public Health 2022;19(20):13211.",
+   "url": "https://doi.org/10.3390/ijerph192013211",
+   "evidence": "13 mężczyzn, EMG w mV (bez normalizacji do MVIC): szczyt trójgłowego 1,04 ± 0,27 mV na poręczach wobec 0,83 mV w pompkach na ławce; na poręczach wyższe szczyty piersiowego, naramiennego przedniego, trójgłowego, czworobocznego górnego, zębatego przedniego i najszerszego grzbietu; dolna pozycja w ok. 58% czasu powtórzenia, pionowa droga miednicy 39 cm."
+  },
+  {
+   "id": "mckenzie2022b",
+   "cite": "McKenzie A, Crowley-McHattan Z i in. Fatigue Increases Muscle Activations but Does Not Change Maximal Joint Angles during the Bar Dip. Int J Environ Res Public Health 2022;19(21):14390.",
+   "url": "https://doi.org/10.3390/ijerph192114390",
+   "evidence": "15 mężczyzn, seria pompek na poręczach do odmowy: zmęczenie zwiększa szczytową aktywność piersiowego większego i trójgłowego ramienia oraz trzech stabilizatorów, bez zmiany szczytowych kątów w stawach."
+  }
+ ]
+}

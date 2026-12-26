@@ -1,0 +1,580 @@
+{
+ "id": "wioslowanie_siedzac",
+ "version": 2,
+ "name": {
+  "pl": "Wiosłowanie siedząc na wyciągu",
+  "en": "Seated cable row"
+ },
+ "summary": {
+  "pl": "Siad na ławce wyciągu, stopy na podpórce, kolana lekko ugięte, tułów pionowo. Uchwyt neutralny jest przyciągany od wyprostowanych ramion do brzucha, łokcie przy tułowiu, łopatki ściągają się na końcu ruchu.",
+  "en": "Seated on the cable row bench, feet on the footplate, knees slightly bent, trunk upright. The neutral handle is pulled from straight arms to the abdomen, elbows close to the trunk, shoulder blades squeezing together at the end."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.4,
+  "points": [
+   "seat"
+  ],
+  "platforms": [
+   {
+    "points": [
+     "feet"
+    ],
+    "height": 0.25
+   }
+  ]
+ },
+ "pin": "seat",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "seat",
+   "b": "heell",
+   "offset": 0.15
+  }
+ ],
+ "equipment": [
+  {
+   "type": "cable"
+  }
+ ],
+ "show": [
+  "shoulder",
+  "elbow"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Przyciąganie",
+    "en": "Pull"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -5
+   ],
+   [
+    0.55,
+    -5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    85
+   ],
+   [
+    0.1,
+    85
+   ],
+   [
+    0.45,
+    80
+   ],
+   [
+    0.55,
+    80
+   ],
+   [
+    0.9,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    75
+   ],
+   [
+    0.1,
+    75
+   ],
+   [
+    0.45,
+    -20
+   ],
+   [
+    0.55,
+    -20
+   ],
+   [
+    0.9,
+    75
+   ],
+   [
+    1,
+    75
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    12
+   ],
+   [
+    0.55,
+    12
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.45,
+    100
+   ],
+   [
+    0.55,
+    100
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "anglesSources": [
+  "lehman2004",
+  "padovan2026"
+ ],
+ "anglesNote": {
+  "pl": "Końcowa pozycja jak w badaniach: uchwyt przy brzuchu, tułów prostopadle do podłoża, bez odchylania.",
+  "en": "End position as in the studies: handle at the abdomen, trunk perpendicular to the floor, no leaning back."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.45,
+     37.1
+    ],
+    [
+     0.55,
+     37.1
+    ],
+    [
+     0.72,
+     17
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "30–37% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje ramię w barku. 30% MVC przy luźnych łopatkach, 37% przy ściągniętych; wąski chwyt aktywuje go mocniej niż szeroki. Pomiar w 10-sekundowym zatrzymaniu w końcowej pozycji, ciężar na 10–12 powtórzeń; przebieg w czasie przyjęty.",
+    "en": "Extends the shoulder. 30% MVC with relaxed shoulder blades, 37% with retraction; a narrow grip activates it more than a wide one. Measured during a 10-second hold in the end position with a 10–12 repetition load; time course assumed."
+   },
+   "sources": [
+    "lehman2004",
+    "padovan2026"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.45,
+     35.5
+    ],
+    [
+     0.55,
+     35.5
+    ],
+    [
+     0.72,
+     16
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "30–36% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściągają łopatki. Jedna para elektrod nad obiema grupami: 30–36% MVC, bez istotnej różnicy między luźnymi a aktywnie ściągniętymi łopatkami. Pomiar w 10-sekundowym zatrzymaniu w końcowej pozycji, ciężar na 10–12 powtórzeń; przebieg w czasie przyjęty.",
+    "en": "Retract the shoulder blades. One electrode pair over both groups: 30–36% MVC, with no significant difference between relaxed and actively retracted shoulder blades. Measured during a 10-second hold in the end position with a 10–12 repetition load; time course assumed."
+   },
+   "sources": [
+    "lehman2004"
+   ],
+   "label": {
+    "pl": "Czworoboczny środkowy i równoległoboczne",
+    "en": "Middle trapezius and rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     11
+    ],
+    [
+     0.45,
+     19.9
+    ],
+    [
+     0.55,
+     19.9
+    ],
+    [
+     0.72,
+     9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "18–20% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina łokieć: 18–20% MVC, tyle samo co w ściąganiu drążka. Pomiar w 10-sekundowym zatrzymaniu w końcowej pozycji, ciężar na 10–12 powtórzeń; przebieg w czasie przyjęty.",
+    "en": "Flexes the elbow: 18–20% MVC, the same as in the lat pulldown. Measured during a 10-second hold in the end position with a 10–12 repetition load; time course assumed."
+   },
+   "sources": [
+    "lehman2004"
+   ],
+   "label": {
+    "pl": "Dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginają łokieć razem z dwugłowym; chwyt neutralny sprzyja ramienno-promieniowemu.",
+    "en": "Flex the elbow with the biceps; the neutral grip favours brachioradialis."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle",
+    "teres_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomagają prostować ramię w barku. Padovan i in. mierzyli naramienny tylny, ale wartości podają tylko na wykresach.",
+    "en": "Help extend the shoulder. Padovan et al. measured the posterior deltoid but report values only in figures."
+   },
+   "sources": [
+    "padovan2026"
+   ],
+   "label": {
+    "pl": "Naramienny tylny i obły większy",
+    "en": "Posterior deltoid and teres major"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle",
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dolna i górna część czworobocznego stabilizują łopatki; przy szerokim chwycie pracują wyraźnie mocniej niż przy wąskim.",
+    "en": "Lower and upper trapezius stabilise the shoulder blades; they work clearly harder with a wide grip than with a narrow one."
+   },
+   "sources": [
+    "padovan2026"
+   ],
+   "label": {
+    "pl": "Czworoboczny, część dolna i górna",
+    "en": "Lower and upper trapezius"
+   }
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "teres_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Tylna część stożka rotatorów centruje głowę kości ramiennej podczas przyciągania.",
+    "en": "The posterior rotator cuff centres the humeral head during the pull."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Podgrzebieniowy i obły mniejszy",
+    "en": "Infraspinatus and teres minor"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "multifidus_lumborum_muscle",
+    "iliocostalis_thoracis_muscle",
+    "longissimus_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje pionowy tułów przeciw ciągowi linki w przód.",
+    "en": "Holds the trunk upright against the forward pull of the cable."
+   },
+   "sources": [
+    "padovan2026"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "lehman2004",
+   "cite": "Lehman GJ, Buchan DD, Lundy A, Myers N, Nalborczyk A. Variations in muscle activation levels during traditional latissimus dorsi weight training exercises: An experimental study. Dyn Med 2004;3:4.",
+   "url": "https://doi.org/10.1186/1476-5918-3-4",
+   "evidence": "12 mężczyzn, ciężar na 10–12 powtórzeń, 10-sekundowe zatrzymanie w końcowej pozycji wiosłowania siedząc (łopatki luźno / ściągnięte): najszerszy grzbietu 30,1 / 37,1, dwugłowy ramienia 18,2 / 19,9, czworoboczny środkowy z równoległobocznymi 29,8 / 35,5% MVC. Cytuje też Ekstroma (2003): czworoboczny dolny 74% MVC w wyproście poziomym barku."
+  },
+  {
+   "id": "padovan2026",
+   "cite": "Padovan R, Cè E, Longo S, Tornatore G, Trentin C, Esposito F, Coratella G. High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise. J Hum Kinet 2026;104:71–86.",
+   "url": "https://doi.org/10.5114/jhk/209550",
+   "evidence": "14 mężczyzn, 8RM: w fazie koncentrycznej wąski chwyt daje wyższą aktywność najszerszego grzbietu (o 23,7 punktu procentowego), szeroki chwyt wyższą aktywność trzech części czworobocznego (o 16,7–19,2) i naramiennego środkowego; aktywność w fazie koncentrycznej jest wyższa niż w ekscentrycznej."
+  }
+ ]
+}

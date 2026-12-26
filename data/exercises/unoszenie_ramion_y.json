@@ -1,0 +1,373 @@
+{
+ "id": "unoszenie_ramion_y",
+ "version": 2,
+ "name": {
+  "pl": "Unoszenie ramion w Y w leżeniu przodem",
+  "en": "Prone Y raise"
+ },
+ "summary": {
+  "pl": "Leżenie przodem, proste ręce ułożone skośnie przed głową w kształt litery Y, kciuki w górę. Unieś ręce nad podłogę ściągając łopatki w dół i do kręgosłupa, zatrzymaj i opuść; czoło i klatka zostają na podłodze.",
+  "en": "Lying prone, straight arms placed diagonally beyond the head in a Y, thumbs up. Lift the arms off the floor by drawing the shoulder blades down and together, pause and lower; forehead and chest stay on the floor."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "show": [
+  "shoulder",
+  "shoulderAbd"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Lifting"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    84
+   ],
+   [
+    1,
+    84
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -2
+   ],
+   [
+    1,
+    -2
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    140
+   ],
+   [
+    0.1,
+    140
+   ],
+   [
+    0.45,
+    170
+   ],
+   [
+    0.55,
+    170
+   ],
+   [
+    0.9,
+    140
+   ],
+   [
+    1,
+    140
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Ramiona ok. 40° od osi ciała (ok. 130–140° odwiedzenia), uniesienie o ok. 30°. Silnik nie rusza łopatkami, więc na modelu widać tylko ruch w stawie ramiennym.",
+  "en": "Arms about 40° off the body axis (about 130–140° of abduction), lifted by about 30°. The engine does not move the scapulae, so the model shows glenohumeral motion only."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny cel ćwiczenia: ramię ustawione w linii włókien części dolnej, która obniża i tyłopochyla łopatkę. Y w leżeniu przodem uchodzi za ćwiczenie wzorcowe dla tej części.",
+    "en": "The main target: the arm lies in line with the lower fibres, which depress and posteriorly tilt the scapula. The prone Y is regarded as the reference exercise for this part."
+   },
+   "sources": [
+    "ekstrom2003",
+    "garcia2023",
+    "yu2023",
+    "hwang2025"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przywodzi łopatki do kręgosłupa; w tej pozycji należy do ćwiczeń o najwyższej aktywności części środkowej.",
+    "en": "Retracts the scapulae; this position is among those with the highest middle trapezius activity."
+   },
+   "sources": [
+    "ekstrom2003",
+    "yu2023"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rotuje łopatkę w górę; nadmierne unoszenie barków do uszu zwiększa jej udział kosztem części dolnej.",
+    "en": "Upwardly rotates the scapula; shrugging toward the ears raises its share at the expense of the lower part."
+   },
+   "sources": [
+    "yu2023",
+    "hwang2025"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle",
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Unoszą ramię nad podłogę w stawie ramiennym.",
+    "en": "Lift the arm off the floor at the glenohumeral joint."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Naramienny (część tylna i środkowa)",
+    "en": "Deltoid (posterior and middle parts)"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stożek rotatorów centruje głowę kości ramiennej i utrzymuje rotację zewnętrzną (kciuki w górę).",
+    "en": "The rotator cuff centres the humeral head and holds external rotation (thumbs up)."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów (nadgrzebieniowy, podgrzebieniowy, obły mniejszy)",
+    "en": "Rotator cuff (supraspinatus, infraspinatus, teres minor)"
+   }
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomagają ściągać łopatki do kręgosłupa.",
+    "en": "Help draw the scapulae toward the spine."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Współpracuje z czworobocznym w rotacji łopatki w górę przy ręce nad głową.",
+    "en": "Works with the trapezius to upwardly rotate the scapula with the arm overhead."
+   },
+   "sources": [
+    "ekstrom2003",
+    "hwang2025"
+   ]
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_thoracis_muscle",
+    "spinalis_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki odcinka piersiowego usztywniają tułów pod łopatkami.",
+    "en": "Thoracic extensors stiffen the trunk under the scapulae."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki odcinka piersiowego",
+    "en": "Thoracic extensors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ekstrom2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 2003;33(5):247-258.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "evidence": "30 zdrowych osób, 10 ćwiczeń (PMID 12774999): część środkowa czworobocznego najaktywniejsza w wyproście poziomym barku z rotacją zewnętrzną i w unoszeniu ramienia nad głowę w linii włókien części dolnej w leżeniu przodem; część dolna najaktywniejsza w unoszeniu ramienia nad głowę w leżeniu przodem (streszczenie bez wartości liczbowych)."
+  },
+  {
+   "id": "garcia2023",
+   "cite": "Garcia JF, Herrera C, Maciukiewicz JM, Anderson RE, Ribeiro DC, Dickerson CR. Variation of muscle recruitment during exercises performed below horizontal arm elevation that target the lower trapezius. J Electromyogr Kinesiol 2023;70:102777.",
+   "url": "https://doi.org/10.1016/j.jelekin.2023.102777",
+   "evidence": "32 zdrowe osoby (PMID 37159974): unoszenie w Y w leżeniu przodem opisane jako ćwiczenie wzorcowe dla części dolnej czworobocznego; rotacja zewnętrzna w leżeniu bokiem i ślizg po ścianie dały szczyt EMG tej części niższy o 33 i 29% niż Y."
+  },
+  {
+   "id": "yu2023",
+   "cite": "Yu IY, Kang MH. Influence of scapular motion cues on trapezius muscle activity during Y exercise. J Back Musculoskelet Rehabil 2023;36(5):1171-1178.",
+   "url": "https://doi.org/10.3233/BMR-220366",
+   "evidence": "15 zdrowych mężczyzn, ćwiczenie Y w leżeniu przodem (PMID 37458020): polecenie tyłopochylenia łopatki dało najwyższą aktywność części dolnej czworobocznego; dodanie przywiedzenia i obniżenia łopatki zwiększało aktywność części górnej; część środkowa bez różnic (streszczenie bez wartości)."
+  },
+  {
+   "id": "hwang2025",
+   "cite": "Hwang BH, Jeon IC. Comparison of scapular upward rotator activity among three different Y-raise exercises in healthy male individuals. J Back Musculoskelet Rehabil 2025;38(5):968-973.",
+   "url": "https://doi.org/10.1177/10538127251320329",
+   "evidence": "15 zdrowych mężczyzn, trzy warianty unoszenia w Y (PMID 40101273): część górna czworobocznego 23,2 do 46,5%, część dolna 46,4 do 58,3% (streszczenie nie opisuje pozycji ciała ani oporu w wariantach, dlatego liczby nie trafiły na krzywe)."
+  }
+ ]
+}

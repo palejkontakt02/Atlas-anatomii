@@ -1,0 +1,161 @@
+{
+ "id": "deska",
+ "version": 2,
+ "name": {
+  "pl": "deska",
+  "en": "deska"
+ },
+ "summary": {
+  "pl": "x",
+  "en": "x"
+ },
+ "category": "brzuch",
+ "status": "do_weryfikacji",
+ "duration": 6,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "elbows",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "elbows",
+   "b": "toes"
+  }
+ ],
+ "equipment": [],
+ "show": [
+  "rootPitch",
+  "shoulder",
+  "elbow"
+ ],
+ "phases": [
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    82
+   ],
+   [
+    1,
+    82
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "x",
+    "en": "x"
+   },
+   "sources": []
+  }
+ ],
+ "sources": []
+}

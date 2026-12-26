@@ -1,0 +1,414 @@
+{
+ "id": "pullover_z_hantlem",
+ "version": 2,
+ "name": {
+  "pl": "Przenoszenie hantla za głowę leżąc",
+  "en": "Dumbbell pullover"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem wzdłuż ławki, jeden hantel trzymany oburącz nad klatką, łokcie lekko ugięte i zablokowane. Hantel wędruje łukiem za głowę do pełnego zgięcia ramion i wraca nad klatkę. Silnik rysuje hantel w jednej dłoni, a nie rusza łopatką, więc rozciągnięcie klatki w dole jest pokazane tylko kątem w barku.",
+  "en": "Supine along the bench, one dumbbell held in both hands over the chest, elbows slightly bent and fixed. The dumbbell travels in an arc behind the head to full arm flexion and back over the chest. The engine draws the dumbbell in one hand and does not move the scapula, so the chest stretch at the bottom is shown only by the shoulder angle."
+ },
+ "category": "klatka",
+ "status": "do_weryfikacji",
+ "duration": 5,
+ "support": {
+  "type": "bench",
+  "height": 0.42
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "scapulal",
+   "b": "feet",
+   "offset": 0.42,
+   "range": 60
+  }
+ ],
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "side": "l"
+  }
+ ],
+ "show": [
+  "shoulder",
+  "elbow"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie za głowę",
+    "en": "Lowering behind the head"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Przenoszenie nad klatkę",
+    "en": "Pulling over the chest"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    82
+   ],
+   [
+    0.1,
+    82
+   ],
+   [
+    0.3,
+    125
+   ],
+   [
+    0.5,
+    165
+   ],
+   [
+    0.7,
+    125
+   ],
+   [
+    0.9,
+    82
+   ],
+   [
+    1,
+    82
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -6
+   ],
+   [
+    1,
+    -6
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -50
+   ],
+   [
+    1,
+    -50
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    30
+   ],
+   [
+    0.1,
+    30
+   ],
+   [
+    0.3,
+    34
+   ],
+   [
+    0.5,
+    38
+   ],
+   [
+    0.7,
+    34
+   ],
+   [
+    0.9,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Brak źródła kinematycznego dla wersji z hantlem; przyjęto zakres zgięcia barku 82–165° i prawie stałe ugięcie łokci 30–38°. Marchetti i Uchida badali wersję ze sztangą.",
+  "en": "No kinematic source for the dumbbell version; a shoulder flexion range of 82–165° and a nearly fixed elbow bend of 30–38° were assumed. Marchetti and Uchida studied the barbell version."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię z pozycji nad głową i pracuje w dużym rozciągnięciu. W pulloverze ze sztangą piersiowy większy był aktywniejszy niż najszerszy grzbietu w obu fazach (Marchetti i Uchida). Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Extends the arm from overhead and works at long length. In the barbell pullover the pectoralis major was more active than the latissimus dorsi in both phases (Marchetti and Uchida). No % MVIC values in the sources opened."
+   },
+   "sources": [
+    "marchetti2011",
+    "difonza2026"
+   ],
+   "label": {
+    "pl": "Piersiowy większy: część mostkowo-żebrowa i brzuszna",
+    "en": "Pectoralis major: sternocostal and abdominal parts"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle",
+    "teres_major_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki ramienia: ciągną ramię z powrotem nad klatkę. Pracują słabiej niż piersiowy większy, a ich udział zależy od kąta w barku (największy przy ramionach daleko za głową). Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Arm extensors: pull the arm back over the chest. They work less than the pectoralis major, and their share depends on shoulder angle (largest with the arms far overhead). No % MVIC values in the sources opened."
+   },
+   "sources": [
+    "marchetti2011",
+    "difonza2026"
+   ],
+   "label": {
+    "pl": "Najszerszy grzbietu i obły większy",
+    "en": "Latissimus dorsi and teres major"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Głowa długa przechodzi przez staw ramienny, więc pomaga prostować ramię i jednocześnie trzyma kąt w łokciu. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The long head crosses the shoulder joint, so it assists arm extension while holding the elbow angle. No % MVIC values in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają izometrycznie stałe ugięcie łokcia, żeby hantel nie opadł za głowę. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Hold the fixed elbow bend isometrically so the dumbbell does not drop behind the head. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Trójgłowy ramienia: głowa boczna i przyśrodkowa",
+    "en": "Triceps brachii: lateral and medial heads"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Część obojczykowa: aktywność od słabej do umiarkowanej w obu odmianach pullovera (Bull i in., ocena opisowa bez % MVIC).",
+    "en": "Clavicular head: weak to moderate activity in both pullover variants (Bull et al., descriptive rating without % MVIC)."
+   },
+   "sources": [
+    "bull_pullover"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Przednia część naramiennego: aktywność umiarkowana, a przy ugiętych ramionach silna (Bull i in., ocena opisowa bez % MVIC). Prowadzi ramię i stabilizuje staw nad klatką.",
+    "en": "Anterior deltoid: moderate activity, strong with bent arms (Bull et al., descriptive rating without % MVIC). Guides the arm and stabilises the joint over the chest."
+   },
+   "sources": [
+    "bull_pullover"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Tylna część naramiennego pomaga prostować ramię; wzorzec pobudzenia podobny jak w ściąganiu prostymi rękami (przegląd Di Fonza i in.). Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The posterior deltoid assists arm extension; its activation pattern is similar to the straight-arm pulldown (Di Fonza et al. review). No % MVIC values in the sources opened."
+   },
+   "sources": [
+    "difonza2026"
+   ]
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "pectoralis_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Prowadzą łopatkę po klatce, gdy ramię idzie za głowę i wraca. Ruchu łopatki silnik nie pokazuje. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Guide the scapula over the rib cage as the arm goes overhead and returns. The engine does not show scapular motion. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zębaty przedni i piersiowy mniejszy",
+    "en": "Serratus anterior and pectoralis minor"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają żebra i odcinek lędźwiowy przy ławce, gdy ciężar za głową ciągnie tułów w wyprost. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Keep the ribs and lumbar spine down on the bench while the overhead load pulls the trunk into extension. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stożek rotatorów centruje głowę kości ramiennej w skrajnym zgięciu ramienia. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The rotator cuff centres the humeral head at end-range arm flexion. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "marchetti2011",
+   "cite": "Marchetti PH, Uchida MC. Effects of the pullover exercise on the pectoralis major and latissimus dorsi muscles as evaluated by EMG. J Appl Biomech 2011;27(4):380–384.",
+   "url": "https://doi.org/10.1123/jab.27.4.380",
+   "evidence": "8 mężczyzn, pullover ze sztangą 30% masy ciała: aktywność piersiowego większego wyższa niż najszerszego grzbietu w fazie koncentrycznej i ekscentrycznej; streszczenie nie podaje wartości % MVIC."
+  },
+  {
+   "id": "bull_pullover",
+   "cite": "Bull ML, Ferreira MI, Vitti M. Electromyographic validation of the deltoideus (anterior portion) and pectoralis major (clavicular portion) muscles in pull-over exercises. Electromyogr Clin Neurophysiol (PMID 18051626).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18051626/",
+   "evidence": "24 mężczyzn: część obojczykowa piersiowego większego aktywna słabo do umiarkowanie, naramienny przedni umiarkowanie w pulloverze i silnie w wersji ze zgiętymi ramionami (ocena opisowa, bez % MVIC)."
+  },
+  {
+   "id": "difonza2026",
+   "cite": "Di Fonza D, Di Claudio G, Colantuono G i in. Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review. J Funct Morphol Kinesiol 2026;11(3):315.",
+   "url": "https://doi.org/10.3390/jfmk11030315",
+   "evidence": "Przegląd 23 badań: pullover (3 badania, łącznie ok. 43 osoby) pobudza piersiowy większy silniej niż najszerszy grzbietu, a udział mięśni zależy głównie od kąta w stawie ramiennym; przegląd nie podaje wartości % MVIC."
+  }
+ ]
+}

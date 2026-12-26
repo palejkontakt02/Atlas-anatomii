@@ -1,0 +1,899 @@
+{
+ "id": "zejscie_ze_stopnia",
+ "version": 2,
+ "name": {
+  "pl": "Zejście ze stopnia (kontrola ekscentryczna)",
+  "en": "Step-down"
+ },
+ "summary": {
+  "pl": "Stanie na lewej nodze na stopniu 20 cm, ręce na biodrach. Powolne ugięcie lewego kolana i biodra, aż prawa pięta lekko dotknie podłogi obok stopnia, bez przenoszenia na nią ciężaru, i powrót. Miednica poziomo, kolano nad stopą. Pokazano dotknięcie piętą obok stopnia; dane liczbowe pochodzą z wariantu z piętą przed stopniem.",
+  "en": "Stand on the left leg on a 20 cm step, hands on hips. Slowly bend the left knee and hip until the right heel lightly touches the floor beside the step, without shifting weight onto it, then return. Pelvis level, knee over the foot. The heel touch beside the step is shown; the numbers come from the variant with the heel in front of the step."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5,
+ "support": {
+  "type": "floor",
+  "platforms": [
+   {
+    "points": [
+     "footl",
+     "toel"
+    ],
+    "height": 0.2
+   }
+  ]
+ },
+ "pin": "footl",
+ "show": [
+  "hip_l",
+  "knee_l",
+  "ankle_l",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Powolne opuszczanie",
+    "en": "Slow lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "touch",
+   "name": {
+    "pl": "Dotknięcie piętą",
+    "en": "Heel touch"
+   },
+   "from": 0.5,
+   "to": 0.6,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.6,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    15
+   ],
+   [
+    0.6,
+    15
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -10
+   ],
+   [
+    0.6,
+    -10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    71.5
+   ],
+   [
+    0.6,
+    71.5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    81.5
+   ],
+   [
+    0.6,
+    81.5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    25
+   ],
+   [
+    0.6,
+    25
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.5,
+    25
+   ],
+   [
+    0.6,
+    25
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    9
+   ],
+   [
+    0.1,
+    9
+   ],
+   [
+    0.5,
+    9
+   ],
+   [
+    0.6,
+    9
+   ],
+   [
+    0.9,
+    9
+   ],
+   [
+    1,
+    9
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.6,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.5,
+    15
+   ],
+   [
+    0.6,
+    15
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -18
+   ],
+   [
+    0.1,
+    -18
+   ],
+   [
+    0.5,
+    -18
+   ],
+   [
+    0.6,
+    -18
+   ],
+   [
+    0.9,
+    -18
+   ],
+   [
+    1,
+    -18
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    42
+   ],
+   [
+    0.1,
+    42
+   ],
+   [
+    0.5,
+    42
+   ],
+   [
+    0.6,
+    42
+   ],
+   [
+    0.9,
+    42
+   ],
+   [
+    1,
+    42
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -40
+   ],
+   [
+    0.1,
+    -40
+   ],
+   [
+    0.5,
+    -40
+   ],
+   [
+    0.6,
+    -40
+   ],
+   [
+    0.9,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    112
+   ],
+   [
+    0.1,
+    112
+   ],
+   [
+    0.5,
+    112
+   ],
+   [
+    0.6,
+    112
+   ],
+   [
+    0.9,
+    112
+   ],
+   [
+    1,
+    112
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    120
+   ],
+   [
+    0.1,
+    120
+   ],
+   [
+    0.5,
+    120
+   ],
+   [
+    0.6,
+    120
+   ],
+   [
+    0.9,
+    120
+   ],
+   [
+    1,
+    120
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie dla stopnia 20 cm: ok. 80° zgięcia kolana i 25° zgięcia grzbietowego w dole przy poziomej miednicy. Bouillon i in. użyli stopnia o wysokości 25% długości nogi.",
+  "en": "Angles set geometrically for a 20 cm step: about 80° of knee flexion and 25° of dorsiflexion at the bottom with a level pelvis. Bouillon et al. used a step of 25% of leg length."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga podporowa: ekscentrycznie hamują zgięcie kolana przy opuszczaniu, koncentrycznie prostują je przy powrocie. Brak danych liczbowych dla głów obszernych.",
+    "en": "Stance leg: eccentrically brake knee flexion while lowering, concentrically extend it on the way back. No numeric data for the vasti."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     4.2
+    ],
+    [
+     0.1,
+     4.2
+    ],
+    [
+     0.3,
+     9.8
+    ],
+    [
+     0.5,
+     12.6
+    ],
+    [
+     0.6,
+     14
+    ],
+    [
+     0.75,
+     12.6
+    ],
+    [
+     0.9,
+     4.2
+    ],
+    [
+     1,
+     4.2
+    ]
+   ],
+   "range": "14% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: trzyma miednicę poziomo i nie pozwala kolanu uciekać do środka. W badaniu istotnie aktywniejszy niż w wykrokach. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stance leg: keeps the pelvis level and stops the knee collapsing inward. Significantly more active here than in lunges in the study. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     3.9
+    ],
+    [
+     0.1,
+     3.9
+    ],
+    [
+     0.3,
+     9.1
+    ],
+    [
+     0.5,
+     11.7
+    ],
+    [
+     0.6,
+     13
+    ],
+    [
+     0.75,
+     11.7
+    ],
+    [
+     0.9,
+     3.9
+    ],
+    [
+     1,
+     3.9
+    ]
+   ],
+   "range": "13% MVIC (inne badania: 8–27%)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: hamuje zgięcie biodra i rotację wewnętrzną uda. Bouillon i in.: 13% MVIC (średnia z zadania); w przeglądzie zejście bokiem 16,5% (8,4–24,6), zejście przodem 23,1% (19,0–27,2). Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stance leg: brakes hip flexion and femoral internal rotation. Bouillon et al.: 13% MVIC (task mean); in the review lateral step-down 16.5% (8.4–24.6), forward step-down 23.1% (19.0–27.2). Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012",
+    "macadam2019"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     3.9
+    ],
+    [
+     0.1,
+     3.9
+    ],
+    [
+     0.3,
+     9.1
+    ],
+    [
+     0.5,
+     11.7
+    ],
+    [
+     0.6,
+     13
+    ],
+    [
+     0.75,
+     11.7
+    ],
+    [
+     0.9,
+     3.9
+    ],
+    [
+     1,
+     3.9
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: hamuje zgięcie kolana razem z głowami obszernymi. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stance leg: brakes knee flexion together with the vasti. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     4.2
+    ],
+    [
+     0.1,
+     4.2
+    ],
+    [
+     0.3,
+     9.8
+    ],
+    [
+     0.5,
+     12.6
+    ],
+    [
+     0.6,
+     14
+    ],
+    [
+     0.75,
+     12.6
+    ],
+    [
+     0.9,
+     4.2
+    ],
+    [
+     1,
+     4.2
+    ]
+   ],
+   "range": "13–14% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: pomaga pośladkowemu średniemu stabilizować miednicę. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stance leg: helps gluteus medius stabilise the pelvis. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     4.2
+    ],
+    [
+     0.1,
+     4.2
+    ],
+    [
+     0.3,
+     9.8
+    ],
+    [
+     0.5,
+     12.6
+    ],
+    [
+     0.6,
+     14
+    ],
+    [
+     0.75,
+     12.6
+    ],
+    [
+     0.9,
+     4.2
+    ],
+    [
+     1,
+     4.2
+    ]
+   ],
+   "range": "13–14% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: współskurcz stabilizujący kolano i biodro. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stance leg: co-contraction stabilising the knee and hip. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy uda",
+    "en": "Biceps femoris"
+   }
+  },
+  {
+   "ids": [
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga podporowa: pracują jak dwugłowy uda. Brak pomiaru.",
+    "en": "Stance leg: work like biceps femoris. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Półścięgnisty i półbłoniasty",
+    "en": "Semitendinosus and semimembranosus"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     4.2
+    ],
+    [
+     0.1,
+     4.2
+    ],
+    [
+     0.3,
+     9.8
+    ],
+    [
+     0.5,
+     12.6
+    ],
+    [
+     0.6,
+     14
+    ],
+    [
+     0.75,
+     12.6
+    ],
+    [
+     0.9,
+     4.2
+    ],
+    [
+     1,
+     4.2
+    ]
+   ],
+   "range": "13–14% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje tułów nad nogą podporową. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Keeps the trunk over the stance leg. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     4.5
+    ],
+    [
+     0.1,
+     4.5
+    ],
+    [
+     0.3,
+     10.5
+    ],
+    [
+     0.5,
+     13.5
+    ],
+    [
+     0.6,
+     15
+    ],
+    [
+     0.75,
+     13.5
+    ],
+    [
+     0.9,
+     4.5
+    ],
+    [
+     1,
+     4.5
+    ]
+   ],
+   "range": "12–15% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizują tułów i miednicę. Prosty brzucha 14–15%, skośny zewnętrzny 12–13% MVIC. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stabilise the trunk and pelvis. Rectus abdominis 14–15%, external oblique 12–13% MVIC. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Prosty i skośny zewnętrzny brzucha",
+    "en": "Rectus abdominis and external oblique"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga podporowa: płaszczkowaty ekscentrycznie kontroluje zgięcie grzbietowe stopy. Brak danych dla tego wariantu.",
+    "en": "Stance leg: soleus eccentrically controls ankle dorsiflexion. No data for this variant."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "bouillon2012",
+   "cite": "Bouillon LE, Wilhelm J, Eisel P, Wiesner J, Rachow M, Hatteberg L. Electromyographic assessment of muscle activity between genders during unilateral weight-bearing tasks using adjusted distances. Int J Sports Phys Ther 2012;7(6):595–605.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23316423/",
+   "evidence": "40 osób, średnia z 3 s zadania, noga dominująca (mężczyźni/kobiety, % MVIC): wykrok w przód RF 12/12, RA 13/13, EO 12/12, ES 13/12, TFL 12/13, BF 12/13, GMed 12/12, GMax 11/10; wykrok boczny RF 12/11, RA 15/13, EO 12/13, ES 15/13, TFL 12/13, BF 12/12, GMed 13/13, GMax 12/12; zejście ze stopnia (25% długości nogi) RF 12/13, RA 14/15, EO 13/12, ES 14/13, TFL 13/14, BF 13/14, GMed 14/14, GMax 13/13."
+  },
+  {
+   "id": "macadam2019",
+   "cite": "Macadam P, Feser EH. Examination of gluteus maximus electromyographic excitation associated with dynamic hip extension during body weight exercise: a systematic review. Int J Sports Phys Ther 2019;14(1):14–31.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30746289/",
+   "evidence": "Przegląd 39 badań bez obciążenia, pośladkowy wielki (% MVIC): wykrok 22,8 ± 12,3 (11–44; 7 badań), wykrok boczny 26,5 ± 14,5 (12–41; 2 badania), wejście na stopień przodem 38,7 ± 19,5 (15,7–74; 6 badań), zejście ze stopnia przodem 23,1 (19,0–27,2), zejście bokiem 16,5 (8,4–24,6), przysiad jednonóż przy ścianie 26,8 do 86."
+  }
+ ]
+}

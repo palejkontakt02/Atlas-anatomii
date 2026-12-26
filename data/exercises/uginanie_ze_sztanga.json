@@ -1,0 +1,535 @@
+{
+ "id": "uginanie_ze_sztanga",
+ "version": 2,
+ "name": {
+  "pl": "Uginanie ramion ze sztangą",
+  "en": "Barbell curl"
+ },
+ "summary": {
+  "pl": "Stojąc, sztanga prosta trzymana podchwytem na szerokość barków; zginasz łokcie od prawie pełnego wyprostu do ok. 125°, łokcie przy tułowiu, bez bujania.",
+  "en": "Standing, straight bar held underhand at shoulder width; flex the elbows from near full extension to about 125°, elbows by the sides, no swinging."
+ },
+ "category": "ramiona",
+ "status": "do_weryfikacji",
+ "duration": 4.0,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Uginanie",
+    "en": "Curl up"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "top",
+   "name": {
+    "pl": "Spięcie w górze",
+    "en": "Top squeeze"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "elbow": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.45,
+    125
+   ],
+   [
+    0.55,
+    125
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -3
+   ],
+   [
+    0.1,
+    -3
+   ],
+   [
+    0.45,
+    12
+   ],
+   [
+    0.55,
+    12
+   ],
+   [
+    0.9,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    10
+   ],
+   [
+    0.55,
+    10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesSources": [
+  "marcolin2018"
+ ],
+ "anglesNote": {
+  "pl": "Zakres zgięcia łokcia wg Marcolin i in. (117° ze sztangą prostą). Lekkie zgięcie barku w górze jest założeniem.",
+  "en": "Elbow range after Marcolin et al. (117° with a straight bar). The slight shoulder flexion at the top is an assumption."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     45
+    ],
+    [
+     0.32,
+     60
+    ],
+    [
+     0.45,
+     51
+    ],
+    [
+     0.55,
+     44
+    ],
+    [
+     0.65,
+     28
+    ],
+    [
+     0.8,
+     22
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "28–60% MVIC (65% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny zginacz łokcia przy podchwycie; pracuje najmocniej przy unoszeniu, o połowę słabiej przy opuszczaniu. Elektroda powierzchniowa nie rozdziela głów.",
+    "en": "Main elbow flexor with an underhand grip; works hardest on the way up, about half as much while lowering. Surface electrodes do not separate the heads."
+   },
+   "sources": [
+    "uysal2026",
+    "marcolin2018"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "brachialis_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Najsilniejszy zginacz łokcia, niezależny od ustawienia przedramienia. Leży głęboko, brak wiarygodnych pomiarów powierzchniowych.",
+    "en": "Strongest elbow flexor, independent of forearm rotation. Lies deep, no reliable surface measurements."
+   },
+   "sources": [
+    "uysal2026"
+   ]
+  },
+  {
+   "ids": [
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     50
+    ],
+    [
+     0.32,
+     67
+    ],
+    [
+     0.45,
+     57
+    ],
+    [
+     0.55,
+     52
+    ],
+    [
+     0.65,
+     38
+    ],
+    [
+     0.8,
+     30
+    ],
+    [
+     0.9,
+     11
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "38–67% MVIC (65% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina łokieć razem z dwugłowym; w badaniu aktywny co najmniej tak samo, a przy opuszczaniu mocniej niż dwugłowy.",
+    "en": "Flexes the elbow together with the biceps; in the study at least as active, and more active than the biceps while lowering."
+   },
+   "sources": [
+    "uysal2026"
+   ]
+  },
+  {
+   "ids": [
+    "superficial_head_of_pronator_teres",
+    "deep_head_of_pronator_teres"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Słaby zginacz łokcia, pomaga w środkowej części ruchu. Brak pomiarów.",
+    "en": "Weak elbow flexor assisting in mid-range. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień nawrotny obły",
+    "en": "Pronator teres"
+   }
+  },
+  {
+   "ids": [
+    "flexor_carpi_radialis",
+    "humeral_head_of_flexor_carpi_ulnaris",
+    "ulnar_head_of_flexor_carpi_ulnaris",
+    "palmaris_longus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują nadgarstek prosto pod sztangą, która ciągnie dłoń do wyprostu. Brak pomiarów.",
+    "en": "Keep the wrist straight under the bar, which pulls the hand into extension. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze nadgarstka",
+    "en": "Wrist flexors"
+   }
+  },
+  {
+   "ids": [
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis",
+    "flexor_digitorum_profundus",
+    "flexor_pollicis_longus"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zaciskają dłoń na gryfie. Brak pomiarów.",
+    "en": "Grip the bar. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców",
+    "en": "Finger flexors"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje głowę kości ramiennej i nie pozwala ramieniu cofnąć się pod ciężarem. Przy podchwycie pracuje słabiej niż przy nachwycie (różnica 6 punktów % w badaniu na wyciągu).",
+    "en": "Stabilises the humeral head and stops the arm drifting back under load. Works less with an underhand than an overhand grip (6 percentage points difference in a cable study)."
+   },
+   "sources": [
+    "coratella2023"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje obręcz barkową pod ciężarem trzymanym w dłoniach. Brak pomiarów dla tego ćwiczenia.",
+    "en": "Holds the shoulder girdle against the load in the hands. No measurements for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje tułów w pionie, gdy ciężar przesuwa się przed ciało. Brak pomiarów dla tego ćwiczenia.",
+    "en": "Keeps the trunk upright as the load moves in front of the body. No measurements for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów i ograniczają bujanie. Brak pomiarów dla tego ćwiczenia.",
+    "en": "Brace the trunk and limit swinging. No measurements for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagonista zgięcia łokcia; rozluźniony podczas uginania, lekko hamuje ruch pod koniec opuszczania.",
+    "en": "Antagonist of elbow flexion; relaxed during the curl, lightly brakes the end of the lowering."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "uysal2026",
+   "cite": "Uysal A, Karaduman B, Soslu R, Lök S, Govindasamy K, Tejaswi J, Uysal HŞ. Effects of grip variation on biceps brachii and brachioradialis electromyographic activity during concentric and eccentric phases of the barbell curl exercise. BMC Sports Sci Med Rehabil 2026;18(1).",
+   "url": "https://doi.org/10.1186/s13102-026-01867-7",
+   "evidence": "12 trenujących mężczyzn, 65% 1RM, średnie % MVIC: chwyt supinowany (gryf prosty) dwugłowy 59,6 koncentrycznie i 27,9 ekscentrycznie, ramienno-promieniowy 67,4 i 38,0; chwyt neutralny (gryf młotkowy) dwugłowy 60,3 i 29,6, ramienno-promieniowy 70,8 i 40,9."
+  },
+  {
+   "id": "marcolin2018",
+   "cite": "Marcolin G, Panizzolo FA, Petrone N, Moro T, Grigoletto D, Piccolo D, Paoli A. Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl. PeerJ 2018;6:e5165.",
+   "url": "https://doi.org/10.7717/peerj.5165",
+   "evidence": "12 mężczyzn, 65% 1RM: zakres ruchu łokcia 117,3° ze sztangą prostą, 119,9° z gryfem łamanym, 123,1° z hantlami; aktywność dwugłowego i ramienno-promieniowego niższa w fazie ekscentrycznej, a z hantlami niższa niż z gryfem łamanym (wartości % MVIC tylko na wykresach)."
+  },
+  {
+   "id": "coratella2023",
+   "cite": "Coratella G, Tornatore G, Longo S, Toninelli N, Padovan R, Esposito F, Cè E. Biceps Brachii and Brachioradialis Excitation in Biceps Curl Exercise: Different Handgrips, Different Synergy. Sports (Basel) 2023;11(3):64.",
+   "url": "https://doi.org/10.3390/sports11030064",
+   "evidence": "10 kulturystów, 8RM na wyciągu: w fazie unoszenia dwugłowy przy podchwycie wyżej o 19 punktów % niż przy nachwycie i o 12 niż przy chwycie neutralnym; ramienno-promieniowy wyżej o 5 i 6; przedni naramienny wyżej przy nachwycie (+6) i chwycie neutralnym (+9) niż przy podchwycie. Podano różnice, nie wartości bezwzględne."
+  }
+ ]
+}

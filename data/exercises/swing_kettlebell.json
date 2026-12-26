@@ -1,0 +1,725 @@
+{
+ "id": "swing_kettlebell",
+ "version": 2,
+ "name": {
+  "pl": "Zamach kettlebell",
+  "en": "Kettlebell swing"
+ },
+ "summary": {
+  "pl": "Zamach rosyjski oburącz: z głębokiego skłonu z kettlebell między udami dynamiczny wyprost bioder wyrzuca ciężar do wysokości barków; ręce tylko prowadzą, plecy proste.",
+  "en": "Two-handed Russian swing: from a deep hinge with the kettlebell between the thighs, an explosive hip extension throws the weight to shoulder height; the arms only guide it and the back stays flat."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 2.4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "kettlebell"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "backswing",
+   "name": {
+    "pl": "Zamach w tył",
+    "en": "Backswing"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "isometric"
+  },
+  {
+   "id": "drive",
+   "name": {
+    "pl": "Wyprost bioder",
+    "en": "Hip drive"
+   },
+   "from": 0.08,
+   "to": 0.38,
+   "contraction": "concentric"
+  },
+  {
+   "id": "float",
+   "name": {
+    "pl": "Górne położenie",
+    "en": "Top of the swing"
+   },
+   "from": 0.38,
+   "to": 0.5,
+   "contraction": "isometric"
+  },
+  {
+   "id": "drop",
+   "name": {
+    "pl": "Opadanie i skłon",
+    "en": "Drop and hinge"
+   },
+   "from": 0.5,
+   "to": 1,
+   "contraction": "eccentric"
+  }
+ ],
+ "angles": {
+  "knee": [
+   [
+    0,
+    45
+   ],
+   [
+    0.08,
+    45
+   ],
+   [
+    0.38,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.9,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    12
+   ],
+   [
+    0.08,
+    12
+   ],
+   [
+    0.38,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    8
+   ],
+   [
+    0.08,
+    8
+   ],
+   [
+    0.38,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    68
+   ],
+   [
+    0.08,
+    68
+   ],
+   [
+    0.38,
+    -3
+   ],
+   [
+    0.5,
+    -3
+   ],
+   [
+    0.9,
+    68
+   ],
+   [
+    1,
+    68
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    6
+   ],
+   [
+    0.08,
+    6
+   ],
+   [
+    0.38,
+    88
+   ],
+   [
+    0.5,
+    88
+   ],
+   [
+    0.9,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    10
+   ],
+   [
+    0.08,
+    10
+   ],
+   [
+    0.38,
+    9
+   ],
+   [
+    0.5,
+    9
+   ],
+   [
+    0.9,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "hipRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.38,
+    10
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -24
+   ],
+   [
+    0.08,
+    -24
+   ],
+   [
+    0.38,
+    -28
+   ],
+   [
+    0.5,
+    -28
+   ],
+   [
+    0.9,
+    -24
+   ],
+   [
+    1,
+    -24
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    0.08,
+    5
+   ],
+   [
+    0.38,
+    10
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    0.08,
+    170
+   ],
+   [
+    0.38,
+    170
+   ],
+   [
+    0.5,
+    170
+   ],
+   [
+    0.9,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -25
+   ],
+   [
+    0.08,
+    -25
+   ],
+   [
+    0.38,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.9,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty przyjęte z opisu techniki (zamach z dominacją zgięcia bioder), bez źródła pomiarowego. Animacja pokazuje tylko geometrię ruchu; lot ciężaru jest balistyczny, a w modelu ręce prowadzą go ze stałą prędkością.",
+  "en": "Angles follow the technique description (hip-hinge swing), with no measured source. The animation shows only the geometry of the movement; the weight flies ballistically, while in the model the arms guide it at a steady speed."
+ },
+ "anglesSources": [],
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     22
+    ],
+    [
+     0.08,
+     38
+    ],
+    [
+     0.2,
+     75
+    ],
+    [
+     0.3,
+     45
+    ],
+    [
+     0.38,
+     11
+    ],
+    [
+     0.5,
+     8
+    ],
+    [
+     0.75,
+     11
+    ],
+    [
+     0.92,
+     22
+    ],
+    [
+     1,
+     22
+    ]
+   ],
+   "range": "75–80% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Pośladkowy wielki napędza wyprost bioder krótkim, mocnym skurczem (szczyt ok. 75% MVIC; McGill 2012 podaje ok. 80% MVC dla mięśni pośladkowych z kettlebell 16 kg). Wartość szczytowa przypada na wyprost bioder; kształt cyklu napięcia i rozluźnienia jest przyjęty.",
+    "en": "Gluteus maximus drives hip extension with a short, strong contraction (peak about 75% MVIC; McGill 2012 reports about 80% MVC for the gluteal muscles with a 16 kg kettlebell). The peak value falls in the hip drive; the shape of the activation and relaxation cycle is assumed."
+   },
+   "sources": [
+    "vangelder2015",
+    "mcgill2012"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     24
+    ],
+    [
+     0.08,
+     40
+    ],
+    [
+     0.2,
+     79
+    ],
+    [
+     0.3,
+     47
+    ],
+    [
+     0.38,
+     12
+    ],
+    [
+     0.5,
+     8
+    ],
+    [
+     0.75,
+     12
+    ],
+    [
+     0.92,
+     24
+    ],
+    [
+     1,
+     24
+    ]
+   ],
+   "range": "79±53% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Dwugłowy uda hamuje ciężar w zamachu w tył i zaczyna wyprost bioder; osiąga szczyt najwcześniej (ok. 79% MVIC). Wartość szczytowa przypada na wyprost bioder; kształt cyklu napięcia i rozluźnienia jest przyjęty.",
+    "en": "Biceps femoris brakes the weight in the backswing and starts hip extension; it peaks first (about 79% MVIC). The peak value falls in the hip drive; the shape of the activation and relaxation cycle is assumed."
+   },
+   "sources": [
+    "vangelder2015"
+   ]
+  },
+  {
+   "ids": [
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przyśrodkowe mięśnie kulszowo-goleniowe; według Zebis 2013 zamach angażuje półścięgnisty wyraźniej niż dwugłowy uda, ale zakres 73–115% MVC jest podany łącznie z martwym ciągiem rumuńskim, dlatego bez krzywej.",
+    "en": "Medial hamstrings; according to Zebis 2013 the swing targets semitendinosus more than biceps femoris, but the 73–115% MVC range is given jointly with the Romanian deadlift, hence no curve."
+   },
+   "sources": [
+    "zebis2013"
+   ],
+   "label": {
+    "pl": "Półścięgnisty i półbłoniasty",
+    "en": "Semitendinosus and semimembranosus"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     16
+    ],
+    [
+     0.08,
+     28
+    ],
+    [
+     0.2,
+     55
+    ],
+    [
+     0.3,
+     33
+    ],
+    [
+     0.38,
+     8
+    ],
+    [
+     0.5,
+     6
+    ],
+    [
+     0.75,
+     8
+    ],
+    [
+     0.92,
+     16
+    ],
+    [
+     1,
+     16
+    ]
+   ],
+   "range": "55±26% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Pośladkowy średni stabilizuje miednicę podczas wyprostu bioder (szczyt ok. 55% MVIC). Wartość szczytowa przypada na wyprost bioder; kształt cyklu napięcia i rozluźnienia jest przyjęty.",
+    "en": "Gluteus medius stabilises the pelvis during hip extension (peak about 55% MVIC). The peak value falls in the hip drive; the shape of the activation and relaxation cycle is assumed."
+   },
+   "sources": [
+    "vangelder2015"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     15
+    ],
+    [
+     0.08,
+     25
+    ],
+    [
+     0.2,
+     50
+    ],
+    [
+     0.3,
+     30
+    ],
+    [
+     0.38,
+     8
+    ],
+    [
+     0.5,
+     5
+    ],
+    [
+     0.75,
+     8
+    ],
+    [
+     0.92,
+     15
+    ],
+    [
+     1,
+     15
+    ]
+   ],
+   "range": "ok. 50% MVC (16 kg)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik grzbietu trzyma plecy prosto w skłonie i przenosi siłę bioder na tułów (ok. 50% MVC z kettlebell 16 kg). Wartość szczytowa przypada na wyprost bioder; kształt cyklu napięcia i rozluźnienia jest przyjęty.",
+    "en": "Erector spinae keeps the back flat in the hinge and transfers hip force to the trunk (about 50% MVC with a 16 kg kettlebell). The peak value falls in the hip drive; the shape of the activation and relaxation cycle is assumed."
+   },
+   "sources": [
+    "mcgill2012"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Czworogłowy prostuje kolana razem z wyprostem bioder; Lyons 2017 mierzył obszerny boczny, streszczenie nie podaje wartości % MVIC.",
+    "en": "Quadriceps extends the knees together with the hips; Lyons 2017 measured vastus lateralis, the abstract gives no % MVIC values."
+   },
+   "sources": [
+    "lyons2017"
+   ],
+   "label": {
+    "pl": "Mięsień czworogłowy uda",
+    "en": "Quadriceps"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha napinają się krótkim impulsem w górnym położeniu i usztywniają tułów (McGill 2012, bez wartości w streszczeniu).",
+    "en": "Abdominal muscles fire in a short pulse at the top and stiffen the trunk (McGill 2012, no values in the abstract)."
+   },
+   "sources": [
+    "mcgill2012"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Najszerszy grzbietu łączy ramiona z tułowiem i hamuje ciężar w zamachu w tył. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Latissimus dorsi ties the arms to the trunk and brakes the weight in the backswing. No % MVIC values in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przednia część naramiennego prowadzi ręce, ale ich nie unosi: ciężar leci dzięki biodrom. Lyons 2017 mierzył ją bez wartości w streszczeniu.",
+    "en": "The anterior deltoid guides the arms but does not lift them: the weight flies because of the hips. Lyons 2017 measured it, with no values in the abstract."
+   },
+   "sources": [
+    "lyons2017"
+   ]
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze palców trzymają uchwyt kettlebell. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Finger flexors hold the kettlebell handle. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców (chwyt)",
+    "en": "Finger flexors (grip)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "vangelder2015",
+   "cite": "Van Gelder LH, Hoogenboom BJ, Alonzo B, Briggs D, Hatzel B. EMG Analysis and Sagittal Plane Kinematics of the Two-Handed and Single-Handed Kettlebell Swing: A Descriptive Study. Int J Sports Phys Ther 2015;10(6):811–826.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26618061/",
+   "evidence": "23 zdrowe osoby; średnia szczytowa aktywność w zamachu oburącz i jednorącz: pośladkowy wielki 75,02±55,38% MVIC, pośladkowy średni 55,47±26,33% MVIC, dwugłowy uda 78,95±53,29% MVIC; dwugłowy uda osiąga szczyt najwcześniej."
+  },
+  {
+   "id": "mcgill2012",
+   "cite": "McGill SM, Marshall LW. Kettlebell swing, snatch, and bottoms-up carry: back and hip muscle activation, motion, and low back loads. J Strength Cond Res 2012;26(1):16–27.",
+   "url": "https://doi.org/10.1519/JSC.0b013e31823a4063",
+   "evidence": "7 mężczyzn, kettlebell 16 kg; szybkie cykle napięcia i rozluźnienia: ok. 50% MVC prostowników dolnego odcinka grzbietu i ok. 80% MVC mięśni pośladkowych; krótkie impulsy napięcia mięśni brzucha."
+  },
+  {
+   "id": "zebis2013",
+   "cite": "Zebis MK, Skotte J, Andersen CH, Mortensen P, Petersen HH, Viskaer TC, Jensen TL, Bencke J, Andersen LL. Kettlebell swing targets semitendinosus and supine leg curl targets biceps femoris: an EMG study with rehabilitation implications. Br J Sports Med 2013;47(18):1192–1198.",
+   "url": "https://doi.org/10.1136/bjsports-2011-090281",
+   "evidence": "Zamach kettlebell i martwy ciąg rumuński angażują półścięgnisty wyraźniej niż dwugłowy uda (różnica 17–22%) przy bardzo wysokim znormalizowanym EMG (73–115% MVC, zakres podany łącznie dla obu ćwiczeń i mięśni)."
+  },
+  {
+   "id": "lyons2017",
+   "cite": "Lyons BC, Mayo JJ, Tucker WS, Wax B, Hendrix RC. Electromyographical Comparison of Muscle Activation Patterns Across Three Commonly Performed Kettlebell Exercises. J Strength Cond Res 2017;31(9):2363–2370.",
+   "url": "https://doi.org/10.1519/JSC.0000000000001771",
+   "evidence": "14 trenujących osób, zamach jednorącz 8–10RM; mierzono m.in. prostownik grzbietu, obszerny boczny, dwugłowy uda, pośladkowy wielki, naramienny i skośny zewnętrzny; w zamachu aktywność prostownika grzbietu większa niż w rwaniu, obszernego bocznego większa niż w zarzucie (streszczenie bez wartości % MVIC)."
+  }
+ ]
+}

@@ -1,0 +1,665 @@
+{
+ "id": "podciaganie_sztangi_do_brody",
+ "version": 2,
+ "name": {
+  "pl": "Podciąganie sztangi wzdłuż tułowia",
+  "en": "Upright row"
+ },
+ "summary": {
+  "pl": "Stojąc, sztanga w nachwycie na szerokość barków lub nieco szerzej jedzie blisko tułowia w górę; łokcie prowadzą ruch i kończą na wysokości barków, sztanga na wysokości klatki piersiowej. Wyższe ciągnięcie przy wąskim chwycie zwiększa ryzyko konfliktu podbarkowego.",
+  "en": "Standing, a barbell held overhand at shoulder width or slightly wider travels up close to the trunk; the elbows lead and finish at shoulder height with the bar at chest height. Pulling higher with a narrow grip raises the risk of subacromial impingement."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "shoulderAbd",
+  "elbow",
+  "shoulderRot"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "work",
+   "name": {
+    "pl": "Podciąganie",
+    "en": "Pulling up"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "return",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "shoulderAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    0.1,
+    6
+   ],
+   [
+    0.19,
+    25
+   ],
+   [
+    0.28,
+    45
+   ],
+   [
+    0.37,
+    65
+   ],
+   [
+    0.45,
+    92
+   ],
+   [
+    0.55,
+    92
+   ],
+   [
+    0.64,
+    65
+   ],
+   [
+    0.73,
+    45
+   ],
+   [
+    0.82,
+    25
+   ],
+   [
+    0.9,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    3
+   ],
+   [
+    0.1,
+    3
+   ],
+   [
+    0.19,
+    0
+   ],
+   [
+    0.28,
+    5
+   ],
+   [
+    0.37,
+    10
+   ],
+   [
+    0.45,
+    20
+   ],
+   [
+    0.55,
+    20
+   ],
+   [
+    0.64,
+    10
+   ],
+   [
+    0.73,
+    5
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.9,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -65
+   ],
+   [
+    0.1,
+    -65
+   ],
+   [
+    0.19,
+    -75
+   ],
+   [
+    0.28,
+    -85
+   ],
+   [
+    0.37,
+    -90
+   ],
+   [
+    0.45,
+    -90
+   ],
+   [
+    0.55,
+    -90
+   ],
+   [
+    0.64,
+    -90
+   ],
+   [
+    0.73,
+    -85
+   ],
+   [
+    0.82,
+    -75
+   ],
+   [
+    0.9,
+    -65
+   ],
+   [
+    1,
+    -65
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.19,
+    40
+   ],
+   [
+    0.28,
+    72
+   ],
+   [
+    0.37,
+    100
+   ],
+   [
+    0.45,
+    130
+   ],
+   [
+    0.55,
+    130
+   ],
+   [
+    0.64,
+    100
+   ],
+   [
+    0.73,
+    72
+   ],
+   [
+    0.82,
+    40
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie tak, żeby dłonie przez cały ruch były w stałym rozstawie (ok. 44 cm) i w stałej odległości od tułowia, a łokcie kończyły na wysokości barków. Model nie unosi łopatek, więc sztanga dochodzi do klatki piersiowej, a nie do brody.",
+  "en": "Angles set geometrically so the hands keep a constant spacing (about 44 cm) and distance from the trunk throughout, with the elbows finishing at shoulder height. The model cannot elevate the scapulae, so the bar reaches the chest rather than the chin."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     32.9
+    ],
+    [
+     0.32,
+     58.4
+    ],
+    [
+     0.45,
+     73
+    ],
+    [
+     0.55,
+     65.7
+    ],
+    [
+     0.68,
+     43.8
+    ],
+    [
+     0.8,
+     21.9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "73 ± 13% MVC (średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Środkowa część naramiennego odwodzi ramię. Średnia aktywność przy 70% 1RM; szerszy chwyt ją zwiększa.",
+    "en": "The middle deltoid abducts the arm. Mean activity at 70% 1RM; a wider grip increases it."
+   },
+   "sources": [
+    "ace2015",
+    "mcallister2013"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     38.2
+    ],
+    [
+     0.32,
+     68.0
+    ],
+    [
+     0.45,
+     85
+    ],
+    [
+     0.55,
+     76.5
+    ],
+    [
+     0.68,
+     51.0
+    ],
+    [
+     0.8,
+     25.5
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "85 ± 5% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Górna część czworobocznego unosi i obraca łopatkę. Wartość z badania kobiet z bólem mięśnia czworobocznego (3–10 kg). Uniesienia barków model nie pokazuje.",
+    "en": "The upper trapezius elevates and rotates the scapula. Value from a study of women with trapezius myalgia (3–10 kg). The model does not show the shoulder shrug."
+   },
+   "sources": [
+    "andersen2008",
+    "mcallister2013"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     14.8
+    ],
+    [
+     0.32,
+     26.4
+    ],
+    [
+     0.45,
+     33
+    ],
+    [
+     0.55,
+     29.7
+    ],
+    [
+     0.68,
+     19.8
+    ],
+    [
+     0.8,
+     9.9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "33 ± 15% MVC (średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Przednia część naramiennego pomaga unosić ramię.",
+    "en": "The anterior deltoid helps lift the arm."
+   },
+   "sources": [
+    "ace2015"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.2,
+     14.0
+    ],
+    [
+     0.32,
+     24.8
+    ],
+    [
+     0.45,
+     31
+    ],
+    [
+     0.55,
+     27.9
+    ],
+    [
+     0.68,
+     18.6
+    ],
+    [
+     0.8,
+     9.3
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "31 ± 12% MVC (średnia)",
+   "estimate": false,
+   "note": {
+    "pl": "Tylna część naramiennego prowadzi łokieć w bok i w tył; szerszy chwyt zwiększa jej udział.",
+    "en": "The posterior deltoid guides the elbow out and back; a wider grip increases its share."
+   },
+   "sources": [
+    "ace2015",
+    "mcallister2013"
+   ]
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odwodzi ramię razem z naramiennym i centruje głowę kości ramiennej. Brak pomiarów w tym ćwiczeniu.",
+    "en": "Abducts the arm with the deltoid and centres the humeral head. Not measured in this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze łokcia: w nachwycie pracują głównie ramienny i ramienno-promieniowy; aktywność dwugłowego maleje przy szerszym chwycie (bez wartości % MVIC w streszczeniu).",
+    "en": "Elbow flexors: with an overhand grip mainly brachialis and brachioradialis work; biceps activity falls with a wider grip (no % MVIC values in the abstract)."
+   },
+   "sources": [
+    "mcallister2013"
+   ],
+   "label": {
+    "pl": "Zginacze łokcia",
+    "en": "Elbow flexors"
+   }
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Środkowa część czworobocznego stabilizuje i ściąga łopatkę; aktywność rośnie z szerokością chwytu (bez wartości % MVIC w streszczeniu).",
+    "en": "The middle trapezius stabilises and retracts the scapula; activity rises with grip width (no % MVIC values in the abstract)."
+   },
+   "sources": [
+    "mcallister2013"
+   ]
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Obraca łopatkę ku górze razem z czworobocznym. Brak pomiarów w tym ćwiczeniu.",
+    "en": "Rotates the scapula upward with the trapezius. Not measured in this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "teres_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rotatory zewnętrzne kontrolują rotację wewnętrzną ramienia, która narasta w górnej części ruchu. Brak pomiarów w tym ćwiczeniu.",
+    "en": "The external rotators control the internal rotation of the arm that builds toward the top. Not measured in this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Podgrzebieniowy i obły mniejszy",
+    "en": "Infraspinatus and teres minor"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu utrzymuje tułów pionowo przeciw sztandze trzymanej z przodu.",
+    "en": "Erector spinae keeps the trunk upright against the bar held in front."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ace2015",
+   "cite": "Dynamite Delts: ACE Research Identifies Top Shoulder Exercises. ACE ProSource, Research Special Issue 2015 (badanie University of Wisconsin-La Crosse, 16 trenujących mężczyzn, 70% 1RM).",
+   "url": "https://www.acefitness.org/continuing-education/prosource/research-special-issue-2015/5320/dynamite-delts-ace-research-identifies-top-shoulder-exercises",
+   "evidence": "Średnie % MVC w podciąganiu sztangi wzdłuż tułowia: naramienny przedni 33 ± 15,2, środkowy 73 ± 13,3, tylny 31 ± 11,5."
+  },
+  {
+   "id": "andersen2008",
+   "cite": "Andersen LL, Kjaer M, Andersen CH, Hansen PB, Zebis MK, Hansen K, Sjøgaard G. Muscle activation during selected strength exercises in women with chronic neck muscle pain. Phys Ther 2008;88(6):703–711.",
+   "url": "https://doi.org/10.2522/ptj.20070304",
+   "evidence": "Mięsień czworoboczny w podciąganiu wzdłuż tułowia: 85 ± 5% MVC (12 kobiet z bólem mięśnia czworobocznego, obciążenie 3–10 kg)."
+  },
+  {
+   "id": "mcallister2013",
+   "cite": "McAllister MJ, Schilling BK, Hammond KG, Weiss LW, Farney TM. Effect of grip width on electromyographic activity during the upright row. J Strength Cond Res 2013;27(1):181–187.",
+   "url": "https://doi.org/10.1519/JSC.0b013e31824f23ad",
+   "evidence": "16 trenujących mężczyzn, 85% 1RM, chwyt 50, 100 i 200% szerokości barków: szerszy chwyt zwiększa aktywność naramiennego bocznego i tylnego oraz czworobocznego, a zmniejsza aktywność dwugłowego ramienia (streszczenie bez wartości % MVIC)."
+  }
+ ]
+}

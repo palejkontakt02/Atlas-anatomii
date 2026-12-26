@@ -1,0 +1,489 @@
+{
+ "id": "unoszenie_ramion_t",
+ "version": 2,
+ "name": {
+  "pl": "Unoszenie ramion w T w leżeniu przodem",
+  "en": "Prone T raise"
+ },
+ "summary": {
+  "pl": "Leżenie przodem, proste ręce rozłożone w bok na wysokości barków, kciuki w górę. Unieś ręce nad podłogę ściągając łopatki do kręgosłupa, zatrzymaj i opuść; barki nie wędrują do uszu, klatka zostaje na podłodze.",
+  "en": "Lying prone, straight arms out to the sides at shoulder height, thumbs up. Lift the arms off the floor by squeezing the shoulder blades together, pause and lower; do not shrug, the chest stays on the floor."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "show": [
+  "shoulderAbd",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Unoszenie",
+    "en": "Lifting"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    84
+   ],
+   [
+    1,
+    84
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -2
+   ],
+   [
+    1,
+    -2
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    62
+   ],
+   [
+    0.1,
+    62
+   ],
+   [
+    0.45,
+    96
+   ],
+   [
+    0.55,
+    96
+   ],
+   [
+    0.9,
+    62
+   ],
+   [
+    1,
+    62
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Odwiedzenie poziome od dłoni na podłodze do kilku stopni ponad linię barków. Silnik nie rusza łopatkami, więc na modelu widać tylko ruch w stawie ramiennym.",
+  "en": "Horizontal abduction from hands on the floor to a few degrees above shoulder line. The engine does not move the scapulae, so the model shows glenohumeral motion only."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.275,
+     53
+    ],
+    [
+     0.45,
+     83
+    ],
+    [
+     0.5,
+     88
+    ],
+    [
+     0.55,
+     83
+    ],
+    [
+     0.7250000000000001,
+     40
+    ],
+    [
+     0.9,
+     9
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "87–88% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Część tylna naramiennego odwodzi poziomo ramię. Badano bliski wariant: odwiedzenie poziome przy 100° z pełną rotacją zewnętrzną, wartości szczytowe z elektrod domięśniowych; streszczenie nie podaje obciążenia, bez ciężaru aktywność może być niższa.",
+    "en": "The posterior deltoid horizontally abducts the arm. A close variant was studied: horizontal abduction at 100° with full external rotation, peak values from fine-wire electrodes; the abstract does not state the load, without weight the activity may be lower."
+   },
+   "sources": [
+    "reinold2004",
+    "reinold2007"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściąga łopatki do kręgosłupa; wyprost poziomy z rotacją zewnętrzną należy do ćwiczeń o najwyższej aktywności części środkowej (brak liczb w streszczeniu).",
+    "en": "Retracts the scapulae; horizontal extension with external rotation is among the exercises with the highest middle trapezius activity (no numbers in the abstract)."
+   },
+   "sources": [
+    "ekstrom2003"
+   ]
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przywodzą łopatki razem z częścią środkową czworobocznego.",
+    "en": "Retract the scapulae together with the middle trapezius."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.275,
+     52
+    ],
+    [
+     0.45,
+     82
+    ],
+    [
+     0.5,
+     87
+    ],
+    [
+     0.55,
+     82
+    ],
+    [
+     0.7250000000000001,
+     39
+    ],
+    [
+     0.9,
+     9
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "63–87% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Część środkowa naramiennego trzyma ramię w odwiedzeniu. Badano bliski wariant: odwiedzenie poziome przy 100° z pełną rotacją zewnętrzną, wartości szczytowe z elektrod domięśniowych; streszczenie nie podaje obciążenia, bez ciężaru aktywność może być niższa.",
+    "en": "The middle deltoid holds the arm abducted. A close variant was studied: horizontal abduction at 100° with full external rotation, peak values from fine-wire electrodes; the abstract does not state the load, without weight the activity may be lower."
+   },
+   "sources": [
+    "reinold2004",
+    "reinold2007"
+   ]
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.275,
+     49
+    ],
+    [
+     0.45,
+     77
+    ],
+    [
+     0.5,
+     82
+    ],
+    [
+     0.55,
+     77
+    ],
+    [
+     0.7250000000000001,
+     37
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "82% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Centruje głowę kości ramiennej i wspomaga odwiedzenie. Badano bliski wariant: odwiedzenie poziome przy 100° z pełną rotacją zewnętrzną, wartości szczytowe z elektrod domięśniowych; streszczenie nie podaje obciążenia, bez ciężaru aktywność może być niższa.",
+    "en": "Centres the humeral head and assists abduction. A close variant was studied: horizontal abduction at 100° with full external rotation, peak values from fine-wire electrodes; the abstract does not state the load, without weight the activity may be lower."
+   },
+   "sources": [
+    "reinold2004",
+    "reinold2007"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "teres_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują rotację zewnętrzną ramienia (kciuki w górę) i pomagają w odwiedzeniu poziomym.",
+    "en": "Hold the arm in external rotation (thumbs up) and assist horizontal abduction."
+   },
+   "sources": [
+    "reinold2004"
+   ],
+   "label": {
+    "pl": "Podgrzebieniowy i obły mniejszy",
+    "en": "Infraspinatus and teres minor"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Obniża i stabilizuje łopatkę, równoważy część górną.",
+    "en": "Depresses and stabilises the scapula, balancing the upper part."
+   },
+   "sources": [
+    "ekstrom2003"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Powinna pracować słabo; unoszenie barków do uszu to częsty błąd.",
+    "en": "Should work lightly; shrugging toward the ears is a common fault."
+   },
+   "sources": [
+    "ekstrom2003"
+   ]
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_thoracis_muscle",
+    "spinalis_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki odcinka piersiowego usztywniają tułów pod łopatkami.",
+    "en": "Thoracic extensors stiffen the trunk under the scapulae."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki odcinka piersiowego",
+    "en": "Thoracic extensors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "reinold2004",
+   "cite": "Reinold MM, Wilk KE, Fleisig GS, Zheng N, Barrentine SW, Chmielewski T, Cody RC, Jameson GG, Andrews JR. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther 2004;34(7):385-394.",
+   "url": "https://doi.org/10.2519/jospt.2004.34.7.385",
+   "evidence": "10 zdrowych osób, elektrody domięśniowe, szczyt % MVIC (PMID 15296366): odwiedzenie poziome w leżeniu przodem przy 100° odwiedzenia z pełną rotacją zewnętrzną dało najwyższą aktywność nadgrzebieniowego (82%), części środkowej naramiennego (87%) i części tylnej naramiennego (88%)."
+  },
+  {
+   "id": "reinold2007",
+   "cite": "Reinold MM, Macrina LC, Wilk KE, Fleisig GS, Dun S, Barrentine SW, Ellerbusch MT, Andrews JR. Electromyographic analysis of the supraspinatus and deltoid muscles during 3 common rehabilitation exercises. J Athl Train 2007;42(4):464-469.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18174934/",
+   "evidence": "22 zdrowe osoby, elektrody domięśniowe: odwiedzenie poziome w leżeniu przodem przy 100° z rotacją zewnętrzną (prone full can) dało 63 ± 31% MVIC w części środkowej i 87 ± 53% MVIC w części tylnej naramiennego; aktywność nadgrzebieniowego nie różniła się między trzema ćwiczeniami."
+  },
+  {
+   "id": "ekstrom2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 2003;33(5):247-258.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "evidence": "30 zdrowych osób, 10 ćwiczeń (PMID 12774999): część środkowa czworobocznego najaktywniejsza w wyproście poziomym barku z rotacją zewnętrzną i w unoszeniu ramienia nad głowę w linii włókien części dolnej w leżeniu przodem; część dolna najaktywniejsza w unoszeniu ramienia nad głowę w leżeniu przodem (streszczenie bez wartości liczbowych)."
+  }
+ ]
+}

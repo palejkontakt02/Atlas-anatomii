@@ -1,0 +1,603 @@
+{
+ "id": "odwodzenie_nogi_stojac",
+ "version": 2,
+ "name": {
+  "pl": "Odwodzenie nogi w staniu",
+  "en": "Standing hip abduction"
+ },
+ "summary": {
+  "pl": "Stanie na lewej nodze, prawa prosta noga odwodzi się w bok do ok. 30° przeciw oporowi gumy i wraca. Tułów zostaje prawie pionowy, miednica nie opada ani się nie obraca; w razie potrzeby ręka na oparciu. Dane EMG dotyczą wariantu z gumą oporową.",
+  "en": "Standing on the left leg, the straight right leg moves out to the side to about 30° against an elastic band and returns. The trunk stays nearly upright and the pelvis neither drops nor rotates; hold a support if needed. The EMG data refer to the elastic-band variant."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "footl",
+ "equipment": [
+  {
+   "type": "band"
+  }
+ ],
+ "show": [
+  "hipAbd_r",
+  "lumbarSide"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Odwodzenie",
+    "en": "Abduction"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "hipAbd_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    30
+   ],
+   [
+    0.55,
+    30
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -4
+   ],
+   [
+    0.55,
+    -4
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "rootRoll": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    4
+   ],
+   [
+    0.55,
+    4
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbarSide": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -4
+   ],
+   [
+    0.55,
+    -4
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    150
+   ],
+   [
+    1,
+    150
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Odwiedzenie 30° w stawie biodrowym przy niewielkim (4°) przechyle miednicy i wyrównaniu tułowia; większy zakres zwykle pochodzi już ze skłonu tułowia.",
+  "en": "30° of abduction at the hip with a small (4°) pelvic tilt and trunk compensation; a larger range usually comes from leaning the trunk."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     34
+    ],
+    [
+     0.45,
+     38
+    ],
+    [
+     0.55,
+     38
+    ],
+    [
+     0.72,
+     20.9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "30–38% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Odwodzi nogę ruchomą. Z gumą oporową szczyt 38% MVIC; bez oporu przegląd Macadam 2015 podaje 30–33% MVIC.",
+    "en": "Abducts the moving leg. With an elastic band the peak is 38% MVIC; without resistance the Macadam 2015 review gives 30–33% MVIC."
+   },
+   "sources": [
+    "bishop2018",
+    "macadam2015"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_minimus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki odwodziciel, pracuje razem z pośladkowym średnim; niedostępny dla elektrod powierzchniowych.",
+    "en": "Deep abductor working with gluteus medius; not reachable with surface electrodes."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     34
+    ],
+    [
+     0.45,
+     38
+    ],
+    [
+     0.55,
+     38
+    ],
+    [
+     0.72,
+     20.9
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "38 ± 20% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "W staniu pracuje tak samo mocno jak pośladkowy średni (wariant z gumą).",
+    "en": "In standing it works as hard as gluteus medius (elastic-band variant)."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.28,
+     26
+    ],
+    [
+     0.45,
+     29
+    ],
+    [
+     0.55,
+     29
+    ],
+    [
+     0.72,
+     16.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "29 ± 12% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Górne włókna pomagają w odwodzeniu (wariant z gumą).",
+    "en": "The upper fibres assist abduction (elastic-band variant)."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     45
+    ],
+    [
+     0.45,
+     45
+    ],
+    [
+     0.55,
+     45
+    ],
+    [
+     0.78,
+     36.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "45 ± 10% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: trzyma miednicę poziomo, gdy cały ciężar ciała jest na jednej nodze. Pracuje mocniej niż po stronie nogi ruchomej (45% wobec 38%).",
+    "en": "Stance leg: keeps the pelvis level while the whole body weight is on one leg. It works harder than on the moving side (45% versus 38%)."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     42
+    ],
+    [
+     0.45,
+     42
+    ],
+    [
+     0.55,
+     42
+    ],
+    [
+     0.78,
+     33.6
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "42 ± 14% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: razem z pośladkowym średnim stabilizuje miednicę w płaszczyźnie czołowej.",
+    "en": "Stance leg: stabilises the pelvis in the frontal plane together with gluteus medius."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.45,
+     20
+    ],
+    [
+     0.55,
+     20
+    ],
+    [
+     0.78,
+     16.0
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "20 ± 11% MVIC (szczyt, z gumą)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: stabilizuje biodro i miednicę.",
+    "en": "Stance leg: stabilises the hip and pelvis."
+   },
+   "sources": [
+    "bishop2018"
+   ]
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują tułów w pionie i nie pozwalają zastąpić odwodzenia skłonem bocznym. Brak wartości dla tego ćwiczenia.",
+    "en": "Keep the trunk upright and prevent side bending from replacing abduction. No values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworoboczny lędźwi i mięśnie skośne brzucha",
+    "en": "Quadratus lumborum and abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "adductor_longus",
+    "adductor_magnus",
+    "gracilis_muscle"
+   ],
+   "side": "r",
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciele nogi ruchomej rozciągają się w odwodzeniu; z gumą powrót hamuje ekscentrycznie pośladkowy średni.",
+    "en": "The adductors of the moving leg lengthen in abduction; with a band the return is braked eccentrically by gluteus medius."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "bishop2018",
+   "cite": "Bishop BN, Greenstein J, Etnoyer-Slaski JL, Sterling H, Topp R. Electromyographic analysis of gluteus maximus, gluteus medius, and tensor fascia latae during therapeutic exercises with and without elastic resistance. Int J Sports Phys Ther 2018;13(4):668-675.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30140560/",
+   "evidence": "11 zdrowych osób, szczyt EMG w % MVIC (GMax / GMed / TFL): odwodzenie w leżeniu bokiem bez oporu 34,4 / 42,2 / 33,2; wyprost biodra w leżeniu przodem bez oporu 31,0 / 23,5 / 15,6; odwodzenie w staniu z gumą, noga ruchoma 28,8 / 37,7 / 38,0, noga podporowa 20,3 / 45,1 / 41,6; wyprost w staniu z gumą, noga ruchoma 18,7 / 21,2 / 20,4, noga podporowa 16,4 / 26,9 / 20,7."
+  },
+  {
+   "id": "macadam2015",
+   "cite": "Macadam P, Cronin J, Contreras B. An examination of the gluteal muscle activity associated with dynamic hip abduction and hip external rotation exercise: a systematic review. Int J Sports Phys Ther 2015;10(5):573-591.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26491608/",
+   "evidence": "Przegląd: odwodzenie w leżeniu bokiem (9 badań, 197 osób) GMax 21 do 51,1% MVIC (średnio 32,4), GMed 26,8 do 81,2% (średnio 45,2); odwodzenie w staniu bez oporu (2 badania, 29 osób) GMed 30 do 33% MVIC."
+  }
+ ]
+}

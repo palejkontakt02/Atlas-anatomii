@@ -1,0 +1,546 @@
+{
+ "id": "przysiad_goblet",
+ "version": 2,
+ "name": {
+  "pl": "Przysiad goblet z kettlebell",
+  "en": "Goblet squat"
+ },
+ "summary": {
+  "pl": "Kettlebell trzymany oburącz przy mostku, łokcie w dół. Ciężar z przodu ułatwia pionowy tułów i głębokie zejście z kolanami na zewnątrz.",
+  "en": "Kettlebell held in both hands at the sternum, elbows down. The front load makes it easier to keep the trunk upright and sit deep with the knees out."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5.0,
+ "pin": "feet",
+ "level": [
+  {
+   "adjust": "ankle",
+   "a": "toel",
+   "b": "heell"
+  }
+ ],
+ "equipment": [
+  {
+   "type": "kettlebell"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "ankle",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Zejście",
+    "en": "Descent"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół przysiadu",
+    "en": "Bottom"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wstawanie",
+    "en": "Ascent"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    125
+   ],
+   [
+    0.58,
+    125
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    33
+   ],
+   [
+    0.58,
+    33
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    5
+   ],
+   [
+    0.58,
+    5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    24
+   ],
+   [
+    0.58,
+    24
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    13
+   ],
+   [
+    0.1,
+    13
+   ],
+   [
+    0.2,
+    15.7
+   ],
+   [
+    0.3,
+    20.1
+   ],
+   [
+    0.4,
+    20.7
+   ],
+   [
+    0.5,
+    17.7
+   ],
+   [
+    0.58,
+    17.7
+   ],
+   [
+    0.66,
+    20.7
+   ],
+   [
+    0.74,
+    20.1
+   ],
+   [
+    0.82,
+    15.7
+   ],
+   [
+    0.9,
+    13
+   ],
+   [
+    1,
+    13
+   ]
+  ],
+  "hipRot": [
+   [
+    0,
+    18
+   ],
+   [
+    0.1,
+    18
+   ],
+   [
+    0.2,
+    14.7
+   ],
+   [
+    0.3,
+    5.4
+   ],
+   [
+    0.4,
+    -8.9
+   ],
+   [
+    0.5,
+    -18.9
+   ],
+   [
+    0.58,
+    -18.9
+   ],
+   [
+    0.66,
+    -8.9
+   ],
+   [
+    0.74,
+    5.4
+   ],
+   [
+    0.82,
+    14.7
+   ],
+   [
+    0.9,
+    18
+   ],
+   [
+    1,
+    18
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    38
+   ],
+   [
+    1,
+    38
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -52
+   ],
+   [
+    1,
+    -52
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    125
+   ],
+   [
+    1,
+    125
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -14
+   ],
+   [
+    0.58,
+    -14
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Rotacja i odwiedzenie biodra dobrane tak, żeby stopy nie przesuwały się po podłodze. Kettlebell rysowany między dłońmi.",
+  "en": "Hip rotation and abduction are solved so the feet do not slide on the floor. The kettlebell is drawn between the hands."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_lateralis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główne prostowniki kolana; w badaniu z 30% masy ciała aktywniejsze niż w przysiadzie landmine. Brak wartości % MVIC w otwartym źródle.",
+    "en": "Main knee extensors; in a study with 30% of body mass more active than in the landmine squat. No % MVIC values in the source opened."
+   },
+   "sources": [
+    "collins2021"
+   ],
+   "label": {
+    "pl": "Obszerny przyśrodkowy i boczny",
+    "en": "Vastus medialis and lateralis"
+   }
+  },
+  {
+   "ids": [
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Głęboka głowa czworogłowego, niedostępna dla EMG powierzchniowego; rola jak pozostałe głowy obszerne.",
+    "en": "Deep head of quadriceps, not reachable by surface EMG; role as the other vasti."
+   },
+   "sources": [
+    "collins2021"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Dwustawowy prostownik kolana, pomaga głowom obszernym.",
+    "en": "Two-joint knee extensor assisting the vasti."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodro przy wstawaniu z głębokiego zgięcia.",
+    "en": "Extends the hip when rising from deep flexion."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "adductor_magnus",
+    "adductor_longus",
+    "adductor_brevis"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Przywodziciel wielki pomaga prostować biodro w dole przysiadu, pozostałe prowadzą uda.",
+    "en": "Adductor magnus helps extend the hip at the bottom, the others guide the thighs."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Niski współskurcz stabilizujący kolano.",
+    "en": "Low co-contraction stabilising the knee."
+   },
+   "sources": [
+    "collins2021"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje wyprostowany tułów przeciw ciężarowi trzymanemu z przodu.",
+    "en": "Keeps the trunk extended against the load held in front."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów.",
+    "en": "Brace the trunk."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle",
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze łokcia i przednia część naramiennego trzymają izometrycznie kettlebell przy klatce.",
+    "en": "Elbow flexors and the anterior deltoid hold the kettlebell isometrically at the chest."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze łokcia i przedni akton naramiennego",
+    "en": "Elbow flexors and anterior deltoid"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje kolana na zewnątrz, nad stopami.",
+    "en": "Keeps the knees out over the feet."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "collins2021",
+   "cite": "Collins KS, Klawitter LA, Waldera RW, Mahoney SJ, Christensen BK. Differences in Muscle Activity and Kinetics Between the Goblet Squat and Landmine Squat in Men and Women. J Strength Cond Res 2021;35(10):2661–2668.",
+   "url": "https://doi.org/10.1519/JSC.0000000000004094",
+   "evidence": "Przysiad goblet z obciążeniem 30% masy ciała: większa aktywność obszernego przyśrodkowego i bocznego niż w przysiadzie landmine; mierzono też półścięgnisty i dwugłowy uda. Streszczenie nie podaje wartości % MVIC."
+  }
+ ]
+}

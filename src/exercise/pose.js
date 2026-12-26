@@ -163,7 +163,8 @@ export function createSupport(exercise) {
   return { support, platforms, ground, pin: exercise.pin || (support.type === 'hang' ? 'hands' : 'feet'), pinXZ: null, level };
 }
 
-const groupY = (rig, name) => (PIN[name] ? pinPoint(rig, name, _g).y : contactWorld(rig, name, _g).y);
+/** Wysokość punktu albo średnia wysokość grupy punktów. */
+export const groupY = (rig, name) => (PIN[name] ? pinPoint(rig, name, _g).y : contactWorld(rig, name, _g).y);
 const _g = new THREE.Vector3();
 
 /**

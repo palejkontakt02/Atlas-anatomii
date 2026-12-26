@@ -1,0 +1,474 @@
+{
+ "id": "rozciaganie_gumy",
+ "version": 2,
+ "name": {
+  "pl": "Rozciąganie gumy przed klatką",
+  "en": "Band pull-apart"
+ },
+ "summary": {
+  "pl": "Stanie prosto, guma trzymana nachwytem przed klatką na wyprostowanych ramionach na wysokości barków. Ramiona rozchodzą się poziomo na boki, aż guma dotknie klatki, i wracają pod kontrolą; barki nie unoszą się do uszu.",
+  "en": "Standing tall, band held overhand in front of the chest with straight arms at shoulder height. The arms move horizontally apart until the band touches the chest and return under control; the shoulders do not shrug."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "band"
+  }
+ ],
+ "show": [
+  "shoulderAbd",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Przyciąganie",
+    "en": "Pull"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -5
+   ],
+   [
+    0.1,
+    -5
+   ],
+   [
+    0.45,
+    85
+   ],
+   [
+    0.55,
+    85
+   ],
+   [
+    0.9,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "anglesSources": [
+  "fukunaga2022"
+ ],
+ "anglesNote": {
+  "pl": "Ruch poziomy z dłońmi w dół, jeden z dziewięciu wariantów badanych przez Fukunagę i in.",
+  "en": "Horizontal direction with palms down, one of the nine variants studied by Fukunaga et al."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     34
+    ],
+    [
+     0.45,
+     61.5
+    ],
+    [
+     0.55,
+     61.5
+    ],
+    [
+     0.72,
+     28
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "56–62% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga łopatki: 61,5% MVC. Rodzaj chwytu nie zmienia jego aktywności istotnie (56–62%). Wartość szczytowa, ruch poziomy, dłonie w dół, opór 5/10 w skali Borga.",
+    "en": "Retracts the shoulder blades: 61.5% MVC. Grip type does not change its activity significantly (56–62%). Peak value, horizontal direction, palms down, resistance 5/10 on the Borg scale."
+   },
+   "sources": [
+    "fukunaga2022"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     27
+    ],
+    [
+     0.45,
+     48.3
+    ],
+    [
+     0.55,
+     48.3
+    ],
+    [
+     0.72,
+     22
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "33–48% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Odwodzi ramię poziomo: 48% MVC; najmocniej przy dłoniach w dół, słabiej przy dłoniach w górę (33%). Wartość szczytowa, ruch poziomy, dłonie w dół, opór 5/10 w skali Borga.",
+    "en": "Horizontally abducts the arm: 48% MVC; strongest with palms down, weaker with palms up (33%). Peak value, horizontal direction, palms down, resistance 5/10 on the Borg scale."
+   },
+   "sources": [
+    "fukunaga2022"
+   ]
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają łopatki razem ze środkową częścią czworobocznego; nie były mierzone osobno.",
+    "en": "Retract the shoulder blades with the middle trapezius; not measured separately."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     12
+    ],
+    [
+     0.1,
+     12
+    ],
+    [
+     0.25,
+     38
+    ],
+    [
+     0.45,
+     59.6
+    ],
+    [
+     0.55,
+     59.6
+    ],
+    [
+     0.72,
+     33
+    ],
+    [
+     0.9,
+     12
+    ],
+    [
+     1,
+     12
+    ]
+   ],
+   "range": "45–60% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Podtrzymuje uniesione ramiona: 60% MVC; przy dłoniach w górę mniej (45%). Wartość szczytowa, ruch poziomy, dłonie w dół, opór 5/10 w skali Borga.",
+    "en": "Supports the raised arms: 60% MVC; less with palms up (45%). Peak value, horizontal direction, palms down, resistance 5/10 on the Borg scale."
+   },
+   "sources": [
+    "fukunaga2022"
+   ]
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     20
+    ],
+    [
+     0.45,
+     36.9
+    ],
+    [
+     0.55,
+     36.9
+    ],
+    [
+     0.72,
+     17
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "37–52% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje łopatki: 37% MVC; przy dłoniach w górę wyraźnie więcej (52%). Wartość szczytowa, ruch poziomy, dłonie w dół, opór 5/10 w skali Borga.",
+    "en": "Stabilises the shoulder blades: 37% MVC; clearly more with palms up (52%). Peak value, horizontal direction, palms down, resistance 5/10 on the Borg scale."
+   },
+   "sources": [
+    "fukunaga2022"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     17
+    ],
+    [
+     0.45,
+     31.4
+    ],
+    [
+     0.55,
+     31.4
+    ],
+    [
+     0.72,
+     14
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "31–43% MVC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Odwodzi poziomo i stabilizuje staw ramienny: 31% MVC; przy dłoniach w górę 43%. Wartość szczytowa, ruch poziomy, dłonie w dół, opór 5/10 w skali Borga.",
+    "en": "Horizontally abducts and stabilises the shoulder joint: 31% MVC; 43% with palms up. Peak value, horizontal direction, palms down, resistance 5/10 on the Borg scale."
+   },
+   "sources": [
+    "fukunaga2022"
+   ]
+  },
+  {
+   "ids": [
+    "teres_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pracuje razem z podgrzebieniowym; nie był mierzony.",
+    "en": "Works with infraspinatus; not measured."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje ramiona na wysokości barków przez cały ruch; nie był mierzony w tym badaniu.",
+    "en": "Keeps the arms at shoulder height throughout; not measured in this study."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje wyprostowane łokcie przeciw naciągowi gumy.",
+    "en": "Keeps the elbows straight against the band tension."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "fukunaga2022",
+   "cite": "Fukunaga T, Fedge C, Tyler T, Mullaney M, Schmitt B, Orishimo K, McHugh M, Nicholas S. Band Pull-Apart Exercise: Effects of Movement Direction and Hand Position on Shoulder Muscle Activity. Int J Sports Phys Ther 2022;17(3):400–408.",
+   "url": "https://doi.org/10.26603/001c.33026",
+   "evidence": "10 mężczyzn, opór gumy 5/10 w skali Borga, szczytowe EMG w ruchu poziomym (dłonie w górę / neutralnie / w dół): czworoboczny środkowy 56,0 / 55,8 / 61,5, górny 44,7 / 53,0 / 59,6, dolny 52,4 / 39,5 / 36,9, naramienny tylny 33,2 / 38,3 / 48,3, podgrzebieniowy 42,5 / 35,0 / 31,4% MVC."
+  }
+ ]
+}

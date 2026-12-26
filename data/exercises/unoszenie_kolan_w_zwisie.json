@@ -1,0 +1,628 @@
+{
+ "id": "unoszenie_kolan_w_zwisie",
+ "version": 2,
+ "name": {
+  "pl": "Unoszenie kolan w zwisie",
+  "en": "Hanging knee raise"
+ },
+ "summary": {
+  "pl": "Zwis na drążku nachwytem, ręce proste. Unieś kolana powyżej bioder i na końcu podwiń miednicę, potem wolno opuść nogi bez bujania. Bez podwinięcia miednicy pracują głównie zginacze bioder.",
+  "en": "Hanging from a bar with an overhand grip, arms straight. Raise the knees above hip level and tilt the pelvis backward at the top, then lower the legs slowly without swinging. Without the pelvic tilt the hip flexors do most of the work."
+ },
+ "duration": 4,
+ "support": {
+  "type": "hang",
+  "height": 2.25
+ },
+ "equipment": [
+  {
+   "type": "pullup_bar"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "lumbar"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie kolan",
+    "en": "Knee raise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -22
+   ],
+   [
+    0.55,
+    -22
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    25
+   ],
+   [
+    0.55,
+    25
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    105
+   ],
+   [
+    0.55,
+    105
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.45,
+    115
+   ],
+   [
+    0.55,
+    115
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    178
+   ],
+   [
+    1,
+    178
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     75
+    ],
+    [
+     0.45,
+     75
+    ],
+    [
+     0.55,
+     75
+    ],
+    [
+     0.75,
+     75
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "69–75% MVIC (wariant w pasach)",
+   "estimate": false,
+   "note": {
+    "pl": "Podwija miednicę i zgina tułów pod koniec ruchu; bez podwinięcia miednicy pracuje tylko izometrycznie. Część górna 69%, dolna 75% MVIC. Wartość z wariantu z łokciami w pasach (Escamilla 2006), nie ze zwisu na drążku.",
+    "en": "Tilts the pelvis backward and flexes the trunk at the end of the movement; without the pelvic tilt it works only isometrically. Upper part 69%, lower part 75% MVIC. Value from the variant with the elbows in straps (Escamilla 2006), not from hanging on a bar."
+   },
+   "sources": [
+    "escamilla2006"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     85
+    ],
+    [
+     0.45,
+     85
+    ],
+    [
+     0.55,
+     85
+    ],
+    [
+     0.75,
+     85
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "85% MVIC (wariant w pasach)",
+   "estimate": false,
+   "note": {
+    "pl": "Podwija miednicę i stabilizuje tułów, który wisi bez podparcia. Wartość z wariantu z łokciami w pasach (Escamilla 2006), nie ze zwisu na drążku.",
+    "en": "Tilts the pelvis and stabilises the unsupported hanging trunk. Value from the variant with the elbows in straps (Escamilla 2006), not from hanging on a bar."
+   },
+   "sources": [
+    "escamilla2006"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     79
+    ],
+    [
+     0.45,
+     79
+    ],
+    [
+     0.55,
+     79
+    ],
+    [
+     0.75,
+     79
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "79% MVIC (wariant w pasach)",
+   "estimate": false,
+   "note": {
+    "pl": "Podwija miednicę razem z prostym brzucha i hamuje bujanie tułowia. Wartość z wariantu z łokciami w pasach (Escamilla 2006), nie ze zwisu na drążku.",
+    "en": "Tilts the pelvis together with rectus abdominis and limits swinging of the trunk. Value from the variant with the elbows in straps (Escamilla 2006), not from hanging on a bar."
+   },
+   "sources": [
+    "escamilla2006"
+   ]
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny zginacz biodra: unosi uda. Mięsień głęboki, brak liczb dla tego ćwiczenia.",
+    "en": "Main hip flexor: lifts the thighs. Deep muscle, no numbers for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     15
+    ],
+    [
+     0.45,
+     15
+    ],
+    [
+     0.55,
+     15
+    ],
+    [
+     0.75,
+     15
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "15% MVIC (wariant w pasach)",
+   "estimate": false,
+   "note": {
+    "pl": "Pomaga zginać biodra; przy ugiętych kolanach pracuje słabo. Wartość z wariantu z łokciami w pasach (Escamilla 2006), nie ze zwisu na drążku.",
+    "en": "Assists hip flexion; with bent knees it works lightly. Value from the variant with the elbows in straps (Escamilla 2006), not from hanging on a bar."
+   },
+   "sources": [
+    "escamilla2006"
+   ]
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae",
+    "sartorius_muscle",
+    "pectineus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze biodra. Brak liczb.",
+    "en": "Accessory hip flexors. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pomocnicze zginacze biodra",
+    "en": "Accessory hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     10
+    ],
+    [
+     0.1,
+     10
+    ],
+    [
+     0.25,
+     21
+    ],
+    [
+     0.45,
+     21
+    ],
+    [
+     0.55,
+     21
+    ],
+    [
+     0.75,
+     21
+    ],
+    [
+     0.9,
+     10
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "range": "21% MVIC (wariant w pasach)",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje barki i tułów w zwisie. Wartość z wariantu z łokciami w pasach (Escamilla 2006), nie ze zwisu na drążku. W zwisie na drążku obciążenie barków jest inne.",
+    "en": "Stabilises the shoulders and trunk while hanging. Value from the variant with the elbows in straps (Escamilla 2006), not from hanging on a bar. Hanging from a bar loads the shoulders differently."
+   },
+   "sources": [
+    "escamilla2006"
+   ]
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis",
+    "flexor_pollicis_longus"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają drążek przez cały czas. Brak liczb.",
+    "en": "Hold the bar throughout. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców (chwyt)",
+    "en": "Finger flexors (grip)"
+   }
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki mięsień ściany brzucha. Brak liczb.",
+    "en": "Deep muscle of the abdominal wall. No numbers."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     7
+    ],
+    [
+     0.45,
+     7
+    ],
+    [
+     0.55,
+     7
+    ],
+    [
+     0.75,
+     7
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "7% MVIC (wariant w pasach)",
+   "estimate": false,
+   "note": {
+    "pl": "Antagonista, aktywność niska. Wartość z wariantu z łokciami w pasach (Escamilla 2006), nie ze zwisu na drążku.",
+    "en": "Antagonist, low activity. Value from the variant with the elbows in straps (Escamilla 2006), not from hanging on a bar."
+   },
+   "sources": [
+    "escamilla2006"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Erector spinae (lumbar)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "escamilla2006",
+   "cite": "Escamilla RF, Babb E, DeWitt R, Jew P, Kelleher P, Burnham T, Busch J, D'Anna K, Mowbray R, Imamura RT. Electromyographic analysis of traditional and nontraditional abdominal exercises: implications for rehabilitation and training. Phys Ther 2006;86(5):656–671.",
+   "url": "https://doi.org/10.1093/ptj/86.5.656",
+   "evidence": "21 healthy adults, surface EMG averaged over the whole repetition (1 s up, 1 s hold, 1 s down), mean ± SD % MVIC as upper rectus abdominis / lower rectus abdominis / external oblique / internal oblique / latissimus dorsi / lumbar paraspinals / rectus femoris. Crunch: 56 ± 17 / 48 ± 13 / 27 ± 16 / 42 ± 10 / 5 ± 3 / 3 ± 1 / 3 ± 3. Bent-knee sit-up: 39 ± 9 / 38 ± 11 / 50 ± 16 / 49 ± 22 / 6 ± 3 / 6 ± 3 / 22 ± 12. Hanging knee-up with straps: 69 ± 21 / 75 ± 16 / 79 ± 25 / 85 ± 40 / 21 ± 12 / 7 ± 3 / 15 ± 8 (PMID 16649890)."
+  }
+ ],
+ "anglesSources": [
+  "escamilla2006"
+ ],
+ "anglesNote": {
+  "pl": "Escamilla 2006 opisuje maksymalne zgięcie bioder i kolan 125–135° z tyłopochyleniem miednicy (wariant w pasach). Tu: biodro 105° plus podwinięcie miednicy 22°, kolano 115°.",
+  "en": "Escamilla 2006 describes maximal hip and knee flexion of 125–135° with a posteriorly tilted pelvis (strap variant). Here: hip 105° plus 22° of posterior pelvic tilt, knee 115°."
+ },
+ "status": "do_weryfikacji",
+ "category": "brzuch"
+}

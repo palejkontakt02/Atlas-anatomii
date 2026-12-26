@@ -1,0 +1,621 @@
+{
+ "id": "prostowanie_kolan_siedzac",
+ "version": 2,
+ "name": {
+  "pl": "Prostowanie kolan siedząc",
+  "en": "Leg extension"
+ },
+ "summary": {
+  "pl": "Siad na maszynie z oparciem lekko odchylonym w tył, wałek na goleniach tuż nad stopami (maszyna nierysowana), dłonie na uchwytach. Prostowanie kolan do prawie pełnego wyprostu, krótka pauza i powolne opuszczenie do ok. 90° zgięcia.",
+  "en": "Sit on the machine with the backrest slightly reclined, the roller on the shins just above the feet (machine not drawn), hands on the handles. Extend the knees almost fully, pause briefly and lower slowly to about 90° of flexion."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.62,
+  "points": [
+   "seat"
+  ]
+ },
+ "pin": "seat",
+ "equipment": [
+  {
+   "type": "machine"
+  },
+  {
+   "type": "backrest"
+  }
+ ],
+ "show": [
+  "knee",
+  "hip"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Prostowanie",
+    "en": "Extension"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Szczyt",
+    "en": "Top"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    75
+   ],
+   [
+    1,
+    75
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    95
+   ],
+   [
+    0.1,
+    95
+   ],
+   [
+    0.45,
+    5
+   ],
+   [
+    0.55,
+    5
+   ],
+   [
+    0.9,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Zakres kolana 95°–5° odpowiada zakresowi 0–90° z badania; odchylenie tułowia ok. 15° i biodro 75° przyjęte.",
+  "en": "Knee range 95°–5° matches the 0–90° range of the study; trunk recline of about 15° and hip at 75° are assumed."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.16,
+     46
+    ],
+    [
+     0.23,
+     84
+    ],
+    [
+     0.34,
+     71
+    ],
+    [
+     0.45,
+     59
+    ],
+    [
+     0.55,
+     59
+    ],
+    [
+     0.66,
+     52
+    ],
+    [
+     0.77,
+     61
+    ],
+    [
+     0.85,
+     30
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 84% MVIC (koncentrycznie), 61% (ekscentrycznie)",
+   "estimate": false,
+   "note": {
+    "pl": "W prostowaniu siedząc prosty uda pracuje równie mocno jak głowy obszerne (w przysiadzie i wypychaniu słabiej). Szczyt koncentryczny 84% MVIC przy ok. 55° zgięcia kolana, ekscentryczny 61%; poziom między szczytami przyjęty. W innym badaniu (6 RM) średnio 94% MVIC.",
+    "en": "In the seated extension rectus femoris works as hard as the vasti (less so in squats and presses). Concentric peak 84% MVIC at about 55° of knee flexion, eccentric 61%; levels between the peaks are assumed. Another study (6 RM) reports a mean of 94% MVIC."
+   },
+   "sources": [
+    "jakobsen2012",
+    "pmc7919354"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.16,
+     47
+    ],
+    [
+     0.23,
+     85
+    ],
+    [
+     0.34,
+     72
+    ],
+    [
+     0.45,
+     59
+    ],
+    [
+     0.55,
+     59
+    ],
+    [
+     0.66,
+     53
+    ],
+    [
+     0.77,
+     62
+    ],
+    [
+     0.85,
+     31
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 85% MVIC (koncentrycznie), 62% (ekscentrycznie)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik kolana. Szczyt koncentryczny 85% MVIC przy ok. 60° zgięcia, ekscentryczny 62%; w innym badaniu (6 RM) średnio 88%.",
+    "en": "Main knee extensor. Concentric peak 85% MVIC at about 60° of flexion, eccentric 62%; another study (6 RM) reports a mean of 88%."
+   },
+   "sources": [
+    "jakobsen2012",
+    "pmc7919354"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.16,
+     45
+    ],
+    [
+     0.23,
+     82
+    ],
+    [
+     0.34,
+     70
+    ],
+    [
+     0.45,
+     57
+    ],
+    [
+     0.55,
+     57
+    ],
+    [
+     0.66,
+     48
+    ],
+    [
+     0.77,
+     57
+    ],
+    [
+     0.85,
+     28
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 82% MVIC (koncentrycznie), 57% (ekscentrycznie)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik kolana. Szczyt koncentryczny 82% MVIC przy ok. 64° zgięcia, ekscentryczny 57%; w innym badaniu (6 RM) średnio 79%.",
+    "en": "Main knee extensor. Concentric peak 82% MVIC at about 64° of flexion, eccentric 57%; another study (6 RM) reports a mean of 79%."
+   },
+   "sources": [
+    "jakobsen2012",
+    "pmc7919354"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboka głowa czworogłowego, niedostępna dla EMG powierzchniowego w tych badaniach; rola jak pozostałe głowy obszerne.",
+    "en": "Deep head of quadriceps, not reachable by surface EMG in these studies; same role as the other vasti."
+   },
+   "sources": [
+    "jakobsen2012"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_longus",
+    "adductor_magnus"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.16,
+     11
+    ],
+    [
+     0.23,
+     20
+    ],
+    [
+     0.34,
+     17
+    ],
+    [
+     0.45,
+     14
+    ],
+    [
+     0.55,
+     14
+    ],
+    [
+     0.66,
+     13
+    ],
+    [
+     0.77,
+     15
+    ],
+    [
+     0.85,
+     8
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 20% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Przywodziciele (jedno odprowadzenie zbiorcze w badaniu) stabilizują udo na siedzisku: szczyt 20% MVIC koncentrycznie, 15% ekscentrycznie.",
+    "en": "Adductors (one pooled recording in the study) steady the thigh on the seat: peak 20% MVIC concentric, 15% eccentric."
+   },
+   "sources": [
+    "jakobsen2012"
+   ],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.16,
+     7
+    ],
+    [
+     0.23,
+     13
+    ],
+    [
+     0.34,
+     11
+    ],
+    [
+     0.45,
+     9
+    ],
+    [
+     0.55,
+     9
+    ],
+    [
+     0.66,
+     7
+    ],
+    [
+     0.77,
+     8
+    ],
+    [
+     0.85,
+     4
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "szczyt 13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Niska aktywność stabilizująca biodro: szczyt 13% MVIC koncentrycznie, 8% ekscentrycznie.",
+    "en": "Low hip-stabilising activity: peak 13% MVIC concentric, 8% eccentric."
+   },
+   "sources": [
+    "jakobsen2012"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagonista: lekki współskurcz chroniący kolano pod koniec wyprostu. Brak liczb w otwartych źródłach.",
+    "en": "Antagonist: light co-contraction protecting the knee near full extension. No numbers in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha trzymają tułów przy oparciu, gdy prosty uda ciągnie miednicę w przód.",
+    "en": "Abdominal muscles hold the trunk against the backrest while rectus femoris pulls the pelvis forward."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzyma stopę w zgięciu grzbietowym, żeby goleń dobrze opierała się o wałek.",
+    "en": "Holds the foot dorsiflexed so the shin sits firmly against the roller."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "jakobsen2012",
+   "cite": "Jakobsen MD, Sundstrup E, Andersen CH, Bandholm T, Thorborg K, Zebis MK, Andersen LL. Muscle activity during knee-extension strengthening exercise performed with elastic tubing and isotonic resistance. Int J Sports Phys Ther 2012;7(6):606–616.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23316424/",
+   "evidence": "Prostowanie kolan na maszynie, 10 RM, 16 osób, szczyt EMG w fazie koncentrycznej / ekscentrycznej: prosty uda 83,9 / 60,7% MVIC, obszerny boczny 84,7 / 61,6%, obszerny przyśrodkowy 81,8 / 57,3%, przywodziciele 20,2 / 15,2%, pośladkowy średni 13,2 / 8,4%; szczyt koncentryczny przy 55–64° zgięcia kolana."
+  },
+  {
+   "id": "pmc7919354",
+   "cite": "Electromyographic Comparison of Five Lower-Limb Muscles between Single- and Multi-Joint Exercises among Trained Men (PMC7919354).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7919354",
+   "evidence": "Prostowanie kolana jednonóż, 6 RM, 15 mężczyzn, średnia z powtórzeń: obszerny boczny 87,9% MVIC (95% CI 79,7–96,2), obszerny przyśrodkowy 78,8% (67,5–90,1), prosty uda 93,8% (81,8–105,8)."
+  }
+ ]
+}

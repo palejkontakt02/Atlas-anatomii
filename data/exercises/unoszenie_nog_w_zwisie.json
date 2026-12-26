@@ -1,0 +1,474 @@
+{
+ "id": "unoszenie_nog_w_zwisie",
+ "version": 2,
+ "name": {
+  "pl": "Unoszenie prostych nóg w zwisie",
+  "en": "Hanging leg raise"
+ },
+ "summary": {
+  "pl": "Zwis na drążku nachwytem, ręce i nogi proste. Unieś proste nogi do poziomu, podwijając miednicę, i wolno opuść bez bujania. Ćwiczenie mocno obciąża brzuch i kręgosłup lędźwiowy (ok. 3000 N ucisku).",
+  "en": "Hanging from a bar with an overhand grip, arms and legs straight. Raise the straight legs to horizontal while tilting the pelvis backward, then lower slowly without swinging. A demanding exercise for the abdominals and the lumbar spine (about 3000 N of compression)."
+ },
+ "duration": 5,
+ "support": {
+  "type": "hang",
+  "height": 2.25
+ },
+ "equipment": [
+  {
+   "type": "pullup_bar"
+  }
+ ],
+ "show": [
+  "hip",
+  "lumbar"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Unoszenie nóg",
+    "en": "Leg raise"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -18
+   ],
+   [
+    0.55,
+    -18
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    20
+   ],
+   [
+    0.55,
+    20
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    75
+   ],
+   [
+    0.55,
+    75
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    178
+   ],
+   [
+    1,
+    178
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     100
+    ],
+    [
+     0.45,
+     100
+    ],
+    [
+     0.55,
+     100
+    ],
+    [
+     0.75,
+     100
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": ">130% MVC (krzywa obcięta do 100)",
+   "estimate": false,
+   "note": {
+    "pl": "Podwija miednicę i trzyma ją przeciw długiej dźwigni prostych nóg. McGill 2015 podaje ponad 130% MVC, czyli więcej niż w teście maksymalnym; krzywa jest obcięta do 100.",
+    "en": "Tilts the pelvis and holds it against the long lever of the straight legs. McGill 2015 reports more than 130% MVC, that is above the maximal test; the curve is capped at 100."
+   },
+   "sources": [
+    "mcgill2015"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     88
+    ],
+    [
+     0.45,
+     88
+    ],
+    [
+     0.55,
+     88
+    ],
+    [
+     0.75,
+     88
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "88% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Podwija miednicę razem z prostym brzucha i hamuje bujanie.",
+    "en": "Tilts the pelvis together with rectus abdominis and limits swinging."
+   },
+   "sources": [
+    "mcgill2015"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje miednicę i tułów. Streszczenie badania nie podaje liczby.",
+    "en": "Stabilises the pelvis and trunk. The study abstract gives no number."
+   },
+   "sources": [
+    "mcgill2015"
+   ]
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny zginacz biodra: unosi proste nogi do poziomu. Mięsień głęboki, brak liczb.",
+    "en": "Main hip flexor: lifts the straight legs to horizontal. Deep muscle, no numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina biodro i trzyma kolano w wyproście; przy prostych nogach pracuje dużo mocniej niż przy ugiętych kolanach. Brak liczb dla tego ćwiczenia.",
+    "en": "Flexes the hip and keeps the knee straight; with straight legs it works much harder than with bent knees. No numbers for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae",
+    "sartorius_muscle",
+    "pectineus_muscle",
+    "adductor_longus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze biodra. Brak liczb.",
+    "en": "Accessory hip flexors. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pomocnicze zginacze biodra",
+    "en": "Accessory hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają kolana w wyproście. Brak liczb.",
+    "en": "Keep the knees straight. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje barki i hamuje bujanie tułowia w zwisie. Brak liczb dla tego ćwiczenia.",
+    "en": "Stabilises the shoulders and limits swinging of the trunk. No numbers for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis",
+    "flexor_pollicis_longus"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają drążek przez cały czas. Brak liczb.",
+    "en": "Hold the bar throughout. No numbers."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców (chwyt)",
+    "en": "Finger flexors (grip)"
+   }
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki mięsień ściany brzucha. Brak liczb.",
+    "en": "Deep muscle of the abdominal wall. No numbers."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "mcgill2015",
+   "cite": "McGill S, Andersen J, Cannon J. Muscle activity and spine load during anterior chain whole body linkage exercises: the body saw, hanging leg raise and walkout from a push-up. J Sports Sci 2015;33(4):419–426.",
+   "url": "https://doi.org/10.1080/02640414.2014.946437",
+   "evidence": "14 men. Abstract: the hanging straight leg raise created the highest challenge to the abdominal wall (>130% MVC in rectus abdominis, 88% MVC in external oblique) and approximately 3000 N of spine compression (PMID 25111163). Only the abstract was available."
+  }
+ ],
+ "anglesSources": [
+  "mcgill2015"
+ ],
+ "anglesNote": {
+  "pl": "Streszczenie McGill 2015 nie podaje kątów. Przyjęto typowe wykonanie: zgięcie bioder 75° plus podwinięcie miednicy 18°, co daje nogi w poziomie.",
+  "en": "The McGill 2015 abstract gives no joint angles. A typical execution is assumed: 75° of hip flexion plus 18° of posterior pelvic tilt, which brings the legs to horizontal."
+ },
+ "status": "do_weryfikacji",
+ "category": "brzuch"
+}

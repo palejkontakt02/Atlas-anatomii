@@ -2,16 +2,19 @@
  "id": "deska_bokiem",
  "version": 2,
  "name": {
-  "pl": "Deska bokiem",
-  "en": "Side plank"
+  "pl": "deska_bokiem",
+  "en": "deska_bokiem"
  },
  "summary": {
-  "pl": "",
-  "en": ""
+  "pl": "x",
+  "en": "x"
  },
  "category": "brzuch",
  "status": "do_weryfikacji",
- "duration": 4,
+ "duration": 6,
+ "support": {
+  "type": "floor"
+ },
  "pin": "footl",
  "level": [
   {
@@ -20,86 +23,99 @@
    "b": "heell"
   }
  ],
+ "equipment": [],
  "show": [
-  "rootRoll"
+  "lumbarSide",
+  "hipAbd_l",
+  "shoulderAbd_l"
  ],
  "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Biodro nisko",
+    "en": "Hip low"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Unoszenie bioder",
+    "en": "Hip lift"
+   },
+   "from": 0.1,
+   "to": 0.3,
+   "contraction": "concentric"
+  },
   {
    "id": "hold",
    "name": {
     "pl": "Utrzymanie",
     "en": "Hold"
    },
-   "from": 0,
-   "to": 1,
+   "from": 0.3,
+   "to": 0.7,
    "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.7,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Biodro nisko",
+    "en": "Hip low"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
   }
  ],
  "angles": {
-  "rootPitch": [
-   [
-    0,
-    0
-   ],
-   [
-    0.1,
-    0
-   ],
-   [
-    0.5,
-    0
-   ],
-   [
-    0.9,
-    0
-   ],
-   [
-    1,
-    0
-   ]
-  ],
   "rootRoll": [
    [
     0,
-    60
-   ],
-   [
-    0.1,
-    60
-   ],
-   [
-    0.5,
-    60
-   ],
-   [
-    0.9,
-    60
+    75
    ],
    [
     1,
-    60
+    75
    ]
   ],
   "shoulderAbd_l": [
    [
     0,
-    85
+    70
    ],
    [
     0.1,
-    85
+    70
    ],
    [
-    0.5,
-    85
+    0.3,
+    88
+   ],
+   [
+    0.7,
+    88
    ],
    [
     0.9,
-    85
+    70
    ],
    [
     1,
-    85
+    70
    ]
   ],
   "elbow_l": [
@@ -108,99 +124,165 @@
     90
    ],
    [
-    0.1,
-    90
-   ],
-   [
-    0.5,
-    90
-   ],
-   [
-    0.9,
-    90
-   ],
-   [
     1,
     90
    ]
   ],
-  "shoulderRot_l": [
+  "pronation_l": [
    [
     0,
-    0
-   ],
-   [
-    0.1,
-    0
-   ],
-   [
-    0.5,
-    0
-   ],
-   [
-    0.9,
-    0
+    170
    ],
    [
     1,
-    0
-   ]
-  ],
-  "hipAbd_l": [
-   [
-    0,
-    0
-   ],
-   [
-    0.1,
-    0
-   ],
-   [
-    0.5,
-    -12
-   ],
-   [
-    0.9,
-    0
-   ],
-   [
-    1,
-    0
+    170
    ]
   ],
   "lumbarSide": [
    [
     0,
-    0
+    -18
    ],
    [
     0.1,
+    -18
+   ],
+   [
+    0.3,
     0
    ],
    [
-    0.5,
-    -10
+    0.7,
+    0
    ],
    [
     0.9,
-    0
+    -18
    ],
    [
     1,
+    -18
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    -14
+   ],
+   [
+    0.1,
+    -14
+   ],
+   [
+    0.3,
     0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.9,
+    -14
+   ],
+   [
+    1,
+    -14
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    14
+   ],
+   [
+    0.1,
+    14
+   ],
+   [
+    0.3,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.9,
+    14
+   ],
+   [
+    1,
+    14
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    110
+   ],
+   [
+    1,
+    110
+   ]
+  ],
+  "shoulderRot_r": [
+   [
+    0,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ],
+  "neckSide": [
+   [
+    0,
+    -8
+   ],
+   [
+    0.1,
+    -8
+   ],
+   [
+    0.3,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.9,
+    -8
+   ],
+   [
+    1,
+    -8
    ]
   ]
  },
  "muscles": [
   {
    "ids": [
-    "external_abdominal_oblique_muscle"
+    "rectus_abdominis_muscle"
    ],
    "role": "main",
    "estimate": true,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "x",
+    "en": "x"
    },
    "sources": []
   }

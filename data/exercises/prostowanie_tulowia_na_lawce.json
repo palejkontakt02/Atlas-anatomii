@@ -1,0 +1,501 @@
+{
+ "id": "prostowanie_tulowia_na_lawce",
+ "version": 2,
+ "name": {
+  "pl": "Prostowanie tułowia na ławce rzymskiej",
+  "en": "Back extension"
+ },
+ "summary": {
+  "pl": "Ławka rzymska skośna 45°: uda oparte o poduszkę, stopy zablokowane, ręce skrzyżowane na klatce. Opuść tułów zginając biodra, potem wyprostuj do linii prostej z nogami, bez przeprostu w lędźwiach.",
+  "en": "45° Roman chair: thighs on the pad, feet locked, arms crossed on the chest. Lower the trunk by hinging at the hips, then extend until it is in line with the legs, without overextending the lumbar spine."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor",
+  "platforms": [
+   {
+    "points": [
+     "pelvisFront"
+    ],
+    "height": 0.55
+   }
+  ]
+ },
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "machine"
+  }
+ ],
+ "show": [
+  "hip",
+  "lumbar"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie tułowia",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół",
+    "en": "Bottom"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Prostowanie",
+    "en": "Extension"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    45
+   ],
+   [
+    0.1,
+    45
+   ],
+   [
+    0.45,
+    115
+   ],
+   [
+    0.55,
+    115
+   ],
+   [
+    0.9,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    70
+   ],
+   [
+    0.55,
+    70
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    -3
+   ],
+   [
+    0.1,
+    -3
+   ],
+   [
+    0.45,
+    12
+   ],
+   [
+    0.55,
+    12
+   ],
+   [
+    0.9,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    35
+   ],
+   [
+    1,
+    35
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    130
+   ],
+   [
+    1,
+    130
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -5
+   ],
+   [
+    0.1,
+    -5
+   ],
+   [
+    0.45,
+    5
+   ],
+   [
+    0.55,
+    5
+   ],
+   [
+    0.9,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Nogi stoją pod kątem 45°, ruch to ok. 70° zgięcia bioder z niewielkim zgięciem lędźwi. Skrzynia pod miednicą zastępuje poduszkę ławki; silnik nie rysuje samej ławki ani blokady stóp.",
+  "en": "The legs stay at 45°, the movement is about 70° of hip flexion with slight lumbar flexion. The box under the pelvis stands in for the pad; the engine does not draw the bench itself or the foot lock."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_lumborum_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     43
+    ],
+    [
+     0.1,
+     43
+    ],
+    [
+     0.28,
+     46
+    ],
+    [
+     0.45,
+     12
+    ],
+    [
+     0.55,
+     12
+    ],
+    [
+     0.68,
+     50
+    ],
+    [
+     0.76,
+     61
+    ],
+    [
+     0.9,
+     46
+    ],
+    [
+     1,
+     43
+    ]
+   ],
+   "range": "61 ± 17% MVIC (utrzymanie poziome)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik grzbietu trzyma kręgosłup sztywno i prostuje tułów. Liczba ze źródła dotyczy utrzymania tułowia poziomo na ławce rzymskiej bez oporu (61 ± 17%); na ławce 45° tułów mija poziom w połowie ruchu i tam umieszczono szczyt. Reszta przebiegu przyjęta proporcjonalnie do momentu siły ciężkości.",
+    "en": "Erector spinae keeps the spine rigid and extends the trunk. The source value is for holding the trunk horizontal on a Roman chair without load (61 ± 17%); on a 45° bench the trunk passes horizontal mid-range, where the peak is placed. The rest of the curve is scaled to the gravity moment."
+   },
+   "sources": [
+    "bivia2019",
+    "park2014",
+    "lawrence2026"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodra, czyli wykonuje większość ruchu, gdy plecy zostają proste.",
+    "en": "Extends the hips, doing most of the movement when the back stays straight."
+   },
+   "sources": [
+    "park2014"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie kulszowo-goleniowe prostują biodra przy wyprostowanych kolanach i rozciągają się w dole ruchu.",
+    "en": "Hamstrings extend the hips with straight knees and are stretched at the bottom."
+   },
+   "sources": [
+    "park2014"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_thoracis_muscle",
+    "spinalis_thoracis_muscle",
+    "semispinalis_thoracis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Część piersiowa prostowników utrzymuje wyprost górnej części pleców.",
+    "en": "The thoracic extensors hold the upper back extended."
+   },
+   "sources": [
+    "park2014"
+   ],
+   "label": {
+    "pl": "Prostowniki odcinka piersiowego",
+    "en": "Thoracic extensors"
+   }
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Tylna część przywodziciela wielkiego wspomaga wyprost biodra ze zgięcia.",
+    "en": "The posterior part of adductor magnus assists hip extension from flexion."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje odcinek lędźwiowy względem miednicy.",
+    "en": "Stabilises the lumbar spine on the pelvis."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów i łopatki; ręce za głową zwiększają aktywność części dolnej czworobocznego.",
+    "en": "Stiffen the trunk and scapulae; hands behind the head raise lower trapezius activity."
+   },
+   "sources": [
+    "park2014"
+   ],
+   "label": {
+    "pl": "Najszerszy grzbietu i czworoboczny (część dolna)",
+    "en": "Latissimus dorsi and lower trapezius"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Łydki dociskają stopy do podpórki i blokują nogi.",
+    "en": "Calves press the feet into the footplate and lock the legs."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha kontrolują koniec wyprostu, żeby nie dochodziło do przeprostu lędźwi.",
+    "en": "Abdominals control the end of extension to avoid lumbar hyperextension."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "bivia2019",
+   "cite": "Biviá-Roig G, Lisón JF, Sánchez-Zuriaga D. Determining the optimal maximal and submaximal voluntary contraction tests for normalizing the erector spinae muscles. PeerJ 2019;7:e7824.",
+   "url": "https://doi.org/10.7717/peerj.7824",
+   "evidence": "38 zdrowych kobiet (PMID 31637121): utrzymanie tułowia poziomo na ławce rzymskiej bez oporu (zmodyfikowany test Sorensena) dało 61,1 ± 16,7% aktywności prostownika grzbietu; ta sama pozycja z oporem 96,3 ± 7,3%."
+  },
+  {
+   "id": "park2014",
+   "cite": "Park SY, Yoo WG. Effects of hand and knee positions on muscular activity during trunk extension exercise with the Roman chair. J Electromyogr Kinesiol 2014;24(6):972-976.",
+   "url": "https://doi.org/10.1016/j.jelekin.2014.08.012",
+   "evidence": "18 mężczyzn, prostowanie tułowia na ławce rzymskiej (PMID 25245250), EMG części dolnej czworobocznego, najszerszego grzbietu, prostownika grzbietu (T12 i L3), pośladkowego wielkiego i dwugłowego uda: ręce za głową zwiększały aktywność części dolnej czworobocznego względem rąk skrzyżowanych; kolana zgięte 90° zwiększały aktywność najszerszego, prostownika i pośladkowego wielkiego (streszczenie bez wartości liczbowych)."
+  },
+  {
+   "id": "lawrence2026",
+   "cite": "Lawrence MA, Swanson BT, Silfies SP, Winchester JB. Activation of the deep lumbar multifidus during common rehabilitation and resistance exercises. J Electromyogr Kinesiol 2026;89:103179.",
+   "url": "https://doi.org/10.1016/j.jelekin.2026.103179",
+   "evidence": "34 zdrowe osoby, elektrody igłowe (PMID 42320454): głęboka część wielodzielnego lędźwi aktywniejsza w odwrotnym wyproście niż w ptaku-psie (o 13,5% MVIC) i w prostowaniu tułowia (o 5,3% MVIC); w ptaku-psie największy względny udział głębokiego wielodzielnego; aktywność większa w fazie koncentrycznej i izometrycznej niż w ekscentrycznej."
+  }
+ ]
+}

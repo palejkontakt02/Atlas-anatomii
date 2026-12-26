@@ -1,0 +1,407 @@
+{
+ "id": "uginanie_nadgarstkow",
+ "version": 2,
+ "name": {
+  "pl": "Uginanie nadgarstków siedząc",
+  "en": "Wrist curl"
+ },
+ "summary": {
+  "pl": "Siedząc, przedramiona oparte na udach podchwytem, dłonie ze sztangą poza kolanami; opuszczasz dłonie do wyprostu nadgarstka i zginasz je w górę. Rusza się tylko nadgarstek. Palce w modelu są sztywne, więc nie widać rozwijania gryfu na palce.",
+  "en": "Seated, forearms resting on the thighs palms up, hands with the bar beyond the knees; lower the hands into wrist extension and curl them up. Only the wrist moves. Fingers are rigid in the model, so letting the bar roll onto the fingers is not shown."
+ },
+ "category": "ramiona",
+ "status": "do_weryfikacji",
+ "duration": 3.5,
+ "support": {
+  "type": "bench",
+  "height": 0.45,
+  "points": [
+   "seat"
+  ]
+ },
+ "pin": "seat",
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "wrist"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.35,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Rozciągnięcie",
+    "en": "Stretch"
+   },
+   "from": 0.35,
+   "to": 0.42,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Uginanie",
+    "en": "Curl up"
+   },
+   "from": 0.42,
+   "to": 0.75,
+   "contraction": "concentric"
+  },
+  {
+   "id": "top",
+   "name": {
+    "pl": "Spięcie w górze",
+    "en": "Top squeeze"
+   },
+   "from": 0.75,
+   "to": 0.85,
+   "contraction": "isometric"
+  },
+  {
+   "id": "return",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.85,
+   "to": 1,
+   "contraction": "eccentric"
+  }
+ ],
+ "level": [
+  {
+   "adjust": "hip",
+   "a": "seat",
+   "b": "toes",
+   "offset": 0.45
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -30
+   ],
+   [
+    1,
+    -30
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    110
+   ],
+   [
+    1,
+    110
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    88
+   ],
+   [
+    1,
+    88
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    13
+   ],
+   [
+    1,
+    13
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    58
+   ],
+   [
+    1,
+    58
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -12
+   ],
+   [
+    1,
+    -12
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    72
+   ],
+   [
+    1,
+    72
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.35,
+    -45
+   ],
+   [
+    0.42,
+    -45
+   ],
+   [
+    0.75,
+    60
+   ],
+   [
+    0.85,
+    60
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Zakres ruchu nadgarstka przyjęty z typowych zakresów stawu (zgięcie dłoniowe i wyprost po ok. 60 do 70°); brak źródła z pomiarem kinematyki tego ćwiczenia.",
+  "en": "Wrist range assumed from typical joint ranges (about 60 to 70° of flexion and of extension); no source with measured kinematics for this exercise."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "flexor_carpi_radialis"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina nadgarstek po stronie promieniowej. Nie znaleziono badania z % MVIC dla tego ćwiczenia.",
+    "en": "Flexes the wrist on the radial side. No study with % MVIC for this exercise was found."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "humeral_head_of_flexor_carpi_ulnaris",
+    "ulnar_head_of_flexor_carpi_ulnaris"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina nadgarstek po stronie łokciowej; razem z promieniowym daje czyste zgięcie bez zbaczania. Brak pomiarów.",
+    "en": "Flexes the wrist on the ulnar side; together with the radial flexor gives pure flexion without deviation. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacz łokciowy nadgarstka",
+    "en": "Flexor carpi ulnaris"
+   }
+  },
+  {
+   "ids": [
+    "palmaris_longus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Słaby zginacz nadgarstka, napina rozcięgno dłoniowe. Brak pomiarów.",
+    "en": "Weak wrist flexor, tenses the palmar aponeurosis. No measurements."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zaciska palce na gryfie i jako mięsień przechodzący przez nadgarstek pomaga go zginać. Brak pomiarów.",
+    "en": "Closes the fingers on the bar and, crossing the wrist, helps flex it. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacz powierzchowny palców",
+    "en": "Flexor digitorum superficialis"
+   }
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "flexor_pollicis_longus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie zginacze palców i kciuka: trzymają gryf i wspomagają zgięcie nadgarstka. Brak pomiarów.",
+    "en": "Deep finger and thumb flexors: hold the bar and assist wrist flexion. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze głębokie palców i kciuka",
+    "en": "Deep finger and thumb flexors"
+   }
+  },
+  {
+   "ids": [
+    "extensor_carpi_radialis_longus",
+    "extensor_carpi_radialis_brevis",
+    "humeral_head_of_extensor_carpi_ulnaris",
+    "ulnar_head_of_extensor_carpi_ulnaris"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Antagoniści zgięcia; lekki współskurcz stabilizuje nadgarstek, w dole ruchu są rozluźnione. Brak pomiarów.",
+    "en": "Antagonists of flexion; light co-contraction stabilises the wrist, relaxed at the bottom. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki nadgarstka",
+    "en": "Wrist extensors"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują stały kąt w łokciu, gdy przedramiona leżą na udach. Brak pomiarów.",
+    "en": "Hold the elbow angle while the forearms rest on the thighs. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze łokcia",
+    "en": "Elbow flexors"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje pochylony tułów nad udami. Brak pomiarów.",
+    "en": "Holds the trunk inclined over the thighs. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": []
+}

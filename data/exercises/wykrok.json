@@ -2,114 +2,194 @@
  "id": "wykrok",
  "version": 2,
  "name": {
-  "pl": "Wykrok",
-  "en": "Lunge"
+  "pl": "Wykrok w przód",
+  "en": "Forward lunge"
  },
  "summary": {
-  "pl": "",
-  "en": ""
+  "pl": "Z pozycji stojącej długi krok lewą nogą w przód, opuszczenie do ok. 90° w obu kolanach (tylne kolano tuż nad podłogą), odepchnięcie i powrót. Tułów prawie pionowo, kolano przedniej nogi nad stopą. W animacji stopa wykroczna sunie tuż nad podłogą.",
+  "en": "From standing, a long step forward with the left leg, lowering to about 90° at both knees (rear knee just above the floor), then push off and return. Trunk nearly upright, front knee over the foot. In the animation the stepping foot skims just above the floor."
  },
  "category": "nogi",
  "status": "do_weryfikacji",
- "duration": 4,
- "pin": "footl",
+ "duration": 4.5,
+ "pin": "footr",
  "level": [
   {
    "adjust": "knee_r",
    "a": "balll",
-   "b": "toer"
+   "b": "toer",
+   "range": 110
   }
  ],
  "show": [
   "hip_l",
   "knee_l",
-  "knee_r"
+  "knee_r",
+  "ankle_l"
  ],
  "phases": [
   {
    "id": "start",
    "name": {
-    "pl": "Start",
-    "en": "Start"
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
    },
    "from": 0,
-   "to": 0.1,
+   "to": 0.08,
    "contraction": "none"
   },
   {
-   "id": "down",
+   "id": "step",
+   "name": {
+    "pl": "Krok w przód",
+    "en": "Step forward"
+   },
+   "from": 0.08,
+   "to": 0.3,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "descent",
    "name": {
     "pl": "Opuszczanie",
     "en": "Lowering"
    },
-   "from": 0.1,
-   "to": 0.5,
+   "from": 0.3,
+   "to": 0.52,
    "contraction": "eccentric"
   },
   {
-   "id": "up",
+   "id": "bottom",
    "name": {
-    "pl": "Unoszenie",
-    "en": "Lifting"
+    "pl": "Dół wykroku",
+    "en": "Bottom"
    },
-   "from": 0.5,
-   "to": 0.9,
+   "from": 0.52,
+   "to": 0.6,
+   "contraction": "isometric"
+  },
+  {
+   "id": "push",
+   "name": {
+    "pl": "Odepchnięcie i powrót",
+    "en": "Push-off and return"
+   },
+   "from": 0.6,
+   "to": 0.94,
    "contraction": "concentric"
   },
   {
    "id": "end",
    "name": {
-    "pl": "Koniec",
-    "en": "End"
+    "pl": "Pozycja końcowa",
+    "en": "End position"
    },
-   "from": 0.9,
+   "from": 0.94,
    "to": 1,
    "contraction": "none"
   }
  ],
  "angles": {
-  "hip_l": [
+  "rootPitch": [
    [
     0,
-    35
+    0
    ],
    [
-    0.1,
-    35
+    0.08,
+    0
    ],
    [
-    0.5,
-    85
+    0.3,
+    4
    ],
    [
-    0.9,
-    35
+    0.52,
+    8
+   ],
+   [
+    0.6,
+    8
+   ],
+   [
+    0.82,
+    4
+   ],
+   [
+    0.94,
+    0
    ],
    [
     1,
-    35
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    32
+   ],
+   [
+    0.52,
+    88
+   ],
+   [
+    0.6,
+    88
+   ],
+   [
+    0.82,
+    32
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
    ]
   ],
   "knee_l": [
    [
     0,
-    35
+    0
    ],
    [
-    0.1,
-    35
+    0.08,
+    0
    ],
    [
-    0.5,
-    95
+    0.3,
+    12
    ],
    [
-    0.9,
-    35
+    0.52,
+    86
+   ],
+   [
+    0.6,
+    86
+   ],
+   [
+    0.82,
+    12
+   ],
+   [
+    0.94,
+    0
    ],
    [
     1,
-    35
+    0
    ]
   ],
   "ankle_l": [
@@ -118,15 +198,27 @@
     0
    ],
    [
-    0.1,
+    0.08,
     0
    ],
    [
-    0.5,
-    10
+    0.3,
+    -16
    ],
    [
-    0.9,
+    0.52,
+    6
+   ],
+   [
+    0.6,
+    6
+   ],
+   [
+    0.82,
+    -16
+   ],
+   [
+    0.94,
     0
    ],
    [
@@ -137,95 +229,847 @@
   "hip_r": [
    [
     0,
-    -25
+    0
    ],
    [
-    0.1,
-    -25
+    0.08,
+    0
    ],
    [
-    0.5,
-    -5
+    0.3,
+    -14
    ],
    [
-    0.9,
-    -25
+    0.52,
+    0
+   ],
+   [
+    0.6,
+    0
+   ],
+   [
+    0.82,
+    -14
+   ],
+   [
+    0.94,
+    0
    ],
    [
     1,
-    -25
+    0
    ]
   ],
   "knee_r": [
    [
     0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
     10
    ],
    [
-    0.1,
+    0.52,
+    80
+   ],
+   [
+    0.6,
+    80
+   ],
+   [
+    0.82,
     10
    ],
    [
-    0.5,
-    90
-   ],
-   [
-    0.9,
-    10
+    0.94,
+    0
    ],
    [
     1,
-    10
+    0
    ]
   ],
   "ankle_r": [
    [
     0,
-    -25
+    0
    ],
    [
-    0.1,
-    -25
+    0.08,
+    0
    ],
    [
-    0.5,
-    -40
+    0.3,
+    14
    ],
    [
-    0.9,
-    -25
+    0.52,
+    10
+   ],
+   [
+    0.6,
+    10
+   ],
+   [
+    0.82,
+    14
+   ],
+   [
+    0.94,
+    0
    ],
    [
     1,
-    -25
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    -3
+   ],
+   [
+    0.52,
+    -6
+   ],
+   [
+    0.6,
+    -6
+   ],
+   [
+    0.82,
+    -3
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -18
+   ],
+   [
+    0.08,
+    -18
+   ],
+   [
+    0.3,
+    -18
+   ],
+   [
+    0.52,
+    -18
+   ],
+   [
+    0.6,
+    -18
+   ],
+   [
+    0.82,
+    -18
+   ],
+   [
+    0.94,
+    -18
+   ],
+   [
+    1,
+    -18
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    42
+   ],
+   [
+    0.08,
+    42
+   ],
+   [
+    0.3,
+    42
+   ],
+   [
+    0.52,
+    42
+   ],
+   [
+    0.6,
+    42
+   ],
+   [
+    0.82,
+    42
+   ],
+   [
+    0.94,
+    42
+   ],
+   [
+    1,
+    42
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -40
+   ],
+   [
+    0.08,
+    -40
+   ],
+   [
+    0.3,
+    -40
+   ],
+   [
+    0.52,
+    -40
+   ],
+   [
+    0.6,
+    -40
+   ],
+   [
+    0.82,
+    -40
+   ],
+   [
+    0.94,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    112
+   ],
+   [
+    0.08,
+    112
+   ],
+   [
+    0.3,
+    112
+   ],
+   [
+    0.52,
+    112
+   ],
+   [
+    0.6,
+    112
+   ],
+   [
+    0.82,
+    112
+   ],
+   [
+    0.94,
+    112
+   ],
+   [
+    1,
+    112
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    120
+   ],
+   [
+    0.08,
+    120
+   ],
+   [
+    0.3,
+    120
+   ],
+   [
+    0.52,
+    120
+   ],
+   [
+    0.6,
+    120
+   ],
+   [
+    0.82,
+    120
+   ],
+   [
+    0.94,
+    120
+   ],
+   [
+    1,
+    120
    ]
   ]
+ },
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie: udo nogi wykrocznej prawie poziomo, podudzie blisko pionu, tylna stopa na palcach. Kąt tylnego kolana wylicza silnik (level).",
+  "en": "Angles set geometrically: front thigh nearly horizontal, shank close to vertical, rear foot on its toes. The rear knee angle is solved by the engine (level)."
  },
  "muscles": [
   {
    "ids": [
-    "gluteus_maximus_muscle"
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
    ],
+   "side": "l",
    "role": "main",
+   "curve": null,
+   "range": null,
    "estimate": true,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Noga wykroczna: hamują zgięcie kolana przy lądowaniu i opuszczaniu, prostują je przy odepchnięciu. Ekstrom i in. podają ponad 45% MVIC w obszernym przyśrodkowym skośnym, bez dokładnej wartości.",
+    "en": "Lead leg: brake knee flexion on landing and lowering, extend the knee on push-off. Ekstrom et al. report more than 45% MVIC in vastus medialis obliquus, without an exact value."
+   },
+   "sources": [
+    "ekstrom2007"
+   ],
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.3
+    ],
+    [
+     0.3,
+     5.5
+    ],
+    [
+     0.42,
+     7.7
+    ],
+    [
+     0.52,
+     9.3
+    ],
+    [
+     0.6,
+     9.9
+    ],
+    [
+     0.7,
+     11
+    ],
+    [
+     0.82,
+     6.6
+    ],
+    [
+     0.94,
+     1.1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "10–11% MVIC (inne badania: 11–44%)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga wykroczna: prostuje biodro przy powrocie. Bouillon i in. (średnia z całego zadania): 10–11% MVIC; w przeglądzie 7 badań 11–44%, średnio 22,8%. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Lead leg: extends the hip on the way back. Bouillon et al. (mean over the whole task): 10–11% MVIC; across 7 studies in the review 11–44%, mean 22.8%. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012",
+    "macadam2019"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.6
+    ],
+    [
+     0.3,
+     6.0
+    ],
+    [
+     0.42,
+     8.4
+    ],
+    [
+     0.52,
+     10.2
+    ],
+    [
+     0.6,
+     10.8
+    ],
+    [
+     0.7,
+     12
+    ],
+    [
+     0.82,
+     7.2
+    ],
+    [
+     0.94,
+     1.2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga wykroczna: prostuje kolano razem z głowami obszernymi. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Lead leg: extends the knee together with the vasti. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.6
+    ],
+    [
+     0.3,
+     6.0
+    ],
+    [
+     0.42,
+     8.4
+    ],
+    [
+     0.52,
+     10.2
+    ],
+    [
+     0.6,
+     10.8
+    ],
+    [
+     0.7,
+     12
+    ],
+    [
+     0.82,
+     7.2
+    ],
+    [
+     0.94,
+     1.2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12% MVIC (Distefano: 48 ± 21%)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga wykroczna: trzyma miednicę poziomo i kolano nad stopą. Bouillon i in.: 12% MVIC (średnia z zadania); Distefano i in.: 48 ± 21% MVIC. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Lead leg: keeps the pelvis level and the knee over the foot. Bouillon et al.: 12% MVIC (task mean); Distefano et al.: 48 ± 21% MVIC. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012",
+    "distefano2009"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.9
+    ],
+    [
+     0.3,
+     6.5
+    ],
+    [
+     0.42,
+     9.1
+    ],
+    [
+     0.52,
+     11.0
+    ],
+    [
+     0.6,
+     11.7
+    ],
+    [
+     0.7,
+     13
+    ],
+    [
+     0.82,
+     7.8
+    ],
+    [
+     0.94,
+     1.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga wykroczna: pomaga prostować biodro i stabilizuje kolano. Mierzono głowę długą elektrodą powierzchniową. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Lead leg: assists hip extension and stabilises the knee. The long head was measured with a surface electrode. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy uda",
+    "en": "Biceps femoris"
+   }
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.9
+    ],
+    [
+     0.3,
+     6.5
+    ],
+    [
+     0.42,
+     9.1
+    ],
+    [
+     0.52,
+     11.0
+    ],
+    [
+     0.6,
+     11.7
+    ],
+    [
+     0.7,
+     13
+    ],
+    [
+     0.82,
+     7.8
+    ],
+    [
+     0.94,
+     1.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga wykroczna: razem z pośladkowym średnim stabilizuje biodro w płaszczyźnie czołowej. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Lead leg: stabilises the hip in the frontal plane together with gluteus medius. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.3,
+     9.1
+    ],
+    [
+     0.52,
+     13
+    ],
+    [
+     0.6,
+     13
+    ],
+    [
+     0.82,
+     9.1
+    ],
+    [
+     0.94,
+     1.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje tułów w pionie podczas kroku i opuszczania. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Keeps the trunk upright during the step and lowering. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.3,
+     9.1
+    ],
+    [
+     0.52,
+     13
+    ],
+    [
+     0.6,
+     13
+    ],
+    [
+     0.82,
+     9.1
+    ],
+    [
+     0.94,
+     1.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizują tułów i miednicę nad wąską podstawą. Prosty brzucha 13%, skośny zewnętrzny 12% MVIC. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stabilise the trunk and pelvis over a narrow base. Rectus abdominis 13%, external oblique 12% MVIC. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Prosty i skośny zewnętrzny brzucha",
+    "en": "Rectus abdominis and external oblique"
+   }
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga wykroczna: część tylna pomaga prostować biodro z głębokiego zgięcia. Brak danych liczbowych.",
+    "en": "Lead leg: the posterior part assists hip extension from deep flexion. No numeric data."
    },
    "sources": []
   },
   {
    "ids": [
-    "vastus_lateralis_muscle"
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle"
    ],
-   "role": "main",
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
    "estimate": true,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Noga zakroczna: kontrolują zgięcie kolana; prosty uda jest rozciągnięty przy wyproście biodra. Brak danych liczbowych.",
+    "en": "Rear leg: control knee flexion; rectus femoris is stretched by hip extension. No numeric data."
    },
-   "sources": []
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga zakroczna: podpór na palcach i odepchnięcie. Brak danych liczbowych.",
+    "en": "Rear leg: support on the toes and push-off. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "id": "bouillon2012",
+   "cite": "Bouillon LE, Wilhelm J, Eisel P, Wiesner J, Rachow M, Hatteberg L. Electromyographic assessment of muscle activity between genders during unilateral weight-bearing tasks using adjusted distances. Int J Sports Phys Ther 2012;7(6):595–605.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23316423/",
+   "evidence": "40 osób, średnia z 3 s zadania, noga dominująca (mężczyźni/kobiety, % MVIC): wykrok w przód RF 12/12, RA 13/13, EO 12/12, ES 13/12, TFL 12/13, BF 12/13, GMed 12/12, GMax 11/10; wykrok boczny RF 12/11, RA 15/13, EO 12/13, ES 15/13, TFL 12/13, BF 12/12, GMed 13/13, GMax 12/12; zejście ze stopnia (25% długości nogi) RF 12/13, RA 14/15, EO 13/12, ES 14/13, TFL 13/14, BF 13/14, GMed 14/14, GMax 13/13."
+  },
+  {
+   "id": "macadam2019",
+   "cite": "Macadam P, Feser EH. Examination of gluteus maximus electromyographic excitation associated with dynamic hip extension during body weight exercise: a systematic review. Int J Sports Phys Ther 2019;14(1):14–31.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30746289/",
+   "evidence": "Przegląd 39 badań bez obciążenia, pośladkowy wielki (% MVIC): wykrok 22,8 ± 12,3 (11–44; 7 badań), wykrok boczny 26,5 ± 14,5 (12–41; 2 badania), wejście na stopień przodem 38,7 ± 19,5 (15,7–74; 6 badań), zejście ze stopnia przodem 23,1 (19,0–27,2), zejście bokiem 16,5 (8,4–24,6), przysiad jednonóż przy ścianie 26,8 do 86."
+  },
+  {
+   "id": "distefano2009",
+   "cite": "Distefano LJ, Blackburn JT, Marshall SW, Padua DA. Gluteal muscle activation during common therapeutic exercises. J Orthop Sports Phys Ther 2009;39(7):532–540.",
+   "url": "https://doi.org/10.2519/jospt.2009.2796",
+   "evidence": "21 osób: pośladkowy średni w wykrokach 48 ± 21% MVIC (streszczenie); pośladkowy wielki w wykroku 44 ± 23% i w wykroku bocznym 41 ± 20% MVIC (wartości z tabeli przeglądu Macadam i Feser 2019)."
+  },
+  {
+   "id": "ekstrom2007",
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther 2007;37(12):754–762.",
+   "url": "https://doi.org/10.2519/jospt.2007.2471",
+   "evidence": "30 osób: wykrok i wejście bokiem na stopień dały ponad 45% MVIC w obszernym przyśrodkowym skośnym (streszczenie nie podaje dokładnej wartości); pośladkowy wielki w wykroku 36 ± 17% MVIC (wartość z tabeli przeglądu Macadam i Feser 2019)."
+  }
+ ]
 }

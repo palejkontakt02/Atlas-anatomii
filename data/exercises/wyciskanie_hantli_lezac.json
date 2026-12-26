@@ -1,0 +1,442 @@
+{
+ "id": "wyciskanie_hantli_lezac",
+ "version": 2,
+ "name": {
+  "pl": "Wyciskanie hantli leżąc",
+  "en": "Dumbbell bench press"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem na ławce poziomej, stopy na podłodze, hantle w nachwycie. Hantle schodzą po bokach klatki niżej niż sztanga (łokcie poniżej linii ławki), a w górze zbliżają się do siebie nad barkami. Model nie pokazuje ściągnięcia łopatek.",
+  "en": "Supine on a flat bench, feet on the floor, dumbbells held overhand. The dumbbells come down beside the chest lower than a barbell would (elbows below bench level) and converge over the shoulders at the top. The model does not show scapular retraction."
+ },
+ "category": "klatka",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.42
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "scapulal",
+   "b": "feet",
+   "offset": 0.42,
+   "range": 60
+  }
+ ],
+ "equipment": [
+  {
+   "type": "dumbbells"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder",
+  "shoulderAbd"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie hantli",
+    "en": "Lowering the dumbbells"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wyciskanie",
+    "en": "Pressing"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    88
+   ],
+   [
+    0.1,
+    88
+   ],
+   [
+    0.3,
+    40
+   ],
+   [
+    0.5,
+    -14
+   ],
+   [
+    0.7,
+    40
+   ],
+   [
+    0.9,
+    88
+   ],
+   [
+    1,
+    88
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -4
+   ],
+   [
+    0.1,
+    -4
+   ],
+   [
+    0.3,
+    32
+   ],
+   [
+    0.5,
+    60
+   ],
+   [
+    0.7,
+    32
+   ],
+   [
+    0.9,
+    -4
+   ],
+   [
+    1,
+    -4
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.3,
+    -8
+   ],
+   [
+    0.5,
+    -15
+   ],
+   [
+    0.7,
+    -8
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.3,
+    58
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.7,
+    58
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    160
+   ],
+   [
+    1,
+    160
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Brak źródła kinematycznego; kąty dobrano do typowej techniki: w dole łokcie ok. 60° od tułowia i kilka centymetrów poniżej barków, w górze hantle nad barkami.",
+  "en": "No kinematic source; angles follow common technique: at the bottom the elbows are about 60° from the trunk and a few centimetres below the shoulders, at the top the dumbbells are over the shoulders."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Główny mięsień ruchu: przywodzi poziomo ramię. Większy zakres w dole i zbliżanie hantli w górze wydłużają jego pracę; Farias i in. zmierzyli wyższą aktywność niż przy sztandze, Welsch i in. nie znaleźli różnicy. Brak wartości % MVIC dla wyciskania hantli w otwartych źródłach.",
+    "en": "Prime mover: horizontally adducts the arm. The deeper bottom and the converging top lengthen its work; Farias et al. measured higher activity than with a barbell, Welsch et al. found no difference. No % MVIC values for the dumbbell press in the sources opened."
+   },
+   "sources": [
+    "farias2017",
+    "welsch_lifts"
+   ],
+   "label": {
+    "pl": "Piersiowy większy",
+    "en": "Pectoralis major"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Przednia część naramiennego zgina ramię razem z piersiowym; poziom pobudzenia podobny jak przy sztandze (Welsch i in.). Brak wartości % MVIC dla wyciskania hantli w otwartych źródłach.",
+    "en": "The anterior deltoid flexes the arm with the pectoralis; activation level similar to the barbell press (Welsch et al.). No % MVIC values for the dumbbell press in the sources opened."
+   },
+   "sources": [
+    "welsch_lifts",
+    "farias2017"
+   ]
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć. Hantle nie są połączone, więc dłonie nie mogą rozpierać gryfu na boki i trójgłowy pracuje słabiej niż przy sztandze (Farias i in.). Brak wartości % MVIC dla wyciskania hantli w otwartych źródłach.",
+    "en": "Extends the elbow. The dumbbells are not linked, so the hands cannot push outward against a bar and the triceps works less than with a barbell (Farias et al.). No % MVIC values for the dumbbell press in the sources opened."
+   },
+   "sources": [
+    "farias2017"
+   ],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje łokieć i bark przy wolnych ciężarach; aktywność wyższa niż przy sztandze i suwnicy (Farias i in.). Brak wartości % MVIC dla wyciskania hantli w otwartych źródłach.",
+    "en": "Stabilises the elbow and shoulder with free weights; activity higher than with a barbell or Smith machine (Farias et al.). No % MVIC values for the dumbbell press in the sources opened."
+   },
+   "sources": [
+    "farias2017"
+   ],
+   "label": {
+    "pl": "Dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "coracobrachialis_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga zginać i przywodzić ramię. Mięsień głęboki, bez pomiarów EMG powierzchniowego.",
+    "en": "Assists arm flexion and adduction. A deep muscle with no surface EMG data."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle",
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Środkowa i tylna część naramiennego stabilizują staw ramienny, gdy każda ręka prowadzi ciężar osobno. Brak wartości % MVIC dla wyciskania hantli w otwartych źródłach.",
+    "en": "The middle and posterior deltoid stabilise the shoulder joint while each arm guides its own weight. No % MVIC values for the dumbbell press in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Naramienny: część środkowa i tylna",
+    "en": "Deltoid: middle and posterior parts"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "pectoralis_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Ustawiają łopatkę na klatce piersiowej i przenoszą siłę z ramienia na tułów. Brak wartości % MVIC dla tego ćwiczenia.",
+    "en": "Position the scapula on the rib cage and transfer force from the arm to the trunk. No % MVIC values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zębaty przedni i piersiowy mniejszy",
+    "en": "Serratus anterior and pectoralis minor"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stożek rotatorów dociska głowę kości ramiennej do panewki przez cały ruch. Brak wartości % MVIC dla tego ćwiczenia.",
+    "en": "The rotator cuff keeps the humeral head centred in the socket throughout the movement. No % MVIC values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają i trzymają łopatki na ławce, co daje stabilną podstawę dla ramion. Brak wartości % MVIC dla tego ćwiczenia.",
+    "en": "Retract the scapulae and hold them against the bench, giving the arms a stable base. No % MVIC values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworoboczny (część środkowa i dolna) i równoległoboczne",
+    "en": "Middle and lower trapezius and rhomboids"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "farias2017",
+   "cite": "Farias DA, Willardson JM, Paz GA, Bezerra ES, Miranda H. Maximal Strength Performance and Muscle Activation for the Bench Press and Triceps Extension Exercises Adopting Dumbbell, Barbell, and Machine Modalities Over Multiple Sets. J Strength Cond Res 2017;31(7):1879–1887.",
+   "url": "https://doi.org/10.1519/JSC.0000000000001651",
+   "evidence": "19 mężczyzn, 4 serie 10RM: hantle dały istotnie wyższą aktywność piersiowego większego i dwugłowego ramienia niż sztanga, a niższą trójgłowego; wyniki bez wartości % MVIC w streszczeniu."
+  },
+  {
+   "id": "welsch_lifts",
+   "cite": "Welsch EA, Bird M i in. Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts. J Strength Cond Res (PMID 15903389).",
+   "url": "https://doi.org/10.1519/14513.1",
+   "evidence": "12 osób, 6RM: poziom pobudzenia piersiowego większego i naramiennego przedniego bez istotnych różnic między wyciskaniem sztangi, wyciskaniem hantli i rozpiętkami; w rozpiętkach krótszy względny czas aktywności."
+  }
+ ]
+}

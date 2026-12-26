@@ -1,0 +1,707 @@
+{
+ "id": "dzien_dobry",
+ "version": 2,
+ "name": {
+  "pl": "Skłon ze sztangą (dzień dobry)",
+  "en": "Good morning"
+ },
+ "summary": {
+  "pl": "Sztanga leży na górnej części mięśnia czworobocznego; skłon w przód z bioder z lekko ugiętymi kolanami do tułowia prawie poziomo i powrót do stania.",
+  "en": "The bar rests on the upper trapezius; hinge forward at the hips with slightly bent knees until the trunk is nearly horizontal, then return to standing."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5.0,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "back"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dolne położenie",
+    "en": "Bottom position"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wyprost",
+    "en": "Ascent"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "knee": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    20
+   ],
+   [
+    0.58,
+    20
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -3
+   ],
+   [
+    0.58,
+    -3
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    22
+   ],
+   [
+    0.58,
+    22
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    84
+   ],
+   [
+    0.58,
+    84
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    8
+   ],
+   [
+    0.1,
+    8
+   ],
+   [
+    0.5,
+    8
+   ],
+   [
+    0.58,
+    8
+   ],
+   [
+    0.9,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -30
+   ],
+   [
+    0.58,
+    -30
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.58,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    45
+   ],
+   [
+    0.1,
+    45
+   ],
+   [
+    0.5,
+    45
+   ],
+   [
+    0.58,
+    45
+   ],
+   [
+    0.9,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    80
+   ],
+   [
+    0.1,
+    80
+   ],
+   [
+    0.5,
+    80
+   ],
+   [
+    0.58,
+    80
+   ],
+   [
+    0.9,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    150
+   ],
+   [
+    0.1,
+    150
+   ],
+   [
+    0.5,
+    150
+   ],
+   [
+    0.58,
+    150
+   ],
+   [
+    0.9,
+    150
+   ],
+   [
+    1,
+    150
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    0.1,
+    170
+   ],
+   [
+    0.5,
+    170
+   ],
+   [
+    0.58,
+    170
+   ],
+   [
+    0.9,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Dolne położenie według Vigotsky i in. 2015: zgięcie biodra ok. 75°, zgięcie lędźwi ok. 25°, kolano ok. 20°. Ułożenie rąk na gryfie jest przybliżone (łopatki w modelu się nie ruszają).",
+  "en": "Bottom position after Vigotsky et al. 2015: hip flexion about 75°, lumbar flexion about 25°, knee about 20°. The arm position on the bar is approximate (the shoulder blades do not move in the model)."
+ },
+ "anglesSources": [
+  "vigotsky2015"
+ ],
+ "muscles": [
+  {
+   "ids": [
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     14
+    ],
+    [
+     0.45,
+     24
+    ],
+    [
+     0.54,
+     29
+    ],
+    [
+     0.64,
+     34
+    ],
+    [
+     0.78,
+     28
+    ],
+    [
+     0.9,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "26–40% MVIC (średnia, 50–90% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Przyśrodkowe mięśnie kulszowo-goleniowe hamują skłon i prostują biodro, pracując w dużym rozciągnięciu. Wartości to średnie z całego ruchu przy 50–90% 1RM, krzywa pokazuje 70% 1RM; podział na fazy jest przyjęty. Wartości szczytowe w badaniu są znacznie wyższe.",
+    "en": "Medial hamstrings brake the hinge and extend the hip, working at long length. Values are means over the whole movement at 50–90% 1RM, the curve shows 70% 1RM; the split between phases is assumed. Peak values in the study are much higher."
+   },
+   "sources": [
+    "vigotsky2015"
+   ],
+   "label": {
+    "pl": "Półścięgnisty i półbłoniasty",
+    "en": "Semitendinosus and semimembranosus"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     10
+    ],
+    [
+     0.45,
+     17
+    ],
+    [
+     0.54,
+     21
+    ],
+    [
+     0.64,
+     24
+    ],
+    [
+     0.78,
+     19
+    ],
+    [
+     0.9,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "20–30% MVIC (średnia, 50–90% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Boczna część mięśni kulszowo-goleniowych, aktywność niższa niż części przyśrodkowej. Wartości to średnie z całego ruchu przy 50–90% 1RM, krzywa pokazuje 70% 1RM; podział na fazy jest przyjęty. Wartości szczytowe w badaniu są znacznie wyższe.",
+    "en": "Lateral hamstring, less active than the medial part. Values are means over the whole movement at 50–90% 1RM, the curve shows 70% 1RM; the split between phases is assumed. Peak values in the study are much higher."
+   },
+   "sources": [
+    "vigotsky2015"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     26
+    ],
+    [
+     0.45,
+     43
+    ],
+    [
+     0.54,
+     52
+    ],
+    [
+     0.64,
+     62
+    ],
+    [
+     0.78,
+     49
+    ],
+    [
+     0.9,
+     9
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "51–73% MVIC (średnia, 50–90% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Lędźwiowa część prostownika grzbietu utrzymuje kręgosłup przeciw długiemu ramieniu siły sztangi. Wartości to średnie z całego ruchu przy 50–90% 1RM, krzywa pokazuje 70% 1RM; podział na fazy jest przyjęty. Wartości szczytowe w badaniu są znacznie wyższe.",
+    "en": "The lumbar erector spinae holds the spine against the long lever arm of the bar. Values are means over the whole movement at 50–90% 1RM, the curve shows 70% 1RM; the split between phases is assumed. Peak values in the study are much higher."
+   },
+   "sources": [
+    "vigotsky2015"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu, część lędźwiowa",
+    "en": "Erector spinae, lumbar part"
+   }
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_thoracis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     26
+    ],
+    [
+     0.45,
+     43
+    ],
+    [
+     0.54,
+     52
+    ],
+    [
+     0.64,
+     61
+    ],
+    [
+     0.78,
+     49
+    ],
+    [
+     0.9,
+     9
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "46–70% MVIC (średnia, 50–90% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Piersiowa część prostownika grzbietu utrzymuje klatkę piersiową pod sztangą. Wartości to średnie z całego ruchu przy 50–90% 1RM, krzywa pokazuje 70% 1RM; podział na fazy jest przyjęty. Wartości szczytowe w badaniu są znacznie wyższe.",
+    "en": "The thoracic erector spinae holds the chest up under the bar. Values are means over the whole movement at 50–90% 1RM, the curve shows 70% 1RM; the split between phases is assumed. Peak values in the study are much higher."
+   },
+   "sources": [
+    "vigotsky2015"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu, część piersiowa",
+    "en": "Erector spinae, thoracic part"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodro przy powrocie do stania. Otwarte źródła nie mierzyły go w tym ćwiczeniu.",
+    "en": "Extends the hip on the way back to standing. The sources opened did not measure it in this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Część tylna przywodziciela wielkiego wspomaga wyprost biodra z głębokiego zgięcia. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The posterior part of adductor magnus assists hip extension out of deep flexion. No % MVIC values in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha usztywniają tułów razem z prostownikiem grzbietu. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Abdominal muscles stiffen the trunk together with erector spinae. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "transverse_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Podtrzymuje sztangę leżącą na barkach. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Supports the bar resting on the shoulders. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień czworoboczny",
+    "en": "Trapezius"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Brzuchaty łydki stabilizuje kolano i staw skokowy; McAllister 2014 mierzył go bez normalizacji do MVIC.",
+    "en": "Gastrocnemius stabilises the knee and ankle; McAllister 2014 measured it without MVIC normalisation."
+   },
+   "sources": [
+    "mcallister2014"
+   ],
+   "label": {
+    "pl": "Mięsień brzuchaty łydki",
+    "en": "Gastrocnemius"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "vigotsky2015",
+   "cite": "Vigotsky AD, Harper EN, Ryan DR, Contreras B. Effects of load on good morning kinematics and EMG activity. PeerJ 2015;3:e708.",
+   "url": "https://doi.org/10.7717/peerj.708",
+   "evidence": "15 trenujących mężczyzn, 50–90% 1RM; średnie % MVIC z całego ruchu: kulszowo-goleniowe przyśrodkowe 26,2–39,9, boczne 19,5–30,4, prostownik grzbietu piersiowy 46,4–69,6, lędźwiowy 50,8–73,1; w dole ruchu zgięcie biodra ok. 75°, lędźwi 25–27,5°, kolana 17–25°."
+  },
+  {
+   "id": "mcallister2014",
+   "cite": "McAllister MJ, Hammond KG, Schilling BK, Ferreria LC, Reed JP, Weiss LW. Muscle activation during various hamstring exercises. J Strength Cond Res 2014;28(6):1573–1580.",
+   "url": "https://doi.org/10.1519/JSC.0000000000000302",
+   "evidence": "12 mężczyzn, 85% 1RM; półścięgnisty wyraźnie aktywniejszy niż dwugłowy uda we wszystkich ćwiczeniach, aktywność kulszowo-goleniowych największa w martwym ciągu rumuńskim i glute-ham raise (EMG nienormalizowane, bez % MVIC)."
+  }
+ ]
+}

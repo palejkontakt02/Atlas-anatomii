@@ -1,0 +1,475 @@
+{
+ "id": "plywanie_na_sucho",
+ "version": 2,
+ "name": {
+  "pl": "Naprzemienne unoszenie ręki i nogi leżąc przodem",
+  "en": "Prone swimmers"
+ },
+ "summary": {
+  "pl": "Leżenie przodem z rękami przed głową: unieś jednocześnie lewą rękę i prawą nogę, opuść, potem prawą rękę i lewą nogę. Miednica i klatka zostają na podłodze, bez kołysania tułowiem; pokazano wariant spokojny, z zatrzymaniem po każdej stronie.",
+  "en": "Lying prone with the arms beyond the head: lift the left arm and right leg together, lower, then the right arm and left leg. Pelvis and chest stay on the floor, no rocking of the trunk; the slow version with a pause on each side is shown."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 6,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "show": [
+  "hip_r",
+  "shoulder_l",
+  "hip_l",
+  "shoulder_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.05,
+   "contraction": "none"
+  },
+  {
+   "id": "lift1",
+   "name": {
+    "pl": "Lewa ręka i prawa noga w górę",
+    "en": "Left arm and right leg up"
+   },
+   "from": 0.05,
+   "to": 0.2,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold1",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.2,
+   "to": 0.3,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower1",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.3,
+   "to": 0.45,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "switch",
+   "name": {
+    "pl": "Zmiana strony",
+    "en": "Switch"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "none"
+  },
+  {
+   "id": "lift2",
+   "name": {
+    "pl": "Prawa ręka i lewa noga w górę",
+    "en": "Right arm and left leg up"
+   },
+   "from": 0.55,
+   "to": 0.7,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold2",
+   "name": {
+    "pl": "Utrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.7,
+   "to": 0.8,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower2",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.8,
+   "to": 0.95,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.95,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    84
+   ],
+   [
+    1,
+    84
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    -6
+   ],
+   [
+    1,
+    -6
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    -2
+   ],
+   [
+    0.55,
+    -2
+   ],
+   [
+    0.7,
+    -16
+   ],
+   [
+    0.8,
+    -16
+   ],
+   [
+    0.95,
+    -2
+   ],
+   [
+    1,
+    -2
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    -2
+   ],
+   [
+    0.05,
+    -2
+   ],
+   [
+    0.2,
+    -16
+   ],
+   [
+    0.3,
+    -16
+   ],
+   [
+    0.45,
+    -2
+   ],
+   [
+    1,
+    -2
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    148
+   ],
+   [
+    0.05,
+    148
+   ],
+   [
+    0.2,
+    172
+   ],
+   [
+    0.3,
+    172
+   ],
+   [
+    0.45,
+    148
+   ],
+   [
+    1,
+    148
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    148
+   ],
+   [
+    0.55,
+    148
+   ],
+   [
+    0.7,
+    172
+   ],
+   [
+    0.8,
+    172
+   ],
+   [
+    0.95,
+    148
+   ],
+   [
+    1,
+    148
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Wyprost biodra ok. 14°, uniesienie ramienia ok. 25°; tułów w stałym lekkim wyproście. Silnik nie pokazuje niewielkiego skrętu tułowia, który towarzyszy ruchowi.",
+  "en": "About 14° of hip extension and about 25° of arm lift; the trunk is held in slight extension. The engine does not show the small trunk rotation that accompanies the movement."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_lumborum_muscle",
+    "iliocostalis_thoracis_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu trzyma lekki wyprost tułowia i pracuje mocniej po stronie unoszonej ręki. W badaniu Ekstroma i in. unoszenia kończyn w leżeniu przodem dawały poniżej 50% MVIC w najdłuższym i wielodzielnym, bez dokładnej wartości w streszczeniu.",
+    "en": "Erector spinae holds slight trunk extension and works harder on the side of the lifted arm. In Ekstrom et al. prone limb raises produced less than 50% MVIC in longissimus and multifidus, with no exact value in the abstract."
+   },
+   "sources": [
+    "ekstrom2008"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje lędźwie i przeciwdziała skręcaniu miednicy, mocniej po stronie unoszonej nogi. W badaniu Ekstroma i in. unoszenia kończyn w leżeniu przodem dawały poniżej 50% MVIC w najdłuższym i wielodzielnym, bez dokładnej wartości w streszczeniu.",
+    "en": "Stabilises the lumbar spine and resists pelvic rotation, more on the side of the lifted leg. In Ekstrom et al. prone limb raises produced less than 50% MVIC in longissimus and multifidus, with no exact value in the abstract."
+   },
+   "sources": [
+    "ekstrom2008"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodro unoszonej nogi (na zmianę prawa i lewa).",
+    "en": "Extends the hip of the lifted leg (right and left in turn)."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomagają w wyproście biodra przy prostym kolanie.",
+    "en": "Assist hip extension with the knee straight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle",
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Unoszą wyprostowane ramię nad podłogę (na zmianę lewe i prawe).",
+    "en": "Lift the straight arm off the floor (left and right in turn)."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Naramienny (część tylna i środkowa)",
+    "en": "Deltoid (posterior and middle parts)"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle",
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ustawiają łopatkę unoszonej ręki; unoszenie ramienia nad głowę w leżeniu przodem silnie angażuje część dolną.",
+    "en": "Set the scapula of the lifted arm; raising the arm overhead in prone strongly recruits the lower part."
+   },
+   "sources": [
+    "ekstrom2003"
+   ],
+   "label": {
+    "pl": "Czworoboczny (część środkowa i dolna)",
+    "en": "Middle and lower trapezius"
+   }
+  },
+  {
+   "ids": [
+    "splenius_capitis_muscle",
+    "semispinalis_colli_muscle",
+    "longissimus_capitis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają głowę tuż nad podłogą w przedłużeniu tułowia.",
+    "en": "Hold the head just off the floor in line with the trunk."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki szyi",
+    "en": "Neck extensors"
+   }
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle",
+    "external_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Skośne i poprzeczny brzucha ograniczają skręcanie tułowia przy ruchu po przekątnej.",
+    "en": "Obliques and transversus limit trunk rotation during the diagonal movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ekstrom2008",
+   "cite": "Ekstrom RA, Osborn RW, Hauer PL. Surface electromyographic analysis of the low back muscles during rehabilitation exercises. J Orthop Sports Phys Ther 2008;38(12):736-745.",
+   "url": "https://doi.org/10.2519/jospt.2008.2865",
+   "evidence": "EMG powierzchniowe najdłuższego klatki piersiowej i wielodzielnego lędźwi (PMID 19195137): wyprost w leżeniu przodem z uniesieniem rąk i nóg (Superman), wyprost lędźwi do pozycji neutralnej i wyprost z oporem w siadzie dały średnio od 77 ± 13 do 82 ± 12% MVIC; unoszenia kończyn w leżeniu przodem i w klęku podpartym, mostki i deska bokiem poniżej 50% MVIC."
+  },
+  {
+   "id": "ekstrom2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 2003;33(5):247-258.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "evidence": "30 zdrowych osób, 10 ćwiczeń (PMID 12774999): część środkowa czworobocznego najaktywniejsza w wyproście poziomym barku z rotacją zewnętrzną i w unoszeniu ramienia nad głowę w linii włókien części dolnej w leżeniu przodem; część dolna najaktywniejsza w unoszeniu ramienia nad głowę w leżeniu przodem (streszczenie bez wartości liczbowych)."
+  }
+ ]
+}

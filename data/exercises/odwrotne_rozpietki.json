@@ -1,0 +1,596 @@
+{
+ "id": "odwrotne_rozpietki",
+ "version": 2,
+ "name": {
+  "pl": "Odwrotne rozpiętki w opadzie",
+  "en": "Reverse fly"
+ },
+ "summary": {
+  "pl": "Stanie w głębokim opadzie (tułów ok. 70°), hantle chwytem neutralnym wiszą pod barkami. Ramiona z lekko ugiętymi łokciami unoszą się szerokim łukiem w bok do poziomu barków i wracają pod kontrolą; tułów nieruchomy, bez zamachu.",
+  "en": "Standing in a deep hinge (trunk about 70°), dumbbells in a neutral grip hanging under the shoulders. The arms, elbows slightly bent, rise in a wide arc out to shoulder level and return under control; the trunk stays still, no swing."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "grip": "neutral"
+  }
+ ],
+ "show": [
+  "shoulderAbd",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Przyciąganie",
+    "en": "Pull"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "trunk": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    20
+   ],
+   [
+    1,
+    20
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -30
+   ],
+   [
+    1,
+    -30
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    72
+   ],
+   [
+    0.1,
+    72
+   ],
+   [
+    0.45,
+    88
+   ],
+   [
+    0.55,
+    88
+   ],
+   [
+    0.9,
+    72
+   ],
+   [
+    1,
+    72
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    85
+   ],
+   [
+    0.55,
+    85
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Wartości EMG pochodzą z tego samego ruchu barku wykonywanego w leżeniu przodem, nie ze stania w opadzie.",
+  "en": "EMG values come from the same shoulder movement performed lying prone, not standing in a hinge."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     48
+    ],
+    [
+     0.45,
+     88
+    ],
+    [
+     0.55,
+     88
+    ],
+    [
+     0.72,
+     40
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "88% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Odwodzi ramię poziomo: 88% MVIC. Hantle aktywują go mocniej niż guma, a chwyt neutralny mocniej niż nachwyt. Wartość szczytowa z odwiedzenia poziomego w leżeniu przodem z rotacją zewnętrzną (kciuk w górę); przebieg w czasie przyjęty.",
+    "en": "Horizontally abducts the arm: 88% MVIC. Dumbbells activate it more than a band, and a neutral grip more than an overhand grip. Peak value from prone horizontal abduction with external rotation (thumb up); time course assumed."
+   },
+   "sources": [
+    "reinold2004",
+    "bergquist2018",
+    "schoenfeld2013"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     48
+    ],
+    [
+     0.45,
+     87
+    ],
+    [
+     0.55,
+     87
+    ],
+    [
+     0.72,
+     39
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "87% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga łopatki w końcu unoszenia: 87 ± 20% MVIC w wyproście poziomym barku z rotacją zewnętrzną w leżeniu przodem; przebieg w czasie przyjęty.",
+    "en": "Retracts the shoulder blades at the end of the raise: 87 ± 20% MVIC in prone horizontal extension with external rotation; time course assumed."
+   },
+   "sources": [
+    "ekstrom2003"
+   ]
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają łopatki razem ze środkową częścią czworobocznego.",
+    "en": "Retract the shoulder blades together with the middle trapezius."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     48
+    ],
+    [
+     0.45,
+     87
+    ],
+    [
+     0.55,
+     87
+    ],
+    [
+     0.72,
+     39
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "82–87% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Pomaga unieść ramię w bok: 87% MVIC według streszczenia (82% w tekście pracy). Wartość szczytowa z odwiedzenia poziomego w leżeniu przodem z rotacją zewnętrzną (kciuk w górę); przebieg w czasie przyjęty.",
+    "en": "Helps raise the arm sideways: 87% MVIC per the abstract (82% in the paper body). Peak value from prone horizontal abduction with external rotation (thumb up); time course assumed."
+   },
+   "sources": [
+    "reinold2004"
+   ]
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     41
+    ],
+    [
+     0.45,
+     74
+    ],
+    [
+     0.55,
+     74
+    ],
+    [
+     0.72,
+     33
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "74% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje i ściąga łopatki: 74% MVC w wyproście poziomym barku w leżeniu przodem (Ekstrom 2003, wartość cytowana przez Lehmana i in.); przebieg w czasie przyjęty.",
+    "en": "Stabilises and retracts the shoulder blades: 74% MVC in prone horizontal extension (Ekstrom 2003, value as cited by Lehman et al.); time course assumed."
+   },
+   "sources": [
+    "lehman2004",
+    "ekstrom2003"
+   ]
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.1,
+     0
+    ],
+    [
+     0.25,
+     45
+    ],
+    [
+     0.45,
+     82
+    ],
+    [
+     0.55,
+     82
+    ],
+    [
+     0.72,
+     37
+    ],
+    [
+     0.9,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "82% MVIC (szczyt)",
+   "estimate": false,
+   "note": {
+    "pl": "Centruje głowę kości ramiennej i pomaga w odwiedzeniu: 82% MVIC. Wartość szczytowa z odwiedzenia poziomego w leżeniu przodem z rotacją zewnętrzną (kciuk w górę); przebieg w czasie przyjęty.",
+    "en": "Centres the humeral head and assists abduction: 82% MVIC. Peak value from prone horizontal abduction with external rotation (thumb up); time course assumed."
+   },
+   "sources": [
+    "reinold2004"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "teres_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odwodzą poziomo i rotują ramię na zewnątrz; chwyt neutralny zwiększa udział podgrzebieniowego względem nachwytu.",
+    "en": "Horizontally abduct and externally rotate the arm; a neutral grip raises infraspinatus activity compared with an overhand grip."
+   },
+   "sources": [
+    "schoenfeld2013"
+   ],
+   "label": {
+    "pl": "Podgrzebieniowy i obły mniejszy",
+    "en": "Infraspinatus and teres minor"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Podtrzymuje obręcz barkową; przy zbyt dużym ciężarze przejmuje ruch (unoszenie barków).",
+    "en": "Supports the shoulder girdle; with too much weight it takes over the movement (shrugging)."
+   },
+   "sources": [
+    "bergquist2018"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "multifidus_lumborum_muscle",
+    "iliocostalis_thoracis_muscle",
+    "longissimus_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje izometrycznie pochylony tułów.",
+    "en": "Holds the inclined trunk isometrically."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują zgięte biodra w opadzie.",
+    "en": "Hold the flexed hips in the hinge."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy wielki i kulszowo-goleniowe",
+    "en": "Gluteus maximus and hamstrings"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "reinold2004",
+   "cite": "Reinold MM, Wilk KE, Fleisig GS, Zheng N, Barrentine SW, Chmielewski T, Cody RC, Jameson GG, Andrews JR. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther 2004;34(7):385–394.",
+   "url": "https://doi.org/10.2519/jospt.2004.34.7.385",
+   "evidence": "10 osób, elektrody igłowe, wartości szczytowe: odwiedzenie poziome w leżeniu przodem (100° odwiedzenia, pełna rotacja zewnętrzna): naramienny tylny 88, naramienny środkowy 87, nadgrzebieniowy 82% MVIC."
+  },
+  {
+   "id": "ekstrom2003",
+   "cite": "Ekstrom RA, Donatelli RA, Soderberg GL. Surface electromyographic analysis of exercises for the trapezius and serratus anterior muscles. J Orthop Sports Phys Ther 2003;33(5):247–258.",
+   "url": "https://doi.org/10.2519/jospt.2003.33.5.247",
+   "evidence": "30 osób: wiosłowanie jednorącz w leżeniu przodem: czworoboczny środkowy 79 ± 23, górny 63, dolny 45% MVIC; wyprost poziomy barku z rotacją zewnętrzną w leżeniu przodem: czworoboczny środkowy 87 ± 20% MVIC."
+  },
+  {
+   "id": "lehman2004",
+   "cite": "Lehman GJ, Buchan DD, Lundy A, Myers N, Nalborczyk A. Variations in muscle activation levels during traditional latissimus dorsi weight training exercises: An experimental study. Dyn Med 2004;3:4.",
+   "url": "https://doi.org/10.1186/1476-5918-3-4",
+   "evidence": "12 mężczyzn, ciężar na 10–12 powtórzeń, 10-sekundowe zatrzymanie w końcowej pozycji wiosłowania siedząc (łopatki luźno / ściągnięte): najszerszy grzbietu 30,1 / 37,1, dwugłowy ramienia 18,2 / 19,9, czworoboczny środkowy z równoległobocznymi 29,8 / 35,5% MVC. Cytuje też Ekstroma (2003): czworoboczny dolny 74% MVC w wyproście poziomym barku."
+  },
+  {
+   "id": "bergquist2018",
+   "cite": "Bergquist R, Iversen VM, Mork PJ, Fimland MS. Muscle Activity in Upper-Body Single-Joint Resistance Exercises with Elastic Resistance Bands vs. Free Weights. J Hum Kinet 2018;61:5–13.",
+   "url": "https://doi.org/10.1515/hukin-2017-0137",
+   "evidence": "29 osób, 10RM: w odwrotnych rozpiętkach hantle aktywują naramienny tylny i najszerszy grzbietu mocniej niż guma, a guma mocniej aktywuje naramienny środkowy i czworoboczny górny (wartości tylko na wykresach)."
+  },
+  {
+   "id": "schoenfeld2013",
+   "cite": "Schoenfeld B, Sonmez RGT, Kolber MJ, Contreras B, Harris R, Ozen S. Effect of hand position on EMG activity of the posterior shoulder musculature during a horizontal abduction exercise. J Strength Cond Res 2013;27(10):2644–2649.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23302754/",
+   "evidence": "19 mężczyzn, maszyna do odwrotnych rozpiętek: chwyt neutralny daje wyższą średnią aktywność naramiennego tylnego (95% CI różnicy 0,1–7,4% MVIC) i podgrzebieniowego (3,7–13,6% MVIC) niż nachwyt."
+  }
+ ]
+}

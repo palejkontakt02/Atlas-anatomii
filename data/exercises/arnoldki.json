@@ -1,0 +1,563 @@
+{
+ "id": "arnoldki",
+ "version": 2,
+ "name": {
+  "pl": "Wyciskanie Arnolda",
+  "en": "Arnold press"
+ },
+ "summary": {
+  "pl": "Siedząc, start z hantlami przed barkami dłońmi do siebie; w czasie wyciskania łokcie rozchodzą się na boki, a dłonie obracają się w przód.",
+  "en": "Seated, start with the dumbbells in front of the shoulders, palms facing you; during the press the elbows open out to the sides and the palms turn forward."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 5,
+ "support": {
+  "type": "bench",
+  "height": 0.4,
+  "points": [
+   "seat"
+  ]
+ },
+ "pin": "seat",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "seat",
+   "b": "feet",
+   "offset": 0.4,
+   "range": 40
+  }
+ ],
+ "equipment": [
+  {
+   "type": "dumbbells"
+  },
+  {
+   "type": "backrest"
+  }
+ ],
+ "show": [
+  "shoulder",
+  "shoulderAbd",
+  "elbow",
+  "pronation"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "press",
+   "name": {
+    "pl": "Wyciskanie",
+    "en": "Press"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Wyprost nad głową",
+    "en": "Lockout overhead"
+   },
+   "from": 0.5,
+   "to": 0.58,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.58,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    14
+   ],
+   [
+    1,
+    14
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    92
+   ],
+   [
+    1,
+    92
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    36.8
+   ],
+   [
+    0.1,
+    36.8
+   ],
+   [
+    0.2,
+    42.9
+   ],
+   [
+    0.3,
+    50.2
+   ],
+   [
+    0.4,
+    130.3
+   ],
+   [
+    0.5,
+    172.8
+   ],
+   [
+    0.58,
+    172.8
+   ],
+   [
+    0.66,
+    130.3
+   ],
+   [
+    0.74,
+    50.2
+   ],
+   [
+    0.82,
+    42.9
+   ],
+   [
+    0.9,
+    36.8
+   ],
+   [
+    1,
+    36.8
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    1.5
+   ],
+   [
+    0.1,
+    1.5
+   ],
+   [
+    0.2,
+    29.5
+   ],
+   [
+    0.3,
+    61.3
+   ],
+   [
+    0.4,
+    35.6
+   ],
+   [
+    0.5,
+    -3.8
+   ],
+   [
+    0.58,
+    -3.8
+   ],
+   [
+    0.66,
+    35.6
+   ],
+   [
+    0.74,
+    61.3
+   ],
+   [
+    0.82,
+    29.5
+   ],
+   [
+    0.9,
+    1.5
+   ],
+   [
+    1,
+    1.5
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -24.2
+   ],
+   [
+    0.1,
+    -24.2
+   ],
+   [
+    0.2,
+    -4.9
+   ],
+   [
+    0.3,
+    14.4
+   ],
+   [
+    0.4,
+    -30.0
+   ],
+   [
+    0.5,
+    -9.0
+   ],
+   [
+    0.58,
+    -9.0
+   ],
+   [
+    0.66,
+    -30.0
+   ],
+   [
+    0.74,
+    14.4
+   ],
+   [
+    0.82,
+    -4.9
+   ],
+   [
+    0.9,
+    -24.2
+   ],
+   [
+    1,
+    -24.2
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    122.5
+   ],
+   [
+    0.1,
+    122.5
+   ],
+   [
+    0.2,
+    116.5
+   ],
+   [
+    0.3,
+    98.5
+   ],
+   [
+    0.4,
+    61.6
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.58,
+    0.0
+   ],
+   [
+    0.66,
+    61.6
+   ],
+   [
+    0.74,
+    98.5
+   ],
+   [
+    0.82,
+    116.5
+   ],
+   [
+    0.9,
+    122.5
+   ],
+   [
+    1,
+    122.5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    10.0
+   ],
+   [
+    0.1,
+    10.0
+   ],
+   [
+    0.2,
+    80.0
+   ],
+   [
+    0.3,
+    150.0
+   ],
+   [
+    0.4,
+    160.0
+   ],
+   [
+    0.5,
+    170.0
+   ],
+   [
+    0.58,
+    170.0
+   ],
+   [
+    0.66,
+    160.0
+   ],
+   [
+    0.74,
+    150.0
+   ],
+   [
+    0.82,
+    80.0
+   ],
+   [
+    0.9,
+    10.0
+   ],
+   [
+    1,
+    10.0
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty dobrane tak, żeby hantle szły sprzed barków na boki i nad głowę; obrót dłoni pokazany kątem pronacji (10° na starcie, 170° u góry). Nie pochodzą z badania kinematycznego.",
+  "en": "Angles were tuned so that the dumbbells travel from in front of the shoulders out to the sides and overhead; the palm turn is shown by the pronation angle (10° at the start, 170° at the top). They do not come from a kinematic study."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Zgina ramię z pozycji przed klatką i unosi je nad głowę; dłuższa droga niż w zwykłym wyciskaniu. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Flexes the arm from in front of the chest and lifts it overhead; a longer path than in a regular press. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Włącza się mocniej, gdy łokcie rozchodzą się na boki. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Works harder once the elbows open out to the sides. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć w górnej połowie ruchu. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Extends the elbow in the upper half of the press. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga na początku, gdy ramiona są przed tułowiem. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Assists at the start, while the arms are in front of the trunk. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle",
+    "serratus_anterior_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Obracają łopatkę ku górze. Silnik nie pokazuje ruchu łopatki. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Rotate the scapula upward. The engine does not show scapular motion. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Rotatory łopatki (czworoboczny i zębaty przedni)",
+    "en": "Scapular upward rotators (trapezius and serratus anterior)"
+   }
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle",
+    "teres_minor_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Rotują ramię na zewnątrz podczas rozchodzenia się łokci. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Rotate the arm outward as the elbows open. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Rotatory zewnętrzne barku",
+    "en": "Shoulder external rotators"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Centrują głowę kości ramiennej podczas obrotu i unoszenia. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Centre the humeral head during the turn and the lift. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Nadgrzebieniowy i podłopatkowy",
+    "en": "Supraspinatus and subscapularis"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje bark i tor hantli. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Stabilises the shoulder and the dumbbell path. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje wyprostowany tułów; oparcie zmniejsza jego pracę. Nie znaleziono badania EMG wyciskania Arnolda; rola oceniona na podstawie ruchu.",
+    "en": "Keeps the trunk upright; the backrest reduces its work. No EMG study of the Arnold press was found; the role is judged from the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": []
+}

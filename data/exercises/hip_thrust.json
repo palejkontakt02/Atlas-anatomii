@@ -1,0 +1,638 @@
+{
+ "id": "hip_thrust",
+ "version": 2,
+ "name": {
+  "pl": "Wypychanie bioder ze sztangą (barki na ławce)",
+  "en": "Barbell hip thrust"
+ },
+ "summary": {
+  "pl": "Łopatki oparte o krawędź ławki, sztanga na zgięciu bioder, stopy płasko na podłodze. Wypchnij biodra do linii barki, biodra, kolana (golenie pionowo, kolana ok. 90°), zatrzymaj na chwilę i opuść pod kontrolą. Nie przeprostowuj lędźwi, broda lekko przyciągnięta.",
+  "en": "Shoulder blades on the edge of a bench, barbell in the hip crease, feet flat on the floor. Drive the hips up to a shoulder, hip, knee line (shins vertical, knees about 90°), pause briefly and lower under control. Do not overarch the lower back, keep the chin slightly tucked."
+ },
+ "category": "posladki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "floor",
+  "platforms": [
+   {
+    "points": [
+     "scapulal",
+     "scapular"
+    ],
+    "height": 0.38
+   }
+  ]
+ },
+ "pin": "feet",
+ "level": [
+  {
+   "adjust": "hip",
+   "a": "scapulal",
+   "b": "feet",
+   "offset": 0.38,
+   "range": 60
+  },
+  {
+   "adjust": "ankle",
+   "a": "heell",
+   "b": "toel",
+   "range": 40
+  }
+ ],
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hips"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "rootPitch"
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -58
+   ],
+   [
+    0.1,
+    -58
+   ],
+   [
+    0.45,
+    -84
+   ],
+   [
+    0.55,
+    -84
+   ],
+   [
+    0.9,
+    -58
+   ],
+   [
+    1,
+    -58
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    60
+   ],
+   [
+    0.1,
+    60
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    104
+   ],
+   [
+    0.1,
+    104
+   ],
+   [
+    0.45,
+    85
+   ],
+   [
+    0.55,
+    85
+   ],
+   [
+    0.9,
+    104
+   ],
+   [
+    1,
+    104
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    15
+   ],
+   [
+    0.1,
+    15
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    25
+   ],
+   [
+    0.1,
+    25
+   ],
+   [
+    0.45,
+    15
+   ],
+   [
+    0.55,
+    15
+   ],
+   [
+    0.9,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.45,
+    6
+   ],
+   [
+    0.55,
+    6
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    15
+   ],
+   [
+    0.1,
+    15
+   ],
+   [
+    0.45,
+    12
+   ],
+   [
+    0.55,
+    12
+   ],
+   [
+    0.9,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wypchnięcie bioder",
+    "en": "Hip drive"
+   },
+   "from": 0.1,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w górze",
+    "en": "Top hold"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie: ławka 38 cm, w górze tułów prawie poziomo i golenie pionowo. Silnik wylicza zgięcie bioder (level) tak, żeby łopatki leżały na ławce, a stopy na podłodze. Nie znaleziono źródła z pomiarem kątów.",
+  "en": "Angles set geometrically: 38 cm bench, trunk nearly horizontal and shins vertical at the top. The engine solves hip flexion (level) so the shoulder blades rest on the bench and the feet on the floor. No kinematic source found."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.28,
+     55.3
+    ],
+    [
+     0.45,
+     86.8
+    ],
+    [
+     0.55,
+     86.8
+    ],
+    [
+     0.72,
+     46.6
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "69,5–86,8% MVIC (średnio, ok. 10RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik biodra. Sztanga obciąża go najmocniej przy wyprostowanym biodrze, czyli w górnej pozycji. Wartości średnie z serii przy ciężarze na ok. 10 powtórzeń: część górna 69,5%, dolna 86,8% MVIC (szczytowo powyżej 100%).",
+    "en": "Main hip extensor. The barbell loads it most with the hip extended, that is at the top. Mean values over a set with an estimated 10RM load: upper part 69.5%, lower part 86.8% MVIC (peaks above 100%)."
+   },
+   "sources": [
+    "contreras2015",
+    "andersen2018"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.28,
+     62.9
+    ],
+    [
+     0.45,
+     99.5
+    ],
+    [
+     0.55,
+     99.5
+    ],
+    [
+     0.72,
+     52.8
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "99,5% MVIC (obszerny boczny, średnio, ok. 10RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostowniki kolana: utrzymują kąt kolan i przenoszą nacisk stóp na podłoże. W badaniu obszerny boczny pracował średnio na 99,5% MVIC, podobnie jak w przysiadzie; pozostałe głowy przyjęto tak samo.",
+    "en": "Knee extensors: hold the knee angle and transmit foot pressure to the floor. Vastus lateralis averaged 99.5% MVIC in the study, similar to the back squat; the other heads are assumed alike."
+   },
+   "sources": [
+    "contreras2015",
+    "kennedy2022"
+   ],
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     4
+    ],
+    [
+     0.1,
+     4
+    ],
+    [
+     0.28,
+     26.1
+    ],
+    [
+     0.45,
+     40.8
+    ],
+    [
+     0.55,
+     40.8
+    ],
+    [
+     0.72,
+     22.0
+    ],
+    [
+     0.9,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "range": "40,8% MVIC (średnio, ok. 10RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Pomaga prostować biodro. Średnio 40,8% MVIC, wyraźnie więcej niż w przysiadzie (14,9%). Stopy dalej od pośladków zwiększają udział tylnej grupy uda.",
+    "en": "Assists hip extension. Mean 40.8% MVIC, clearly more than in the back squat (14.9%). Feet further from the hips shift work to the hamstrings."
+   },
+   "sources": [
+    "contreras2015",
+    "collazo2020"
+   ]
+  },
+  {
+   "ids": [
+    "semitendinosus_muscle",
+    "semimembranosus_muscle",
+    "short_head_of_biceps_femoris"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pozostałe mięśnie kulszowo-goleniowe: wspomagają wyprost biodra. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Remaining hamstrings: assist hip extension. No % MVIC values in the sources opened."
+   },
+   "sources": [
+    "collazo2020"
+   ],
+   "label": {
+    "pl": "Pozostałe mięśnie kulszowo-goleniowe",
+    "en": "Remaining hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Część tylna przywodziciela wielkiego prostuje biodro z pozycji zgięcia. Brak pomiarów dla tego ćwiczenia.",
+    "en": "The posterior part of adductor magnus extends the hip from flexion. Not measured for this exercise."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "gluteus_minimus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizują miednicę i ustawienie ud. Aktywność pośladkowego średniego nie zmieniała się między wariantami ustawienia stóp.",
+    "en": "Stabilise the pelvis and thigh alignment. Gluteus medius activity did not change across foot placement variations."
+   },
+   "sources": [
+    "collazo2020",
+    "kennedy2022"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu usztywnia tułów między ławką a sztangą. Jego aktywność nie różniła się od martwego ciągu, ale streszczenie nie podaje % MVIC.",
+    "en": "Erector spinae stiffens the trunk between the bench and the bar. Its activation did not differ from deadlifts, but the abstract gives no % MVIC."
+   },
+   "sources": [
+    "andersen2018"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie brzucha trzymają żebra nisko i chronią lędźwie przed przeprostem w górnej pozycji. Brak pomiarów.",
+    "en": "Abdominals keep the ribs down and protect the lumbar spine from overextension at the top. Not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacz biodra rozciągany w górnej pozycji; jako prostownik kolana współpracuje z mięśniami obszernymi. Brak wartości % MVIC.",
+    "en": "Hip flexor stretched at the top; as a knee extensor it works with the vasti. No % MVIC values."
+   },
+   "sources": [
+    "collazo2020"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "contreras2015",
+   "cite": "Contreras B, Vigotsky AD, Schoenfeld BJ, Beardsley C, Cronin J. A Comparison of Gluteus Maximus, Biceps Femoris, and Vastus Lateralis Electromyographic Activity in the Back Squat and Barbell Hip Thrust Exercises. J Appl Biomech 2015;31(6):452–458.",
+   "url": "https://doi.org/10.1123/jab.2014-0301",
+   "evidence": "13 trained women, estimated 10RM barbell hip thrust: mean upper gluteus maximus 69.5%, lower gluteus maximus 86.8%, biceps femoris 40.8%, vastus lateralis 99.5% MVIC; peaks 172%, 216%, 86.9% and 216% (PMID 26214739)."
+  },
+  {
+   "id": "andersen2018",
+   "cite": "Andersen V, Fimland MS, Mo DA, et al. Electromyographic Comparison of Barbell Deadlift, Hex Bar Deadlift, and Hip Thrust Exercises: A Cross-Over Study. J Strength Cond Res 2018;32(3):587–593.",
+   "url": "https://doi.org/10.1519/JSC.0000000000001826",
+   "evidence": "13 resistance-trained men, 1RM: hip thrust gave 16% higher gluteus maximus activation than the hex bar deadlift (26% in the upper part of the lift); erector spinae activation did not differ between exercises (PMID 28151780). No % MVIC values in the abstract."
+  },
+  {
+   "id": "collazo2020",
+   "cite": "Collazo García CL, Rueda J, Suárez Luginick B, Navarro E. Differences in the Electromyographic Activity of Lower-Body Muscles in Hip Thrust Variations. J Strength Cond Res 2020;34(9):2449–2455.",
+   "url": "https://doi.org/10.1519/JSC.0000000000002859",
+   "evidence": "7 trainers, 40% 1RM: foot position and intended force direction changed EMG of rectus femoris, vasti, gluteus maximus, biceps femoris and semitendinosus, but not of gluteus medius (PMID 30335717). No % MVIC values in the abstract."
+  },
+  {
+   "id": "kennedy2022",
+   "cite": "Kennedy D, Casebolt JB, Farren GL, Fiaud V, Bartlett M, Strong L. Electromyographic differences of the gluteus maximus, gluteus medius, biceps femoris, and vastus lateralis between the barbell hip thrust and barbell glute bridge. Sports Biomech 2024;23(12):2935–2949.",
+   "url": "https://doi.org/10.1080/14763141.2022.2074875",
+   "evidence": "10 men: barbell hip thrust gave greater vastus lateralis activity, barbell glute bridge gave greater upper and lower gluteus maximus activity and greater mean gluteus medius activity (PMID 35586943). No % MVIC values in the abstract."
+  }
+ ]
+}

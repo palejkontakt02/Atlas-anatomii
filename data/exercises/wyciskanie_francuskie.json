@@ -1,0 +1,255 @@
+{
+ "id": "wyciskanie_francuskie",
+ "version": 2,
+ "name": {
+  "pl": "Wyciskanie francuskie leżąc",
+  "en": "Skull crusher"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem na ławce, sztanga trzymana wąskim nachwytem nad barkami. Ramiona stoją prawie pionowo, lekko odchylone w stronę głowy, i nie ruszają się; pracują tylko łokcie, sztanga opuszcza się do czoła i wraca do wyprostu.",
+  "en": "Lying supine on a bench, the bar held with a narrow overhand grip above the shoulders. The upper arms stay nearly vertical, tilted slightly towards the head, and do not move; only the elbows work as the bar is lowered to the forehead and pressed back to straight arms."
+ },
+ "category": "ramiona",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.42
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "scapulal",
+   "b": "feet",
+   "offset": 0.42,
+   "range": 60
+  }
+ ],
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie sztangi do czoła",
+    "en": "Lowering the bar to the forehead"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Prostowanie łokci",
+    "en": "Extending the elbows"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    96
+   ],
+   [
+    0.1,
+    96
+   ],
+   [
+    0.3,
+    100.0
+   ],
+   [
+    0.5,
+    104
+   ],
+   [
+    0.7,
+    100.0
+   ],
+   [
+    0.9,
+    96
+   ],
+   [
+    1,
+    96
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.3,
+    57.5
+   ],
+   [
+    0.5,
+    110
+   ],
+   [
+    0.7,
+    57.5
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -5
+   ],
+   [
+    0.1,
+    -5
+   ],
+   [
+    0.3,
+    -12.5
+   ],
+   [
+    0.5,
+    -20
+   ],
+   [
+    0.7,
+    -12.5
+   ],
+   [
+    0.9,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ]
+ },
+ "muscles": [],
+ "sources": []
+}

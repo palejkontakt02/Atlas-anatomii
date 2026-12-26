@@ -1,0 +1,743 @@
+{
+ "id": "wykrok_w_tyl",
+ "version": 2,
+ "name": {
+  "pl": "Wykrok w tył",
+  "en": "Reverse lunge"
+ },
+ "summary": {
+  "pl": "Z pozycji stojącej krok prawą nogą w tył na palce, opuszczenie do ok. 90° w kolanie nogi przedniej, tułów lekko pochylony, powrót przez wyprost biodra i kolana lewej nogi. Lewa stopa cały czas płasko na podłodze. Role mięśni podane bez liczb: nie znaleziono danych % MVIC dla tego wariantu.",
+  "en": "From standing, step back with the right leg onto the toes, lower to about 90° at the front knee with a slight forward trunk lean, return by extending the left hip and knee. The left foot stays flat on the floor. Muscle roles are given without numbers: no % MVIC data were found for this variant."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 4.5,
+ "pin": "footl",
+ "level": [
+  {
+   "adjust": "knee_r",
+   "a": "balll",
+   "b": "toer",
+   "range": 110
+  }
+ ],
+ "show": [
+  "hip_l",
+  "knee_l",
+  "knee_r",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "none"
+  },
+  {
+   "id": "step",
+   "name": {
+    "pl": "Krok w tył",
+    "en": "Step back"
+   },
+   "from": 0.08,
+   "to": 0.3,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.3,
+   "to": 0.52,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół wykroku",
+    "en": "Bottom"
+   },
+   "from": 0.52,
+   "to": 0.6,
+   "contraction": "isometric"
+  },
+  {
+   "id": "rise",
+   "name": {
+    "pl": "Wstawanie i dostawienie nogi",
+    "en": "Rise and return"
+   },
+   "from": 0.6,
+   "to": 0.94,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.94,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    8
+   ],
+   [
+    0.52,
+    16
+   ],
+   [
+    0.6,
+    16
+   ],
+   [
+    0.82,
+    8
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    30
+   ],
+   [
+    0.52,
+    96
+   ],
+   [
+    0.6,
+    96
+   ],
+   [
+    0.82,
+    30
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    28
+   ],
+   [
+    0.52,
+    90
+   ],
+   [
+    0.6,
+    90
+   ],
+   [
+    0.82,
+    28
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    6
+   ],
+   [
+    0.52,
+    10
+   ],
+   [
+    0.6,
+    10
+   ],
+   [
+    0.82,
+    6
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    -8
+   ],
+   [
+    0.52,
+    10
+   ],
+   [
+    0.6,
+    10
+   ],
+   [
+    0.82,
+    -8
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    10
+   ],
+   [
+    0.52,
+    80
+   ],
+   [
+    0.6,
+    80
+   ],
+   [
+    0.82,
+    10
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    2
+   ],
+   [
+    0.52,
+    10
+   ],
+   [
+    0.6,
+    10
+   ],
+   [
+    0.82,
+    2
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    -6
+   ],
+   [
+    0.52,
+    -12
+   ],
+   [
+    0.6,
+    -12
+   ],
+   [
+    0.82,
+    -6
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -18
+   ],
+   [
+    0.08,
+    -18
+   ],
+   [
+    0.3,
+    -18
+   ],
+   [
+    0.52,
+    -18
+   ],
+   [
+    0.6,
+    -18
+   ],
+   [
+    0.82,
+    -18
+   ],
+   [
+    0.94,
+    -18
+   ],
+   [
+    1,
+    -18
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    42
+   ],
+   [
+    0.08,
+    42
+   ],
+   [
+    0.3,
+    42
+   ],
+   [
+    0.52,
+    42
+   ],
+   [
+    0.6,
+    42
+   ],
+   [
+    0.82,
+    42
+   ],
+   [
+    0.94,
+    42
+   ],
+   [
+    1,
+    42
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -40
+   ],
+   [
+    0.08,
+    -40
+   ],
+   [
+    0.3,
+    -40
+   ],
+   [
+    0.52,
+    -40
+   ],
+   [
+    0.6,
+    -40
+   ],
+   [
+    0.82,
+    -40
+   ],
+   [
+    0.94,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    112
+   ],
+   [
+    0.08,
+    112
+   ],
+   [
+    0.3,
+    112
+   ],
+   [
+    0.52,
+    112
+   ],
+   [
+    0.6,
+    112
+   ],
+   [
+    0.82,
+    112
+   ],
+   [
+    0.94,
+    112
+   ],
+   [
+    1,
+    112
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    120
+   ],
+   [
+    0.08,
+    120
+   ],
+   [
+    0.3,
+    120
+   ],
+   [
+    0.52,
+    120
+   ],
+   [
+    0.6,
+    120
+   ],
+   [
+    0.82,
+    120
+   ],
+   [
+    0.94,
+    120
+   ],
+   [
+    1,
+    120
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie; pochylenie tułowia ok. 16° w dole. Kąt tylnego kolana wylicza silnik (level).",
+  "en": "Angles set geometrically; trunk lean about 16° at the bottom. The rear knee angle is solved by the engine (level)."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przednia: hamują zgięcie kolana przy opuszczaniu i prostują je przy wstawaniu. Brak wartości % MVIC dla wykroku w tył w otwartych źródłach.",
+    "en": "Front leg: brake knee flexion while lowering and extend the knee on the way up. No % MVIC values for the reverse lunge in the sources opened."
+   },
+   "sources": [
+    "paz2020"
+   ],
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przednia: prostuje biodro przy wstawaniu; pochylenie tułowia zwiększa jego udział. Brak wartości % MVIC dla wykroku w tył w otwartych źródłach.",
+    "en": "Front leg: extends the hip on the way up; trunk lean increases its share. No % MVIC values for the reverse lunge in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przednia: prostuje kolano razem z głowami obszernymi.",
+    "en": "Front leg: extends the knee together with the vasti."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przednia: pomagają prostować biodro i stabilizują kolano.",
+    "en": "Front leg: assist hip extension and stabilise the knee."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przednia: część tylna pomaga prostować biodro.",
+    "en": "Front leg: the posterior part assists hip extension."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przednia: trzyma miednicę poziomo, gdy druga noga cofa się i wraca. Brak wartości % MVIC dla wykroku w tył w otwartych źródłach.",
+    "en": "Front leg: keeps the pelvis level while the other leg steps back and returns. No % MVIC values for the reverse lunge in the sources opened."
+   },
+   "sources": [
+    "paz2020"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje pochylony tułów. Brak wartości % MVIC dla wykroku w tył w otwartych źródłach.",
+    "en": "Holds the inclined trunk. No % MVIC values for the reverse lunge in the sources opened."
+   },
+   "sources": [
+    "paz2020"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizują tułów i miednicę.",
+    "en": "Stabilise the trunk and pelvis."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga zakroczna: kontrolują zgięcie kolana; prosty uda jest rozciągnięty.",
+    "en": "Rear leg: control knee flexion; rectus femoris is stretched."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga zakroczna: podpór na palcach.",
+    "en": "Rear leg: support on the toes."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "paz2020",
+   "cite": "Paz GA, Almeida L, Ruiz L, Casseres S, Xavier G, Lucas J, Santana HG, Miranda H, Bonnette S, Willardson J. Myoelectric responses of lower-body muscles performing squat and lunge exercise variations adopting visual feedback with a laser sensor. J Sport Rehabil 2020;29(8):1159–1165.",
+   "url": "https://doi.org/10.1123/jsr.2019-0194",
+   "evidence": "19 kobiet, wykrok w przód i w tył bez obciążenia: rejestrowano obszerny przyśrodkowy skośny, obszerny boczny, pośladkowy średni i prostownik grzbietu; streszczenie nie podaje wartości % MVIC."
+  }
+ ]
+}

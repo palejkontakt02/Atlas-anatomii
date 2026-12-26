@@ -1,0 +1,563 @@
+{
+ "id": "wyciskanie_skos_dodatni",
+ "version": 2,
+ "name": {
+  "pl": "Wyciskanie sztangi na skosie dodatnim",
+  "en": "Incline bench press"
+ },
+ "summary": {
+  "pl": "Siad na ławce z oparciem odchylonym ok. 30° od poziomu, stopy na podłodze, nachwyt nieco szerzej niż barki. Sztanga schodzi do górnej części klatki i wraca pionowo nad barki. Skos przenosi pracę na część obojczykową piersiowego i przednią część naramiennego.",
+  "en": "Seated on a bench with the backrest about 30° above horizontal, feet on the floor, overhand grip slightly wider than the shoulders. The bar is lowered to the upper chest and pressed vertically back over the shoulders. The incline shifts work to the clavicular head of the pectoralis and the anterior deltoid."
+ },
+ "category": "klatka",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "bench",
+  "height": 0.4,
+  "points": [
+   "seat"
+  ]
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "ischiuml",
+   "b": "feet",
+   "offset": 0.4,
+   "range": 60
+  }
+ ],
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  },
+  {
+   "type": "backrest"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder",
+  "shoulderAbd"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie sztangi",
+    "en": "Lowering the bar"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wyciskanie",
+    "en": "Pressing"
+   },
+   "from": 0.5,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -60
+   ],
+   [
+    1,
+    -60
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    22
+   ],
+   [
+    1,
+    22
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    100
+   ],
+   [
+    1,
+    100
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    118
+   ],
+   [
+    0.1,
+    118
+   ],
+   [
+    0.3,
+    66
+   ],
+   [
+    0.5,
+    16
+   ],
+   [
+    0.7,
+    66
+   ],
+   [
+    0.9,
+    118
+   ],
+   [
+    1,
+    118
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    12
+   ],
+   [
+    0.1,
+    12
+   ],
+   [
+    0.3,
+    32
+   ],
+   [
+    0.5,
+    58
+   ],
+   [
+    0.7,
+    32
+   ],
+   [
+    0.9,
+    12
+   ],
+   [
+    1,
+    12
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.3,
+    -8
+   ],
+   [
+    0.5,
+    -15
+   ],
+   [
+    0.7,
+    -8
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.3,
+    64
+   ],
+   [
+    0.5,
+    98
+   ],
+   [
+    0.7,
+    64
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "anglesSources": [
+  "rodriguezridao2020"
+ ],
+ "anglesNote": {
+  "pl": "Nachylenie 30° wybrano, bo przy nim Rodríguez-Ridao i in. zmierzyli najwyższą aktywność części obojczykowej. Sztanga idzie pionowo, więc względem tułowia ramię kończy ok. 120° zgięcia.",
+  "en": "The 30° incline was chosen because Rodríguez-Ridao et al. measured the highest clavicular head activity there. The bar travels vertically, so relative to the trunk the arm ends at about 120° of flexion."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     3.6
+    ],
+    [
+     0.1,
+     3.6
+    ],
+    [
+     0.3,
+     14.4
+    ],
+    [
+     0.5,
+     18.0
+    ],
+    [
+     0.6,
+     30
+    ],
+    [
+     0.75,
+     25.5
+    ],
+    [
+     0.9,
+     5.4
+    ],
+    [
+     1,
+     3.6
+    ]
+   ],
+   "range": "ok. 30% MVIC (60% 1RM, skos 30°)",
+   "estimate": false,
+   "note": {
+    "pl": "Część obojczykowa zgina i przywodzi ramię; przy 30° osiąga najwyższą aktywność ze wszystkich nachyleń (ok. 30% MVIC przy 60% 1RM). Lauver i in. podają dla niej 122,5% MVIC w środku fazy koncentrycznej przy 65% 1RM (inna normalizacja). Wartość ze źródła to średnia z całego powtórzenia, więc chwilowe szczyty są wyższe.",
+    "en": "The clavicular head flexes and adducts the arm; at 30° it reaches its highest activity of all inclines (about 30% MVIC at 60% 1RM). Lauver et al. report 122.5% MVIC mid-concentric at 65% 1RM (different normalisation). The source value is a whole-repetition mean, so momentary peaks are higher."
+   },
+   "sources": [
+    "rodriguezridao2020",
+    "lauver_angle"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     4.0
+    ],
+    [
+     0.1,
+     4.0
+    ],
+    [
+     0.3,
+     15.8
+    ],
+    [
+     0.5,
+     19.8
+    ],
+    [
+     0.6,
+     33
+    ],
+    [
+     0.75,
+     28.1
+    ],
+    [
+     0.9,
+     5.9
+    ],
+    [
+     1,
+     4.0
+    ]
+   ],
+   "range": "ok. 33% MVIC (60% 1RM, skos 30°)",
+   "estimate": false,
+   "note": {
+    "pl": "Przednia część naramiennego zgina ramię; na skosie 30° pracuje mocniej niż na ławce poziomej (ok. 33% wobec 26% MVIC) i dalej rośnie z nachyleniem. Wartość ze źródła to średnia z całego powtórzenia, więc chwilowe szczyty są wyższe.",
+    "en": "The anterior deltoid flexes the arm; at a 30° incline it works harder than on a flat bench (about 33% versus 26% MVIC) and keeps rising with the incline. The source value is a whole-repetition mean, so momentary peaks are higher."
+   },
+   "sources": [
+    "rodriguezridao2020"
+   ]
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Części mostkowa i żebrowa nadal przywodzą ramię, ale istotnie słabiej niż na ławce poziomej. Rodríguez-Ridao i in. pokazują spadek tylko na wykresie; Lauver i in. podają 86,6% MVIC wobec 100,1% na ławce poziomej, w innej normalizacji, dlatego bez krzywej.",
+    "en": "The sternal and costal parts still adduct the arm, but significantly less than on a flat bench. Rodríguez-Ridao et al. show the drop only in a figure; Lauver et al. give 86.6% versus 100.1% MVIC on a flat bench under a different normalisation, hence no curve."
+   },
+   "sources": [
+    "rodriguezridao2020",
+    "lauver_angle"
+   ],
+   "label": {
+    "pl": "Piersiowy większy: część mostkowo-żebrowa i brzuszna",
+    "en": "Pectoralis major: sternocostal and abdominal parts"
+   }
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     1.8
+    ],
+    [
+     0.1,
+     1.8
+    ],
+    [
+     0.3,
+     7.2
+    ],
+    [
+     0.5,
+     9.0
+    ],
+    [
+     0.6,
+     15
+    ],
+    [
+     0.75,
+     12.8
+    ],
+    [
+     0.9,
+     2.7
+    ],
+    [
+     1,
+     1.8
+    ]
+   ],
+   "range": "ok. 15% MVIC (60% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje łokieć; aktywność głowy przyśrodkowej taka sama przy każdym nachyleniu (ok. 15% MVIC przy 60% 1RM). Wartość ze źródła to średnia z całego powtórzenia, więc chwilowe szczyty są wyższe.",
+    "en": "Extends the elbow; medial head activity is the same at every incline (about 15% MVIC at 60% 1RM). The source value is a whole-repetition mean, so momentary peaks are higher."
+   },
+   "sources": [
+    "rodriguezridao2020"
+   ],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "coracobrachialis_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga zginać ramię. Mięsień głęboki, bez pomiarów EMG powierzchniowego.",
+    "en": "Assists arm flexion. A deep muscle with no surface EMG data."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Środkowa część naramiennego stabilizuje staw ramienny; jej udział rośnie, gdy ruch zbliża się do wyciskania nad głowę. Brak wartości % MVIC dla skosu.",
+    "en": "The middle deltoid stabilises the shoulder joint; its share grows as the movement approaches an overhead press. No % MVIC values for the incline."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Lekki współskurcz stabilizuje łokieć i bark. Brak wartości % MVIC dla skosu w otwartych źródłach.",
+    "en": "Light co-contraction stabilises the elbow and shoulder. No % MVIC values for the incline in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "pectoralis_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Ustawiają łopatkę na klatce piersiowej i przenoszą siłę z ramienia na tułów. Brak wartości % MVIC dla tego ćwiczenia.",
+    "en": "Position the scapula on the rib cage and transfer force from the arm to the trunk. No % MVIC values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zębaty przedni i piersiowy mniejszy",
+    "en": "Serratus anterior and pectoralis minor"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stożek rotatorów dociska głowę kości ramiennej do panewki przez cały ruch. Brak wartości % MVIC dla tego ćwiczenia.",
+    "en": "The rotator cuff keeps the humeral head centred in the socket throughout the movement. No % MVIC values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają i trzymają łopatki na ławce, co daje stabilną podstawę dla ramion. Brak wartości % MVIC dla tego ćwiczenia.",
+    "en": "Retract the scapulae and hold them against the bench, giving the arms a stable base. No % MVIC values for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworoboczny (część środkowa i dolna) i równoległoboczne",
+    "en": "Middle and lower trapezius and rhomboids"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "rodriguezridao2020",
+   "cite": "Rodríguez-Ridao D, Antequera-Vique JA i in. Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise. Int J Environ Res Public Health 2020;17(19):7339.",
+   "url": "https://doi.org/10.3390/ijerph17197339",
+   "evidence": "30 osób, 60% 1RM, średnia z całego powtórzenia: przy 0° trzy części piersiowego większego ok. 27% MVIC, naramienny przedni ok. 26%, trójgłowy (głowa przyśrodkowa) ok. 15%; przy 30° część obojczykowa ok. 30%, naramienny przedni ok. 33%, trójgłowy ok. 15% MVIC."
+  },
+  {
+   "id": "lauver_angle",
+   "cite": "Lauver JD, Cayot TE i in. Influence of bench angle on upper extremity muscular activation during bench press exercise. Eur J Sport Sci (PMID 25799093).",
+   "url": "https://doi.org/10.1080/17461391.2015.1022605",
+   "evidence": "14 mężczyzn, 65% 1RM, faza koncentryczna: dolna część piersiowego 100,1% MVIC na ławce poziomej, 86,6% przy 30°, 71,9% przy 45°; górna część w 26–50% fazy koncentrycznej 98,2% (0°), 122,5% (30°), 124% (45°)."
+  }
+ ]
+}

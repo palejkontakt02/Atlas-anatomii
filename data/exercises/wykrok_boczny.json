@@ -1,0 +1,1113 @@
+{
+ "id": "wykrok_boczny",
+ "version": 2,
+ "name": {
+  "pl": "Wykrok boczny",
+  "en": "Lateral lunge"
+ },
+ "summary": {
+  "pl": "Z pozycji stojącej szeroki krok lewą nogą w bok, biodra w tył i w dół nad lewą stopę, prawa noga prosta, tułów pochylony z prostymi plecami, odepchnięcie i powrót. Obie stopy skierowane w przód. Silnik nie ma ruchu stopy na boki, więc stopa prostej nogi jest w animacji przechylona na krawędź.",
+  "en": "From standing, a wide step to the side with the left leg, hips back and down over the left foot, right leg straight, trunk inclined with a flat back, then push off and return. Both feet point forward. The engine has no side-to-side foot motion, so the foot of the straight leg appears rolled onto its edge."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 4.5,
+ "pin": "footr",
+ "level": [
+  {
+   "adjust": "knee_l",
+   "a": "heell",
+   "b": "heelr",
+   "range": 60
+  },
+  {
+   "adjust": "ankle_l",
+   "a": "balll",
+   "b": "heell",
+   "range": 40
+  },
+  {
+   "adjust": "ankle_r",
+   "a": "ballr",
+   "b": "heelr",
+   "range": 40
+  }
+ ],
+ "show": [
+  "hip_l",
+  "knee_l",
+  "hipAbd_r",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "none"
+  },
+  {
+   "id": "step",
+   "name": {
+    "pl": "Krok w bok",
+    "en": "Step to the side"
+   },
+   "from": 0.08,
+   "to": 0.3,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Opuszczanie bioder",
+    "en": "Lowering the hips"
+   },
+   "from": 0.3,
+   "to": 0.52,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół wykroku",
+    "en": "Bottom"
+   },
+   "from": 0.52,
+   "to": 0.6,
+   "contraction": "isometric"
+  },
+  {
+   "id": "push",
+   "name": {
+    "pl": "Odepchnięcie i powrót",
+    "en": "Push-off and return"
+   },
+   "from": 0.6,
+   "to": 0.94,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.94,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    4
+   ],
+   [
+    0.52,
+    34
+   ],
+   [
+    0.6,
+    34
+   ],
+   [
+    0.82,
+    4
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    0
+   ],
+   [
+    0.52,
+    8
+   ],
+   [
+    0.6,
+    8
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    -3
+   ],
+   [
+    0.52,
+    -25
+   ],
+   [
+    0.6,
+    -25
+   ],
+   [
+    0.82,
+    -3
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    6
+   ],
+   [
+    0.52,
+    94
+   ],
+   [
+    0.6,
+    94
+   ],
+   [
+    0.82,
+    6
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    22
+   ],
+   [
+    0.52,
+    30
+   ],
+   [
+    0.6,
+    30
+   ],
+   [
+    0.82,
+    22
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    4
+   ],
+   [
+    0.52,
+    62
+   ],
+   [
+    0.6,
+    62
+   ],
+   [
+    0.82,
+    4
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    0
+   ],
+   [
+    0.52,
+    12
+   ],
+   [
+    0.6,
+    12
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    4
+   ],
+   [
+    0.52,
+    50
+   ],
+   [
+    0.6,
+    50
+   ],
+   [
+    0.82,
+    4
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    22
+   ],
+   [
+    0.52,
+    44
+   ],
+   [
+    0.6,
+    44
+   ],
+   [
+    0.82,
+    22
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    0
+   ],
+   [
+    0.52,
+    0
+   ],
+   [
+    0.6,
+    0
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    30
+   ],
+   [
+    0.52,
+    65
+   ],
+   [
+    0.6,
+    65
+   ],
+   [
+    0.82,
+    30
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    60
+   ],
+   [
+    0.52,
+    105
+   ],
+   [
+    0.6,
+    105
+   ],
+   [
+    0.82,
+    60
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    0.08,
+    90
+   ],
+   [
+    0.3,
+    90
+   ],
+   [
+    0.52,
+    90
+   ],
+   [
+    0.6,
+    90
+   ],
+   [
+    0.82,
+    90
+   ],
+   [
+    0.94,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.3,
+    -20
+   ],
+   [
+    0.52,
+    -35
+   ],
+   [
+    0.6,
+    -35
+   ],
+   [
+    0.82,
+    -20
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty dobrane geometrycznie: rozstaw stóp ok. 0,8 m, biodra ok. 20 cm za stopami. Kąt lewego kolana i obu stawów skokowych wylicza silnik (level).",
+  "en": "Angles set geometrically: stance about 0.8 m wide, hips about 20 cm behind the feet. The left knee and both ankle angles are solved by the engine (level)."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga uginana: hamują zgięcie kolana i prostują je przy odepchnięciu. Brak danych liczbowych.",
+    "en": "Bending leg: brake knee flexion and extend the knee on push-off. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.6
+    ],
+    [
+     0.3,
+     6.0
+    ],
+    [
+     0.42,
+     8.4
+    ],
+    [
+     0.52,
+     10.2
+    ],
+    [
+     0.6,
+     10.8
+    ],
+    [
+     0.7,
+     12
+    ],
+    [
+     0.82,
+     7.2
+    ],
+    [
+     0.94,
+     1.2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12% MVIC (inne badania: do 41%)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga uginana: prostuje biodro przy powrocie. Bouillon i in.: 12% MVIC (średnia z zadania); Distefano i in.: 41 ± 20%; średnia z 2 badań 26,5%. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Bending leg: extends the hip on the way back. Bouillon et al.: 12% MVIC (task mean); Distefano et al.: 41 ± 20%; mean of 2 studies 26.5%. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012",
+    "macadam2019",
+    "distefano2009"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.9
+    ],
+    [
+     0.3,
+     6.5
+    ],
+    [
+     0.42,
+     9.1
+    ],
+    [
+     0.52,
+     11.0
+    ],
+    [
+     0.6,
+     11.7
+    ],
+    [
+     0.7,
+     13
+    ],
+    [
+     0.82,
+     7.8
+    ],
+    [
+     0.94,
+     1.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga uginana: hamuje ruch miednicy w bok i odpycha ciało z powrotem. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Bending leg: brakes the sideways pelvic shift and pushes the body back. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.6
+    ],
+    [
+     0.3,
+     6.0
+    ],
+    [
+     0.42,
+     8.4
+    ],
+    [
+     0.52,
+     10.2
+    ],
+    [
+     0.6,
+     10.8
+    ],
+    [
+     0.7,
+     12
+    ],
+    [
+     0.82,
+     7.2
+    ],
+    [
+     0.94,
+     1.2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "11–12% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga uginana: prostuje kolano razem z głowami obszernymi. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Bending leg: extends the knee together with the vasti. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.6
+    ],
+    [
+     0.3,
+     6.0
+    ],
+    [
+     0.42,
+     8.4
+    ],
+    [
+     0.52,
+     10.2
+    ],
+    [
+     0.6,
+     10.8
+    ],
+    [
+     0.7,
+     12
+    ],
+    [
+     0.82,
+     7.2
+    ],
+    [
+     0.94,
+     1.2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga uginana: pomaga prostować biodro przy pochylonym tułowiu. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Bending leg: assists hip extension with the trunk inclined. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy uda",
+    "en": "Biceps femoris"
+   }
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.2,
+     3.9
+    ],
+    [
+     0.3,
+     6.5
+    ],
+    [
+     0.42,
+     9.1
+    ],
+    [
+     0.52,
+     11.0
+    ],
+    [
+     0.6,
+     11.7
+    ],
+    [
+     0.7,
+     13
+    ],
+    [
+     0.82,
+     7.8
+    ],
+    [
+     0.94,
+     1.3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Noga uginana: odwodziciel i stabilizator biodra. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Bending leg: hip abductor and stabiliser. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.3,
+     10.5
+    ],
+    [
+     0.52,
+     15
+    ],
+    [
+     0.6,
+     15
+    ],
+    [
+     0.82,
+     10.5
+    ],
+    [
+     0.94,
+     1.5
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "13–15% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje proste plecy przy pochyleniu tułowia. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Keeps the back flat as the trunk inclines. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.3,
+     10.5
+    ],
+    [
+     0.52,
+     15
+    ],
+    [
+     0.6,
+     15
+    ],
+    [
+     0.82,
+     10.5
+    ],
+    [
+     0.94,
+     1.5
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "12–15% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizują tułów. Prosty brzucha 13–15%, skośny zewnętrzny 12–13% MVIC. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stabilise the trunk. Rectus abdominis 13–15%, external oblique 12–13% MVIC. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ],
+   "label": {
+    "pl": "Prosty i skośny zewnętrzny brzucha",
+    "en": "Rectus abdominis and external oblique"
+   }
+  },
+  {
+   "ids": [
+    "adductor_magnus",
+    "adductor_longus",
+    "adductor_brevis",
+    "gracilis_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga prosta: przywodziciele są rozciągane w odwiedzeniu, hamują rozjazd i pomagają dostawić nogę przy powrocie. Brak danych liczbowych.",
+    "en": "Straight leg: the adductors are stretched in abduction, brake the slide and help bring the leg back. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga uginana: pomaga prostować biodro z głębokiego zgięcia. Brak danych liczbowych.",
+    "en": "Bending leg: assists hip extension from deep flexion. No numeric data."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga uginana: kontrolują pochylenie goleni w przód. Brak danych liczbowych.",
+    "en": "Bending leg: control forward shank lean. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "bouillon2012",
+   "cite": "Bouillon LE, Wilhelm J, Eisel P, Wiesner J, Rachow M, Hatteberg L. Electromyographic assessment of muscle activity between genders during unilateral weight-bearing tasks using adjusted distances. Int J Sports Phys Ther 2012;7(6):595–605.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23316423/",
+   "evidence": "40 osób, średnia z 3 s zadania, noga dominująca (mężczyźni/kobiety, % MVIC): wykrok w przód RF 12/12, RA 13/13, EO 12/12, ES 13/12, TFL 12/13, BF 12/13, GMed 12/12, GMax 11/10; wykrok boczny RF 12/11, RA 15/13, EO 12/13, ES 15/13, TFL 12/13, BF 12/12, GMed 13/13, GMax 12/12; zejście ze stopnia (25% długości nogi) RF 12/13, RA 14/15, EO 13/12, ES 14/13, TFL 13/14, BF 13/14, GMed 14/14, GMax 13/13."
+  },
+  {
+   "id": "macadam2019",
+   "cite": "Macadam P, Feser EH. Examination of gluteus maximus electromyographic excitation associated with dynamic hip extension during body weight exercise: a systematic review. Int J Sports Phys Ther 2019;14(1):14–31.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30746289/",
+   "evidence": "Przegląd 39 badań bez obciążenia, pośladkowy wielki (% MVIC): wykrok 22,8 ± 12,3 (11–44; 7 badań), wykrok boczny 26,5 ± 14,5 (12–41; 2 badania), wejście na stopień przodem 38,7 ± 19,5 (15,7–74; 6 badań), zejście ze stopnia przodem 23,1 (19,0–27,2), zejście bokiem 16,5 (8,4–24,6), przysiad jednonóż przy ścianie 26,8 do 86."
+  },
+  {
+   "id": "distefano2009",
+   "cite": "Distefano LJ, Blackburn JT, Marshall SW, Padua DA. Gluteal muscle activation during common therapeutic exercises. J Orthop Sports Phys Ther 2009;39(7):532–540.",
+   "url": "https://doi.org/10.2519/jospt.2009.2796",
+   "evidence": "21 osób: pośladkowy średni w wykrokach 48 ± 21% MVIC (streszczenie); pośladkowy wielki w wykroku 44 ± 23% i w wykroku bocznym 41 ± 20% MVIC (wartości z tabeli przeglądu Macadam i Feser 2019)."
+  }
+ ]
+}

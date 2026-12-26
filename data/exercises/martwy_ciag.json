@@ -1,0 +1,844 @@
+{
+ "id": "martwy_ciag",
+ "version": 2,
+ "name": {
+  "pl": "Martwy ciąg klasyczny",
+  "en": "Conventional deadlift"
+ },
+ "summary": {
+  "pl": "Sztanga leży na podłodze nad środkiem stóp, chwyt nachwytem na zewnątrz nóg; biodra i kolana prostują się razem do pełnego wyprostu, plecy przez cały ruch proste.",
+  "en": "The bar starts on the floor over the mid-foot with an overhand grip outside the legs; hips and knees extend together to full lockout with a flat back throughout."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 5.0,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "barbell",
+   "at": "hands"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Podnoszenie",
+    "en": "Lift"
+   },
+   "from": 0.08,
+   "to": 0.45,
+   "contraction": "concentric"
+  },
+  {
+   "id": "lockout",
+   "name": {
+    "pl": "Wyprost",
+    "en": "Lockout"
+   },
+   "from": 0.45,
+   "to": 0.55,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.55,
+   "to": 0.92,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Sztanga na podłodze",
+    "en": "Bar on the floor"
+   },
+   "from": 0.92,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "knee": [
+   [
+    0,
+    80
+   ],
+   [
+    0.08,
+    80
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.92,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    14
+   ],
+   [
+    0.08,
+    14
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.92,
+    14
+   ],
+   [
+    1,
+    14
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    15
+   ],
+   [
+    0.08,
+    15
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.92,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "trunk": [
+   [
+    0,
+    76
+   ],
+   [
+    0.08,
+    76
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.92,
+    76
+   ],
+   [
+    1,
+    76
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    64
+   ],
+   [
+    0.08,
+    64
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.92,
+    64
+   ],
+   [
+    1,
+    64
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    10
+   ],
+   [
+    0.08,
+    10
+   ],
+   [
+    0.45,
+    6
+   ],
+   [
+    0.55,
+    6
+   ],
+   [
+    0.92,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    0.08,
+    170
+   ],
+   [
+    0.45,
+    170
+   ],
+   [
+    0.55,
+    170
+   ],
+   [
+    0.92,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -35
+   ],
+   [
+    0.08,
+    -35
+   ],
+   [
+    0.45,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.92,
+    -35
+   ],
+   [
+    1,
+    -35
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -6
+   ],
+   [
+    0.08,
+    -6
+   ],
+   [
+    0.45,
+    -6
+   ],
+   [
+    0.55,
+    -6
+   ],
+   [
+    0.92,
+    -6
+   ],
+   [
+    1,
+    -6
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty przyjęte z opisu techniki (start: kolano ok. 80°, tułów ok. 75° od pionu), bez źródła pomiarowego zakresu ruchu. Model zgina kręgosłup w jednym punkcie lędźwi, dlatego plecy wyglądają na lekko załamane zamiast równo proste.",
+  "en": "Angles follow the technique description (start: knee about 80°, trunk about 75° from vertical), with no measured range-of-motion source. The model bends the spine at a single lumbar point, so the back looks slightly kinked instead of evenly flat."
+ },
+ "anglesSources": [],
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     9
+    ],
+    [
+     0.2,
+     45
+    ],
+    [
+     0.35,
+     38
+    ],
+    [
+     0.45,
+     16
+    ],
+    [
+     0.55,
+     16
+    ],
+    [
+     0.65,
+     19
+    ],
+    [
+     0.85,
+     19
+    ],
+    [
+     0.92,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "19–45% MVIC (70% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny prostownik biodra; pracuje najmocniej podczas podnoszenia (mediana 45% MVIC przy 70% 1RM), słabiej przy opuszczaniu (19%).",
+    "en": "Main hip extensor; works hardest during the lift (median 45% MVIC at 70% 1RM), less during lowering (19%)."
+   },
+   "sources": [
+    "kwon2026"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     10
+    ],
+    [
+     0.2,
+     52
+    ],
+    [
+     0.35,
+     44
+    ],
+    [
+     0.45,
+     18
+    ],
+    [
+     0.55,
+     18
+    ],
+    [
+     0.65,
+     21
+    ],
+    [
+     0.85,
+     21
+    ],
+    [
+     0.92,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21–52% MVIC (70% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje biodro razem z pośladkowym wielkim; mierzono głowę długą dwugłowego uda (52% MVIC w górę, 21% w dół).",
+    "en": "Extends the hip together with gluteus maximus; the long head of biceps femoris was measured (52% MVIC up, 21% down)."
+   },
+   "sources": [
+    "kwon2026"
+   ]
+  },
+  {
+   "ids": [
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przyśrodkowe mięśnie kulszowo-goleniowe prostują biodro. Przegląd Martín-Fuentes 2020 podaje, że półścięgnisty bywa nieco aktywniejszy niż dwugłowy; brak wartości z badania tego wariantu przy tym obciążeniu.",
+    "en": "Medial hamstrings extend the hip. The Martín-Fuentes 2020 review reports semitendinosus slightly more active than biceps femoris; no values from a study of this variant at this load."
+   },
+   "sources": [
+    "martinfuentes2020"
+   ],
+   "label": {
+    "pl": "Półścięgnisty i półbłoniasty",
+    "en": "Semitendinosus and semimembranosus"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     16
+    ],
+    [
+     0.2,
+     82
+    ],
+    [
+     0.35,
+     69
+    ],
+    [
+     0.45,
+     29
+    ],
+    [
+     0.55,
+     29
+    ],
+    [
+     0.65,
+     62
+    ],
+    [
+     0.85,
+     62
+    ],
+    [
+     0.92,
+     19
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "62–82% MVIC (70% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik grzbietu trzyma plecy prosto pod obciążeniem, pracuje izometrycznie i ma najwyższą aktywność ze zmierzonych mięśni (82% MVIC w górę, 62% w dół).",
+    "en": "Erector spinae keeps the back flat under load, working isometrically with the highest activity of the muscles measured (82% MVIC up, 62% down)."
+   },
+   "sources": [
+    "kwon2026"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     7
+    ],
+    [
+     0.2,
+     33
+    ],
+    [
+     0.35,
+     28
+    ],
+    [
+     0.45,
+     12
+    ],
+    [
+     0.55,
+     12
+    ],
+    [
+     0.65,
+     21
+    ],
+    [
+     0.85,
+     21
+    ],
+    [
+     0.92,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21–33% MVIC (70% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje kolano, najmocniej przy odrywaniu sztangi od podłogi.",
+    "en": "Extends the knee, most strongly when breaking the bar off the floor."
+   },
+   "sources": [
+    "kwon2026"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     6
+    ],
+    [
+     0.2,
+     32
+    ],
+    [
+     0.35,
+     27
+    ],
+    [
+     0.45,
+     11
+    ],
+    [
+     0.55,
+     11
+    ],
+    [
+     0.65,
+     21
+    ],
+    [
+     0.85,
+     21
+    ],
+    [
+     0.92,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "21–32% MVIC (70% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje kolano razem z obszernym bocznym.",
+    "en": "Extends the knee together with vastus lateralis."
+   },
+   "sources": [
+    "kwon2026"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_intermedius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głęboka głowa czworogłowego, niedostępna dla EMG powierzchniowego; rola jak pozostałe głowy obszerne.",
+    "en": "Deep head of quadriceps, not reachable by surface EMG; role as the other vasti."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     2
+    ],
+    [
+     0.2,
+     8
+    ],
+    [
+     0.35,
+     6
+    ],
+    [
+     0.45,
+     3
+    ],
+    [
+     0.55,
+     3
+    ],
+    [
+     0.65,
+     5
+    ],
+    [
+     0.85,
+     5
+    ],
+    [
+     0.92,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "5–8% MVIC (70% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Mięsień dwustawowy: prostuje kolano, ale zgina biodro, dlatego pracuje słabo (5–8% MVIC).",
+    "en": "Two-joint muscle: extends the knee but flexes the hip, so it works lightly (5–8% MVIC)."
+   },
+   "sources": [
+    "kwon2026"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     1
+    ],
+    [
+     0.2,
+     6
+    ],
+    [
+     0.35,
+     5
+    ],
+    [
+     0.45,
+     2
+    ],
+    [
+     0.55,
+     2
+    ],
+    [
+     0.65,
+     5
+    ],
+    [
+     0.85,
+     5
+    ],
+    [
+     0.92,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "5–6% MVIC (70% 1RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Niski współskurcz usztywniający tułów (ok. 5–6% MVIC w obu fazach).",
+    "en": "Low co-contraction stiffening the trunk (about 5–6% MVIC in both phases)."
+   },
+   "sources": [
+    "kwon2026"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_magnus"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Część tylna przywodziciela wielkiego wspomaga wyprost biodra z głębokiego zgięcia. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The posterior part of adductor magnus assists hip extension out of deep flexion. No % MVIC values in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Najszerszy grzbietu trzyma sztangę blisko nóg i usztywnia tułów. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Latissimus dorsi keeps the bar close to the legs and stiffens the trunk. No % MVIC values in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "transverse_part_of_trapezius_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje łopatki i barki pod ciężarem sztangi. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Holds the shoulder blades and shoulders against the weight of the bar. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień czworoboczny",
+    "en": "Trapezius"
+   }
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze palców utrzymują chwyt na gryfie. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Finger flexors hold the grip on the bar. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców (chwyt)",
+    "en": "Finger flexors (grip)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "kwon2026",
+   "cite": "Kwon M, An, Lee. Effects of anterior-posterior center of pressure position on knee and hip joint biomechanics, external load variables, and muscle activation during the conventional deadlift. BMC Sports Sci Med Rehabil 2026;18(1).",
+   "url": "https://doi.org/10.1186/s13102-026-02119-4",
+   "evidence": "28 trenujących mężczyzn, 70% 1RM, ustawienie nawykowe; mediana % MVIC w fazie podnoszenia / opuszczania: prostownik grzbietu 81,7 / 61,7, dwugłowy uda (głowa długa) 51,7 / 21,4, pośladkowy wielki 45,2 / 18,7, obszerny boczny 33,0 / 21,1, obszerny przyśrodkowy 31,6 / 20,9, prosty uda 7,5 / 5,4, prosty brzucha 5,5 / 5,2."
+  },
+  {
+   "id": "martinfuentes2020",
+   "cite": "Martín-Fuentes I, Oliva-Lozano JM, Muyor JM. Electromyographic activity in deadlift exercise and its variants. A systematic review. PLoS One 2020;15(2):e0229507.",
+   "url": "https://doi.org/10.1371/journal.pone.0229507",
+   "evidence": "Tabela 2 przeglądu podaje za Escamilla i in. 2002 średnie % MVIC w martwym ciągu sumo (12RM): pośladkowy wielki 37±28, dwugłowy uda 29±19, półścięgnisty 31±23, obszerny boczny 48±24, obszerny przyśrodkowy 44±27, prosty uda 18±13; w klasycznym odpowiednio 35, 28, 27, 40, 36, 19."
+  }
+ ]
+}

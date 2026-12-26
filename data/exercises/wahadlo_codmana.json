@@ -1,0 +1,493 @@
+{
+ "id": "wahadlo_codmana",
+ "version": 2,
+ "name": {
+  "pl": "Wahadło Codmana",
+  "en": "Codman pendulum"
+ },
+ "summary": {
+  "pl": "Pochylenie tułowia z podparciem zdrowej ręki o stół; ćwiczona ręka zwisa luźno i zatacza małe koła (ok. 20 cm) napędzane lekkim kołysaniem tułowia, a nie pracą barku. Ćwiczenie rozluźniające i mobilizujące po urazach i operacjach barku. Pokazana prawa ręka.",
+  "en": "Trunk leaning forward with the healthy hand supported on a table; the exercised arm hangs loose and traces small circles (about 20 cm) driven by a gentle body sway, not by the shoulder. A relaxation and mobility exercise after shoulder injury or surgery. Right arm shown."
+ },
+ "category": "barki",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "show": [
+  "shoulder_r",
+  "shoulderAbd_r",
+  "trunk"
+ ],
+ "support": {
+  "type": "floor",
+  "platforms": [
+   {
+    "points": [
+     "handl"
+    ],
+    "height": 0.75
+   }
+  ]
+ },
+ "level": [
+  {
+   "adjust": "shoulder_l",
+   "a": "handl",
+   "b": "heell",
+   "offset": 0.75,
+   "range": 60
+  }
+ ],
+ "phases": [
+  {
+   "id": "circle",
+   "name": {
+    "pl": "Krążenie",
+    "en": "Circling"
+   },
+   "from": 0,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "trunk": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0.0,
+    59.0
+   ],
+   [
+    0.0625,
+    58.3
+   ],
+   [
+    0.125,
+    56.4
+   ],
+   [
+    0.1875,
+    53.4
+   ],
+   [
+    0.25,
+    50.0
+   ],
+   [
+    0.3125,
+    46.6
+   ],
+   [
+    0.375,
+    43.6
+   ],
+   [
+    0.4375,
+    41.7
+   ],
+   [
+    0.5,
+    41.0
+   ],
+   [
+    0.5625,
+    41.7
+   ],
+   [
+    0.625,
+    43.6
+   ],
+   [
+    0.6875,
+    46.6
+   ],
+   [
+    0.75,
+    50.0
+   ],
+   [
+    0.8125,
+    53.4
+   ],
+   [
+    0.875,
+    56.4
+   ],
+   [
+    0.9375,
+    58.3
+   ],
+   [
+    1.0,
+    59.0
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0.0,
+    -8.0
+   ],
+   [
+    0.0625,
+    -4.6
+   ],
+   [
+    0.125,
+    -1.6
+   ],
+   [
+    0.1875,
+    0.3
+   ],
+   [
+    0.25,
+    1.0
+   ],
+   [
+    0.3125,
+    0.3
+   ],
+   [
+    0.375,
+    -1.6
+   ],
+   [
+    0.4375,
+    -4.6
+   ],
+   [
+    0.5,
+    -8.0
+   ],
+   [
+    0.5625,
+    -11.4
+   ],
+   [
+    0.625,
+    -14.4
+   ],
+   [
+    0.6875,
+    -16.3
+   ],
+   [
+    0.75,
+    -17.0
+   ],
+   [
+    0.8125,
+    -16.3
+   ],
+   [
+    0.875,
+    -14.4
+   ],
+   [
+    0.9375,
+    -11.4
+   ],
+   [
+    1.0,
+    -8.0
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    20
+   ],
+   [
+    1,
+    20
+   ]
+  ],
+  "pronation_l": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist_l": [
+   [
+    0,
+    -60
+   ],
+   [
+    1,
+    -60
+   ]
+  ]
+ },
+ "anglesSources": [
+  "long2010"
+ ],
+ "anglesNote": {
+  "pl": "Koło o średnicy ok. 20 cm (małe wahadło z badania Long i in.), ręka zwisa pionowo pod barkiem. W modelu koło powstaje z ruchu w stawie ramiennym; kołysania tułowia, które w rzeczywistości napędza bierny ruch ręki, silnik nie pokazuje. Wysokość stołu 75 cm.",
+  "en": "A circle about 20 cm across (the small pendulum of Long et al.), the arm hanging vertically under the shoulder. In the model the circle comes from glenohumeral motion; the body sway that really drives the passive arm movement is not shown by the engine. Table height 75 cm."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "supraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "8,0 ± 6,3% MVIC (małe koło)",
+   "estimate": false,
+   "note": {
+    "pl": "Ręka ma zwisać biernie; przy małym, poprawnie wykonanym kole aktywność jest niska. Duże koła (51 cm) podnoszą ją do 14–19% MVIC.",
+    "en": "The arm should hang passively; with a small, correctly performed circle activity is low. Large circles (51 cm) raise it to 14–19% MVIC."
+   },
+   "sources": [
+    "long2010",
+    "ellsworth2006"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     14
+    ]
+   ],
+   "range": "14,4 ± 37,4% MVIC (małe koło)",
+   "estimate": false,
+   "note": {
+    "pl": "Niska aktywność z bardzo dużym rozrzutem między osobami (SD 37); w drugim badaniu poniżej 15% MVIC.",
+    "en": "Low activity with a very wide spread between subjects (SD 37); below 15% MVIC in a second study."
+   },
+   "sources": [
+    "long2010",
+    "ellsworth2006"
+   ]
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle",
+    "clavicular_part_of_deltoid_muscle",
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "range": "2,8 ± 2,0% MVIC (małe koło)",
+   "estimate": false,
+   "note": {
+    "pl": "Naramienny pozostaje prawie całkiem rozluźniony, co jest celem ćwiczenia.",
+    "en": "The deltoid stays almost fully relaxed, which is the point of the exercise."
+   },
+   "sources": [
+    "long2010"
+   ],
+   "label": {
+    "pl": "Mięsień naramienny",
+    "en": "Deltoid"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Górna część czworobocznego powinna być rozluźniona; osoby z bólem barku często jej nie rozluźniają (wspólna elektroda z nadgrzebieniowym: 10% MVIC u zdrowych, 39% przy patologii).",
+    "en": "The upper trapezius should be relaxed; people with shoulder pain often fail to relax it (shared electrode with supraspinatus: 10% MVIC in healthy subjects, 39% with pathology)."
+   },
+   "sources": [
+    "ellsworth2006"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu utrzymuje pochylony tułów.",
+    "en": "Erector spinae holds the forward-leaning trunk."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki bioder utrzymują pochylenie tułowia i razem z nogami wytwarzają lekkie kołysanie, które porusza ręką.",
+    "en": "The hip extensors hold the trunk lean and, with the legs, produce the gentle sway that moves the arm."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki bioder",
+    "en": "Hip extensors"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "side": "l",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ręka podporowa przenosi część ciężaru tułowia na stół.",
+    "en": "The supporting arm transfers part of the trunk weight to the table."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Trójgłowy ramienia (ręka podporowa)",
+    "en": "Triceps brachii (supporting arm)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "long2010",
+   "cite": "Long JL, Ruberte Thiele RA, Skendzel JG, Jeon J, Hughes RE, Miller BS, Carpenter JE. Activation of the shoulder musculature during pendulum exercises and light activities. J Orthop Sports Phys Ther 2010;40(4):230–237.",
+   "url": "https://doi.org/10.2519/jospt.2010.3095",
+   "evidence": "Średni szczyt % MVIC (13 zdrowych osób): małe wahadło (20 cm) wykonane poprawnie: nadgrzebieniowy 8,0 ± 6,3, podgrzebieniowy 14,4 ± 37,4, naramienny 2,8 ± 2,0; duże (51 cm) poprawnie: 13,7, 22,4 i 4,4; duże niepoprawnie (czynnie): 18,8, 24,5 i 6,0."
+  },
+  {
+   "id": "ellsworth2006",
+   "cite": "Ellsworth AA, Mullaney M, Tyler TF, McHugh M, Nicholas S. Electromyography of selected shoulder musculature during un-weighted and weighted pendulum exercises. N Am J Sports Phys Ther 2006;1(2):73–79.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21522217/",
+   "evidence": "EMG powierzchniowe: wspólna elektroda nadgrzebieniowy/czworoboczny górny w wahadle bez ciężarka 10% MVIC u zdrowych i 39% u osób z patologią barku; podgrzebieniowy poniżej 15% w obu grupach; ciężarek 1,5 kg nie zwiększał aktywności."
+  }
+ ]
+}

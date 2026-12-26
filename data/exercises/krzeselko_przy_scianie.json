@@ -1,0 +1,538 @@
+{
+ "id": "krzeselko_przy_scianie",
+ "version": 2,
+ "name": {
+  "pl": "Krzesełko przy ścianie",
+  "en": "Wall sit"
+ },
+ "summary": {
+  "pl": "Plecy i miednica oparte o ścianę, stopy ok. 45 cm przed nią na szerokość bioder. Zsunięcie po ścianie do 90° w biodrach i kolanach (uda poziomo, golenie pionowo), utrzymanie izometryczne, powrót. Stopy płasko, plecy cały czas przy ścianie, ręce nie opierają się o uda.",
+  "en": "Back and pelvis against the wall, feet about 45 cm in front of it, hip-width apart. Slide down the wall to 90° at hips and knees (thighs horizontal, shanks vertical), hold isometrically, slide back up. Feet flat, back on the wall throughout, hands not resting on the thighs."
+ },
+ "category": "nogi",
+ "status": "do_weryfikacji",
+ "duration": 10,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "backrest"
+  },
+  {
+   "type": "wall"
+  }
+ ],
+ "show": [
+  "hip",
+  "knee",
+  "ankle"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Oparcie o ścianę",
+    "en": "Leaning on the wall"
+   },
+   "from": 0,
+   "to": 0.05,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Zsuwanie",
+    "en": "Sliding down"
+   },
+   "from": 0.05,
+   "to": 0.2,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Utrzymanie pozycji",
+    "en": "Isometric hold"
+   },
+   "from": 0.2,
+   "to": 0.8,
+   "contraction": "isometric"
+  },
+  {
+   "id": "ascent",
+   "name": {
+    "pl": "Wstawanie",
+    "en": "Sliding up"
+   },
+   "from": 0.8,
+   "to": 0.95,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.95,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "hip": [
+   [
+    0,
+    32.4
+   ],
+   [
+    0.05,
+    32.4
+   ],
+   [
+    0.13,
+    62
+   ],
+   [
+    0.2,
+    90
+   ],
+   [
+    0.8,
+    90
+   ],
+   [
+    0.87,
+    62
+   ],
+   [
+    0.95,
+    32.4
+   ],
+   [
+    1,
+    32.4
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.05,
+    0
+   ],
+   [
+    0.13,
+    54.2
+   ],
+   [
+    0.2,
+    90
+   ],
+   [
+    0.8,
+    90
+   ],
+   [
+    0.87,
+    54.2
+   ],
+   [
+    0.95,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -32.4
+   ],
+   [
+    0.05,
+    -32.4
+   ],
+   [
+    0.13,
+    -7.8
+   ],
+   [
+    0.2,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    0.87,
+    -7.8
+   ],
+   [
+    0.95,
+    -32.4
+   ],
+   [
+    1,
+    -32.4
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    8
+   ],
+   [
+    0.05,
+    8
+   ],
+   [
+    0.13,
+    8
+   ],
+   [
+    0.2,
+    8
+   ],
+   [
+    0.8,
+    8
+   ],
+   [
+    0.87,
+    8
+   ],
+   [
+    0.95,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    0.05,
+    90
+   ],
+   [
+    0.13,
+    90
+   ],
+   [
+    0.2,
+    90
+   ],
+   [
+    0.8,
+    90
+   ],
+   [
+    0.87,
+    90
+   ],
+   [
+    0.95,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "anglesSources": [
+  "lee2022"
+ ],
+ "anglesNote": {
+  "pl": "Kąty wynikają z geometrii: plecy zostają na ścianie, a stopy w miejscu, więc zgięcie biodra, kolana i stawu skokowego są ze sobą powiązane. Pozycja utrzymania: 90° w biodrach i kolanach, jak w badaniu Lee i in.",
+  "en": "The angles follow from geometry: the back stays on the wall and the feet stay in place, so hip, knee and ankle flexion are linked. Hold position: 90° at hips and knees, as in Lee et al."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     0.05,
+     0.0
+    ],
+    [
+     0.13,
+     28.5
+    ],
+    [
+     0.2,
+     47.5
+    ],
+    [
+     0.8,
+     47.5
+    ],
+    [
+     0.87,
+     28.5
+    ],
+    [
+     0.95,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "range": "47,5% MVIC (mediana)",
+   "estimate": false,
+   "note": {
+    "pl": "Izometrycznie utrzymuje zgięte kolano. Mediana wartości szczytowej w 3 s utrzymania przy 90°, wariant z piłką za plecami. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Holds the flexed knee isometrically. Median peak value in a 3 s hold at 90°, variant with a ball behind the back. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "lee2022"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pracują razem z obszernym bocznym. Obszerny przyśrodkowy mierzono, ale tekst nie podaje wartości; pośredni jest niedostępny dla EMG powierzchniowego.",
+    "en": "Work together with vastus lateralis. Vastus medialis was measured but the text gives no value; intermedius is not reachable by surface EMG."
+   },
+   "sources": [
+    "lee2022"
+   ],
+   "label": {
+    "pl": "Obszerny przyśrodkowy i pośredni",
+    "en": "Vastus medialis and intermedius"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     0.05,
+     0.0
+    ],
+    [
+     0.13,
+     17.7
+    ],
+    [
+     0.2,
+     29.5
+    ],
+    [
+     0.8,
+     29.5
+    ],
+    [
+     0.87,
+     17.7
+    ],
+    [
+     0.95,
+     0.0
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "range": "29,5% MVIC (mediana)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik kolana; przy biodrze zgiętym do 90° jest skrócony i pracuje słabiej niż głowy obszerne. Mediana wartości szczytowej, wariant z piłką za plecami. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Knee extensor; with the hip flexed to 90° it is shortened and works less than the vasti. Median peak value, variant with a ball behind the back. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "lee2022"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje biodra przed zsunięciem w dół. Dane liczbowe są tylko dla wariantu na jednej nodze (26,8 do 86% MVIC).",
+    "en": "Keeps the hips from sliding down. Numeric data exist only for the single-leg variant (26.8 to 86% MVIC)."
+   },
+   "sources": [
+    "macadam2019"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Niski współskurcz stabilizujący kolano; w badaniu bez różnic między rodzajami przysiadu, bez wartości liczbowych.",
+    "en": "Low co-contraction stabilising the knee; no differences between squat types in the study, no numeric values."
+   },
+   "sources": [
+    "lee2022"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje kolana na szerokość bioder. Dane liczbowe są tylko dla wariantu na jednej nodze (13–35% MVIC zależnie od części mięśnia).",
+    "en": "Keeps the knees hip-width apart. Numeric data exist only for the single-leg variant (13–35% MVIC depending on the muscle part)."
+   },
+   "sources": [
+    "osullivan2010"
+   ]
+  },
+  {
+   "ids": [
+    "adductor_magnus",
+    "adductor_longus",
+    "adductor_brevis",
+    "gracilis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Razem z odwodzicielami ustawiają uda równolegle. Brak danych liczbowych.",
+    "en": "Together with the abductors keep the thighs parallel. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dociskają stopy do podłogi i stabilizują golenie w pionie. Brak danych liczbowych.",
+    "en": "Press the feet into the floor and keep the shanks vertical. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują odcinek lędźwiowy przy ścianie. Brak danych liczbowych.",
+    "en": "Keep the lumbar spine against the wall. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Niska aktywność: plecy są podparte ścianą. Brak danych liczbowych.",
+    "en": "Low activity: the back is supported by the wall. No numeric data."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "lee2022",
+   "cite": "Lee JH, Kim S, Heo J, Park DH, Chang E. Differences in the muscle activities of the quadriceps femoris and hamstrings while performing various squat exercises. BMC Sports Sci Med Rehabil 2022;14(1):12.",
+   "url": "https://doi.org/10.1186/s13102-022-00404-6",
+   "evidence": "22 mężczyzn, przysiad przy ścianie z piłką za plecami, 3 s izometrii przy 90° w kolanach, wartość szczytowa: mediana 29,5% MVIC w prostym uda i 47,5% MVIC w obszernym bocznym; obszerny przyśrodkowy i kulszowo-goleniowe bez istotnych różnic między przysiadami (bez wartości liczbowych w tekście)."
+  },
+  {
+   "id": "macadam2019",
+   "cite": "Macadam P, Feser EH. Examination of gluteus maximus electromyographic excitation associated with dynamic hip extension during body weight exercise: a systematic review. Int J Sports Phys Ther 2019;14(1):14–31.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30746289/",
+   "evidence": "Przegląd 39 badań bez obciążenia, pośladkowy wielki (% MVIC): wykrok 22,8 ± 12,3 (11–44; 7 badań), wykrok boczny 26,5 ± 14,5 (12–41; 2 badania), wejście na stopień przodem 38,7 ± 19,5 (15,7–74; 6 badań), zejście ze stopnia przodem 23,1 (19,0–27,2), zejście bokiem 16,5 (8,4–24,6), przysiad jednonóż przy ścianie 26,8 do 86."
+  },
+  {
+   "id": "osullivan2010",
+   "cite": "O'Sullivan K, Smith SM, Sainsbury D. Electromyographic analysis of the three subdivisions of gluteus medius during weight-bearing exercises. Sports Med Arthrosc Rehabil Ther Technol 2010;2:17.",
+   "url": "https://doi.org/10.1186/1758-2555-2-17",
+   "evidence": "15 osób, izometryczny przysiad przy ścianie na jednej nodze: pośladkowy średni 13,3 ± 7,5% (część przednia), 24,6 ± 8,9% (środkowa), 34,8 ± 19,9% MVIC (tylna)."
+  }
+ ]
+}
