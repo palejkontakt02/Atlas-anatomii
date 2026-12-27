@@ -473,8 +473,8 @@
    "role": "main",
    "estimate": true,
    "note": {
-    "pl": "Główny mięsień ruchu: zgina i unosi ramię nad głowę. Brak wartości % MVIC w otwartych źródłach.",
-    "en": "Prime mover: flexes and lifts the arm overhead. No % MVIC values in the sources that were opened."
+    "pl": "Główny mięsień ruchu: zgina i unosi ramię nad głowę. Badanie Coratelli dotyczy wariantu siedzącego z oparciem. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Prime mover: flexes and lifts the arm overhead. The Coratella study used the seated variant with a backrest. No % MVIC values in the sources that were opened."
    },
    "sources": [
     "coratella2022",
@@ -488,8 +488,8 @@
    "role": "main",
    "estimate": true,
    "note": {
-    "pl": "Odwodzi ramię razem z częścią obojczykową; w wariancie stojącym pracuje mocniej niż w siedzącym. Brak wartości % MVIC w otwartych źródłach.",
-    "en": "Abducts the arm together with the clavicular part; works harder standing than seated. No % MVIC values in the sources that were opened."
+    "pl": "Odwodzi ramię razem z częścią obojczykową; w badaniu stojąc pracowała nieco mocniej niż siedząc (ok. 7%, tylko tendencja). Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Abducts the arm together with the clavicular part; in the study it worked slightly harder standing than seated (about 7%, a trend only). No % MVIC values in the sources that were opened."
    },
    "sources": [
     "coratella2022",
@@ -644,13 +644,13 @@
    "id": "coratella2022",
    "cite": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E. Front vs back and barbell vs machine overhead press: an electromyographic analysis and implications for resistance training. Front Physiol 2022;13:825880.",
    "url": "https://doi.org/10.3389/fphys.2022.825880",
-   "evidence": "Full text (PMC9354811): 8 bodybuilders, seated front barbell press at 80% of 1RM; anterior, medial and posterior deltoid, upper trapezius, clavicular pectoralis major and lateral triceps were all active, more in the ascending than in the descending phase; the front press favoured pectoralis major, triceps excitation was close to maximum. Values are shown only in a figure."
+   "evidence": "Full text (PMC9354811): 8 male bodybuilders, front barbell press performed seated with the backrest at 80°, 6 repetitions at 80% of 1RM; anterior, medial and posterior deltoid, upper trapezius, clavicular pectoralis major and lateral triceps were recorded and normalised to maximal isometric excitation; excitation was greater in the ascending than in the descending phase; the front press favoured pectoralis major and triceps excitation was close to maximum. Values are shown only in figures."
   },
   {
    "id": "saeterbakken2013",
    "cite": "Saeterbakken AH, Fimland MS. Effects of body position and loading modality on muscle activity and strength in shoulder presses. J Strength Cond Res 2013;27(7):1824–1831.",
    "url": "https://doi.org/10.1519/JSC.0b013e318276b873",
-   "evidence": "Abstract: 15 men, 80% of 1RM, anterior, medial and posterior deltoid, biceps and triceps; only relative differences are given: anterior deltoid about 11% lower seated barbell vs dumbbells and 15% lower standing barbell vs dumbbells, medial deltoid 15% lower seated vs standing dumbbells, posterior deltoid about 25% lower seated vs standing, triceps about 39% greater standing barbell vs dumbbells. No % MVIC values in the abstract."
+   "evidence": "Abstract: 15 men, 80% of 1RM, anterior, medial and posterior deltoid, biceps and triceps; only relative differences are given: anterior deltoid about 11% lower seated barbell vs dumbbells and 15% lower standing barbell vs dumbbells, medial deltoid 15% lower seated vs standing dumbbells and about 7% lower seated vs standing barbell (trend, p = 0.062), posterior deltoid about 25% lower seated vs standing with a barbell and about 24% with dumbbells, triceps about 39% greater standing barbell vs dumbbells. No % MVIC values in the abstract."
   },
   {
    "id": "willardson2009",

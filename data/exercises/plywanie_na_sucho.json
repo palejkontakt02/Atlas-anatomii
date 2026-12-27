@@ -6,8 +6,8 @@
   "en": "Prone swimmers"
  },
  "summary": {
-  "pl": "Leżenie przodem z rękami przed głową: unieś jednocześnie lewą rękę i prawą nogę, opuść, potem prawą rękę i lewą nogę. Miednica i klatka zostają na podłodze, bez kołysania tułowiem; pokazano wariant spokojny, z zatrzymaniem po każdej stronie.",
-  "en": "Lying prone with the arms beyond the head: lift the left arm and right leg together, lower, then the right arm and left leg. Pelvis and chest stay on the floor, no rocking of the trunk; the slow version with a pause on each side is shown."
+  "pl": "Leżenie przodem z rękami przed głową: unieś jednocześnie lewą rękę i prawą nogę, opuść, potem prawą rękę i lewą nogę. Miednica zostaje na podłodze, klatka tuż nad nią, bez kołysania tułowiem; pokazano wariant spokojny, z zatrzymaniem po każdej stronie.",
+  "en": "Lying prone with the arms beyond the head: lift the left arm and right leg together, lower, then the right arm and left leg. The pelvis stays on the floor, the chest just above it, no rocking of the trunk; the slow version with a pause on each side is shown."
  },
  "category": "plecy",
  "status": "do_weryfikacji",
@@ -379,7 +379,7 @@
   },
   {
    "ids": [
-    "scapular_spinal_part_of_deltoid_muscle",
+    "clavicular_part_of_deltoid_muscle",
     "acromial_part_of_deltoid_muscle"
    ],
    "role": "synergist",
@@ -387,8 +387,8 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Unoszą wyprostowane ramię nad podłogę (na zmianę lewe i prawe).",
-    "en": "Lift the straight arm off the floor (left and right in turn)."
+    "pl": "Unoszą wyprostowane ramię nad podłogę, czyli dalej zginają bark przy ręce nad głową (na zmianę lewe i prawe).",
+    "en": "Lift the straight arm off the floor, i.e. flex the shoulder further with the arm overhead (left and right in turn)."
    },
    "sources": [],
    "label": {

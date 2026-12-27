@@ -121,11 +121,11 @@
   "elbow_l": [
    [
     0,
-    90
+    80
    ],
    [
     1,
-    90
+    80
    ]
   ],
   "pronation_l": [
@@ -297,11 +297,11 @@
    "curve": [
     [
      0,
-     21.7
+     22
     ],
     [
      0.1,
-     21.7
+     22
     ],
     [
      0.3,
@@ -313,18 +313,18 @@
     ],
     [
      0.9,
-     21.7
+     22
     ],
     [
      1,
-     21.7
+     22
     ]
    ],
    "range": "62–69% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Skośny zewnętrzny po stronie podporu unosi biodra i nie pozwala im opaść. Escamilla i in. 62%, Ekstrom i in. 69% MVIC. Wartość to średnia z całego powtórzenia, przypisana do fazy utrzymania. Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
-    "en": "The external oblique on the support side lifts the hips and stops them dropping. Escamilla et al. 62%, Ekstrom et al. 69% MVIC. The value is the mean over the whole repetition, assigned here to the hold. The source opened does not state the electrode side; the support side is assumed from the mechanics."
+    "pl": "Skośny zewnętrzny po stronie podporu unosi biodra i nie pozwala im opaść. Escamilla i in. 62%, Ekstrom i in. 69% MVIC. Wartość to średnia z całego powtórzenia, przypisana do fazy utrzymania. Tabela Escamilli i in. nie podaje strony elektrod, ale autorzy piszą, że w desce bokiem aktywność mięśni skośnych i lędźwiowych jest największa po stronie podporu.",
+    "en": "The external oblique on the support side lifts the hips and stops them dropping. Escamilla et al. 62%, Ekstrom et al. 69% MVIC. The value is the mean over the whole repetition, assigned here to the hold. The table in Escamilla et al. does not state the electrode side, but the authors write that in the side plank oblique and lumbar activity is greatest on the support side."
    },
    "sources": [
     "escamilla2016",
@@ -340,11 +340,11 @@
    "curve": [
     [
      0,
-     18.9
+     19
     ],
     [
      0.1,
-     18.9
+     19
     ],
     [
      0.3,
@@ -356,11 +356,11 @@
     ],
     [
      0.9,
-     18.9
+     19
     ],
     [
      1,
-     18.9
+     19
     ]
    ],
    "range": "54% MVC",
@@ -382,11 +382,11 @@
    "curve": [
     [
      0,
-     25.9
+     26
     ],
     [
      0.1,
-     25.9
+     26
     ],
     [
      0.3,
@@ -398,11 +398,11 @@
     ],
     [
      0.9,
-     25.9
+     26
     ],
     [
      1,
-     25.9
+     26
     ]
    ],
    "range": "74 ± 30% MVIC",
@@ -424,11 +424,11 @@
    "curve": [
     [
      0,
-     9.8
+     10
     ],
     [
      0.1,
-     9.8
+     10
     ],
     [
      0.3,
@@ -440,18 +440,18 @@
     ],
     [
      0.9,
-     9.8
+     10
     ],
     [
      1,
-     9.8
+     10
     ]
    ],
    "range": "28% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Pomaga w skłonie bocznym i usztywnia ścianę brzucha. Wartość to średnia z całego powtórzenia, przypisana do fazy utrzymania. Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
-    "en": "Assists side bending and stiffens the abdominal wall. The value is the mean over the whole repetition, assigned here to the hold. The source opened does not state the electrode side; the support side is assumed from the mechanics."
+    "pl": "Pomaga w skłonie bocznym i usztywnia ścianę brzucha. Wartość to średnia z całego powtórzenia, przypisana do fazy utrzymania. Tabela Escamilli i in. nie podaje strony elektrod, ale autorzy piszą, że w desce bokiem aktywność mięśni skośnych i lędźwiowych jest największa po stronie podporu.",
+    "en": "Assists side bending and stiffens the abdominal wall. The value is the mean over the whole repetition, assigned here to the hold. The table in Escamilla et al. does not state the electrode side, but the authors write that in the side plank oblique and lumbar activity is greatest on the support side."
    },
    "sources": [
     "escamilla2016"
@@ -468,11 +468,11 @@
    "curve": [
     [
      0,
-     10.1
+     10
     ],
     [
      0.1,
-     10.1
+     10
     ],
     [
      0.3,
@@ -484,18 +484,18 @@
     ],
     [
      0.9,
-     10.1
+     10
     ],
     [
      1,
-     10.1
+     10
     ]
    ],
    "range": "29% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Prostownik po stronie podporu pomaga unosić tułów w bok; w podporach bokiem pracuje wyraźnie mocniej niż w desce przodem (29% wobec 5%). Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
-    "en": "The erector on the support side helps lift the trunk sideways; it works clearly harder in side supports than in a front plank (29% versus 5%). The source opened does not state the electrode side; the support side is assumed from the mechanics."
+    "pl": "Prostownik po stronie podporu pomaga unosić tułów w bok; w podporach bokiem pracuje wyraźnie mocniej niż w desce przodem (29% wobec 5%). Tabela Escamilli i in. nie podaje strony elektrod, ale autorzy piszą, że w desce bokiem aktywność mięśni skośnych i lędźwiowych jest największa po stronie podporu.",
+    "en": "The erector on the support side helps lift the trunk sideways; it works clearly harder in side supports than in a front plank (29% versus 5%). The table in Escamilla et al. does not state the electrode side, but the authors write that in the side plank oblique and lumbar activity is greatest on the support side."
    },
    "sources": [
     "escamilla2016"
@@ -513,11 +513,11 @@
    "curve": [
     [
      0,
-     9.1
+     9
     ],
     [
      0.1,
-     9.1
+     9
     ],
     [
      0.3,
@@ -529,11 +529,11 @@
     ],
     [
      0.9,
-     9.1
+     9
     ],
     [
      1,
-     9.1
+     9
     ]
    ],
    "range": "21–34% MVIC",

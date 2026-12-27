@@ -140,15 +140,15 @@
    ],
    [
     0.3,
-    125
+    122
    ],
    [
     0.5,
-    165
+    160
    ],
    [
     0.7,
-    125
+    122
    ],
    [
     0.9,
@@ -221,8 +221,8 @@
   ]
  },
  "anglesNote": {
-  "pl": "Brak źródła kinematycznego dla wersji z hantlem; przyjęto zakres zgięcia barku 82–165° i prawie stałe ugięcie łokci 30–38°. Marchetti i Uchida badali wersję ze sztangą.",
-  "en": "No kinematic source for the dumbbell version; a shoulder flexion range of 82–165° and a nearly fixed elbow bend of 30–38° were assumed. Marchetti and Uchida studied the barbell version."
+  "pl": "Brak źródła kinematycznego dla wersji z hantlem; przyjęto zakres zgięcia barku 82–160° i prawie stałe ugięcie łokci 30–38°. Marchetti i Uchida badali wersję ze sztangą.",
+  "en": "No kinematic source for the dumbbell version; a shoulder flexion range of 82–160° and a nearly fixed elbow bend of 30–38° were assumed. Marchetti and Uchida studied the barbell version."
  },
  "muscles": [
   {
@@ -233,8 +233,8 @@
    "role": "main",
    "estimate": true,
    "note": {
-    "pl": "Prostuje ramię z pozycji nad głową i pracuje w dużym rozciągnięciu. W pulloverze ze sztangą piersiowy większy był aktywniejszy niż najszerszy grzbietu w obu fazach (Marchetti i Uchida). Brak wartości % MVIC w otwartych źródłach.",
-    "en": "Extends the arm from overhead and works at long length. In the barbell pullover the pectoralis major was more active than the latissimus dorsi in both phases (Marchetti and Uchida). No % MVIC values in the sources opened."
+    "pl": "Prostuje ramię z pozycji nad głową i pracuje w dużym rozciągnięciu. W pulloverze ze sztangą piersiowy większy był angażowany bardziej niż najszerszy grzbietu (Marchetti i Uchida). Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Extends the arm from overhead and works at long length. In the barbell pullover the pectoralis major was emphasised more than the latissimus dorsi (Marchetti and Uchida). No % MVIC values in the sources opened."
    },
    "sources": [
     "marchetti2011",
@@ -253,8 +253,8 @@
    "role": "synergist",
    "estimate": true,
    "note": {
-    "pl": "Prostowniki ramienia: ciągną ramię z powrotem nad klatkę. Pracują słabiej niż piersiowy większy, a ich udział zależy od kąta w barku (największy przy ramionach daleko za głową). Brak wartości % MVIC w otwartych źródłach.",
-    "en": "Arm extensors: pull the arm back over the chest. They work less than the pectoralis major, and their share depends on shoulder angle (largest with the arms far overhead). No % MVIC values in the sources opened."
+    "pl": "Prostowniki ramienia: ciągną ramię z powrotem nad klatkę. Najszerszy grzbietu pracuje słabiej niż piersiowy większy, a jego udział zależy od ramienia siły zewnętrznej i ustawienia ramienia względem tułowia. Obłego większego nie mierzono. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Arm extensors: pull the arm back over the chest. The latissimus dorsi works less than the pectoralis major, and its share depends on the external lever arm and the arm-to-trunk position. The teres major was not measured. No % MVIC values in the sources opened."
    },
    "sources": [
     "marchetti2011",
@@ -329,11 +329,11 @@
    "role": "synergist",
    "estimate": true,
    "note": {
-    "pl": "Tylna część naramiennego pomaga prostować ramię; wzorzec pobudzenia podobny jak w ściąganiu prostymi rękami (przegląd Di Fonza i in.). Brak wartości % MVIC w otwartych źródłach.",
-    "en": "The posterior deltoid assists arm extension; its activation pattern is similar to the straight-arm pulldown (Di Fonza et al. review). No % MVIC values in the sources opened."
+    "pl": "Tylna część naramiennego pomaga prostować ramię. W próbach izometrycznych jej aktywność zależała od kąta w barku i nie różniła się między pulloverem a ściąganiem prostymi rękami (Teixeira i in.). Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The posterior deltoid assists arm extension. In isometric trials its activity depended on shoulder angle and did not differ between the pullover and the straight-arm pulldown (Teixeira et al.). No % MVIC values in the sources opened."
    },
    "sources": [
-    "difonza2026"
+    "teixeira2022"
    ]
   },
   {
@@ -396,19 +396,25 @@
    "id": "marchetti2011",
    "cite": "Marchetti PH, Uchida MC. Effects of the pullover exercise on the pectoralis major and latissimus dorsi muscles as evaluated by EMG. J Appl Biomech 2011;27(4):380–384.",
    "url": "https://doi.org/10.1123/jab.27.4.380",
-   "evidence": "8 mężczyzn, pullover ze sztangą 30% masy ciała: aktywność piersiowego większego wyższa niż najszerszego grzbietu w fazie koncentrycznej i ekscentrycznej; streszczenie nie podaje wartości % MVIC."
+   "evidence": "8 mężczyzn, pullover ze sztangą 30% masy ciała, 10 powtórzeń, pomiar w fazie koncentrycznej i ekscentrycznej: ćwiczenie angażuje piersiowy większy bardziej niż najszerszy grzbietu, a aktywność zależy od ramienia siły zewnętrznej; streszczenie nie podaje wartości % MVIC."
   },
   {
    "id": "bull_pullover",
-   "cite": "Bull ML, Ferreira MI, Vitti M. Electromyographic validation of the deltoideus (anterior portion) and pectoralis major (clavicular portion) muscles in pull-over exercises. Electromyogr Clin Neurophysiol (PMID 18051626).",
+   "cite": "Bull ML, Ferreira MI, Vitti M. Electromyographic validation of the deltoideus (anterior portion) and pectoralis major (clavicular portion) muscles in pull-over exercises. Electromyogr Clin Neurophysiol 2007;47(7-8):329–335.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/18051626/",
    "evidence": "24 mężczyzn: część obojczykowa piersiowego większego aktywna słabo do umiarkowanie, naramienny przedni umiarkowanie w pulloverze i silnie w wersji ze zgiętymi ramionami (ocena opisowa, bez % MVIC)."
   },
   {
    "id": "difonza2026",
-   "cite": "Di Fonza D, Di Claudio G, Colantuono G i in. Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review. J Funct Morphol Kinesiol 2026;11(3):315.",
+   "cite": "Di Fonza D, Di Claudio G, Colantuono G, Persichini L, Cerulo N, Sangregorio B, Buonsenso A, Fiorilli G, Calcagno G, di Cagno A. Electromyographic Analysis of Latissimus Dorsi Activation During Common Resistance Training Exercises: A Narrative Review. J Funct Morphol Kinesiol 2026;11(3):315.",
    "url": "https://doi.org/10.3390/jfmk11030315",
-   "evidence": "Przegląd 23 badań: pullover (3 badania, łącznie ok. 43 osoby) pobudza piersiowy większy silniej niż najszerszy grzbietu, a udział mięśni zależy głównie od kąta w stawie ramiennym; przegląd nie podaje wartości % MVIC."
+   "evidence": "Przegląd narracyjny 23 badań EMG: pullover pobudza raczej piersiowy większy niż wybiórczo najszerszy grzbietu, a rozkład obciążenia między mięśnie zależy od ustawienia ramienia względem tułowia; streszczenie nie podaje wartości % MVIC."
+  },
+  {
+   "id": "teixeira2022",
+   "cite": "Teixeira LFM, Gomes WA, da Silva JJ, Magalhaes RA, Marchetti PH. Differences Between Pullover and Pulldown Exercises on Maximal Isometric Force and Myoelectric Activity in Recreationally-Trained Men. Int J Exerc Sci 2022;15(4):797–807.",
+   "url": "https://doi.org/10.70252/SYAL7537",
+   "evidence": "15 mężczyzn, maksymalne skurcze izometryczne w pulloverze i ściąganiu przy 0°, 45°, 90°, 135° i 180° zgięcia barku: aktywność najszerszego grzbietu i tylnej części naramiennego zależała od kąta w barku, bez interakcji z rodzajem ćwiczenia; streszczenie nie podaje wartości % MVIC."
   }
  ]
 }

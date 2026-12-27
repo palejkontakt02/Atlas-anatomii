@@ -1,0 +1,740 @@
+{
+ "id": "sklon_boczny_szyi",
+ "version": 2,
+ "name": {
+  "pl": "Skłon boczny szyi",
+  "en": "Neck side bend"
+ },
+ "summary": {
+  "pl": "Stanie lub siad prosto, barki opuszczone. Głowa pochyla się powoli w bok, ucho w stronę barku (ok. 30°), bez skręcania i bez unoszenia barku; krótkie zatrzymanie, powrót do środka i to samo w drugą stronę.",
+  "en": "Standing or sitting tall with the shoulders down. The head tilts slowly to the side, ear towards the shoulder (about 30°), without turning and without lifting the shoulder; a short hold, back to the centre and the same to the other side."
+ },
+ "category": "mobilnosc",
+ "status": "do_weryfikacji",
+ "duration": 12,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "show": [
+  "neckSide",
+  "neck",
+  "neckRot"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.05,
+   "contraction": "none"
+  },
+  {
+   "id": "left",
+   "name": {
+    "pl": "Skłon w lewo",
+    "en": "Bend to the left"
+   },
+   "from": 0.05,
+   "to": 0.2,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold_left",
+   "name": {
+    "pl": "Zatrzymanie po lewej",
+    "en": "Hold on the left"
+   },
+   "from": 0.2,
+   "to": 0.35,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back_left",
+   "name": {
+    "pl": "Powrót do środka",
+    "en": "Return to centre"
+   },
+   "from": 0.35,
+   "to": 0.55,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "right",
+   "name": {
+    "pl": "Skłon w prawo",
+    "en": "Bend to the right"
+   },
+   "from": 0.55,
+   "to": 0.7,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold_right",
+   "name": {
+    "pl": "Zatrzymanie po prawej",
+    "en": "Hold on the right"
+   },
+   "from": 0.7,
+   "to": 0.85,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back_right",
+   "name": {
+    "pl": "Powrót do środka",
+    "en": "Return to centre"
+   },
+   "from": 0.85,
+   "to": 1,
+   "contraction": "eccentric"
+  }
+ ],
+ "angles": {
+  "neckSide": [
+   [
+    0,
+    0
+   ],
+   [
+    0.05,
+    0
+   ],
+   [
+    0.2,
+    30
+   ],
+   [
+    0.35,
+    30
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.7,
+    -30
+   ],
+   [
+    0.85,
+    -30
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neckRot": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "sternocleidomastoid_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     1.5
+    ],
+    [
+     0.05,
+     1.5
+    ],
+    [
+     0.1,
+     2.0
+    ],
+    [
+     0.2,
+     4.8
+    ],
+    [
+     0.35,
+     4.8
+    ],
+    [
+     0.45,
+     2.0
+    ],
+    [
+     0.5,
+     1.5
+    ],
+    [
+     0.55,
+     1.5
+    ],
+    [
+     0.6,
+     1.5
+    ],
+    [
+     0.7,
+     1.5
+    ],
+    [
+     0.85,
+     1.5
+    ],
+    [
+     0.95,
+     1.5
+    ],
+    [
+     1,
+     1.5
+    ]
+   ],
+   "range": "1,5–4,8% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Pochyla głowę w swoją stronę; przy skłonie w stronę przeciwną pozostaje prawie nieaktywny. Badano utrzymywanie pozycji w siadzie (koniec zakresu średnio 29°); wartości w pozycji neutralnej źródło nie podaje, przyjęto najniższą zmierzoną dla tego mięśnia w skłonie bocznym.",
+    "en": "Tilts the head to its own side; during the bend to the opposite side it stays almost silent. The study measured held postures in sitting (end range 29° on average); the neutral position is not reported, so the lowest value measured for this muscle in side bending is used."
+   },
+   "sources": [
+    "cheng2016"
+   ]
+  },
+  {
+   "ids": [
+    "sternocleidomastoid_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     1.3
+    ],
+    [
+     0.05,
+     1.3
+    ],
+    [
+     0.1,
+     1.3
+    ],
+    [
+     0.2,
+     1.5
+    ],
+    [
+     0.35,
+     1.5
+    ],
+    [
+     0.45,
+     1.3
+    ],
+    [
+     0.5,
+     1.3
+    ],
+    [
+     0.55,
+     1.3
+    ],
+    [
+     0.6,
+     2.2
+    ],
+    [
+     0.7,
+     4.9
+    ],
+    [
+     0.85,
+     4.9
+    ],
+    [
+     0.95,
+     2.2
+    ],
+    [
+     1,
+     1.3
+    ]
+   ],
+   "range": "1,3–4,9% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Pochyla głowę w swoją stronę; przy skłonie w stronę przeciwną pozostaje prawie nieaktywny. Badano utrzymywanie pozycji w siadzie (koniec zakresu średnio 29°); wartości w pozycji neutralnej źródło nie podaje, przyjęto najniższą zmierzoną dla tego mięśnia w skłonie bocznym.",
+    "en": "Tilts the head to its own side; during the bend to the opposite side it stays almost silent. The study measured held postures in sitting (end range 29° on average); the neutral position is not reported, so the lowest value measured for this muscle in side bending is used."
+   },
+   "sources": [
+    "cheng2016"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     4.6
+    ],
+    [
+     0.05,
+     4.6
+    ],
+    [
+     0.1,
+     4.6
+    ],
+    [
+     0.2,
+     5.8
+    ],
+    [
+     0.35,
+     5.8
+    ],
+    [
+     0.45,
+     4.6
+    ],
+    [
+     0.5,
+     4.6
+    ],
+    [
+     0.55,
+     4.6
+    ],
+    [
+     0.6,
+     5.8
+    ],
+    [
+     0.7,
+     9.2
+    ],
+    [
+     0.85,
+     9.2
+    ],
+    [
+     0.95,
+     5.8
+    ],
+    [
+     1,
+     4.6
+    ]
+   ],
+   "range": "4,6–9,2% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Elektroda nad czworobocznym zstępującym i półkolcowym głowy. Mocniej pracuje po stronie przeciwnej do skłonu: hamuje opadanie głowy pod jej ciężarem. Badano utrzymywanie pozycji w siadzie (koniec zakresu średnio 29°); wartości w pozycji neutralnej źródło nie podaje, przyjęto najniższą zmierzoną dla tego mięśnia w skłonie bocznym.",
+    "en": "Electrode over the upper trapezius and semispinalis capitis. It works harder on the side opposite the bend, braking the head as it drops under its own weight. The study measured held postures in sitting (end range 29° on average); the neutral position is not reported, so the lowest value measured for this muscle in side bending is used."
+   },
+   "sources": [
+    "cheng2016"
+   ],
+   "label": {
+    "pl": "Czworoboczny (część zstępująca) i półkolcowy głowy",
+    "en": "Upper trapezius and semispinalis capitis"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     4.8
+    ],
+    [
+     0.05,
+     4.8
+    ],
+    [
+     0.1,
+     5.6
+    ],
+    [
+     0.2,
+     10.3
+    ],
+    [
+     0.35,
+     10.3
+    ],
+    [
+     0.45,
+     5.6
+    ],
+    [
+     0.5,
+     4.8
+    ],
+    [
+     0.55,
+     4.8
+    ],
+    [
+     0.6,
+     4.8
+    ],
+    [
+     0.7,
+     6.1
+    ],
+    [
+     0.85,
+     6.1
+    ],
+    [
+     0.95,
+     4.8
+    ],
+    [
+     1,
+     4.8
+    ]
+   ],
+   "range": "4,8–10,3% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Elektroda nad czworobocznym zstępującym i półkolcowym głowy. Mocniej pracuje po stronie przeciwnej do skłonu: hamuje opadanie głowy pod jej ciężarem. Badano utrzymywanie pozycji w siadzie (koniec zakresu średnio 29°); wartości w pozycji neutralnej źródło nie podaje, przyjęto najniższą zmierzoną dla tego mięśnia w skłonie bocznym.",
+    "en": "Electrode over the upper trapezius and semispinalis capitis. It works harder on the side opposite the bend, braking the head as it drops under its own weight. The study measured held postures in sitting (end range 29° on average); the neutral position is not reported, so the lowest value measured for this muscle in side bending is used."
+   },
+   "sources": [
+    "cheng2016"
+   ],
+   "label": {
+    "pl": "Czworoboczny (część zstępująca) i półkolcowy głowy",
+    "en": "Upper trapezius and semispinalis capitis"
+   }
+  },
+  {
+   "ids": [
+    "splenius_capitis_muscle",
+    "levator_scapulae"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     6.7
+    ],
+    [
+     0.05,
+     6.7
+    ],
+    [
+     0.1,
+     7.0
+    ],
+    [
+     0.2,
+     7.9
+    ],
+    [
+     0.35,
+     7.9
+    ],
+    [
+     0.45,
+     7.0
+    ],
+    [
+     0.5,
+     6.7
+    ],
+    [
+     0.55,
+     6.7
+    ],
+    [
+     0.6,
+     7.1
+    ],
+    [
+     0.7,
+     6.9
+    ],
+    [
+     0.85,
+     6.9
+    ],
+    [
+     0.95,
+     7.1
+    ],
+    [
+     1,
+     6.7
+    ]
+   ],
+   "range": "6,7–7,9% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stałe, niskie napięcie niezależne od kąta skłonu: trzyma głowę w płaszczyźnie czołowej. Badano utrzymywanie pozycji w siadzie (koniec zakresu średnio 29°); wartości w pozycji neutralnej źródło nie podaje, przyjęto najniższą zmierzoną dla tego mięśnia w skłonie bocznym.",
+    "en": "Steady low activity that does not change with the bend angle: it keeps the head in the frontal plane. The study measured held postures in sitting (end range 29° on average); the neutral position is not reported, so the lowest value measured for this muscle in side bending is used."
+   },
+   "sources": [
+    "cheng2016"
+   ],
+   "label": {
+    "pl": "Płatowaty głowy i dźwigacz łopatki",
+    "en": "Splenius capitis and levator scapulae"
+   }
+  },
+  {
+   "ids": [
+    "splenius_capitis_muscle",
+    "levator_scapulae"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     6.3
+    ],
+    [
+     0.05,
+     6.3
+    ],
+    [
+     0.1,
+     6.3
+    ],
+    [
+     0.2,
+     7.2
+    ],
+    [
+     0.35,
+     7.2
+    ],
+    [
+     0.45,
+     6.3
+    ],
+    [
+     0.5,
+     6.3
+    ],
+    [
+     0.55,
+     6.3
+    ],
+    [
+     0.6,
+     6.4
+    ],
+    [
+     0.7,
+     6.9
+    ],
+    [
+     0.85,
+     6.9
+    ],
+    [
+     0.95,
+     6.4
+    ],
+    [
+     1,
+     6.3
+    ]
+   ],
+   "range": "6,3–7,2% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stałe, niskie napięcie niezależne od kąta skłonu: trzyma głowę w płaszczyźnie czołowej. Badano utrzymywanie pozycji w siadzie (koniec zakresu średnio 29°); wartości w pozycji neutralnej źródło nie podaje, przyjęto najniższą zmierzoną dla tego mięśnia w skłonie bocznym.",
+    "en": "Steady low activity that does not change with the bend angle: it keeps the head in the frontal plane. The study measured held postures in sitting (end range 29° on average); the neutral position is not reported, so the lowest value measured for this muscle in side bending is used."
+   },
+   "sources": [
+    "cheng2016"
+   ],
+   "label": {
+    "pl": "Płatowaty głowy i dźwigacz łopatki",
+    "en": "Splenius capitis and levator scapulae"
+   }
+  },
+  {
+   "ids": [
+    "scalenus_anterior_muscle",
+    "scalenus_medius_muscle",
+    "scalenus_posterior_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie pochyłe zginają szyję w bok po stronie skłonu, a po przeciwnej są rozciągane. Źródło nie mierzyło ich elektrodami.",
+    "en": "The scalenes bend the neck sideways on the side of the bend and are stretched on the opposite side. The source did not record them."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie pochyłe",
+    "en": "Scalene muscles"
+   }
+  },
+  {
+   "ids": [
+    "longus_colli_muscle",
+    "longus_capitis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie zginacze szyi stabilizują kręgi i pilnują, żeby głowa nie wysuwała się do przodu.",
+    "en": "The deep neck flexors stabilise the vertebrae and stop the head from poking forwards."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie zginacze szyi",
+    "en": "Deep neck flexors"
+   }
+  },
+  {
+   "ids": [
+    "multifidus_colli_muscle",
+    "semispinalis_colli_muscle",
+    "longissimus_capitis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie prostowniki szyi sterują ruchem między kręgami; po stronie przeciwnej do skłonu są rozciągane.",
+    "en": "The deep neck extensors guide movement between the vertebrae; on the side opposite the bend they are stretched."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie prostowniki szyi",
+    "en": "Deep neck extensors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "cheng2016",
+   "cite": "Cheng CH, Chien A, Hsu WL, Chen CP, Cheng HY. Investigation of the Differential Contributions of Superficial and Deep Muscles on Cervical Spinal Loads with Changing Head Postures. PLoS One 2016;11(3):e0150608.",
+   "url": "https://doi.org/10.1371/journal.pone.0150608",
+   "evidence": "17 zdrowych dorosłych w siadzie, utrzymywanie skłonu bocznego 10°, 20° i na końcu zakresu (28,8 ± 5,4° w lewo, 29,2 ± 4,6° w prawo), EMG powierzchniowe jako % MVIC (tabela 4): mostkowo-obojczykowo-sutkowy po stronie skłonu 2,0 / 3,4 / 4,8% (lewy) i 2,2 / 2,7 / 4,9% (prawy), po przeciwnej 1,3 do 1,5%; płatowaty głowy i dźwigacz łopatki 6,3 do 7,9%; półkolcowy głowy i czworoboczny po stronie skłonu 4,6 do 6,1%, po przeciwnej 5,6 / 9,0 / 10,3% (prawy) i 5,8 / 8,5 / 9,2% (lewy)."
+  }
+ ],
+ "anglesNote": {
+  "pl": "Zakres 30° odpowiada końcowi swobodnego zakresu w badaniu Cheng i in. (28,8 ± 5,4° w lewo, 29,2 ± 4,6° w prawo); pełny czynny zakres to 40 do 45°. Silnik zgina szyję w jednym miejscu, więc łuk kręgosłupa szyjnego jest uproszczony.",
+  "en": "A range of 30° matches the comfortable end range in Cheng et al. (28.8 ± 5.4° to the left, 29.2 ± 4.6° to the right); full active range is 40 to 45°. The engine bends the neck at a single point, so the curve of the cervical spine is simplified."
+ },
+ "anglesSources": [
+  "cheng2016"
+ ]
+}

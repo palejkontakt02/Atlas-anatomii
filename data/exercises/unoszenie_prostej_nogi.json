@@ -9,7 +9,7 @@
   "pl": "Leżenie tyłem, lewa noga ugięta ze stopą na podłodze. Prawa noga z zablokowanym kolanem i stopą zadartą unosi się do wysokości uda drugiej nogi (ok. 45°) i powoli wraca; lędźwie nie odrywają się od podłogi.",
   "en": "Lying supine with the left leg bent and its foot on the floor. The right leg, knee locked and foot pulled up, rises to the height of the other thigh (about 45°) and returns slowly; the lower back stays on the floor."
  },
- "category": "posladki",
+ "category": "nogi",
  "status": "do_weryfikacji",
  "duration": 4,
  "support": {
@@ -323,7 +323,7 @@
      0
     ]
    ],
-   "range": "18–19% MVIC (wariant: obie nogi)",
+   "range": "17,6–18,5% MVIC (wariant: obie nogi)",
    "estimate": false,
    "note": {
     "pl": "Biodrowo-lędźwiowy: główny zginacz biodra. Wartości z elektrod powierzchniowych przy unoszeniu obu nóg (Kim 2016). Według pomiarów igłowych aktywność lędźwiowego większego rośnie do końca zakresu (Okubo 2021).",
@@ -351,8 +351,8 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Głowy obszerne trzymają kolano w wyproście izometrycznie. Pracują słabiej niż w napinaniu czworogłowego (Soderberg 1983); brak wartości % MVIC w otwartym źródle.",
-    "en": "The vasti hold the knee straight isometrically. They work less than in quadriceps setting (Soderberg 1983); no % MVIC values in the opened source."
+    "pl": "Głowy obszerne trzymają kolano w wyproście izometrycznie. Obszerny przyśrodkowy pracował słabiej niż w napinaniu czworogłowego (Soderberg 1983, pozostałych głów nie mierzono); streszczenie nie podaje wartości % MVIC.",
+    "en": "The vasti hold the knee straight isometrically. Vastus medialis worked less than in quadriceps setting (Soderberg 1983, the other heads were not measured); the abstract gives no % MVIC values."
    },
    "sources": [
     "soderberg1983"
@@ -467,7 +467,7 @@
    "id": "kim2016",
    "cite": "Kim K, Lee T. Comparison of muscular activities in the abdomen and lower limbs while performing sit-up and leg-raise. J Phys Ther Sci 2016;28(2):491-494.",
    "url": "https://doi.org/10.1589/jpts.28.491",
-   "evidence": "Unoszenie obu prostych nóg w leżeniu tyłem (3 s w górę, 3 s w dół), faza unoszenia / opuszczania: prosty uda 21,7 ± 11,3 / 23,6 ± 12,4% MVIC, biodrowo-lędźwiowy (elektrody powierzchniowe) 17,6 ± 8,1 / 18,5 ± 10,4%, prosty brzucha 20,7 do 24,7%, skośny zewnętrzny 14,5 / 15,7%."
+   "evidence": "20 zdrowych osób. Unoszenie obu prostych nóg w leżeniu tyłem (3 s w górę, 3 s w dół), faza unoszenia / opuszczania: prosty uda 21,7 ± 11,3 / 23,6 ± 12,4% MVIC, biodrowo-lędźwiowy (elektrody powierzchniowe) 17,6 ± 8,1 / 18,5 ± 10,4%, prosty brzucha 20,7 do 24,7%, skośny zewnętrzny 14,5 / 15,7%."
   },
   {
    "id": "okubo2021",
@@ -485,7 +485,7 @@
    "id": "hu2011",
    "cite": "Hu H, Meijer OG, van Dieën JH, Hodges PW, Bruijn SM, Strijers RL, Nanayakkara PW, van Royen BJ, Wu WH, Xia C. Is the psoas a hip flexor in the active straight leg raise? Eur Spine J 2011;20(5):759-765.",
    "url": "https://doi.org/10.1007/s00586-010-1508-5",
-   "evidence": "17 zdrowych kobiet, elektrody igłowe: biodrowy, prosty uda i przywodziciel długi pracują po stronie unoszonej nogi, lędźwiowy większy po obu stronach; mięśnie włączają się przed początkiem ruchu."
+   "evidence": "17 zdrowych kobiet, elektrody igłowe w lędźwiowym większym i biodrowym, powierzchniowe na prostym uda i przywodzicielu długim (wszystkie po prawej stronie): biodrowy, prosty uda i przywodziciel długi pracują po stronie unoszonej nogi, lędźwiowy większy po obu stronach; mięśnie włączają się przed początkiem ruchu. Streszczenie bez wartości % MVIC."
   },
   {
    "id": "soderberg1983",

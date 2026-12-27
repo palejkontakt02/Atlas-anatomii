@@ -256,8 +256,8 @@
   "garciajaen2021"
  ],
  "anglesNote": {
-  "pl": "Pochylenie tułowia ok. 50° (w badaniu EMG 45°); kąt bioder wynika z pochylenia i ugięcia kolan. Tor sztangi i kąty barku dobrane tak, żeby rozstaw dłoni na gryfie był stały.",
-  "en": "Trunk lean about 50° (45° in the EMG study); the hip angle follows from the lean and knee bend. Bar path and shoulder angles are set so that the grip width on the bar stays constant."
+  "pl": "Pochylenie tułowia ok. 50° (w badaniu EMG 45°, z hantlami); kąt bioder wynika z pochylenia i ugięcia kolan. Tor sztangi i kąty barku dobrane tak, żeby rozstaw dłoni na gryfie był stały.",
+  "en": "Trunk lean about 50° (45° in the EMG study, done with dumbbells); the hip angle follows from the lean and knee bend. Bar path and shoulder angles are set so that the grip width on the bar stays constant."
  },
  "muscles": [
   {
@@ -302,8 +302,8 @@
    "range": "43–44% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Prostuje ramię w barku i przyciąga łokieć do tułowia. 44% MVIC przy ramionach blisko tułowia, 43% przy łokciach szeroko. Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
-    "en": "Extends the shoulder and pulls the elbow to the trunk. 44% MVIC with the arms close to the trunk, 43% with the elbows wide. Preliminary study of 3 people; mean value, time course assumed."
+    "pl": "Prostuje ramię w barku i przyciąga łokieć do tułowia. 44% MVIC przy ramionach blisko tułowia, 43% przy łokciach szeroko. Badanie wstępne na 3 osobach z parą hantli 12 kg zamiast sztangi; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Extends the shoulder and pulls the elbow to the trunk. 44% MVIC with the arms close to the trunk, 43% with the elbows wide. Preliminary study of 3 people using a pair of 12 kg dumbbells instead of a barbell; mean value, time course assumed."
    },
    "sources": [
     "garciajaen2021"
@@ -351,8 +351,8 @@
    "range": "50–52% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Ściąga łopatki do kręgosłupa w końcu przyciągania. 50% MVIC, przy łokciach szeroko 52%. Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
-    "en": "Retracts the shoulder blades at the end of the pull. 50% MVIC, 52% with the elbows wide. Preliminary study of 3 people; mean value, time course assumed."
+    "pl": "Ściąga łopatki do kręgosłupa w końcu przyciągania. 50% MVIC, przy łokciach szeroko 52%. Badanie wstępne na 3 osobach z parą hantli 12 kg zamiast sztangi; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Retracts the shoulder blades at the end of the pull. 50% MVIC, 52% with the elbows wide. Preliminary study of 3 people using a pair of 12 kg dumbbells instead of a barbell; mean value, time course assumed."
    },
    "sources": [
     "garciajaen2021"
@@ -419,8 +419,8 @@
    "range": "65–82% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Prostuje ramię w barku; im szerzej łokcie, tym pracuje mocniej (65% MVIC przy tułowiu, 82% przy odwiedzeniu 90°). Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
-    "en": "Extends the shoulder; the wider the elbows, the harder it works (65% MVIC close to the trunk, 82% at 90° abduction). Preliminary study of 3 people; mean value, time course assumed."
+    "pl": "Prostuje ramię w barku; im szerzej łokcie, tym pracuje mocniej (65% MVIC przy tułowiu, 82% przy odwiedzeniu 90°). Badanie wstępne na 3 osobach z parą hantli 12 kg zamiast sztangi; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Extends the shoulder; the wider the elbows, the harder it works (65% MVIC close to the trunk, 82% at 90° abduction). Preliminary study of 3 people using a pair of 12 kg dumbbells instead of a barbell; mean value, time course assumed."
    },
    "sources": [
     "garciajaen2021"
@@ -468,8 +468,8 @@
    "range": "51–96% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Podtrzymuje obręcz barkową obciążoną sztangą i pomaga ściągać łopatki. 51% MVIC, przy łokciach szeroko nawet 96% (duży rozrzut między osobami). Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
-    "en": "Holds the shoulder girdle under the bar load and helps retract the shoulder blades. 51% MVIC, up to 96% with the elbows wide (large spread between people). Preliminary study of 3 people; mean value, time course assumed."
+    "pl": "Podtrzymuje obręcz barkową obciążoną sztangą i pomaga ściągać łopatki. 51% MVIC, przy łokciach szeroko nawet 96% (duży rozrzut między osobami). Badanie wstępne na 3 osobach z parą hantli 12 kg zamiast sztangi; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Holds the shoulder girdle under the bar load and helps retract the shoulder blades. 51% MVIC, up to 96% with the elbows wide (large spread between people). Preliminary study of 3 people using a pair of 12 kg dumbbells instead of a barbell; mean value, time course assumed."
    },
    "sources": [
     "garciajaen2021"
@@ -567,8 +567,8 @@
    "range": "71–75% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Utrzymuje izometrycznie pochylony tułów przez całe powtórzenie: 75% MVIC (71% przy łokciach szeroko). To najbardziej obciążona grupa w tym ćwiczeniu, stąd duże obciążenie odcinka lędźwiowego. Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
-    "en": "Holds the inclined trunk isometrically for the whole repetition: 75% MVIC (71% with the elbows wide). This is the most loaded group in the exercise, hence the high lumbar spine load. Preliminary study of 3 people; mean value, time course assumed."
+    "pl": "Utrzymuje izometrycznie pochylony tułów przez całe powtórzenie: 75% MVIC (71% przy łokciach szeroko). To najbardziej obciążona grupa w tym ćwiczeniu, stąd duże obciążenie odcinka lędźwiowego. Badanie wstępne na 3 osobach z parą hantli 12 kg zamiast sztangi; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Holds the inclined trunk isometrically for the whole repetition: 75% MVIC (71% with the elbows wide). This is the most loaded group in the exercise, hence the high lumbar spine load. Preliminary study of 3 people using a pair of 12 kg dumbbells instead of a barbell; mean value, time course assumed."
    },
    "sources": [
     "garciajaen2021",
@@ -623,8 +623,8 @@
    "range": "52–67% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Utrzymuje wyprostowany odcinek piersiowy: 52% MVIC (67% przy łokciach szeroko). Badanie wstępne na 3 osobach; wartość średnia, przebieg w czasie przyjęty.",
-    "en": "Keeps the thoracic spine extended: 52% MVIC (67% with the elbows wide). Preliminary study of 3 people; mean value, time course assumed."
+    "pl": "Utrzymuje wyprostowany odcinek piersiowy: 52% MVIC (67% przy łokciach szeroko). Badanie wstępne na 3 osobach z parą hantli 12 kg zamiast sztangi; wartość średnia, przebieg w czasie przyjęty.",
+    "en": "Keeps the thoracic spine extended: 52% MVIC (67% with the elbows wide). Preliminary study of 3 people using a pair of 12 kg dumbbells instead of a barbell; mean value, time course assumed."
    },
    "sources": [
     "garciajaen2021",
@@ -687,7 +687,7 @@
    "id": "garciajaen2021",
    "cite": "García-Jaén M, Sanchis-Soler G, Carrión-Adán A, Cortell-Tormo JM. Electromyographical responses of the lumbar, dorsal and shoulder musculature during the bent-over row exercise: a comparison between standing and bench postures (a preliminary study). J Phys Educ Sport 2021;21(4):1871–1877.",
    "url": "https://doi.org/10.7752/jpes.2021.04236",
-   "evidence": "Badanie wstępne (n = 3): wiosłowanie stojąc w opadzie 45°, ramiona przy tułowiu / odwiedzione 90°: naramienny tylny 64,7 / 81,7, najszerszy grzbietu 44 / 43,3, czworoboczny górny 50,7 / 95,7, czworoboczny środkowy 50 / 52,3, prostownik lędźwiowy 74,7 / 70,7, prostownik piersiowy 52 / 67% MVIC."
+   "evidence": "Badanie wstępne (n = 3): wiosłowanie stojąc w opadzie 45° z parą hantli 12 kg, ramiona przy tułowiu / odwiedzione 90°: naramienny tylny 64,7 / 81,7, najszerszy grzbietu 44 / 43,3, czworoboczny górny 50,7 / 95,7, czworoboczny środkowy 50 / 52,3, prostownik lędźwiowy 74,7 / 70,7, prostownik piersiowy 52 / 67% MVIC."
   },
   {
    "id": "fenwick2009",

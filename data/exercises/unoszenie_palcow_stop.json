@@ -6,8 +6,8 @@
   "en": "Tibialis raise"
  },
  "summary": {
-  "pl": "Plecy i pośladki oparte o ścianę, proste nogi wysunięte ok. 30 cm w przód, ciało pochylone w tył. Unoszenie przodostopia jak najwyżej na piętach, krótka pauza i powolne opuszczenie. Im dalej stopy od ściany, tym trudniej.",
-  "en": "Back and hips against a wall, straight legs about 30 cm forward, body leaning back. Lift the forefeet as high as possible on the heels, pause briefly and lower slowly. The further the feet are from the wall, the harder it gets."
+  "pl": "Plecy i pośladki oparte o ścianę, proste nogi wysunięte ok. 30 cm w przód. Unoszenie przodostopia jak najwyżej na piętach, krótka pauza i powolne opuszczenie. Im dalej stopy od ściany, tym trudniej.",
+  "en": "Back and hips against a wall, straight legs about 30 cm forward. Lift the forefeet as high as possible on the heels, pause briefly and lower slowly. The further the feet are from the wall, the harder it gets."
  },
  "category": "nogi",
  "status": "do_weryfikacji",
@@ -25,7 +25,8 @@
   }
  ],
  "show": [
-  "ankle"
+  "ankle",
+  "hip"
  ],
  "phases": [
   {
@@ -83,37 +84,37 @@
   "rootPitch": [
    [
     0,
-    -14
+    0
    ],
    [
     1,
-    -14
+    0
    ]
   ],
   "ankle": [
    [
     0,
-    -14
+    -20
    ],
    [
     0.1,
-    -14
+    -20
    ],
    [
     0.45,
-    14
+    8
    ],
    [
     0.55,
-    14
+    8
    ],
    [
     0.9,
-    -14
+    -20
    ],
    [
     1,
-    -14
+    -20
    ]
   ],
   "knee": [
@@ -165,12 +166,22 @@
     1,
     8
    ]
+  ],
+  "hip": [
+   [
+    0,
+    20
+   ],
+   [
+    1,
+    20
+   ]
   ]
  },
  "anglesSources": [],
  "anglesNote": {
-  "pl": "Pochylenie ciała ok. 14° i zakres od 14° zgięcia podeszwowego (płaska stopa przy pochylonym ciele) do 14° grzbietowego przyjęte bez źródła pomiarowego.",
-  "en": "Body lean of about 14° and a range from 14° of plantarflexion (flat foot with the body leaning) to 14° of dorsiflexion are assumed without a measurement source."
+  "pl": "Tułów pionowo przy ścianie, nogi odchylone ok. 20° w przód (zgięcie bioder 20°). Zakres od 20° zgięcia podeszwowego (płaska stopa przy odchylonej goleni) do ok. 8° grzbietowego przyjęty bez źródła pomiarowego.",
+  "en": "Trunk upright against the wall, legs angled about 20° forward (hips flexed 20°). The range from 20° of plantarflexion (flat foot with the shin leaning back) to about 8° of dorsiflexion is assumed without a measurement source."
  },
  "muscles": [
   {
@@ -273,8 +284,8 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Czworogłowy trzyma kolana proste, gdy ciało opiera się o ścianę na piętach.",
-    "en": "Quadriceps keeps the knees straight while the body leans on the wall over the heels."
+    "pl": "Czworogłowy trzyma kolana proste, gdy nogi stoją skośnie, a ciężar ciała spoczywa na piętach i ścianie.",
+    "en": "Quadriceps keeps the knees straight while the legs stand at an angle and body weight rests on the heels and the wall."
    },
    "sources": [],
    "label": {
@@ -286,9 +297,9 @@
  "sources": [
   {
    "id": "rs3851380",
-   "cite": "Electromyographic Activity of the Ankle and Foot During Functional Exercises and Traditional Exercises. Research Square 2024 (preprint, wersja 1, bez recenzji).",
-   "url": "https://www.researchsquare.com/article/rs-3851380/v1",
-   "evidence": "Zgięcie grzbietowe stopy z gumą w leżeniu tyłem: piszczelowy przedni 49,8 ± 13,5% MVIC (inny wariant niż unoszenie palców przy ścianie)."
+   "cite": "Baldim I, Miguel M, Spinoso D. Electromyographic Activity of the Ankle and Foot During Functional Exercises and Traditional Exercises. Research Square 2024 (preprint, wersja 1, bez recenzji).",
+   "url": "https://doi.org/10.21203/rs.3.rs-3851380/v1",
+   "evidence": "30 kobiet; zgięcie grzbietowe stopy z gumą w leżeniu tyłem z prostym kolanem: piszczelowy przedni 49,8 ± 13,5% MVIC (średnia obwiedni; inny wariant niż unoszenie palców przy ścianie)."
   }
  ]
 }

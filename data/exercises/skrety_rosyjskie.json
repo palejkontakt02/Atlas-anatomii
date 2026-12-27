@@ -308,7 +308,7 @@
    "ids": [
     "rectus_abdominis_muscle"
    ],
-   "role": "main",
+   "role": "synergist",
    "estimate": true,
    "note": {
     "pl": "Trzyma tułów odchylony w tył przez całe ćwiczenie (praca izometryczna); w samym skręcie udział ma niewielki. Brak wartości % MVIC dla tej pozycji.",
@@ -402,7 +402,7 @@
    "id": "uchiyama2014",
    "cite": "Uchiyama S, Suwabe K, Mizushima S. The Trunk Muscle Activities during the Trunk Twisting with the Exercise-ball Containing Water. Tokai J Sports Med Sci 2014;26:7-16.",
    "url": "https://www.u-tokai.ac.jp/uploads/2024/02/P007-016.pdf",
-   "evidence": "10 mężczyzn, skręty tułowia z piłką lekarską 5 kg w klęku (nie w siadzie równoważnym), z maksymalną szybkością. W fazie rozpędzania skośny zewnętrzny 58,9 ± 17,3% MVC, prosty brzucha 52,3 ± 20,6% MVC; skośne pracowały w tej fazie około dwa razy mocniej niż w fazie hamowania i utrzymania."
+   "evidence": "10 mężczyzn, skręty tułowia z piłką lekarską 5 kg w klęku (nie w siadzie równoważnym), z maksymalną szybkością. W fazie rozpędzania skośny zewnętrzny 58,9 ± 17,3% MVC, prosty brzucha 52,3 ± 20,6% MVC; wszystkie badane mięśnie pracowały w tej fazie istotnie mocniej niż w fazie hamowania i utrzymania."
   },
   {
    "id": "andersson2002",

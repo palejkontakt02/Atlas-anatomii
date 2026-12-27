@@ -477,10 +477,61 @@
   },
   {
    "ids": [
-    "gluteus_medius_muscle"
+    "gluteus_maximus_muscle"
    ],
    "side": "l",
    "role": "main",
+   "curve": [
+    [
+     0,
+     3.9
+    ],
+    [
+     0.1,
+     3.9
+    ],
+    [
+     0.3,
+     9.1
+    ],
+    [
+     0.5,
+     11.7
+    ],
+    [
+     0.6,
+     13
+    ],
+    [
+     0.75,
+     11.7
+    ],
+    [
+     0.9,
+     3.9
+    ],
+    [
+     1,
+     3.9
+    ]
+   ],
+   "range": "13% MVIC (inne badania: 8–27%)",
+   "estimate": false,
+   "note": {
+    "pl": "Noga podporowa: ekscentrycznie hamuje zgięcie biodra i rotację wewnętrzną uda, przy powrocie prostuje biodro. Bouillon i in.: 13% MVIC (średnia z zadania); w przeglądzie zejście bokiem 16,5% (8,4–24,6), zejście przodem 23,1% (19,0–27,2). Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stance leg: eccentrically brakes hip flexion and femoral internal rotation, then extends the hip on the way back. Bouillon et al.: 13% MVIC (task mean); in the review lateral step-down 16.5% (8.4–24.6), forward step-down 23.1% (19.0–27.2). Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012",
+    "macadam2019"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
    "curve": [
     [
      0,
@@ -523,57 +574,6 @@
    },
    "sources": [
     "bouillon2012"
-   ]
-  },
-  {
-   "ids": [
-    "gluteus_maximus_muscle"
-   ],
-   "side": "l",
-   "role": "synergist",
-   "curve": [
-    [
-     0,
-     3.9
-    ],
-    [
-     0.1,
-     3.9
-    ],
-    [
-     0.3,
-     9.1
-    ],
-    [
-     0.5,
-     11.7
-    ],
-    [
-     0.6,
-     13
-    ],
-    [
-     0.75,
-     11.7
-    ],
-    [
-     0.9,
-     3.9
-    ],
-    [
-     1,
-     3.9
-    ]
-   ],
-   "range": "13% MVIC (inne badania: 8–27%)",
-   "estimate": false,
-   "note": {
-    "pl": "Noga podporowa: hamuje zgięcie biodra i rotację wewnętrzną uda. Bouillon i in.: 13% MVIC (średnia z zadania); w przeglądzie zejście bokiem 16,5% (8,4–24,6), zejście przodem 23,1% (19,0–27,2). Kształt krzywej przyjęty, poziom ze źródła.",
-    "en": "Stance leg: brakes hip flexion and femoral internal rotation. Bouillon et al.: 13% MVIC (task mean); in the review lateral step-down 16.5% (8.4–24.6), forward step-down 23.1% (19.0–27.2). Curve shape assumed, level from the source."
-   },
-   "sources": [
-    "bouillon2012",
-    "macadam2019"
    ]
   },
   {
@@ -808,8 +808,7 @@
   },
   {
    "ids": [
-    "rectus_abdominis_muscle",
-    "external_abdominal_oblique_muscle"
+    "rectus_abdominis_muscle"
    ],
    "role": "stabilizer",
    "curve": [
@@ -831,7 +830,7 @@
     ],
     [
      0.6,
-     15
+     15.0
     ],
     [
      0.75,
@@ -846,19 +845,64 @@
      4.5
     ]
    ],
-   "range": "12–15% MVIC",
+   "range": "14–15% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Stabilizują tułów i miednicę. Prosty brzucha 14–15%, skośny zewnętrzny 12–13% MVIC. Kształt krzywej przyjęty, poziom ze źródła.",
-    "en": "Stabilise the trunk and pelvis. Rectus abdominis 14–15%, external oblique 12–13% MVIC. Curve shape assumed, level from the source."
+    "pl": "Stabilizuje tułów i miednicę w podporze jednonóż. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stabilises the trunk and pelvis in single-leg support. Curve shape assumed, level from the source."
    },
    "sources": [
     "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
    ],
-   "label": {
-    "pl": "Prosty i skośny zewnętrzny brzucha",
-    "en": "Rectus abdominis and external oblique"
-   }
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     3.9
+    ],
+    [
+     0.1,
+     3.9
+    ],
+    [
+     0.3,
+     9.1
+    ],
+    [
+     0.5,
+     11.7
+    ],
+    [
+     0.6,
+     13.0
+    ],
+    [
+     0.75,
+     11.7
+    ],
+    [
+     0.9,
+     3.9
+    ],
+    [
+     1,
+     3.9
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje tułów i miednicę, hamuje skręt tułowia. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stabilises the trunk and pelvis and resists trunk rotation. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
   },
   {
    "ids": [

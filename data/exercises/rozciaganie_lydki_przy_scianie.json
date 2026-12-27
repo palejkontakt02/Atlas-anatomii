@@ -1,0 +1,581 @@
+{
+ "id": "rozciaganie_lydki_przy_scianie",
+ "version": 2,
+ "name": {
+  "pl": "Rozciąganie łydki w wykroku",
+  "en": "Standing calf stretch"
+ },
+ "summary": {
+  "pl": "Stanie w wykroku przodem do ściany, dłonie oparte na wysokości barków. Tylna (prawa) noga ma proste kolano i piętę dociśniętą do podłogi; uginając przednie kolano i łokcie, ciało pochyla się do ściany, aż w łydce tylnej nogi pojawi się wyraźne ciągnięcie (zgięcie grzbietowe ok. 24°). Zatrzymanie 20 do 30 sekund. Ściana nie jest rysowana.",
+  "en": "Staggered stance facing a wall with the hands on it at shoulder height. The rear (right) leg keeps the knee straight and the heel pressed into the floor; by bending the front knee and the elbows the body leans towards the wall until a clear pull is felt in the rear calf (about 24° of dorsiflexion). Hold for 20 to 30 seconds. The wall is not drawn."
+ },
+ "category": "mobilnosc",
+ "status": "do_weryfikacji",
+ "duration": 12,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "footr",
+ "level": [
+  {
+   "adjust": "knee_l",
+   "a": "heell",
+   "b": "heelr",
+   "range": 60
+  },
+  {
+   "adjust": "ankle_l",
+   "a": "toel",
+   "b": "heell",
+   "range": 40
+  }
+ ],
+ "equipment": [
+  {
+   "type": "wall"
+  }
+ ],
+ "show": [
+  "ankle_r",
+  "knee_r",
+  "knee_l"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "none"
+  },
+  {
+   "id": "lean",
+   "name": {
+    "pl": "Pochylanie do ściany",
+    "en": "Leaning into the wall"
+   },
+   "from": 0.08,
+   "to": 0.3,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Rozciąganie",
+    "en": "Stretch hold"
+   },
+   "from": 0.3,
+   "to": 0.75,
+   "contraction": "isometric"
+  },
+  {
+   "id": "return",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.75,
+   "to": 0.92,
+   "contraction": "concentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.92,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    14
+   ],
+   [
+    0.08,
+    14
+   ],
+   [
+    0.3,
+    24
+   ],
+   [
+    0.75,
+    24
+   ],
+   [
+    0.92,
+    14
+   ],
+   [
+    1,
+    14
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    14
+   ],
+   [
+    0.08,
+    14
+   ],
+   [
+    0.3,
+    24
+   ],
+   [
+    0.75,
+    24
+   ],
+   [
+    0.92,
+    14
+   ],
+   [
+    1,
+    14
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    40
+   ],
+   [
+    0.08,
+    40
+   ],
+   [
+    0.3,
+    56.5
+   ],
+   [
+    0.75,
+    56.5
+   ],
+   [
+    0.92,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    19
+   ],
+   [
+    0.08,
+    19
+   ],
+   [
+    0.3,
+    55
+   ],
+   [
+    0.75,
+    55
+   ],
+   [
+    0.92,
+    19
+   ],
+   [
+    1,
+    19
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.08,
+    -10
+   ],
+   [
+    0.3,
+    22
+   ],
+   [
+    0.75,
+    22
+   ],
+   [
+    0.92,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -14
+   ],
+   [
+    0.08,
+    -14
+   ],
+   [
+    0.3,
+    -16.799999999999997
+   ],
+   [
+    0.75,
+    -16.799999999999997
+   ],
+   [
+    0.92,
+    -14
+   ],
+   [
+    1,
+    -14
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    80
+   ],
+   [
+    0.08,
+    80
+   ],
+   [
+    0.3,
+    50
+   ],
+   [
+    0.75,
+    50
+   ],
+   [
+    0.92,
+    80
+   ],
+   [
+    1,
+    80
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    5
+   ],
+   [
+    0.08,
+    5
+   ],
+   [
+    0.3,
+    5
+   ],
+   [
+    0.75,
+    5
+   ],
+   [
+    0.92,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    0.08,
+    5
+   ],
+   [
+    0.3,
+    95
+   ],
+   [
+    0.75,
+    95
+   ],
+   [
+    0.92,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -90
+   ],
+   [
+    0.08,
+    -90
+   ],
+   [
+    0.3,
+    -58
+   ],
+   [
+    0.75,
+    -58
+   ],
+   [
+    0.92,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny cel rozciągania: przy prostym kolanie i zgięciu grzbietowym stopy jest wydłużony na obu stawach. Powinien pozostać możliwie rozluźniony.",
+    "en": "The main target of the stretch: with the knee straight and the foot dorsiflexed it is lengthened across both joints. It should stay as relaxed as possible."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień brzuchaty łydki",
+    "en": "Gastrocnemius"
+   }
+  },
+  {
+   "ids": [
+    "soleus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągany razem z brzuchatym; mocniej, gdy tylne kolano lekko się ugnie.",
+    "en": "Stretched together with the gastrocnemius; more so when the rear knee bends slightly."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "plantaris_muscle",
+    "tibialis_posterior_muscle",
+    "flexor_hallucis_longus",
+    "flexor_digitorum_longus",
+    "fibularis_longus_muscle",
+    "fibularis_brevis_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie zginacze podeszwowe i mięśnie strzałkowe są rozciągane słabiej; trzymają też łuk stopy, żeby pięta nie uciekała do wewnątrz.",
+    "en": "The deep plantar flexors and the fibular muscles are stretched less; they also hold the arch so the heel does not roll inwards."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie zginacze i mięśnie strzałkowe",
+    "en": "Deep flexors and fibular muscles"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "side": "r",
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacz grzbietowy stopy; jego lekkie napięcie pomaga rozluźnić łydkę.",
+    "en": "Dorsiflexor of the foot; a light contraction helps the calf relax."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzyma tylne kolano w wyproście.",
+    "en": "Keeps the rear knee straight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworogłowy uda (noga tylna)",
+    "en": "Quadriceps (rear leg)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje biodro tylnej nogi w wyproście i miednicę ustawioną przodem do ściany.",
+    "en": "Keeps the rear hip extended and the pelvis square to the wall."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle",
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga przednia przejmuje część ciężaru i hamuje uginanie kolana przy pochylaniu.",
+    "en": "The front leg takes part of the weight and controls the knee bend during the lean."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworogłowy i pośladkowy wielki (noga przednia)",
+    "en": "Quadriceps and gluteus maximus (front leg)"
+   }
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_part_of_deltoid_muscle",
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ręce oparte o ścianę podpierają pochylone ciało i dawkują głębokość rozciągania.",
+    "en": "The arms on the wall support the leaning body and control the depth of the stretch."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie podporu rąk",
+    "en": "Arm support muscles"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują tułów w jednej linii z tylną nogą.",
+    "en": "Keep the trunk in line with the rear leg."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [],
+ "anglesNote": {
+  "pl": "Zgięcie grzbietowe tylnej stopy rośnie z 14° do ok. 24° przy prostym kolanie, co jest bliskie końca zakresu u większości osób. Kąty przedniej nogi dobiera silnik tak, żeby stopa leżała płasko; kąty ramion dobrano tak, żeby dłonie nie przesuwały się po ścianie. Brak badań EMG z wartościami % MVIC dla tej pozycji.",
+  "en": "Dorsiflexion of the rear foot increases from 14° to about 24° with the knee straight, close to end range for most people. The engine solves the front-leg angles so that the foot lies flat; the arm angles were chosen so that the hands do not slide on the wall. No EMG study with % MVIC values was found for this position."
+ }
+}

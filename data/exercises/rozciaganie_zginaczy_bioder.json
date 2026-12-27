@@ -5,8 +5,8 @@
   "en": "Kneeling hip flexor stretch"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Klęk jednonóż: prawe kolano na podłodze, lewa stopa z przodu. Podwiń miednicę, napnij prawy pośladek i przesuń biodra w przód, aż poczujesz rozciąganie z przodu prawego biodra; tułów pionowo, bez wyginania lędźwi. Potem zmień stronę.",
+  "en": "Half-kneeling: right knee on the floor, left foot in front. Tuck the pelvis, squeeze the right glute and shift the hips forward until you feel a stretch at the front of the right hip; trunk upright, no arching of the low back. Then switch sides."
  },
  "duration": 10,
  "support": {
@@ -15,16 +15,16 @@
  "pin": "kneer",
  "level": [
   {
-   "adjust": "knee_l",
-   "a": "balll",
+   "adjust": "hip_l",
+   "a": "heell",
    "b": "kneer",
    "range": 40
   },
   {
    "adjust": "ankle_l",
-   "a": "heell",
-   "b": "balll",
-   "range": 30
+   "a": "balll",
+   "b": "heell",
+   "range": 40
   },
   {
    "adjust": "ankle_r",
@@ -36,7 +36,7 @@
  "show": [
   "hip_r",
   "knee_l",
-  "rootPitch"
+  "knee_r"
  ],
  "phases": [
   {
@@ -57,7 +57,7 @@
    },
    "from": 0.1,
    "to": 0.4,
-   "contraction": "eccentric"
+   "contraction": "concentric"
   },
   {
    "id": "hold",
@@ -77,7 +77,7 @@
    },
    "from": 0.8,
    "to": 1,
-   "contraction": "concentric"
+   "contraction": "eccentric"
   }
  ],
  "angles": {
@@ -92,11 +92,11 @@
    ],
    [
     0.4,
-    -6
+    -7
    ],
    [
     0.8,
-    -6
+    -7
    ],
    [
     1,
@@ -114,11 +114,11 @@
    ],
    [
     0.4,
-    4
+    5
    ],
    [
     0.8,
-    4
+    5
    ],
    [
     1,
@@ -128,67 +128,67 @@
   "hip_l": [
    [
     0,
-    90
+    86
    ],
    [
     0.1,
-    90
+    86
    ],
    [
     0.4,
-    102
+    82
    ],
    [
     0.8,
-    102
+    82
    ],
    [
     1,
-    90
+    86
    ]
   ],
   "knee_l": [
    [
     0,
-    90
+    82
    ],
    [
     0.1,
-    90
+    82
    ],
    [
     0.4,
-    110
+    102
    ],
    [
     0.8,
-    110
+    102
    ],
    [
     1,
-    90
+    82
    ]
   ],
   "ankle_l": [
    [
     0,
-    0
+    -4
    ],
    [
     0.1,
-    0
+    -4
    ],
    [
     0.4,
-    18
+    12
    ],
    [
     0.8,
-    18
+    12
    ],
    [
     1,
-    0
+    -4
    ]
   ],
   "hip_r": [
@@ -224,11 +224,11 @@
    ],
    [
     0.4,
-    74
+    68
    ],
    [
     0.8,
-    74
+    68
    ],
    [
     1,
@@ -238,23 +238,23 @@
   "ankle_r": [
    [
     0,
-    -50
+    -56
    ],
    [
     0.1,
-    -50
+    -56
    ],
    [
     0.4,
-    -50
+    -69
    ],
    [
     0.8,
-    -50
+    -69
    ],
    [
     1,
-    -50
+    -56
    ]
   ],
   "neck": [
@@ -393,6 +393,203 @@
  "version": 2,
  "status": "do_weryfikacji",
  "category": "mobilnosc",
- "muscles": [],
- "sources": []
+ "muscles": [
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Cel ćwiczenia: rozciągany biernie przy wyproście prawego biodra z podwiniętą miednicą. Brak pomiarów EMG dla tego rozciągania.",
+    "en": "Target of the exercise: stretched passively as the right hip extends with the pelvis tucked. No EMG measurements for this stretch."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Biodrowo-lędźwiowy (rozciągany)",
+    "en": "Iliopsoas (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dwustawowy zginacz biodra: rozciągany przy wyproście biodra i zgiętym kolanie; mocniej, gdy piętę zbliżysz do pośladka.",
+    "en": "Two-joint hip flexor: stretched with the hip extended and the knee bent; more so if the heel is brought toward the buttock."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Prosty uda (rozciągany)",
+    "en": "Rectus femoris (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae",
+    "sartorius_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze biodra, rozciągane razem z biodrowo-lędźwiowym.",
+    "en": "Accessory hip flexors, stretched together with the iliopsoas."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Napinacz powięzi szerokiej i krawiecki (rozciągane)",
+    "en": "Tensor fasciae latae and sartorius (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "adductor_longus",
+    "pectineus_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przednie przywodziciele też zginają biodro, więc są lekko rozciągane w wyproście.",
+    "en": "The anterior adductors also flex the hip, so they are mildly stretched in extension."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Przywodziciel długi i grzebieniowy (rozciągane)",
+    "en": "Adductor longus and pectineus (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Czynnie prostuje prawe biodro i podwija miednicę; jego napięcie ułatwia rozluźnienie zginaczy. Brak pomiarów.",
+    "en": "Actively extends the right hip and tucks the pelvis; its tension helps the flexors relax. No measurements."
+   },
+   "sources": [],
+   "side": "r"
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Podwijają miednicę i nie pozwalają uciec ruchowi w wygięcie lędźwi. Brak pomiarów.",
+    "en": "Tuck the pelvis and keep the movement from escaping into low-back arching. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga wykroczna: podpierają ciało i kontrolują zgięcie kolana przy przesuwaniu bioder w przód. Brak pomiarów.",
+    "en": "Front leg: support the body and control knee flexion as the hips shift forward. No measurements."
+   },
+   "sources": [],
+   "side": "l",
+   "label": {
+    "pl": "Mięśnie obszerne uda",
+    "en": "Vasti"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Noga wykroczna: prostowniki biodra hamują przesuw w przód i odpychają przy powrocie. Brak pomiarów.",
+    "en": "Front leg: hip extensors brake the forward shift and push back on the return. No measurements."
+   },
+   "sources": [],
+   "side": "l",
+   "label": {
+    "pl": "Prostowniki biodra nogi wykrocznej",
+    "en": "Front-leg hip extensors"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje miednicę poziomo na wąskiej podstawie klęku jednonóż. Brak pomiarów.",
+    "en": "Keeps the pelvis level on the narrow half-kneeling base. No measurements."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje pionowy tułów. Brak pomiarów.",
+    "en": "Holds the trunk upright. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": [],
+ "anglesNote": {
+  "pl": "Pokazano jedną stronę (rozciągane prawe biodro) z wyprostem biodra ok. 22° i lekkim tyłopochyleniem miednicy. Stopa nogi klęczącej leży grzbietem na podłodze; palce stóp są w silniku sztywne.",
+  "en": "One side is shown (right hip stretched) with about 22° of hip extension and a slight posterior pelvic tilt. The foot of the kneeling leg rests on its top; toes are rigid in the engine."
+ }
 }

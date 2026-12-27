@@ -1,0 +1,642 @@
+{
+ "id": "przysiad_z_wyskokiem",
+ "version": 2,
+ "name": {
+  "pl": "Przysiad z wyskokiem",
+  "en": "Jump squat"
+ },
+ "summary": {
+  "pl": "Przysiad do ok. 100° zgięcia kolan, dynamiczne wybicie z zamachem ramion, lot i miękkie lądowanie na przodostopiu z ugięciem kolan.",
+  "en": "Squat to about 100° of knee flexion, explosive take-off with an arm swing, flight and a soft forefoot landing into bent knees."
+ },
+ "category": "cale_cialo",
+ "status": "do_weryfikacji",
+ "duration": 2.6,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "equipment": [],
+ "show": [
+  "knee",
+  "hip",
+  "ankle",
+  "rootLift"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.06,
+   "contraction": "none"
+  },
+  {
+   "id": "descent",
+   "name": {
+    "pl": "Zejście do przysiadu",
+    "en": "Descent"
+   },
+   "from": 0.06,
+   "to": 0.38,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "drive",
+   "name": {
+    "pl": "Wybicie",
+    "en": "Take-off drive"
+   },
+   "from": 0.38,
+   "to": 0.54,
+   "contraction": "concentric"
+  },
+  {
+   "id": "flight",
+   "name": {
+    "pl": "Lot",
+    "en": "Flight"
+   },
+   "from": 0.54,
+   "to": 0.74,
+   "contraction": "none"
+  },
+  {
+   "id": "landing",
+   "name": {
+    "pl": "Lądowanie i amortyzacja",
+    "en": "Landing"
+   },
+   "from": 0.74,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Powrót do stania",
+    "en": "Return to standing"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "concentric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    30
+   ],
+   [
+    0.47,
+    14
+   ],
+   [
+    0.54,
+    0
+   ],
+   [
+    0.64,
+    0
+   ],
+   [
+    0.74,
+    4
+   ],
+   [
+    0.9,
+    16
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    100
+   ],
+   [
+    0.47,
+    45
+   ],
+   [
+    0.54,
+    3
+   ],
+   [
+    0.64,
+    5
+   ],
+   [
+    0.74,
+    18
+   ],
+   [
+    0.9,
+    60
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    28
+   ],
+   [
+    0.47,
+    18
+   ],
+   [
+    0.54,
+    -38
+   ],
+   [
+    0.64,
+    -42
+   ],
+   [
+    0.74,
+    -22
+   ],
+   [
+    0.9,
+    22
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    8
+   ],
+   [
+    0.47,
+    4
+   ],
+   [
+    0.54,
+    -3
+   ],
+   [
+    0.64,
+    -3
+   ],
+   [
+    0.74,
+    0
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    -22
+   ],
+   [
+    0.47,
+    -10
+   ],
+   [
+    0.54,
+    0
+   ],
+   [
+    0.64,
+    0
+   ],
+   [
+    0.74,
+    0
+   ],
+   [
+    0.9,
+    -10
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    -40
+   ],
+   [
+    0.47,
+    50
+   ],
+   [
+    0.54,
+    150
+   ],
+   [
+    0.64,
+    165
+   ],
+   [
+    0.74,
+    110
+   ],
+   [
+    0.9,
+    20
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    10
+   ],
+   [
+    0.06,
+    10
+   ],
+   [
+    0.38,
+    25
+   ],
+   [
+    0.47,
+    20
+   ],
+   [
+    0.54,
+    15
+   ],
+   [
+    0.64,
+    15
+   ],
+   [
+    0.74,
+    15
+   ],
+   [
+    0.9,
+    25
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "rootLift": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    0
+   ],
+   [
+    0.47,
+    0
+   ],
+   [
+    0.54,
+    0
+   ],
+   [
+    0.64,
+    0.3
+   ],
+   [
+    0.74,
+    0
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.38,
+    102
+   ],
+   [
+    0.47,
+    41
+   ],
+   [
+    0.54,
+    0
+   ],
+   [
+    0.64,
+    2
+   ],
+   [
+    0.74,
+    14
+   ],
+   [
+    0.9,
+    54
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesSources": [
+  "donahue2021"
+ ],
+ "anglesNote": {
+  "pl": "Kąty dobrane z obserwacji techniki; wysokość lotu ok. 26–30 cm jest zbliżona do wyskoku z zamachem w badaniu (35,7 cm).",
+  "en": "Angles chosen from technique observation; flight height of about 26–30 cm is close to the countermovement jump in the study (35.7 cm)."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostują kolana w wybiciu i hamują zgięcie przy lądowaniu. Badanie rejestrowało obszerny boczny i przyśrodkowy w wyskoku z zamachem, ale wartości podaje tylko na wykresach.",
+    "en": "Extend the knees at take-off and brake knee flexion on landing. The study recorded vastus lateralis and medialis in a countermovement jump but gives values only in figures."
+   },
+   "sources": [
+    "donahue2021"
+   ],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego",
+    "en": "Vasti (quadriceps)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodra w wybiciu, hamuje zgięcie bioder przy lądowaniu.",
+    "en": "Extends the hips at take-off and brakes hip flexion on landing."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgięcie podeszwowe kończy wybicie; przy lądowaniu łydka pierwsza amortyzuje kontakt z podłożem.",
+    "en": "Plantarflexion completes the take-off; on landing the calf is the first to absorb ground contact."
+   },
+   "sources": [
+    "donahue2021"
+   ],
+   "label": {
+    "pl": "Mięśnie łydki (brzuchaty i płaszczkowaty)",
+    "en": "Calf muscles (gastrocnemius and soleus)"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje kolano razem z głowami obszernymi; jako mięsień dwustawowy przenosi moc z biodra na kolano.",
+    "en": "Extends the knee with the vasti; as a two-joint muscle it transfers power from hip to knee."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomagają prostować biodra i stabilizują kolano. W badaniu półścięgnisty pracował mocniej w wyskoku z zamachem niż w wyskoku z przysiadu.",
+    "en": "Assist hip extension and stabilise the knee. In the study semitendinosus worked harder in the countermovement jump than in the squat jump."
+   },
+   "sources": [
+    "donahue2021"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje pochylony tułów w przysiadzie i usztywnia kręgosłup w wybiciu.",
+    "en": "Holds the inclined trunk in the squat and stiffens the spine during take-off."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów, żeby siła nóg przeniosła się na całe ciało.",
+    "en": "Stiffen the trunk so that leg force is transferred to the whole body."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje kolana w osi stóp przy wybiciu i lądowaniu.",
+    "en": "Keeps the knees in line with the feet at take-off and landing."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle",
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zamach ramion w górę zwiększa wysokość wyskoku.",
+    "en": "The upward arm swing adds to jump height."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień naramienny (część przednia i środkowa)",
+    "en": "Deltoid (anterior and middle parts)"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ustawia stopę przed lądowaniem i steruje zgięciem grzbietowym w przysiadzie.",
+    "en": "Positions the foot before landing and controls dorsiflexion in the squat."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "donahue2021",
+   "cite": "Donahue PT, Wilson SJ, Williams CC, Hill CM, Garner JC. Comparison of Countermovement and Squat Jumps Performance in Recreationally Trained Males. Int J Exerc Sci 2021;14(1):462–472.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34055142/",
+   "evidence": "22 mężczyzn, wyskok z zamachem bez pracy ramion: wysokość 35,66 cm; EMG obszernego bocznego i przyśrodkowego, półścięgnistego i brzuchatego łydki w fazie wybicia podano tylko na wykresach, bez tabeli % MVC."
+  }
+ ]
+}

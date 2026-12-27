@@ -1,0 +1,1020 @@
+{
+ "id": "skret_tulowia_lezac",
+ "version": 2,
+ "name": {
+  "pl": "Skręt tułowia w leżeniu tyłem",
+  "en": "Supine trunk rotation"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, kolana ugięte i złączone, stopy na podłodze, ramiona rozłożone w bok. Kolana opadają powoli w lewo, aż miednica obróci się o ok. 35°, krótkie zatrzymanie, powrót do środka i to samo w prawo. Obie łopatki cały czas leżą na podłodze.",
+  "en": "Lying supine with the knees bent and together, feet on the floor and arms out to the sides. The knees drop slowly to the left until the pelvis has turned about 35°, a short hold, back to the centre and the same to the right. Both shoulder blades stay on the floor throughout."
+ },
+ "category": "mobilnosc",
+ "status": "do_weryfikacji",
+ "duration": 12,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "shoulders",
+ "show": [
+  "lumbarRot",
+  "hipAbd_l",
+  "hipAbd_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.06,
+   "contraction": "none"
+  },
+  {
+   "id": "left",
+   "name": {
+    "pl": "Kolana w lewo",
+    "en": "Knees to the left"
+   },
+   "from": 0.06,
+   "to": 0.26,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "hold_left",
+   "name": {
+    "pl": "Zatrzymanie po lewej",
+    "en": "Hold on the left"
+   },
+   "from": 0.26,
+   "to": 0.36,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back_left",
+   "name": {
+    "pl": "Powrót do środka",
+    "en": "Return to centre"
+   },
+   "from": 0.36,
+   "to": 0.56,
+   "contraction": "concentric"
+  },
+  {
+   "id": "right",
+   "name": {
+    "pl": "Kolana w prawo",
+    "en": "Knees to the right"
+   },
+   "from": 0.56,
+   "to": 0.74,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "hold_right",
+   "name": {
+    "pl": "Zatrzymanie po prawej",
+    "en": "Hold on the right"
+   },
+   "from": 0.74,
+   "to": 0.84,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back_right",
+   "name": {
+    "pl": "Powrót do środka",
+    "en": "Return to centre"
+   },
+   "from": 0.84,
+   "to": 1,
+   "contraction": "concentric"
+  }
+ ],
+ "angles": {
+  "rootYaw": [
+   [
+    0,
+    90
+   ],
+   [
+    0.06,
+    90
+   ],
+   [
+    0.16,
+    90
+   ],
+   [
+    0.26,
+    90
+   ],
+   [
+    0.36,
+    90
+   ],
+   [
+    0.44,
+    90
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.56,
+    -90
+   ],
+   [
+    0.66,
+    -90
+   ],
+   [
+    0.74,
+    -90
+   ],
+   [
+    0.84,
+    -90
+   ],
+   [
+    0.9,
+    -90
+   ],
+   [
+    0.95,
+    -90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "rootRoll": [
+   [
+    0,
+    90
+   ],
+   [
+    0.06,
+    90
+   ],
+   [
+    0.16,
+    90
+   ],
+   [
+    0.26,
+    90
+   ],
+   [
+    0.36,
+    90
+   ],
+   [
+    0.44,
+    90
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.56,
+    -90
+   ],
+   [
+    0.66,
+    -90
+   ],
+   [
+    0.74,
+    -90
+   ],
+   [
+    0.84,
+    -90
+   ],
+   [
+    0.9,
+    -90
+   ],
+   [
+    0.95,
+    -90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    0.06,
+    -90
+   ],
+   [
+    0.16,
+    -72.5
+   ],
+   [
+    0.26,
+    -55
+   ],
+   [
+    0.36,
+    -55
+   ],
+   [
+    0.44,
+    -72.5
+   ],
+   [
+    0.5,
+    -90
+   ],
+   [
+    0.56,
+    -90
+   ],
+   [
+    0.66,
+    -72.5
+   ],
+   [
+    0.74,
+    -55
+   ],
+   [
+    0.84,
+    -55
+   ],
+   [
+    0.9,
+    -72.5
+   ],
+   [
+    0.95,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "lumbarRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.16,
+    -17.5
+   ],
+   [
+    0.26,
+    -35
+   ],
+   [
+    0.36,
+    -35
+   ],
+   [
+    0.44,
+    -17.5
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.66,
+    17.5
+   ],
+   [
+    0.74,
+    35
+   ],
+   [
+    0.84,
+    35
+   ],
+   [
+    0.9,
+    17.5
+   ],
+   [
+    0.95,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    118
+   ],
+   [
+    0.06,
+    118
+   ],
+   [
+    0.16,
+    124
+   ],
+   [
+    0.26,
+    118
+   ],
+   [
+    0.36,
+    118
+   ],
+   [
+    0.44,
+    124
+   ],
+   [
+    0.5,
+    118
+   ],
+   [
+    0.56,
+    118
+   ],
+   [
+    0.66,
+    119.0
+   ],
+   [
+    0.74,
+    105
+   ],
+   [
+    0.84,
+    105
+   ],
+   [
+    0.9,
+    119.0
+   ],
+   [
+    0.95,
+    118
+   ],
+   [
+    1,
+    118
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    118
+   ],
+   [
+    0.06,
+    118
+   ],
+   [
+    0.16,
+    119.0
+   ],
+   [
+    0.26,
+    105
+   ],
+   [
+    0.36,
+    105
+   ],
+   [
+    0.44,
+    119.0
+   ],
+   [
+    0.5,
+    118
+   ],
+   [
+    0.56,
+    118
+   ],
+   [
+    0.66,
+    124
+   ],
+   [
+    0.74,
+    118
+   ],
+   [
+    0.84,
+    118
+   ],
+   [
+    0.9,
+    124
+   ],
+   [
+    0.95,
+    118
+   ],
+   [
+    1,
+    118
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.16,
+    26.5
+   ],
+   [
+    0.26,
+    38
+   ],
+   [
+    0.36,
+    38
+   ],
+   [
+    0.44,
+    26.5
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.66,
+    -15
+   ],
+   [
+    0.74,
+    -30
+   ],
+   [
+    0.84,
+    -30
+   ],
+   [
+    0.9,
+    -15
+   ],
+   [
+    0.95,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.16,
+    -15
+   ],
+   [
+    0.26,
+    -30
+   ],
+   [
+    0.36,
+    -30
+   ],
+   [
+    0.44,
+    -15
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.66,
+    26.5
+   ],
+   [
+    0.74,
+    38
+   ],
+   [
+    0.84,
+    38
+   ],
+   [
+    0.9,
+    26.5
+   ],
+   [
+    0.95,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipRot_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.16,
+    15
+   ],
+   [
+    0.26,
+    30
+   ],
+   [
+    0.36,
+    30
+   ],
+   [
+    0.44,
+    15
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.66,
+    -5
+   ],
+   [
+    0.74,
+    -10
+   ],
+   [
+    0.84,
+    -10
+   ],
+   [
+    0.9,
+    -5
+   ],
+   [
+    0.95,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipRot_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    0
+   ],
+   [
+    0.16,
+    -5
+   ],
+   [
+    0.26,
+    -10
+   ],
+   [
+    0.36,
+    -10
+   ],
+   [
+    0.44,
+    -5
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.66,
+    15
+   ],
+   [
+    0.74,
+    30
+   ],
+   [
+    0.84,
+    30
+   ],
+   [
+    0.9,
+    15
+   ],
+   [
+    0.95,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -35
+   ],
+   [
+    1,
+    -35
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    45
+   ],
+   [
+    0.06,
+    45
+   ],
+   [
+    0.16,
+    48.5
+   ],
+   [
+    0.26,
+    40
+   ],
+   [
+    0.36,
+    40
+   ],
+   [
+    0.44,
+    48.5
+   ],
+   [
+    0.5,
+    45
+   ],
+   [
+    0.56,
+    45
+   ],
+   [
+    0.66,
+    42.5
+   ],
+   [
+    0.74,
+    40
+   ],
+   [
+    0.84,
+    40
+   ],
+   [
+    0.9,
+    42.5
+   ],
+   [
+    0.95,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    45
+   ],
+   [
+    0.06,
+    45
+   ],
+   [
+    0.16,
+    42.5
+   ],
+   [
+    0.26,
+    40
+   ],
+   [
+    0.36,
+    40
+   ],
+   [
+    0.44,
+    42.5
+   ],
+   [
+    0.5,
+    45
+   ],
+   [
+    0.56,
+    45
+   ],
+   [
+    0.66,
+    48.5
+   ],
+   [
+    0.74,
+    40
+   ],
+   [
+    0.84,
+    40
+   ],
+   [
+    0.9,
+    48.5
+   ],
+   [
+    0.95,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Hamują opadanie kolan i ściągają miednicę z powrotem do środka; po stronie przeciwnej do opadających kolan są jednocześnie rozciągane.",
+    "en": "Brake the knee drop and pull the pelvis back to the centre; on the side opposite the dropping knees they are stretched at the same time."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie skośne brzucha",
+    "en": "Abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "multifidus_lumborum_muscle",
+    "rotatores"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Krótkie mięśnie kręgosłupa sterują skrętem segment po segmencie.",
+    "en": "Short spinal muscles guide the rotation segment by segment."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Wielodzielny i skręcające",
+    "en": "Multifidus and rotatores"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują lędźwie blisko podłogi i nie pozwalają na wygięcie w łuk.",
+    "en": "Keep the lower back close to the floor and prevent it from arching."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prosty i poprzeczny brzucha",
+    "en": "Rectus and transversus abdominis"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "quadratus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągane po stronie, która unosi się od podłogi.",
+    "en": "Stretched on the side that lifts off the floor."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu i czworoboczny lędźwi",
+    "en": "Erector spinae and quadratus lumborum"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "gluteus_minimus_muscle",
+    "tensor_fasciae_latae",
+    "piriformis_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odwodziciele biodra górnej nogi są rozciągane, gdy udo opada w poprzek ciała.",
+    "en": "The hip abductors of the upper leg are stretched as the thigh drops across the body."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Odwodziciele biodra (noga górna)",
+    "en": "Hip abductors (upper leg)"
+   }
+  },
+  {
+   "ids": [
+    "adductor_longus",
+    "adductor_magnus",
+    "adductor_brevis",
+    "pectineus_muscle",
+    "gracilis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają kolana razem podczas całego ruchu.",
+    "en": "Hold the knees together throughout the movement."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Przywodziciele uda",
+    "en": "Hip adductors"
+   }
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje zgięcie bioder, gdy nogi przechylają się na bok.",
+    "en": "Holds the hips flexed as the legs tilt sideways."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle",
+    "scapular_spinal_part_of_deltoid_muscle",
+    "sternocostal_head_of_pectoralis_major_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ramiona dociśnięte do podłogi kotwiczą klatkę; mięsień piersiowy po stronie przeciwnej do kolan bywa lekko rozciągany.",
+    "en": "The arms pressed into the floor anchor the chest; the pectoral on the side opposite the knees may be slightly stretched."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie obręczy barkowej",
+    "en": "Shoulder girdle muscles"
+   }
+  }
+ ],
+ "sources": [],
+ "anglesNote": {
+  "pl": "Skręt miednicy względem klatki ok. 35° odpowiada łącznej rotacji odcinka piersiowego i lędźwiowego; resztę opadania kolan dają biodra (odwiedzenie dolnej nogi ok. 38°, przywiedzenie górnej ok. 30°). Kąty bioder i kolan w połowie drogi dobrano tak, żeby stopy zostawały przy podłodze; ponieważ stopy w silniku są sztywne, górna stopa odrywa się chwilami o 1 do 2 cm. Brak badań EMG z wartościami % MVIC dla tego ćwiczenia.",
+  "en": "About 35° of pelvis rotation relative to the chest matches combined thoracic and lumbar rotation; the rest of the knee drop comes from the hips (about 38° abduction of the lower leg, about 30° adduction of the upper leg). The mid-way hip and knee angles were chosen so that the feet stay near the floor; because the feet are rigid in the engine, the upper foot lifts by 1 to 2 cm at times. No EMG study with % MVIC values was found for this exercise."
+ }
+}

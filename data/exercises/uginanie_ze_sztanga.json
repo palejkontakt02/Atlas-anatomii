@@ -6,8 +6,8 @@
   "en": "Barbell curl"
  },
  "summary": {
-  "pl": "Stojąc, sztanga prosta trzymana podchwytem na szerokość barków; zginasz łokcie od prawie pełnego wyprostu do ok. 125°, łokcie przy tułowiu, bez bujania.",
-  "en": "Standing, straight bar held underhand at shoulder width; flex the elbows from near full extension to about 125°, elbows by the sides, no swinging."
+  "pl": "Stojąc, sztanga prosta trzymana podchwytem nieco szerzej niż barki, oparta o przód ud; zginasz łokcie od lekkiego ugięcia do ok. 120°, łokcie przy tułowiu, bez bujania.",
+  "en": "Standing, straight bar held underhand slightly wider than the shoulders, resting against the front of the thighs; flex the elbows from a slight bend to about 120°, elbows by the sides, no swinging."
  },
  "category": "ramiona",
  "status": "do_weryfikacji",
@@ -79,53 +79,53 @@
   "elbow": [
    [
     0,
-    8
+    12
    ],
    [
     0.1,
-    8
+    12
    ],
    [
     0.45,
-    125
+    122
    ],
    [
     0.55,
-    125
+    122
    ],
    [
     0.9,
-    8
+    12
    ],
    [
     1,
-    8
+    12
    ]
   ],
   "shoulder": [
    [
     0,
-    -3
+    3
    ],
    [
     0.1,
-    -3
+    3
    ],
    [
     0.45,
-    12
+    16
    ],
    [
     0.55,
-    12
+    16
    ],
    [
     0.9,
-    -3
+    3
    ],
    [
     1,
-    -3
+    3
    ]
   ],
   "shoulderAbd": [
@@ -151,22 +151,6 @@
   "wrist": [
    [
     0,
-    0
-   ],
-   [
-    0.1,
-    0
-   ],
-   [
-    0.45,
-    10
-   ],
-   [
-    0.55,
-    10
-   ],
-   [
-    0.9,
     0
    ],
    [
@@ -219,8 +203,8 @@
   "marcolin2018"
  ],
  "anglesNote": {
-  "pl": "Zakres zgięcia łokcia wg Marcolin i in. (117° ze sztangą prostą). Lekkie zgięcie barku w górze jest założeniem.",
-  "en": "Elbow range after Marcolin et al. (117° with a straight bar). The slight shoulder flexion at the top is an assumption."
+  "pl": "Zakres zgięcia łokcia ok. 110°, w granicach pomiaru Marcolin i in. (117° ± 11° ze sztangą prostą). Lekkie ugięcie łokci na dole (gryf przed udami) i lekkie zgięcie barku w górze (gryf przed klatką) są założeniem.",
+  "en": "Elbow range about 110°, within the measurement of Marcolin et al. (117° ± 11° with a straight bar). The slight elbow bend at the bottom (bar in front of the thighs) and the slight shoulder flexion at the top (bar in front of the chest) are assumptions."
  },
  "muscles": [
   {
@@ -523,7 +507,7 @@
    "id": "marcolin2018",
    "cite": "Marcolin G, Panizzolo FA, Petrone N, Moro T, Grigoletto D, Piccolo D, Paoli A. Differences in electromyographic activity of biceps brachii and brachioradialis while performing three variants of curl. PeerJ 2018;6:e5165.",
    "url": "https://doi.org/10.7717/peerj.5165",
-   "evidence": "12 mężczyzn, 65% 1RM: zakres ruchu łokcia 117,3° ze sztangą prostą, 119,9° z gryfem łamanym, 123,1° z hantlami; aktywność dwugłowego i ramienno-promieniowego niższa w fazie ekscentrycznej, a z hantlami niższa niż z gryfem łamanym (wartości % MVIC tylko na wykresach)."
+   "evidence": "12 mężczyzn, 65% 1RM: zakres ruchu łokcia 117,3° ze sztangą prostą, 119,9° z gryfem łamanym, 123,1° z hantlami (uginanie naprzemienne); aktywność dwugłowego i ramienno-promieniowego niższa w fazie ekscentrycznej, a z hantlami niższa niż z gryfem łamanym (wartości % MVIC tylko na wykresach)."
   },
   {
    "id": "coratella2023",

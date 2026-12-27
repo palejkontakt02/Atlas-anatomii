@@ -1,0 +1,772 @@
+{
+ "id": "wspinaczka_gorska",
+ "version": 2,
+ "name": {
+  "pl": "Wspinaczka górska",
+  "en": "Mountain climber"
+ },
+ "summary": {
+  "pl": "Podpór przodem na prostych rękach; naprzemienne dynamiczne przyciąganie kolan pod klatkę ze zmianą nóg w podskoku, biodra nisko, dłonie cały czas na podłodze.",
+  "en": "High plank on straight arms; knees driven alternately to the chest with a hopping leg switch, hips low, hands on the floor throughout."
+ },
+ "category": "cale_cialo",
+ "status": "do_weryfikacji",
+ "duration": 1.2,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl"
+  }
+ ],
+ "equipment": [],
+ "show": [
+  "hip_l",
+  "knee_l",
+  "hip_r",
+  "knee_r"
+ ],
+ "phases": [
+  {
+   "id": "left_in",
+   "name": {
+    "pl": "Lewe kolano pod klatką",
+    "en": "Left knee to chest"
+   },
+   "from": 0,
+   "to": 0.12,
+   "contraction": "isometric"
+  },
+  {
+   "id": "switch1",
+   "name": {
+    "pl": "Zmiana nóg w podskoku",
+    "en": "Leg switch with a hop"
+   },
+   "from": 0.12,
+   "to": 0.4,
+   "contraction": "concentric"
+  },
+  {
+   "id": "right_in",
+   "name": {
+    "pl": "Prawe kolano pod klatką",
+    "en": "Right knee to chest"
+   },
+   "from": 0.4,
+   "to": 0.62,
+   "contraction": "isometric"
+  },
+  {
+   "id": "switch2",
+   "name": {
+    "pl": "Zmiana nóg w podskoku",
+    "en": "Leg switch with a hop"
+   },
+   "from": 0.62,
+   "to": 0.9,
+   "contraction": "concentric"
+  },
+  {
+   "id": "left_in2",
+   "name": {
+    "pl": "Lewe kolano pod klatką",
+    "en": "Left knee to chest"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "lumbar": [
+   [
+    0,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -28
+   ],
+   [
+    1,
+    -28
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    97
+   ],
+   [
+    1,
+    97
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -84
+   ],
+   [
+    1,
+    -84
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    115
+   ],
+   [
+    0.12,
+    115
+   ],
+   [
+    0.19,
+    95
+   ],
+   [
+    0.26,
+    62
+   ],
+   [
+    0.33,
+    25
+   ],
+   [
+    0.4,
+    5
+   ],
+   [
+    0.62,
+    5
+   ],
+   [
+    0.69,
+    25
+   ],
+   [
+    0.76,
+    62
+   ],
+   [
+    0.83,
+    95
+   ],
+   [
+    0.9,
+    115
+   ],
+   [
+    1,
+    115
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    131
+   ],
+   [
+    0.12,
+    131
+   ],
+   [
+    0.19,
+    130
+   ],
+   [
+    0.26,
+    100
+   ],
+   [
+    0.33,
+    50
+   ],
+   [
+    0.4,
+    3
+   ],
+   [
+    0.62,
+    3
+   ],
+   [
+    0.69,
+    50
+   ],
+   [
+    0.76,
+    100
+   ],
+   [
+    0.83,
+    130
+   ],
+   [
+    0.9,
+    131
+   ],
+   [
+    1,
+    131
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    -24
+   ],
+   [
+    0.12,
+    -24
+   ],
+   [
+    0.19,
+    -24
+   ],
+   [
+    0.26,
+    -24
+   ],
+   [
+    0.33,
+    -18
+   ],
+   [
+    0.4,
+    -8
+   ],
+   [
+    0.62,
+    -8
+   ],
+   [
+    0.69,
+    -18
+   ],
+   [
+    0.76,
+    -24
+   ],
+   [
+    0.83,
+    -24
+   ],
+   [
+    0.9,
+    -24
+   ],
+   [
+    1,
+    -24
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    5
+   ],
+   [
+    0.12,
+    5
+   ],
+   [
+    0.19,
+    25
+   ],
+   [
+    0.26,
+    62
+   ],
+   [
+    0.33,
+    95
+   ],
+   [
+    0.4,
+    115
+   ],
+   [
+    0.62,
+    115
+   ],
+   [
+    0.69,
+    95
+   ],
+   [
+    0.76,
+    62
+   ],
+   [
+    0.83,
+    25
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    3
+   ],
+   [
+    0.12,
+    3
+   ],
+   [
+    0.19,
+    50
+   ],
+   [
+    0.26,
+    100
+   ],
+   [
+    0.33,
+    130
+   ],
+   [
+    0.4,
+    131
+   ],
+   [
+    0.62,
+    131
+   ],
+   [
+    0.69,
+    130
+   ],
+   [
+    0.76,
+    100
+   ],
+   [
+    0.83,
+    50
+   ],
+   [
+    0.9,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -8
+   ],
+   [
+    0.12,
+    -8
+   ],
+   [
+    0.19,
+    -18
+   ],
+   [
+    0.26,
+    -24
+   ],
+   [
+    0.33,
+    -24
+   ],
+   [
+    0.4,
+    -24
+   ],
+   [
+    0.62,
+    -24
+   ],
+   [
+    0.69,
+    -24
+   ],
+   [
+    0.76,
+    -24
+   ],
+   [
+    0.83,
+    -18
+   ],
+   [
+    0.9,
+    -8
+   ],
+   [
+    1,
+    -8
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    69.3
+   ],
+   [
+    0.12,
+    69.3
+   ],
+   [
+    0.19,
+    72
+   ],
+   [
+    0.26,
+    74
+   ],
+   [
+    0.33,
+    72
+   ],
+   [
+    0.4,
+    69.3
+   ],
+   [
+    0.62,
+    69.3
+   ],
+   [
+    0.69,
+    72
+   ],
+   [
+    0.76,
+    74
+   ],
+   [
+    0.83,
+    72
+   ],
+   [
+    0.9,
+    69.3
+   ],
+   [
+    1,
+    69.3
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Kąty dobrane z obserwacji techniki i sprawdzone na arkuszu póz; nie pochodzą z pomiaru kinematycznego. Zaokrąglenie pleców przy przyciągnięciu kolana jest pokazane jednym zgięciem w odcinku lędźwiowym.",
+  "en": "Angles chosen from technique observation and checked on the pose sheet; not taken from kinematic measurement. Rounding of the back as the knee comes in is shown as a single bend at the lumbar spine."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     53
+    ],
+    [
+     1,
+     53
+    ]
+   ],
+   "range": "średnio 53% MVIC (inne badanie, wolne tempo: 15–34%)",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina biodro nogi przyciąganej i usztywnia kolano nogi podporowej. Średnio 53% MVIC, szczyty powyżej 100%. Średnia z 30 s na płaskim podłożu; krzywa płaska na poziomie średniej, bo badanie nie podaje przebiegu w cyklu.",
+    "en": "Flexes the hip of the incoming leg and stiffens the knee of the support leg. Mean 53% MVIC, peaks above 100%. Mean over 30 s on a flat floor; the curve is flat at the mean because the study gives no time course within the cycle."
+   },
+   "sources": [
+    "kjsb2021",
+    "pierce2017"
+   ]
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główny zginacz biodra przyciągający kolano pod klatkę; leży głęboko i nie był mierzony.",
+    "en": "Main hip flexor driving the knee to the chest; it lies deep and was not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     43
+    ],
+    [
+     1,
+     43
+    ]
+   ],
+   "range": "średnio 43% MVIC (inne badanie: 59–68%)",
+   "estimate": false,
+   "note": {
+    "pl": "Przeciwdziała skręcaniu i opadaniu miednicy, gdy jedna noga jest w powietrzu. Średnia z 30 s na płaskim podłożu; krzywa płaska na poziomie średniej, bo badanie nie podaje przebiegu w cyklu.",
+    "en": "Resists rotation and sagging of the pelvis while one leg is off the floor. Mean over 30 s on a flat floor; the curve is flat at the mean because the study gives no time course within the cycle."
+   },
+   "sources": [
+    "kjsb2021",
+    "pierce2017"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     28
+    ],
+    [
+     1,
+     28
+    ]
+   ],
+   "range": "średnio 25–28% MVIC, szczyt 65–72% (inne badanie: 31–33%)",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje miednicę i zaokrągla odcinek lędźwiowy przy przyciągnięciu kolana. Średnia z 30 s na płaskim podłożu; krzywa płaska na poziomie średniej, bo badanie nie podaje przebiegu w cyklu.",
+    "en": "Holds the pelvis and rounds the lumbar spine as the knee comes in. Mean over 30 s on a flat floor; the curve is flat at the mean because the study gives no time course within the cycle."
+   },
+   "sources": [
+    "kjsb2021",
+    "pierce2017"
+   ]
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     51
+    ],
+    [
+     1,
+     51
+    ]
+   ],
+   "range": "średnio 51% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Odbicie z przodostopia przy każdej zmianie nóg. Średnia z 30 s na płaskim podłożu; krzywa płaska na poziomie średniej, bo badanie nie podaje przebiegu w cyklu.",
+    "en": "Forefoot push-off at every leg switch. Mean over 30 s on a flat floor; the curve is flat at the mean because the study gives no time course within the cycle."
+   },
+   "sources": [
+    "kjsb2021"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     34
+    ],
+    [
+     1,
+     34
+    ]
+   ],
+   "range": "średnio 34% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina kolano nogi przyciąganej i prostuje biodro nogi wracającej w tył. Średnia z 30 s na płaskim podłożu; krzywa płaska na poziomie średniej, bo badanie nie podaje przebiegu w cyklu.",
+    "en": "Flexes the knee of the incoming leg and extends the hip of the leg going back. Mean over 30 s on a flat floor; the curve is flat at the mean because the study gives no time course within the cycle."
+   },
+   "sources": [
+    "kjsb2021"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy uda",
+    "en": "Biceps femoris"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     28
+    ],
+    [
+     1,
+     28
+    ]
+   ],
+   "range": "średnio 28% MVIC, szczyt 87%",
+   "estimate": false,
+   "note": {
+    "pl": "Współpracuje z mięśniami brzucha w usztywnieniu tułowia. Średnia z 30 s na płaskim podłożu; krzywa płaska na poziomie średniej, bo badanie nie podaje przebiegu w cyklu.",
+    "en": "Works with the abdominals to stiffen the trunk. Mean over 30 s on a flat floor; the curve is flat at the mean because the study gives no time course within the cycle."
+   },
+   "sources": [
+    "kjsb2021"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     20
+    ],
+    [
+     1,
+     20
+    ]
+   ],
+   "range": "średnio 20% MVIC, szczyt 93%",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje biodro nogi wracającej do podporu. Średnia z 30 s na płaskim podłożu; krzywa płaska na poziomie średniej, bo badanie nie podaje przebiegu w cyklu.",
+    "en": "Extends the hip of the leg returning to support. Mean over 30 s on a flat floor; the curve is flat at the mean because the study gives no time course within the cycle."
+   },
+   "sources": [
+    "kjsb2021"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle",
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle",
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują podpór na prostych rękach przez całe ćwiczenie; nie były mierzone.",
+    "en": "Hold the straight-arm support throughout; they were not measured."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Obręcz barkowa i ramiona (podpór)",
+    "en": "Shoulder girdle and arms (support)"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dociska łopatki do klatki piersiowej w podporze.",
+    "en": "Holds the shoulder blades against the rib cage in the support."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "kjsb2021",
+   "cite": "Park JH, Jung JH, Kim JG, Chae WS. The Effects of Different Surface Level on Muscle Activity of the Upper Body and Exercise Intensity during Mountain Climbing Exercise. Korean Journal of Sport Biomechanics 2021;31(1):72–78.",
+   "url": "https://doi.org/10.5103/KJSB.2021.31.1.72",
+   "evidence": "10 mężczyzn, 30 s wspinaczki górskiej na płaskim podłożu, średnia (szczyt) % MVIC: prosty brzucha górny 24,5 (64,8), dolny 27,8 (72,2), skośny zewnętrzny 43,2 (110,1), prostownik grzbietu 27,5 (86,8), pośladkowy wielki 20,0 (92,9), prosty uda 53,2 (249,7), dwugłowy uda 33,5 (135,5), brzuchaty łydki przyśrodkowy 50,5 (227,4)."
+  },
+  {
+   "id": "pierce2017",
+   "cite": "Pierce SE. Electromyographical comparison of the abdominal crunch to planks performed with and without a suspension trainer. Praca magisterska, California State University, Fresno, 2017.",
+   "url": "https://scholarworks.calstate.edu/downloads/k643b218d",
+   "evidence": "11 osób, wspinaczka górska na podłodze w wolnym tempie (2 s na nogę), średnie % MVIC: prosty brzucha 31,2–32,7, skośny zewnętrzny 59,0–68,1, prosty uda 14,9 (noga przyciągana) i 34,4 (noga podporowa)."
+  }
+ ]
+}

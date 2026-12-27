@@ -404,8 +404,8 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Utrzymuje neutralne ustawienie lędźwi i przeciwdziała skręceniu tułowia; w ptaku-psie ma największy względny udział wśród prostowników. Poniżej 50% MVIC według Ekstroma i in.",
-    "en": "Holds the lumbar spine neutral and resists trunk rotation; in the bird-dog it has the largest relative share among the extensors. Below 50% MVIC according to Ekstrom et al."
+    "pl": "Utrzymuje neutralne ustawienie lędźwi i przeciwdziała skręceniu tułowia; względny udział głębokiej części wielodzielnego jest w ptaku-psie większy niż w innych badanych ćwiczeniach wyprostnych. Poniżej 50% MVIC według Ekstroma i in.",
+    "en": "Holds the lumbar spine neutral and resists trunk rotation; the relative contribution of the deep multifidus is greater in the bird-dog than in the other extension exercises studied. Below 50% MVIC according to Ekstrom et al."
    },
    "sources": [
     "lawrence2026",
@@ -438,17 +438,16 @@
   },
   {
    "ids": [
-    "scapular_spinal_part_of_deltoid_muscle",
-    "acromial_part_of_deltoid_muscle",
-    "clavicular_part_of_deltoid_muscle"
+    "clavicular_part_of_deltoid_muscle",
+    "acromial_part_of_deltoid_muscle"
    ],
    "role": "synergist",
    "curve": null,
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Unosi lewe ramię w przód do poziomu i trzyma je przeciw grawitacji.",
-    "en": "Raises the left arm forward to horizontal and holds it against gravity."
+    "pl": "Części przednia i środkowa naramiennego unoszą lewe ramię w przód do poziomu i trzymają je przeciw grawitacji.",
+    "en": "The anterior and middle deltoid raise the left arm forward to horizontal and hold it against gravity."
    },
    "sources": [],
    "side": "l",
@@ -491,9 +490,7 @@
     "pl": "Po stronie podporowej trzyma miednicę poziomo nad kolanem.",
     "en": "On the support side it keeps the pelvis level over the knee."
    },
-   "sources": [
-    "ekstrom2007"
-   ],
+   "sources": [],
    "side": "l"
   },
   {
@@ -560,7 +557,7 @@
    "id": "lawrence2026",
    "cite": "Lawrence MA, Swanson BT, Silfies SP, Winchester JB. Activation of the deep lumbar multifidus during common rehabilitation and resistance exercises. J Electromyogr Kinesiol 2026;89:103179.",
    "url": "https://doi.org/10.1016/j.jelekin.2026.103179",
-   "evidence": "34 zdrowe osoby, elektrody igłowe (PMID 42320454): głęboka część wielodzielnego lędźwi aktywniejsza w odwrotnym wyproście niż w ptaku-psie (o 13,5% MVIC) i w prostowaniu tułowia (o 5,3% MVIC); w ptaku-psie największy względny udział głębokiego wielodzielnego; aktywność większa w fazie koncentrycznej i izometrycznej niż w ekscentrycznej."
+   "evidence": "34 zdrowe osoby, elektrody igłowe (PMID 42320454): głęboka część wielodzielnego lędźwi aktywniejsza w odwrotnym wyproście niż w ptaku-psie (o 13,5% MVIC), mostku biodrowym (o 14,3% MVIC) i w prostowaniu tułowia (o 5,3% MVIC); względny udział głębokiego wielodzielnego największy w ptaku-psie oraz większy w fazie izometrycznej i koncentrycznej niż w ekscentrycznej. Streszczenie podaje tylko różnice, bez wartości bezwzględnych."
   },
   {
    "id": "calatayud2019",

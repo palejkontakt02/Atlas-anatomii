@@ -441,23 +441,23 @@
     ],
     [
      0.25,
-     49
+     34
     ],
     [
      0.45,
-     82
+     57
     ],
     [
      0.54,
-     91
+     77
     ],
     [
      0.64,
-     100
+     97
     ],
     [
      0.78,
-     80
+     78
     ],
     [
      0.9,
@@ -468,11 +468,11 @@
      0
     ]
    ],
-   "range": "57–167% MVIC (krzywa obcięta do 100)",
+   "range": "57–97% MVIC (część dolna); część górna 107–167%",
    "estimate": false,
    "note": {
-    "pl": "Pośladkowy wielki nogi podporowej prostuje biodro i trzyma miednicę poziomo. Źródło podaje 97–167% MVIC w fazie wyprostu (część dolna i górna) oraz 57–107% przy opuszczaniu; krzywa jest obcięta do 100. Badanie: hantla ok. 27 kg, powtórzenia z maksymalną szybkością, stąd bardzo wysokie wartości.",
-    "en": "Gluteus maximus of the stance leg extends the hip and keeps the pelvis level. The source reports 97–167% MVIC in the ascent (inferior and superior parts) and 57–107% while lowering; the curve is capped at 100. Study: dumbbell of about 27 kg, repetitions at maximal speed, hence the very high values."
+    "pl": "Pośladkowy wielki nogi podporowej prostuje biodro i trzyma miednicę poziomo. Krzywa pokazuje część dolną mięśnia: 97% MVIC w fazie wyprostu, 57% przy opuszczaniu. Część górna osiąga w tym badaniu 167% i 107% MVIC, czyli więcej, niż mieści skala krzywej. Badanie: hantla ok. 27 kg, powtórzenia z maksymalną szybkością, stąd bardzo wysokie wartości.",
+    "en": "Gluteus maximus of the stance leg extends the hip and keeps the pelvis level. The curve shows the inferior part of the muscle: 97% MVIC in the ascent, 57% while lowering. The superior part reaches 167% and 107% MVIC in this study, more than the curve scale can show. Study: dumbbell of about 27 kg, repetitions at maximal speed, hence the very high values."
    },
    "sources": [
     "mo2023"
@@ -945,7 +945,7 @@
    "id": "martinfuentes2020",
    "cite": "Martín-Fuentes I, Oliva-Lozano JM, Muyor JM. Electromyographic activity in deadlift exercise and its variants. A systematic review. PLoS One 2020;15(2):e0229507.",
    "url": "https://doi.org/10.1371/journal.pone.0229507",
-   "evidence": "Tabela 2 przeglądu podaje za Escamilla i in. 2002 średnie % MVIC w martwym ciągu sumo (12RM): pośladkowy wielki 37±28, dwugłowy uda 29±19, półścięgnisty 31±23, obszerny boczny 48±24, obszerny przyśrodkowy 44±27, prosty uda 18±13; w klasycznym odpowiednio 35, 28, 27, 40, 36, 19."
+   "evidence": "Tabela 2 przeglądu podaje za Bourne i in. 2017 średnie % MVIC w jednonożnym martwym ciągu na prostych nogach (12RM): półścięgnisty ok. 62 koncentrycznie i ok. 27 ekscentrycznie, dwugłowy uda ok. 50 i ok. 26."
   }
  ]
 }

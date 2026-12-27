@@ -241,9 +241,7 @@
   },
   {
    "ids": [
-    "sternocostal_head_of_pectoralis_major_muscle",
-    "clavicular_head_of_pectoralis_major_muscle",
-    "abdominal_part_of_pectoralis_major_muscle"
+    "sternocostal_head_of_pectoralis_major_muscle"
    ],
    "role": "synergist",
    "side": "r",
@@ -299,8 +297,28 @@
     "myers2005"
    ],
    "label": {
-    "pl": "Mięsień piersiowy większy",
-    "en": "Pectoralis major"
+    "pl": "Mięsień piersiowy większy (część mostkowo-żebrowa)",
+    "en": "Pectoralis major (sternocostal part)"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "side": "r",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pozostałe części piersiowego większego także rotują ramię do wewnątrz. W badaniu z gumą mierzono tylko część mostkową, więc bez wartości % MVIC.",
+    "en": "The other parts of pectoralis major also rotate the arm inward. The tubing study measured only the sternal part, so no % MVIC values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień piersiowy większy (część obojczykowa i brzuszna)",
+    "en": "Pectoralis major (clavicular and abdominal parts)"
    }
   },
   {
@@ -605,11 +623,11 @@
      0
     ]
    ],
-   "range": "32% MVIC (guma, średnia)",
+   "range": "32% MVIC (guma, średnia; SD 51)",
    "estimate": false,
    "note": {
-    "pl": "Rotator zewnętrzny: współskurcz centruje głowę kości ramiennej i hamuje ruch.",
-    "en": "External rotator: its co-contraction centres the humeral head and brakes the movement."
+    "pl": "Rotator zewnętrzny: współskurcz centruje głowę kości ramiennej i hamuje ruch. Średnia z bardzo dużym rozrzutem między osobami (SD 51).",
+    "en": "External rotator: its co-contraction centres the humeral head and brakes the movement. A mean with a very wide spread between subjects (SD 51)."
    },
    "sources": [
     "myers2005"

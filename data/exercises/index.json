@@ -1,21 +1,273 @@
 [
  {
+  "id": "arnoldki",
+  "name": {
+   "pl": "Wyciskanie Arnolda",
+   "en": "Arnold press"
+  },
+  "category": "barki",
+  "measured": false
+ },
+ {
+  "id": "bieg_w_miejscu_kolana_wysoko",
+  "name": {
+   "pl": "Bieg w miejscu z wysokim unoszeniem kolan",
+   "en": "High knees"
+  },
+  "category": "cale_cialo",
+  "measured": false
+ },
+ {
+  "id": "burpee",
+  "name": {
+   "pl": "Burpee",
+   "en": "Burpee"
+  },
+  "category": "cale_cialo",
+  "measured": false
+ },
+ {
+  "id": "deska",
+  "name": {
+   "pl": "Deska na przedramionach",
+   "en": "Forearm plank"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
   "id": "deska_bokiem",
   "name": {
    "pl": "Deska bokiem",
    "en": "Side plank"
   },
   "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "dipy_na_poreczach",
+  "name": {
+   "pl": "Pompki na poręczach",
+   "en": "Parallel bar dips"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "dzien_dobry",
+  "name": {
+   "pl": "Skłon ze sztangą (dzień dobry)",
+   "en": "Good morning"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "hip_thrust",
+  "name": {
+   "pl": "Wypychanie bioder ze sztangą (barki na ławce)",
+   "en": "Barbell hip thrust"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "kobra",
+  "name": {
+   "pl": "Wyprost tułowia w leżeniu przodem (kobra, McKenzie)",
+   "en": "Prone press-up"
+  },
+  "category": "mobilnosc",
+  "measured": true
+ },
+ {
+  "id": "koci_grzbiet",
+  "name": {
+   "pl": "Koci grzbiet",
+   "en": "Cat-cow"
+  },
+  "category": "mobilnosc",
+  "measured": false
+ },
+ {
+  "id": "krzeselko_przy_scianie",
+  "name": {
+   "pl": "Krzesełko przy ścianie",
+   "en": "Wall sit"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "martwy_ciag",
+  "name": {
+   "pl": "Martwy ciąg klasyczny",
+   "en": "Conventional deadlift"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "martwy_ciag_na_jednej_nodze",
+  "name": {
+   "pl": "Martwy ciąg na jednej nodze",
+   "en": "Single-leg Romanian deadlift"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "martwy_ciag_rumunski",
+  "name": {
+   "pl": "Martwy ciąg rumuński",
+   "en": "Romanian deadlift"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "martwy_ciag_sumo",
+  "name": {
+   "pl": "Martwy ciąg sumo",
+   "en": "Sumo deadlift"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "martwy_robak",
+  "name": {
+   "pl": "Martwy robak",
+   "en": "Dead bug"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "mostek_biodrowy",
+  "name": {
+   "pl": "Mostek biodrowy",
+   "en": "Glute bridge"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "mostek_biodrowy_jednonoz",
+  "name": {
+   "pl": "Mostek biodrowy na jednej nodze",
+   "en": "Single-leg glute bridge"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "muszelka",
+  "name": {
+   "pl": "Muszelka w leżeniu bokiem",
+   "en": "Clamshell"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "odwodzenie_nogi_lezac_bokiem",
+  "name": {
+   "pl": "Odwodzenie nogi w leżeniu bokiem",
+   "en": "Side-lying hip abduction"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "odwodzenie_nogi_stojac",
+  "name": {
+   "pl": "Odwodzenie nogi w staniu",
+   "en": "Standing hip abduction"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "odwodzenie_w_kleku",
+  "name": {
+   "pl": "Odwodzenie uda w klęku podpartym",
+   "en": "Fire hydrant"
+  },
+  "category": "posladki",
+  "measured": false
+ },
+ {
+  "id": "odwrotne_rozpietki",
+  "name": {
+   "pl": "Odwrotne rozpiętki w opadzie",
+   "en": "Reverse fly"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "pajacyki",
+  "name": {
+   "pl": "Pajacyki",
+   "en": "Jumping jack"
+  },
+  "category": "cale_cialo",
+  "measured": false
+ },
+ {
+  "id": "pies_z_glowa_w_dol",
+  "name": {
+   "pl": "Pies z głową w dół",
+   "en": "Downward dog"
+  },
+  "category": "mobilnosc",
+  "measured": true
+ },
+ {
+  "id": "plywanie_na_sucho",
+  "name": {
+   "pl": "Naprzemienne unoszenie ręki i nogi leżąc przodem",
+   "en": "Prone swimmers"
+  },
+  "category": "plecy",
   "measured": false
  },
  {
   "id": "podciaganie",
   "name": {
-   "pl": "Podciąganie na drążku",
+   "pl": "Podciąganie nachwytem",
    "en": "Pull-up"
   },
   "category": "plecy",
-  "measured": false
+  "measured": true
+ },
+ {
+  "id": "podciaganie_neutralne",
+  "name": {
+   "pl": "Podciąganie chwytem neutralnym",
+   "en": "Neutral-grip pull-up"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "podciaganie_podchwytem",
+  "name": {
+   "pl": "Podciąganie podchwytem",
+   "en": "Chin-up"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "podciaganie_sztangi_do_brody",
+  "name": {
+   "pl": "Podciąganie sztangi wzdłuż tułowia",
+   "en": "Upright row"
+  },
+  "category": "barki",
+  "measured": true
  },
  {
   "id": "pompka",
@@ -24,6 +276,150 @@
    "en": "Push-up"
   },
   "category": "klatka",
+  "measured": true
+ },
+ {
+  "id": "pompka_na_kolanach",
+  "name": {
+   "pl": "Pompka na kolanach",
+   "en": "Knee push-up"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "pompka_nogi_wyzej",
+  "name": {
+   "pl": "Pompka z nogami na podwyższeniu",
+   "en": "Decline push-up"
+  },
+  "category": "klatka",
+  "measured": true
+ },
+ {
+  "id": "pompka_rece_wyzej",
+  "name": {
+   "pl": "Pompka z rękami na ławce",
+   "en": "Incline push-up"
+  },
+  "category": "klatka",
+  "measured": true
+ },
+ {
+  "id": "pompka_szeroka",
+  "name": {
+   "pl": "Pompka szeroka",
+   "en": "Wide push-up"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "pompka_w_scyzoryku",
+  "name": {
+   "pl": "Pompka w pozycji scyzoryka",
+   "en": "Pike push-up"
+  },
+  "category": "barki",
+  "measured": false
+ },
+ {
+  "id": "pompka_waska",
+  "name": {
+   "pl": "Pompka wąska (diamentowa)",
+   "en": "Diamond push-up"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "pompki_w_podporze_tylem",
+  "name": {
+   "pl": "Pompki w podporze tyłem na ławce",
+   "en": "Bench dips"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "pozycja_dziecka",
+  "name": {
+   "pl": "Pozycja dziecka",
+   "en": "Child’s pose"
+  },
+  "category": "mobilnosc",
+  "measured": false
+ },
+ {
+  "id": "prostowanie_hantla_zza_glowy",
+  "name": {
+   "pl": "Prostowanie ramion z hantlem zza głowy",
+   "en": "Overhead triceps extension"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "prostowanie_kolan_siedzac",
+  "name": {
+   "pl": "Prostowanie kolan siedząc",
+   "en": "Leg extension"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "prostowanie_nadgarstkow",
+  "name": {
+   "pl": "Prostowanie nadgarstków siedząc",
+   "en": "Reverse wrist curl"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "prostowanie_ramienia_w_opadzie",
+  "name": {
+   "pl": "Prostowanie ramienia w opadzie",
+   "en": "Triceps kickback"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "prostowanie_ramion_na_wyciagu",
+  "name": {
+   "pl": "Prostowanie ramion na wyciągu",
+   "en": "Triceps pushdown"
+  },
+  "category": "ramiona",
+  "measured": true
+ },
+ {
+  "id": "prostowanie_tulowia_na_lawce",
+  "name": {
+   "pl": "Prostowanie tułowia na ławce rzymskiej",
+   "en": "Back extension"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "przyciaganie_do_twarzy",
+  "name": {
+   "pl": "Przyciąganie liny do twarzy",
+   "en": "Face pull"
+  },
+  "category": "plecy",
+  "measured": false
+ },
+ {
+  "id": "przyciaganie_kolana_do_klatki",
+  "name": {
+   "pl": "Przyciąganie kolana do klatki w leżeniu",
+   "en": "Knee-to-chest stretch"
+  },
+  "category": "mobilnosc",
   "measured": false
  },
  {
@@ -36,30 +432,660 @@
   "measured": true
  },
  {
+  "id": "przysiad_bulgarski",
+  "name": {
+   "pl": "Przysiad bułgarski (tylna stopa na ławce)",
+   "en": "Bulgarian split squat"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "przysiad_goblet",
+  "name": {
+   "pl": "Przysiad goblet z kettlebell",
+   "en": "Goblet squat"
+  },
+  "category": "nogi",
+  "measured": false
+ },
+ {
+  "id": "przysiad_na_jednej_nodze",
+  "name": {
+   "pl": "Przysiad na jednej nodze (pistolet)",
+   "en": "Pistol squat"
+  },
+  "category": "nogi",
+  "measured": false
+ },
+ {
+  "id": "przysiad_przedni",
+  "name": {
+   "pl": "Przysiad przedni ze sztangą",
+   "en": "Front squat"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "przysiad_sumo",
+  "name": {
+   "pl": "Przysiad sumo",
+   "en": "Sumo squat"
+  },
+  "category": "nogi",
+  "measured": false
+ },
+ {
+  "id": "przysiad_z_wyskokiem",
+  "name": {
+   "pl": "Przysiad z wyskokiem",
+   "en": "Jump squat"
+  },
+  "category": "cale_cialo",
+  "measured": false
+ },
+ {
+  "id": "przysiad_ze_sztanga",
+  "name": {
+   "pl": "Przysiad ze sztangą na plecach",
+   "en": "Barbell back squat"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "przywodzenie_nogi_lezac_bokiem",
+  "name": {
+   "pl": "Przywodzenie nogi w leżeniu bokiem",
+   "en": "Side-lying hip adduction"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "ptak_pies",
+  "name": {
+   "pl": "Ptak-pies",
+   "en": "Bird-dog"
+  },
+  "category": "plecy",
+  "measured": false
+ },
+ {
+  "id": "pullover_z_hantlem",
+  "name": {
+   "pl": "Przenoszenie hantla za głowę leżąc",
+   "en": "Dumbbell pullover"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "rotacja_wewnetrzna_guma",
+  "name": {
+   "pl": "Rotacja wewnętrzna barku z gumą",
+   "en": "Banded internal rotation"
+  },
+  "category": "barki",
+  "measured": true
+ },
+ {
+  "id": "rotacja_zewnetrzna_guma",
+  "name": {
+   "pl": "Rotacja zewnętrzna barku z gumą",
+   "en": "Banded external rotation"
+  },
+  "category": "barki",
+  "measured": true
+ },
+ {
+  "id": "rotacja_zewnetrzna_lezac_bokiem",
+  "name": {
+   "pl": "Rotacja zewnętrzna w leżeniu bokiem",
+   "en": "Side-lying external rotation"
+  },
+  "category": "barki",
+  "measured": true
+ },
+ {
+  "id": "rowerek",
+  "name": {
+   "pl": "Rowerek",
+   "en": "Bicycle crunch"
+  },
+  "category": "brzuch",
+  "measured": false
+ },
+ {
+  "id": "rozciaganie_gumy",
+  "name": {
+   "pl": "Rozciąganie gumy przed klatką",
+   "en": "Band pull-apart"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "rozciaganie_lydki_przy_scianie",
+  "name": {
+   "pl": "Rozciąganie łydki w wykroku",
+   "en": "Standing calf stretch"
+  },
+  "category": "mobilnosc",
+  "measured": false
+ },
+ {
+  "id": "rozciaganie_zginaczy_bioder",
+  "name": {
+   "pl": "Rozciąganie zginaczy bioder w klęku",
+   "en": "Kneeling hip flexor stretch"
+  },
+  "category": "mobilnosc",
+  "measured": false
+ },
+ {
+  "id": "rozpietki_lezac",
+  "name": {
+   "pl": "Rozpiętki z hantlami leżąc",
+   "en": "Dumbbell fly"
+  },
+  "category": "klatka",
+  "measured": true
+ },
+ {
+  "id": "sciaganie_drazka",
+  "name": {
+   "pl": "Ściąganie drążka wyciągu do klatki",
+   "en": "Lat pulldown"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "sciaganie_prostymi_rekami",
+  "name": {
+   "pl": "Ściąganie drążka prostymi rękami",
+   "en": "Straight-arm pulldown"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "scyzoryk",
+  "name": {
+   "pl": "Scyzoryk",
+   "en": "V-up"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "sklon_boczny_szyi",
+  "name": {
+   "pl": "Skłon boczny szyi",
+   "en": "Neck side bend"
+  },
+  "category": "mobilnosc",
+  "measured": true
+ },
+ {
+  "id": "sklon_w_przod",
+  "name": {
+   "pl": "Skłon w przód",
+   "en": "Standing forward fold"
+  },
+  "category": "mobilnosc",
+  "measured": true
+ },
+ {
+  "id": "sklony_boczne_z_hantlem",
+  "name": {
+   "pl": "Skłony boczne z hantlem",
+   "en": "Dumbbell side bend"
+  },
+  "category": "brzuch",
+  "measured": false
+ },
+ {
+  "id": "sklony_z_lezenia",
+  "name": {
+   "pl": "Skłony tułowia z leżenia",
+   "en": "Sit-up"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "skret_tulowia_lezac",
+  "name": {
+   "pl": "Skręt tułowia w leżeniu tyłem",
+   "en": "Supine trunk rotation"
+  },
+  "category": "mobilnosc",
+  "measured": false
+ },
+ {
+  "id": "skrety_rosyjskie",
+  "name": {
+   "pl": "Skręty rosyjskie",
+   "en": "Russian twist"
+  },
+  "category": "brzuch",
+  "measured": false
+ },
+ {
+  "id": "slizg_piety",
+  "name": {
+   "pl": "Zginanie kolana ślizgiem pięty w leżeniu",
+   "en": "Heel slide"
+  },
+  "category": "mobilnosc",
+  "measured": false
+ },
+ {
+  "id": "spiecia_brzucha",
+  "name": {
+   "pl": "Spięcia brzucha",
+   "en": "Crunch"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "stanie_na_jednej_nodze",
+  "name": {
+   "pl": "Stanie na jednej nodze",
+   "en": "Single-leg stance"
+  },
+  "category": "mobilnosc",
+  "measured": true
+ },
+ {
+  "id": "superman",
+  "name": {
+   "pl": "Prostowanie tułowia w leżeniu przodem",
+   "en": "Superman"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "swing_kettlebell",
+  "name": {
+   "pl": "Zamach kettlebell",
+   "en": "Kettlebell swing"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "thruster",
+  "name": {
+   "pl": "Przysiad z wyciśnięciem sztangi",
+   "en": "Thruster"
+  },
+  "category": "cale_cialo",
+  "measured": false
+ },
+ {
+  "id": "uginanie_kolan_lezac",
+  "name": {
+   "pl": "Uginanie kolan leżąc przodem",
+   "en": "Prone leg curl"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "uginanie_mlotkowe",
+  "name": {
+   "pl": "Uginanie młotkowe",
+   "en": "Hammer curl"
+  },
+  "category": "ramiona",
+  "measured": true
+ },
+ {
+  "id": "uginanie_nachwytem",
+  "name": {
+   "pl": "Uginanie ramion nachwytem",
+   "en": "Reverse curl"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "uginanie_nadgarstkow",
+  "name": {
+   "pl": "Uginanie nadgarstków siedząc",
+   "en": "Wrist curl"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "uginanie_z_hantlami",
+  "name": {
+   "pl": "Uginanie ramion z hantlami z supinacją",
+   "en": "Dumbbell curl"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "uginanie_ze_sztanga",
+  "name": {
+   "pl": "Uginanie ramion ze sztangą",
+   "en": "Barbell curl"
+  },
+  "category": "ramiona",
+  "measured": true
+ },
+ {
+  "id": "unoszenie_kolan_w_zwisie",
+  "name": {
+   "pl": "Unoszenie kolan w zwisie",
+   "en": "Hanging knee raise"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "unoszenie_nog_lezac",
+  "name": {
+   "pl": "Unoszenie nóg w leżeniu",
+   "en": "Lying leg raise"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "unoszenie_nog_w_zwisie",
+  "name": {
+   "pl": "Unoszenie prostych nóg w zwisie",
+   "en": "Hanging leg raise"
+  },
+  "category": "brzuch",
+  "measured": true
+ },
+ {
+  "id": "unoszenie_palcow_stop",
+  "name": {
+   "pl": "Unoszenie palców stóp (piszczelowy przedni)",
+   "en": "Tibialis raise"
+  },
+  "category": "nogi",
+  "measured": false
+ },
+ {
+  "id": "unoszenie_prostej_nogi",
+  "name": {
+   "pl": "Unoszenie prostej nogi w leżeniu tyłem",
+   "en": "Straight leg raise"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "unoszenie_ramion_t",
+  "name": {
+   "pl": "Unoszenie ramion w T w leżeniu przodem",
+   "en": "Prone T raise"
+  },
+  "category": "plecy",
+  "measured": false
+ },
+ {
+  "id": "unoszenie_ramion_y",
+  "name": {
+   "pl": "Unoszenie ramion w Y w leżeniu przodem",
+   "en": "Prone Y raise"
+  },
+  "category": "plecy",
+  "measured": false
+ },
+ {
+  "id": "wahadlo_codmana",
+  "name": {
+   "pl": "Wahadło Codmana",
+   "en": "Codman pendulum"
+  },
+  "category": "barki",
+  "measured": true
+ },
+ {
+  "id": "wejscie_na_skrzynie",
+  "name": {
+   "pl": "Wejście na skrzynię",
+   "en": "Step-up"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "wioslowanie_hantlem",
+  "name": {
+   "pl": "Wiosłowanie hantlem jednorącz w opadzie",
+   "en": "One-arm dumbbell row"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "wioslowanie_pod_drazkiem",
+  "name": {
+   "pl": "Wiosłowanie pod drążkiem (australijskie)",
+   "en": "Inverted row"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "wioslowanie_siedzac",
+  "name": {
+   "pl": "Wiosłowanie siedząc na wyciągu",
+   "en": "Seated cable row"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "wioslowanie_sztanga",
+  "name": {
+   "pl": "Wiosłowanie sztangą w opadzie",
+   "en": "Bent-over barbell row"
+  },
+  "category": "plecy",
+  "measured": true
+ },
+ {
+  "id": "wspiecia_jednonoz_na_stopniu",
+  "name": {
+   "pl": "Wspięcia jednonóż na stopniu",
+   "en": "Single-leg calf raise on a step"
+  },
+  "category": "nogi",
+  "measured": false
+ },
+ {
+  "id": "wspiecia_na_palce",
+  "name": {
+   "pl": "Wspięcia na palce stojąc",
+   "en": "Standing calf raise"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "wspiecia_na_palce_siedzac",
+  "name": {
+   "pl": "Wspięcia na palce siedząc",
+   "en": "Seated calf raise"
+  },
+  "category": "nogi",
+  "measured": false
+ },
+ {
+  "id": "wspinaczka_gorska",
+  "name": {
+   "pl": "Wspinaczka górska",
+   "en": "Mountain climber"
+  },
+  "category": "cale_cialo",
+  "measured": true
+ },
+ {
+  "id": "wyciskanie_francuskie",
+  "name": {
+   "pl": "Wyciskanie francuskie leżąc",
+   "en": "Skull crusher"
+  },
+  "category": "ramiona",
+  "measured": false
+ },
+ {
+  "id": "wyciskanie_hantli_lezac",
+  "name": {
+   "pl": "Wyciskanie hantli leżąc",
+   "en": "Dumbbell bench press"
+  },
+  "category": "klatka",
+  "measured": false
+ },
+ {
+  "id": "wyciskanie_hantli_siedzac",
+  "name": {
+   "pl": "Wyciskanie hantli nad głowę siedząc",
+   "en": "Seated dumbbell shoulder press"
+  },
+  "category": "barki",
+  "measured": true
+ },
+ {
   "id": "wyciskanie_lezac",
   "name": {
    "pl": "Wyciskanie sztangi leżąc",
    "en": "Barbell bench press"
   },
   "category": "klatka",
+  "measured": true
+ },
+ {
+  "id": "wyciskanie_skos_dodatni",
+  "name": {
+   "pl": "Wyciskanie sztangi na skosie dodatnim",
+   "en": "Incline bench press"
+  },
+  "category": "klatka",
+  "measured": true
+ },
+ {
+  "id": "wyciskanie_wasko",
+  "name": {
+   "pl": "Wyciskanie sztangi wąsko leżąc",
+   "en": "Close-grip bench press"
+  },
+  "category": "ramiona",
+  "measured": true
+ },
+ {
+  "id": "wyciskanie_zolnierskie",
+  "name": {
+   "pl": "Wyciskanie żołnierskie sztangi stojąc",
+   "en": "Overhead press"
+  },
+  "category": "barki",
   "measured": false
  },
  {
   "id": "wykrok",
   "name": {
-   "pl": "Wykrok",
-   "en": "Lunge"
+   "pl": "Wykrok w przód",
+   "en": "Forward lunge"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "wykrok_boczny",
+  "name": {
+   "pl": "Wykrok boczny",
+   "en": "Lateral lunge"
+  },
+  "category": "nogi",
+  "measured": true
+ },
+ {
+  "id": "wykrok_w_tyl",
+  "name": {
+   "pl": "Wykrok w tył",
+   "en": "Reverse lunge"
   },
   "category": "nogi",
   "measured": false
  },
  {
+  "id": "wymach_nogi_w_tyl",
+  "name": {
+   "pl": "Wyprost biodra w staniu",
+   "en": "Standing hip extension"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "wyprost_biodra_lezac_przodem",
+  "name": {
+   "pl": "Wyprost biodra w leżeniu przodem",
+   "en": "Prone hip extension"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
+  "id": "wyprost_biodra_w_kleku",
+  "name": {
+   "pl": "Wyprost biodra w klęku podpartym",
+   "en": "Quadruped hip extension"
+  },
+  "category": "posladki",
+  "measured": true
+ },
+ {
   "id": "wznosy_bokiem",
   "name": {
    "pl": "Wznosy hantli bokiem",
-   "en": "Dumbbell lateral raise"
+   "en": "Lateral raise"
+  },
+  "category": "barki",
+  "measured": true
+ },
+ {
+  "id": "wznosy_w_plaszczyznie_lopatki",
+  "name": {
+   "pl": "Wznosy w płaszczyźnie łopatki",
+   "en": "Scaption"
+  },
+  "category": "barki",
+  "measured": true
+ },
+ {
+  "id": "wznosy_w_przod",
+  "name": {
+   "pl": "Wznosy hantli w przód",
+   "en": "Front raise"
   },
   "category": "barki",
   "measured": false
+ },
+ {
+  "id": "zejscie_ze_stopnia",
+  "name": {
+   "pl": "Zejście ze stopnia (kontrola ekscentryczna)",
+   "en": "Step-down"
+  },
+  "category": "nogi",
+  "measured": true
  }
 ]

@@ -244,6 +244,203 @@
    ]
   ]
  },
- "muscles": [],
- "sources": []
+ "anglesNote": {
+  "pl": "Kąty dobrano geometrycznie: tułów pochylony ok. 68°, ramię wzdłuż tułowia, łokieć od ok. 92° do pełnego wyprostu.",
+  "en": "Angles were set geometrically: trunk inclined about 68°, upper arm along the trunk, elbow from about 92° to full extension."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć przeciw ciężarowi hantla; opór jest największy przy wyprostowanym łokciu, gdy przedramię jest poziomo. Głowa długa pracuje w skróceniu, bo ramię jest cofnięte. W badaniu Boehler 87 w skali względnej do pompki diamentowej (głowa długa 88, boczna 87), brak % MVIC.",
+    "en": "Extends the elbow against the dumbbell; resistance is greatest with the elbow straight, when the forearm is horizontal. The long head works shortened because the arm is held back. In Boehler's study 87 relative to the triangle push-up (long head 88, lateral 87), no % MVIC."
+   },
+   "sources": [
+    "boehler2011"
+   ],
+   "side": "r",
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "anconeus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga w końcowym wyproście łokcia i stabilizuje staw.",
+    "en": "Assists terminal elbow extension and stabilises the joint."
+   },
+   "sources": [],
+   "side": "r"
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle",
+    "latissimus_dorsi_muscle",
+    "teres_major_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają ramię cofnięte wzdłuż tułowia przez całe powtórzenie, żeby ruch odbywał się tylko w łokciu.",
+    "en": "Hold the upper arm back along the trunk throughout the repetition so that only the elbow moves."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Tylna część naramiennego, najszerszy grzbietu i obły większy",
+    "en": "Posterior deltoid, latissimus dorsi and teres major"
+   }
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle",
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przyciągają łopatkę do kręgosłupa i dają ramieniu stabilną podstawę.",
+    "en": "Retract the scapula and give the arm a stable base."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Równoległoboczne i środkowa część czworobocznego",
+    "en": "Rhomboids and middle trapezius"
+   }
+  },
+  {
+   "ids": [
+    "extensor_carpi_radialis_longus",
+    "extensor_carpi_radialis_brevis",
+    "humeral_head_of_extensor_carpi_ulnaris",
+    "ulnar_head_of_extensor_carpi_ulnaris",
+    "extensor_digitorum",
+    "flexor_digitorum_profundus"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają hantel i ustawiają nadgarstek w chwycie neutralnym.",
+    "en": "Grip the dumbbell and keep the wrist in a neutral grip."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Mięśnie przedramienia",
+    "en": "Forearm muscles"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik grzbietu utrzymuje pochylony, prosty tułów.",
+    "en": "Erector spinae holds the inclined, straight trunk."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki bioder utrzymują opad tułowia.",
+    "en": "Hip extensors hold the bent-over position."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy wielki i kulszowo-goleniowe",
+    "en": "Gluteus maximus and hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie skośne nie pozwalają tułowiowi skręcić się w stronę ręki z hantlem.",
+    "en": "The obliques keep the trunk from rotating towards the arm holding the dumbbell."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie skośne brzucha",
+    "en": "Abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze łokcia rozluźniają się przy prostowaniu.",
+    "en": "Elbow flexors relax during extension."
+   },
+   "sources": [],
+   "side": "r",
+   "label": {
+    "pl": "Zginacze łokcia",
+    "en": "Elbow flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "boehler2011",
+   "cite": "Boehler B. Electromyographic analysis of the triceps brachii muscle during a variety of triceps exercises. Praca magisterska, University of Wisconsin–La Crosse, 2011 (promotor J. Porcari; badanie dla ACE).",
+   "url": "https://minds.wisc.edu/items/4876923b-3a14-47c3-9a69-decf731bd027",
+   "evidence": "15 kobiet, 70% 1RM (pompki i podpór tyłem z masą ciała), średnie EMG głowy długiej i bocznej w odniesieniu do pompki diamentowej = 100: prostowanie w opadzie 87, pompki w podporze tyłem 87, prostowanie zza głowy 76, wyciąg z liną 74, wyciąg z drążkiem 67 (długa 75, boczna 59), wyciskanie francuskie 62 (długa 70, boczna 55), wyciskanie wąsko 62. Wartości względne, nie % MVIC."
+  }
+ ]
 }

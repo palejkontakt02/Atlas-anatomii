@@ -200,49 +200,12 @@
     "scapular_spinal_part_of_deltoid_muscle"
    ],
    "role": "main",
-   "curve": [
-    [
-     0,
-     0
-    ],
-    [
-     0.1,
-     0
-    ],
-    [
-     0.275,
-     53
-    ],
-    [
-     0.45,
-     83
-    ],
-    [
-     0.5,
-     88
-    ],
-    [
-     0.55,
-     83
-    ],
-    [
-     0.7250000000000001,
-     40
-    ],
-    [
-     0.9,
-     9
-    ],
-    [
-     1,
-     0
-    ]
-   ],
-   "range": "87–88% MVIC (szczyt)",
-   "estimate": false,
+   "curve": null,
+   "range": null,
+   "estimate": true,
    "note": {
-    "pl": "Część tylna naramiennego odwodzi poziomo ramię. Badano bliski wariant: odwiedzenie poziome przy 100° z pełną rotacją zewnętrzną, wartości szczytowe z elektrod domięśniowych; streszczenie nie podaje obciążenia, bez ciężaru aktywność może być niższa.",
-    "en": "The posterior deltoid horizontally abducts the arm. A close variant was studied: horizontal abduction at 100° with full external rotation, peak values from fine-wire electrodes; the abstract does not state the load, without weight the activity may be lower."
+    "pl": "Część tylna naramiennego odwodzi poziomo ramię. W odwiedzeniu poziomym w leżeniu przodem przy 100° z rotacją zewnętrzną Reinold i in. zmierzyli w niej najwyższą aktywność spośród badanych ćwiczeń (87–88% MVIC, elektrody domięśniowe). Liczb nie przeniesiono na krzywą, bo w badaniu z 2007 r. ćwiczenie wykonywano z hantlem dobranym na 10 powtórzeń (średnio 1,5 kg), a tu ruch jest bez obciążenia.",
+    "en": "The posterior deltoid horizontally abducts the arm. In prone horizontal abduction at 100° with external rotation Reinold et al. recorded its highest activity among the exercises studied (87–88% MVIC, fine-wire electrodes). The numbers are not put on a curve because in the 2007 study the exercise was done with a 10-repetition-maximum dumbbell (1.5 kg on average), while here the movement is unloaded."
    },
    "sources": [
     "reinold2004",
@@ -289,49 +252,12 @@
     "acromial_part_of_deltoid_muscle"
    ],
    "role": "synergist",
-   "curve": [
-    [
-     0,
-     0
-    ],
-    [
-     0.1,
-     0
-    ],
-    [
-     0.275,
-     52
-    ],
-    [
-     0.45,
-     82
-    ],
-    [
-     0.5,
-     87
-    ],
-    [
-     0.55,
-     82
-    ],
-    [
-     0.7250000000000001,
-     39
-    ],
-    [
-     0.9,
-     9
-    ],
-    [
-     1,
-     0
-    ]
-   ],
-   "range": "63–87% MVIC (szczyt)",
-   "estimate": false,
+   "curve": null,
+   "range": null,
+   "estimate": true,
    "note": {
-    "pl": "Część środkowa naramiennego trzyma ramię w odwiedzeniu. Badano bliski wariant: odwiedzenie poziome przy 100° z pełną rotacją zewnętrzną, wartości szczytowe z elektrod domięśniowych; streszczenie nie podaje obciążenia, bez ciężaru aktywność może być niższa.",
-    "en": "The middle deltoid holds the arm abducted. A close variant was studied: horizontal abduction at 100° with full external rotation, peak values from fine-wire electrodes; the abstract does not state the load, without weight the activity may be lower."
+    "pl": "Część środkowa naramiennego trzyma ramię w odwiedzeniu. W odwiedzeniu poziomym w leżeniu przodem przy 100° z rotacją zewnętrzną Reinold i in. podają 63–87% MVIC (elektrody domięśniowe). Liczb nie przeniesiono na krzywą, bo w badaniu z 2007 r. ćwiczenie wykonywano z hantlem dobranym na 10 powtórzeń (średnio 1,5 kg), a tu ruch jest bez obciążenia.",
+    "en": "The middle deltoid holds the arm abducted. For prone horizontal abduction at 100° with external rotation Reinold et al. report 63–87% MVIC (fine-wire electrodes). The numbers are not put on a curve because in the 2007 study the exercise was done with a 10-repetition-maximum dumbbell (1.5 kg on average), while here the movement is unloaded."
    },
    "sources": [
     "reinold2004",
@@ -343,49 +269,12 @@
     "supraspinatus_muscle"
    ],
    "role": "synergist",
-   "curve": [
-    [
-     0,
-     0
-    ],
-    [
-     0.1,
-     0
-    ],
-    [
-     0.275,
-     49
-    ],
-    [
-     0.45,
-     77
-    ],
-    [
-     0.5,
-     82
-    ],
-    [
-     0.55,
-     77
-    ],
-    [
-     0.7250000000000001,
-     37
-    ],
-    [
-     0.9,
-     8
-    ],
-    [
-     1,
-     0
-    ]
-   ],
-   "range": "82% MVIC (szczyt)",
-   "estimate": false,
+   "curve": null,
+   "range": null,
+   "estimate": true,
    "note": {
-    "pl": "Centruje głowę kości ramiennej i wspomaga odwiedzenie. Badano bliski wariant: odwiedzenie poziome przy 100° z pełną rotacją zewnętrzną, wartości szczytowe z elektrod domięśniowych; streszczenie nie podaje obciążenia, bez ciężaru aktywność może być niższa.",
-    "en": "Centres the humeral head and assists abduction. A close variant was studied: horizontal abduction at 100° with full external rotation, peak values from fine-wire electrodes; the abstract does not state the load, without weight the activity may be lower."
+    "pl": "Centruje głowę kości ramiennej i wspomaga odwiedzenie. W odwiedzeniu poziomym w leżeniu przodem przy 100° z rotacją zewnętrzną Reinold i in. podają 82% MVIC w szczycie (2004) i 62–67% MVIC we wszystkich trzech ćwiczeniach z 2007 r. Liczb nie przeniesiono na krzywą, bo w badaniu z 2007 r. ćwiczenie wykonywano z hantlem dobranym na 10 powtórzeń (średnio 1,5 kg), a tu ruch jest bez obciążenia.",
+    "en": "Centres the humeral head and assists abduction. For prone horizontal abduction at 100° with external rotation Reinold et al. report a peak of 82% MVIC (2004) and 62–67% MVIC across all three exercises of the 2007 study. The numbers are not put on a curve because in the 2007 study the exercise was done with a 10-repetition-maximum dumbbell (1.5 kg on average), while here the movement is unloaded."
    },
    "sources": [
     "reinold2004",
@@ -471,13 +360,13 @@
    "id": "reinold2004",
    "cite": "Reinold MM, Wilk KE, Fleisig GS, Zheng N, Barrentine SW, Chmielewski T, Cody RC, Jameson GG, Andrews JR. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther 2004;34(7):385-394.",
    "url": "https://doi.org/10.2519/jospt.2004.34.7.385",
-   "evidence": "10 zdrowych osób, elektrody domięśniowe, szczyt % MVIC (PMID 15296366): odwiedzenie poziome w leżeniu przodem przy 100° odwiedzenia z pełną rotacją zewnętrzną dało najwyższą aktywność nadgrzebieniowego (82%), części środkowej naramiennego (87%) i części tylnej naramiennego (88%)."
+   "evidence": "10 zdrowych osób, elektrody domięśniowe, szczyt % MVIC (PMID 15296366): odwiedzenie poziome w leżeniu przodem przy 100° odwiedzenia z pełną rotacją zewnętrzną dało najwyższą aktywność nadgrzebieniowego (82%), części środkowej naramiennego (87%) i części tylnej naramiennego (88%); streszczenie nie podaje obciążenia."
   },
   {
    "id": "reinold2007",
    "cite": "Reinold MM, Macrina LC, Wilk KE, Fleisig GS, Dun S, Barrentine SW, Ellerbusch MT, Andrews JR. Electromyographic analysis of the supraspinatus and deltoid muscles during 3 common rehabilitation exercises. J Athl Train 2007;42(4):464-469.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/18174934/",
-   "evidence": "22 zdrowe osoby, elektrody domięśniowe: odwiedzenie poziome w leżeniu przodem przy 100° z rotacją zewnętrzną (prone full can) dało 63 ± 31% MVIC w części środkowej i 87 ± 53% MVIC w części tylnej naramiennego; aktywność nadgrzebieniowego nie różniła się między trzema ćwiczeniami."
+   "evidence": "22 zdrowe osoby, elektrody domięśniowe, hantel dobrany na 10 powtórzeń (w leżeniu przodem średnio 1,53 ± 0,53 kg): odwiedzenie poziome w leżeniu przodem przy 100° z rotacją zewnętrzną (prone full can) dało 63 ± 31% MVIC w części środkowej i 87 ± 53% MVIC w części tylnej naramiennego; aktywność nadgrzebieniowego (62–67% MVIC) nie różniła się między trzema ćwiczeniami."
   },
   {
    "id": "ekstrom2003",

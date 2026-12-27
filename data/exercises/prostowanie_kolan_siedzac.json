@@ -261,7 +261,7 @@
    },
    "sources": [
     "jakobsen2012",
-    "pmc7919354"
+    "stien2021"
    ]
   },
   {
@@ -327,7 +327,7 @@
    },
    "sources": [
     "jakobsen2012",
-    "pmc7919354"
+    "stien2021"
    ]
   },
   {
@@ -393,7 +393,7 @@
    },
    "sources": [
     "jakobsen2012",
-    "pmc7919354"
+    "stien2021"
    ]
   },
   {
@@ -559,10 +559,12 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Antagonista: lekki współskurcz chroniący kolano pod koniec wyprostu. Brak liczb w otwartych źródłach.",
-    "en": "Antagonist: light co-contraction protecting the knee near full extension. No numbers in the sources opened."
+    "pl": "Antagonista: lekki współskurcz chroniący kolano. W badaniu szczyt dwugłowego uda ok. 17% MVIC, półścięgnistego ok. 7% (faza koncentryczna); pozostałych głów nie mierzono, dlatego bez krzywej.",
+    "en": "Antagonist: light co-contraction protecting the knee. In the study biceps femoris peaked at about 17% MVIC and semitendinosus at about 7% (concentric phase); the other heads were not recorded, hence no curve."
    },
-   "sources": [],
+   "sources": [
+    "jakobsen2012"
+   ],
    "label": {
     "pl": "Mięśnie kulszowo-goleniowe",
     "en": "Hamstrings"
@@ -580,10 +582,12 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Mięśnie brzucha trzymają tułów przy oparciu, gdy prosty uda ciągnie miednicę w przód.",
-    "en": "Abdominal muscles hold the trunk against the backrest while rectus femoris pulls the pelvis forward."
+    "pl": "Mięśnie brzucha trzymają tułów przy oparciu, gdy prosty uda ciągnie miednicę w przód. W badaniu szczyt prostego brzucha ok. 11% MVIC, skośnego zewnętrznego ok. 20%; pozostałych nie mierzono.",
+    "en": "Abdominal muscles hold the trunk against the backrest while rectus femoris pulls the pelvis forward. In the study rectus abdominis peaked at about 11% MVIC and external oblique at about 20%; the others were not recorded."
    },
-   "sources": [],
+   "sources": [
+    "jakobsen2012"
+   ],
    "label": {
     "pl": "Mięśnie brzucha",
     "en": "Abdominal muscles"
@@ -609,12 +613,12 @@
    "id": "jakobsen2012",
    "cite": "Jakobsen MD, Sundstrup E, Andersen CH, Bandholm T, Thorborg K, Zebis MK, Andersen LL. Muscle activity during knee-extension strengthening exercise performed with elastic tubing and isotonic resistance. Int J Sports Phys Ther 2012;7(6):606–616.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/23316424/",
-   "evidence": "Prostowanie kolan na maszynie, 10 RM, 16 osób, szczyt EMG w fazie koncentrycznej / ekscentrycznej: prosty uda 83,9 / 60,7% MVIC, obszerny boczny 84,7 / 61,6%, obszerny przyśrodkowy 81,8 / 57,3%, przywodziciele 20,2 / 15,2%, pośladkowy średni 13,2 / 8,4%; szczyt koncentryczny przy 55–64° zgięcia kolana."
+   "evidence": "Prostowanie kolan na maszynie, 10 RM, 16 osób, szczyt EMG w fazie koncentrycznej / ekscentrycznej: prosty uda 83,9 / 60,7% MVIC, obszerny boczny 84,7 / 61,6%, obszerny przyśrodkowy 81,8 / 57,3%, przywodziciele 20,2 / 15,2%, pośladkowy średni 13,2 / 8,4%, dwugłowy uda 17,3 / 13,2%, półścięgnisty 7,3 / 5,4%, prosty brzucha 11,3 / 6,2%, skośny zewnętrzny 20,0 / 12,8%; szczyt koncentryczny czworogłowego przy 55–64° zgięcia kolana."
   },
   {
-   "id": "pmc7919354",
-   "cite": "Electromyographic Comparison of Five Lower-Limb Muscles between Single- and Multi-Joint Exercises among Trained Men (PMC7919354).",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7919354",
+   "id": "stien2021",
+   "cite": "Stien N, Saeterbakken AH, Andersen V. Electromyographic Comparison of Five Lower-Limb Muscles between Single- and Multi-Joint Exercises among Trained Men. J Sports Sci Med 2021;20(1):56–61.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33707987/",
    "evidence": "Prostowanie kolana jednonóż, 6 RM, 15 mężczyzn, średnia z powtórzeń: obszerny boczny 87,9% MVIC (95% CI 79,7–96,2), obszerny przyśrodkowy 78,8% (67,5–90,1), prosty uda 93,8% (81,8–105,8)."
   }
  ]

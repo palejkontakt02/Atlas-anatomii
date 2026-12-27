@@ -9,7 +9,7 @@
   "pl": "Leżenie na lewym boku, górna noga zgięta i oparta stopą o podłogę przed dolną. Dolna prosta noga unosi się w górę (przywiedzenie) o kilkanaście stopni i wraca; miednica i tułów nie obracają się.",
   "en": "Lying on the left side, the top leg bent with its foot on the floor in front of the bottom leg. The straight bottom leg lifts upward (adduction) by fifteen to twenty degrees and returns; the pelvis and trunk do not rotate."
  },
- "category": "posladki",
+ "category": "nogi",
  "status": "do_weryfikacji",
  "duration": 4,
  "support": {
@@ -406,7 +406,7 @@
      0
     ]
    ],
-   "range": "17 ± 6% MVC (szczyt)",
+   "range": "17% MVC (szczyt, błąd standardowy 6)",
    "estimate": false,
    "note": {
     "pl": "Noga górna nie wykonuje ruchu, jej przywodziciel tylko lekko ją stabilizuje (szczyt 17% MVC).",
@@ -456,7 +456,7 @@
      0
     ]
    ],
-   "range": "22 ± 3% MVC (szczyt)",
+   "range": "22% MVC (szczyt, błąd standardowy 3)",
    "estimate": false,
    "note": {
     "pl": "Po stronie pracującej nogi stabilizuje staw biodrowy podczas unoszenia.",
@@ -506,7 +506,7 @@
      0
     ]
    ],
-   "range": "14 ± 3% MVC (szczyt)",
+   "range": "14% MVC (szczyt, błąd standardowy 3)",
    "estimate": false,
    "note": {
     "pl": "Po stronie górnej utrzymuje ustawienie miednicy i zgiętej nogi.",
@@ -556,7 +556,7 @@
      0
     ]
    ],
-   "range": "21 ± 3% MVC (szczyt)",
+   "range": "21% MVC (szczyt, błąd standardowy 3)",
    "estimate": false,
    "note": {
     "pl": "Strona górna tułowia pracuje mocniej (21%), bo zapobiega opadaniu miednicy w stronę podłogi.",
@@ -606,7 +606,7 @@
      0
     ]
    ],
-   "range": "12 ± 3% MVC (szczyt)",
+   "range": "12% MVC (szczyt, błąd standardowy 3)",
    "estimate": false,
    "note": {
     "pl": "Strona dolna, przy podłodze: niska aktywność.",

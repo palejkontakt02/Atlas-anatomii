@@ -474,8 +474,8 @@
    "range": "ok. 70% MVIC (80% 1RM)",
    "estimate": false,
    "note": {
-    "pl": "Prostownik biodra: ok. 70% maksymalnej aktywacji w zejściu przy 80% 1RM u kulturystów; we wstawaniu wartość podobna (różnica nieistotna). W staniu przyjęto 0 (brak pomiaru).",
-    "en": "Hip extensor: about 70% of maximal activation in the descent at 80% 1RM in bodybuilders; similar in the ascent (difference not significant). Standing set to 0 (not measured)."
+    "pl": "Prostownik biodra: ok. 70% maksymalnej aktywacji w zejściu przy 80% 1RM u kulturystów; we wstawaniu o ok. 11 pkt proc. więcej, różnica nieistotna, więc przyjęto tę samą wartość. W staniu przyjęto 0 (brak pomiaru).",
+    "en": "Hip extensor: about 70% of maximal activation in the descent at 80% 1RM in bodybuilders; about 11 points higher in the ascent, not significant, so the same value is used. Standing set to 0 (not measured)."
    },
    "sources": [
     "coratella2021"
@@ -597,9 +597,9 @@
  "sources": [
   {
    "id": "coratella2021",
-   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders. Int J Environ Res Public Health 2021;18(2):772.",
+   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders: Implications for Resistance Training. Int J Environ Res Public Health 2021;18(2):772.",
    "url": "https://doi.org/10.3390/ijerph18020772",
-   "evidence": "80% 1RM: w przysiadzie przednim pośladkowy wielki ok. 70% maksymalnej aktywacji w zejściu (więcej niż w przysiadach tylnych, różnica 40–47 pkt proc.); w przysiadach sumo większa aktywność obszernego bocznego i przywodziciela długiego we wstawaniu niż w przysiadzie przednim."
+   "evidence": "80% 1RM: w przysiadzie przednim pośladkowy wielki ok. 70% maksymalnej aktywacji w zejściu (wartość podana w dyskusji; więcej niż w przysiadach tylnych, różnica 40–47 pkt proc.; wstawanie +11,1 pkt proc., nieistotnie); w przysiadach sumo większa aktywność obszernego bocznego i przywodziciela długiego we wstawaniu niż w przysiadzie przednim."
   },
   {
    "id": "yavuz2015",
@@ -609,7 +609,7 @@
   },
   {
    "id": "mccormick2023",
-   "cite": "McCormick JB, Drusch AS, Lynch DJ, Seeber GH i in. The Effect of Volitional Preemptive Abdominal Contraction on Biomechanical Measures During A Front Versus Back Loaded Barbell Squat. Int J Sports Phys Ther 2023;18(4).",
+   "cite": "McCormick JB, Drusch AS, Lynch DJ, Seeber GH i in. The Effect of Volitional Preemptive Abdominal Contraction on Biomechanical Measures During A Front Versus Back Loaded Barbell Squat. Int J Sports Phys Ther 2023;18(4):831–844.",
    "url": "https://doi.org/10.26603/001c.84306",
    "evidence": "Przysiad przedni: istotnie większa aktywność skośnych brzucha (wewnętrznego p=0,018, zewnętrznego p<0,001) i biodrowo-żebrowego lędźwi (p<0,001) niż w tylnym; bez liczb % MVIC w tekście."
   }

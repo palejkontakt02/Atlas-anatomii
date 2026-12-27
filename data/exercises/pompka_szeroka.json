@@ -376,7 +376,7 @@
     "long_head_of_triceps_brachii",
     "medial_head_of_triceps_brachii"
    ],
-   "role": "synergist",
+   "role": "main",
    "curve": null,
    "range": null,
    "estimate": true,

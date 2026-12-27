@@ -228,11 +228,11 @@
      0
     ]
    ],
-   "range": "46% MVIC (guma, średnia); szczyt 40–50% przy 10RM",
+   "range": "46% MVIC (guma, średnia); szczyt 40–50% z hantlem 10RM",
    "estimate": false,
    "note": {
-    "pl": "Główny rotator zewnętrzny ramienia. Z gumą średnio 46% MVIC; w badaniu z obciążeniem 10RM szczyt ok. 40% bez wałka i ok. 50% z wałkiem pod ramieniem.",
-    "en": "Main external rotator of the arm. With tubing a mean of 46% MVIC; with a 10RM load the peak was about 40% without and about 50% with a towel roll under the arm."
+    "pl": "Główny rotator zewnętrzny ramienia. Z gumą średnio 46% MVIC; w badaniu z hantlem 10RM szczyt 40% bez wałka i 50% z wałkiem pod ramieniem.",
+    "en": "Main external rotator of the arm. With tubing a mean of 46% MVIC; with a 10RM dumbbell the peak was 40% without and 50% with a towel roll under the arm."
    },
    "sources": [
     "myers2005",
@@ -290,8 +290,8 @@
    "range": "34–84% MVIC (zależnie od badania)",
    "estimate": false,
    "note": {
-    "pl": "Rotator zewnętrzny pracujący razem z podgrzebieniowym. Z gumą średnio 84% MVIC (duży rozrzut, SD 39); przy 10RM szczyt 34–46% MVIC.",
-    "en": "External rotator working with infraspinatus. With tubing a mean of 84% MVIC (wide spread, SD 39); with a 10RM load the peak was 34–46% MVIC."
+    "pl": "Rotator zewnętrzny pracujący razem z podgrzebieniowym. Z gumą średnio 84% MVIC (duży rozrzut, SD 39); z hantlem 10RM szczyt 34–46% MVIC.",
+    "en": "External rotator working with infraspinatus. With tubing a mean of 84% MVIC (wide spread, SD 39); with a 10RM dumbbell the peak was 34–46% MVIC."
    },
    "sources": [
     "myers2005",
@@ -346,11 +346,11 @@
      0
     ]
    ],
-   "range": "27–31% MVIC (szczyt, 10RM)",
+   "range": "27–31% MVIC (szczyt, hantel 10RM)",
    "estimate": false,
    "note": {
-    "pl": "Tylna część naramiennego wspomaga rotację zewnętrzną. Wartości szczytowe z badania z obciążeniem 10RM (bez wałka 27%, z wałkiem 31%).",
-    "en": "The posterior deltoid assists external rotation. Peak values from a study with a 10RM load (27% without, 31% with a towel roll)."
+    "pl": "Tylna część naramiennego wspomaga rotację zewnętrzną. Wartości szczytowe z badania z hantlem 10RM, nie z gumą (bez wałka 27%, z wałkiem 31%).",
+    "en": "The posterior deltoid assists external rotation. Peak values from a study using a 10RM dumbbell rather than tubing (27% without, 31% with a towel roll)."
    },
    "sources": [
     "reinold2004"
@@ -404,11 +404,11 @@
      0
     ]
    ],
-   "range": "20% MVIC (guma, średnia); szczyt 41% przy 10RM",
+   "range": "20% MVIC (guma, średnia); szczyt 41% z hantlem 10RM",
    "estimate": false,
    "note": {
-    "pl": "Dociska głowę kości ramiennej do panewki. Z gumą średnio 20% MVIC, przy 10RM szczyt 41%.",
-    "en": "Presses the humeral head into the socket. With tubing a mean of 20% MVIC, with a 10RM load a peak of 41%."
+    "pl": "Dociska głowę kości ramiennej do panewki. Z gumą średnio 20% MVIC, z hantlem 10RM szczyt 41%.",
+    "en": "Presses the humeral head into the socket. With tubing a mean of 20% MVIC, with a 10RM dumbbell a peak of 41%."
    },
    "sources": [
     "myers2005",
@@ -604,8 +604,8 @@
    "range": "8–11% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Środkowa część naramiennego pracuje słabo, bo ramię zostaje przy tułowiu (z gumą średnio 8%, przy 10RM szczyt 11%).",
-    "en": "The middle deltoid works lightly because the arm stays at the side (mean 8% with tubing, peak 11% with a 10RM load)."
+    "pl": "Środkowa część naramiennego pracuje słabo, bo ramię zostaje przy tułowiu (z gumą średnio 8%, z hantlem 10RM szczyt 11%).",
+    "en": "The middle deltoid works lightly because the arm stays at the side (mean 8% with tubing, peak 11% with a 10RM dumbbell)."
    },
    "sources": [
     "myers2005",
@@ -631,7 +631,6 @@
   },
   {
    "ids": [
-    "clavicular_head_of_pectoralis_major_muscle",
     "sternocostal_head_of_pectoralis_major_muscle"
    ],
    "role": "antagonist",
@@ -689,8 +688,8 @@
     "alizadehkhaiyat2015er"
    ],
    "label": {
-    "pl": "Mięsień piersiowy większy",
-    "en": "Pectoralis major"
+    "pl": "Mięsień piersiowy większy (część mostkowo-żebrowa)",
+    "en": "Pectoralis major (sternocostal part)"
    }
   }
  ],
@@ -705,7 +704,7 @@
    "id": "reinold2004",
    "cite": "Reinold MM, Wilk KE, Fleisig GS, Zheng N, Barrentine SW, Chmielewski T, Cody RC, Jameson GG, Andrews JR. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther 2004;34(7):385–394.",
    "url": "https://doi.org/10.2519/jospt.2004.34.7.385",
-   "evidence": "Szczytowe % MVIC (elektrody igłowe, 10 osób): rotacja zewnętrzna w leżeniu bokiem: podgrzebieniowy 62 ± 13, obły mniejszy 67 ± 34, nadgrzebieniowy 51 ± 47, naramienny tylny 52 ± 42, środkowy 36 ± 23; stojąc przy 0° odwiedzenia bez wałka i z wałkiem: obły mniejszy 34 i 46, nadgrzebieniowy 41 i 41, naramienny tylny 27 i 31, środkowy 11 i 11; podgrzebieniowy w tych dwóch wariantach ok. 40 i 50 (pełna tabela 1 odczytana z przedruku)."
+   "evidence": "Szczytowe % MVIC (elektrody igłowe, 10 osób, hantel dobrany na 10 powtórzeń): rotacja zewnętrzna w leżeniu bokiem (4,0 ± 1,9 kg): podgrzebieniowy 62 ± 13, obły mniejszy 67 ± 34, nadgrzebieniowy 51 ± 47, naramienny tylny 52 ± 42, środkowy 36 ± 23; stojąc przy 0° odwiedzenia (7,1 ± 2,7 kg) bez wałka i z wałkiem: podgrzebieniowy 40 ± 14 i 50 ± 14, obły mniejszy 34 i 46, nadgrzebieniowy 41 i 41, naramienny tylny 27 i 31, środkowy 11 i 11."
   },
   {
    "id": "alizadehkhaiyat2015er",

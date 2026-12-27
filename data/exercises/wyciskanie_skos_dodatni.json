@@ -139,131 +139,231 @@
   "shoulder": [
    [
     0,
-    118
+    107
    ],
    [
     0.1,
-    118
+    107
+   ],
+   [
+    0.2,
+    80
    ],
    [
     0.3,
-    66
+    51
+   ],
+   [
+    0.4,
+    17
    ],
    [
     0.5,
-    16
+    -14
+   ],
+   [
+    0.6,
+    17
    ],
    [
     0.7,
-    66
+    51
+   ],
+   [
+    0.8,
+    80
    ],
    [
     0.9,
-    118
+    107
    ],
    [
     1,
-    118
+    107
    ]
   ],
   "shoulderAbd": [
    [
     0,
-    12
+    19
    ],
    [
     0.1,
-    12
+    19
+   ],
+   [
+    0.2,
+    43
    ],
    [
     0.3,
-    32
+    52
+   ],
+   [
+    0.4,
+    54
    ],
    [
     0.5,
-    58
+    46
+   ],
+   [
+    0.6,
+    54
    ],
    [
     0.7,
-    32
+    52
+   ],
+   [
+    0.8,
+    43
    ],
    [
     0.9,
-    12
+    19
    ],
    [
     1,
-    12
+    19
    ]
   ],
   "shoulderRot": [
    [
     0,
-    0
+    -45
    ],
    [
     0.1,
-    0
+    -45
+   ],
+   [
+    0.2,
+    -42
    ],
    [
     0.3,
-    -8
+    -23
+   ],
+   [
+    0.4,
+    0
    ],
    [
     0.5,
-    -15
+    18
+   ],
+   [
+    0.6,
+    0
    ],
    [
     0.7,
-    -8
+    -23
+   ],
+   [
+    0.8,
+    -42
    ],
    [
     0.9,
-    0
+    -45
    ],
    [
     1,
-    0
+    -45
    ]
   ],
   "elbow": [
    [
     0,
-    0
+    2
    ],
    [
     0.1,
-    0
+    2
+   ],
+   [
+    0.2,
+    52
    ],
    [
     0.3,
-    64
+    77
+   ],
+   [
+    0.4,
+    95
    ],
    [
     0.5,
-    98
+    109
+   ],
+   [
+    0.6,
+    95
    ],
    [
     0.7,
-    64
+    77
+   ],
+   [
+    0.8,
+    52
    ],
    [
     0.9,
-    0
+    2
    ],
    [
     1,
-    0
+    2
    ]
   ],
   "pronation": [
    [
     0,
-    170
+    132
+   ],
+   [
+    0.1,
+    132
+   ],
+   [
+    0.2,
+    126
+   ],
+   [
+    0.3,
+    128
+   ],
+   [
+    0.4,
+    130
+   ],
+   [
+    0.5,
+    134
+   ],
+   [
+    0.6,
+    130
+   ],
+   [
+    0.7,
+    128
+   ],
+   [
+    0.8,
+    126
+   ],
+   [
+    0.9,
+    132
    ],
    [
     1,
-    170
+    132
    ]
   ]
  },
@@ -271,8 +371,8 @@
   "rodriguezridao2020"
  ],
  "anglesNote": {
-  "pl": "Nachylenie 30° wybrano, bo przy nim Rodríguez-Ridao i in. zmierzyli najwyższą aktywność części obojczykowej. Sztanga idzie pionowo, więc względem tułowia ramię kończy ok. 120° zgięcia.",
-  "en": "The 30° incline was chosen because Rodríguez-Ridao et al. measured the highest clavicular head activity there. The bar travels vertically, so relative to the trunk the arm ends at about 120° of flexion."
+  "pl": "Nachylenie 30° wybrano, bo przy nim Rodríguez-Ridao i in. zmierzyli najwyższą aktywność części obojczykowej. Samych kątów badanie nie podaje; dobrano je tak, żeby szerokość chwytu była stała, przedramiona zostały w pionie, a sztanga szła prawie pionowo od górnej części klatki nad barki. Względem tułowia ramię kończy ok. 107° zgięcia.",
+  "en": "The 30° incline was chosen because Rodríguez-Ridao et al. measured the highest clavicular head activity there. The study does not report joint angles; they were tuned so the grip width stays constant, the forearms stay vertical, and the bar travels almost vertically from the upper chest to above the shoulders. Relative to the trunk the arm ends at about 107° of flexion."
  },
  "muscles": [
   {
@@ -317,8 +417,8 @@
    "range": "ok. 30% MVIC (60% 1RM, skos 30°)",
    "estimate": false,
    "note": {
-    "pl": "Część obojczykowa zgina i przywodzi ramię; przy 30° osiąga najwyższą aktywność ze wszystkich nachyleń (ok. 30% MVIC przy 60% 1RM). Lauver i in. podają dla niej 122,5% MVIC w środku fazy koncentrycznej przy 65% 1RM (inna normalizacja). Wartość ze źródła to średnia z całego powtórzenia, więc chwilowe szczyty są wyższe.",
-    "en": "The clavicular head flexes and adducts the arm; at 30° it reaches its highest activity of all inclines (about 30% MVIC at 60% 1RM). Lauver et al. report 122.5% MVIC mid-concentric at 65% 1RM (different normalisation). The source value is a whole-repetition mean, so momentary peaks are higher."
+    "pl": "Część obojczykowa zgina i przywodzi ramię; przy 30° osiąga najwyższą aktywność ze wszystkich nachyleń (ok. 30% MVIC przy 60% 1RM wobec ok. 27% na ławce poziomej, różnica nieistotna statystycznie). Lauver i in. podają dla niej 122,5% MVIC w środku fazy koncentrycznej przy 65% 1RM (inna normalizacja). Wartość ze źródła to średnia z całego powtórzenia, więc chwilowe szczyty są wyższe.",
+    "en": "The clavicular head flexes and adducts the arm; at 30° it reaches its highest activity of all inclines (about 30% MVIC at 60% 1RM versus about 27% on a flat bench, a difference that is not statistically significant). Lauver et al. report 122.5% MVIC mid-concentric at 65% 1RM (different normalisation). The source value is a whole-repetition mean, so momentary peaks are higher."
    },
    "sources": [
     "rodriguezridao2020",
@@ -549,13 +649,13 @@
  "sources": [
   {
    "id": "rodriguezridao2020",
-   "cite": "Rodríguez-Ridao D, Antequera-Vique JA i in. Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise. Int J Environ Res Public Health 2020;17(19):7339.",
+   "cite": "Rodríguez-Ridao D, Antequera-Vique JA, Martín-Fuentes I, Muyor JM. Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise. Int J Environ Res Public Health 2020;17(19):7339.",
    "url": "https://doi.org/10.3390/ijerph17197339",
    "evidence": "30 osób, 60% 1RM, średnia z całego powtórzenia: przy 0° trzy części piersiowego większego ok. 27% MVIC, naramienny przedni ok. 26%, trójgłowy (głowa przyśrodkowa) ok. 15%; przy 30° część obojczykowa ok. 30%, naramienny przedni ok. 33%, trójgłowy ok. 15% MVIC."
   },
   {
    "id": "lauver_angle",
-   "cite": "Lauver JD, Cayot TE i in. Influence of bench angle on upper extremity muscular activation during bench press exercise. Eur J Sport Sci (PMID 25799093).",
+   "cite": "Lauver JD, Cayot TE, Scheuermann BW. Influence of bench angle on upper extremity muscular activation during bench press exercise. Eur J Sport Sci 2016;16(3):309–316.",
    "url": "https://doi.org/10.1080/17461391.2015.1022605",
    "evidence": "14 mężczyzn, 65% 1RM, faza koncentryczna: dolna część piersiowego 100,1% MVIC na ławce poziomej, 86,6% przy 30°, 71,9% przy 45°; górna część w 26–50% fazy koncentrycznej 98,2% (0°), 122,5% (30°), 124% (45°)."
   }

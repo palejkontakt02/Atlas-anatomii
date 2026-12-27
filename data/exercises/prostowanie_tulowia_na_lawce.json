@@ -269,8 +269,7 @@
   {
    "ids": [
     "longissimus_thoracis_muscle",
-    "iliocostalis_lumborum_muscle",
-    "multifidus_lumborum_muscle"
+    "iliocostalis_lumborum_muscle"
    ],
    "role": "main",
    "curve": [
@@ -283,49 +282,60 @@
      43
     ],
     [
-     0.28,
-     46
+     0.3,
+     29
     ],
     [
      0.45,
-     12
+     15
     ],
     [
      0.55,
-     12
+     15
     ],
     [
-     0.68,
-     50
-    ],
-    [
-     0.76,
-     61
+     0.7,
+     29
     ],
     [
      0.9,
-     46
+     43
     ],
     [
      1,
      43
     ]
    ],
-   "range": "61 ± 17% MVIC (utrzymanie poziome)",
+   "range": "28–43% maks. EMG (utrzymanie statyczne na ławce 45°)",
    "estimate": false,
    "note": {
-    "pl": "Prostownik grzbietu trzyma kręgosłup sztywno i prostuje tułów. Liczba ze źródła dotyczy utrzymania tułowia poziomo na ławce rzymskiej bez oporu (61 ± 17%); na ławce 45° tułów mija poziom w połowie ruchu i tam umieszczono szczyt. Reszta przebiegu przyjęta proporcjonalnie do momentu siły ciężkości.",
-    "en": "Erector spinae keeps the spine rigid and extends the trunk. The source value is for holding the trunk horizontal on a Roman chair without load (61 ± 17%); on a 45° bench the trunk passes horizontal mid-range, where the peak is placed. The rest of the curve is scaled to the gravity moment."
+    "pl": "Prostownik grzbietu w odcinku lędźwiowym trzyma kręgosłup sztywno i prostuje tułów. Liczby ze źródła to utrzymania statyczne bez oporu na ławce 45° u kobiet, EMG przy L3 w procentach najwyższej wartości z testów maksymalnych: tułów w linii z nogami 43 ± 12% (góra ruchu), biodra zgięte i tułów równolegle do podłogi 29 ± 9% (środek ruchu). Dół ruchu nie był mierzony i jest przyjęty poglądowo; w ruchu dynamicznym faza prostowania może dawać wartości wyższe.",
+    "en": "The lumbar erector spinae keeps the spine rigid and extends the trunk. The source values are unloaded static holds on a 45° bench in women, EMG at L3 as a percentage of the highest value from the maximal tests: trunk in line with the legs 43 ± 12% (top of the movement), hips flexed with the trunk parallel to the floor 29 ± 9% (mid-range). The bottom position was not measured and is illustrative; in dynamic work the extension phase may give higher values."
    },
    "sources": [
     "bivia2019",
-    "park2014",
-    "lawrence2026"
+    "park2014"
    ],
    "label": {
     "pl": "Prostownik grzbietu",
     "en": "Erector spinae"
    }
+  },
+  {
+   "ids": [
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Wielodzielny lędźwi usztywnia segmenty kręgosłupa i prostuje tułów razem z prostownikiem grzbietu; brak wartości bezwzględnych w dostępnym streszczeniu.",
+    "en": "The lumbar multifidus stiffens the spinal segments and extends the trunk together with the erector spinae; no absolute values in the available abstract."
+   },
+   "sources": [
+    "lawrence2026"
+   ]
   },
   {
    "ids": [
@@ -483,7 +493,7 @@
    "id": "bivia2019",
    "cite": "Biviá-Roig G, Lisón JF, Sánchez-Zuriaga D. Determining the optimal maximal and submaximal voluntary contraction tests for normalizing the erector spinae muscles. PeerJ 2019;7:e7824.",
    "url": "https://doi.org/10.7717/peerj.7824",
-   "evidence": "38 zdrowych kobiet (PMID 31637121): utrzymanie tułowia poziomo na ławce rzymskiej bez oporu (zmodyfikowany test Sorensena) dało 61,1 ± 16,7% aktywności prostownika grzbietu; ta sama pozycja z oporem 96,3 ± 7,3%."
+   "evidence": "38 zdrowych kobiet, EMG prostownika grzbietu przy L3, utrzymania 5 s na ławce rzymskiej z rękami skrzyżowanymi na klatce, w procentach najwyższej wartości z testów maksymalnych (PMID 31637121): ławka 45° z tułowiem w linii z nogami 43,4 ± 12,0%, ławka 45° z biodrami zgiętymi i tułowiem równolegle do podłogi 28,5 ± 9,2%, ławka pozioma 61,1 ± 16,7% (wszystkie bez oporu); ławka pozioma z oporem 96,3 ± 7,3%."
   },
   {
    "id": "park2014",
@@ -495,7 +505,7 @@
    "id": "lawrence2026",
    "cite": "Lawrence MA, Swanson BT, Silfies SP, Winchester JB. Activation of the deep lumbar multifidus during common rehabilitation and resistance exercises. J Electromyogr Kinesiol 2026;89:103179.",
    "url": "https://doi.org/10.1016/j.jelekin.2026.103179",
-   "evidence": "34 zdrowe osoby, elektrody igłowe (PMID 42320454): głęboka część wielodzielnego lędźwi aktywniejsza w odwrotnym wyproście niż w ptaku-psie (o 13,5% MVIC) i w prostowaniu tułowia (o 5,3% MVIC); w ptaku-psie największy względny udział głębokiego wielodzielnego; aktywność większa w fazie koncentrycznej i izometrycznej niż w ekscentrycznej."
+   "evidence": "34 zdrowe osoby, elektrody igłowe (PMID 42320454): głęboka część wielodzielnego lędźwi aktywniejsza w odwrotnym wyproście niż w ptaku-psie (o 13,5% MVIC), mostku biodrowym (o 14,3% MVIC) i w prostowaniu tułowia (o 5,3% MVIC); względny udział głębokiego wielodzielnego największy w ptaku-psie oraz większy w fazie izometrycznej i koncentrycznej niż w ekscentrycznej. Streszczenie podaje tylko różnice, bez wartości bezwzględnych."
   }
  ]
 }

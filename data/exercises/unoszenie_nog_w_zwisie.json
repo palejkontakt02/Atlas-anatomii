@@ -258,8 +258,8 @@
    "range": ">130% MVC (krzywa obcięta do 100)",
    "estimate": false,
    "note": {
-    "pl": "Podwija miednicę i trzyma ją przeciw długiej dźwigni prostych nóg. McGill 2015 podaje ponad 130% MVC, czyli więcej niż w teście maksymalnym; krzywa jest obcięta do 100.",
-    "en": "Tilts the pelvis and holds it against the long lever of the straight legs. McGill 2015 reports more than 130% MVC, that is above the maximal test; the curve is capped at 100."
+    "pl": "Podwija miednicę i trzyma ją przeciw długiej dźwigni prostych nóg. McGill 2015 podaje ponad 130% MVC, czyli więcej niż w teście maksymalnym; krzywa jest obcięta do 100. Streszczenie nie mówi, czy to wartość szczytowa, czy średnia z powtórzenia.",
+    "en": "Tilts the pelvis and holds it against the long lever of the straight legs. McGill 2015 reports more than 130% MVC, that is above the maximal test; the curve is capped at 100. The abstract does not say whether this is a peak or a mean over the repetition."
    },
    "sources": [
     "mcgill2015"
@@ -307,8 +307,8 @@
    "range": "88% MVC",
    "estimate": false,
    "note": {
-    "pl": "Podwija miednicę razem z prostym brzucha i hamuje bujanie.",
-    "en": "Tilts the pelvis together with rectus abdominis and limits swinging."
+    "pl": "Podwija miednicę razem z prostym brzucha i hamuje bujanie. 88% MVC wg streszczenia McGill 2015 (bez informacji, czy to szczyt, czy średnia).",
+    "en": "Tilts the pelvis together with rectus abdominis and limits swinging. 88% MVC according to the McGill 2015 abstract (which does not say whether this is a peak or a mean)."
    },
    "sources": [
     "mcgill2015"

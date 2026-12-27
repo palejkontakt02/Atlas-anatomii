@@ -431,8 +431,8 @@
    "range": "63 ± 13% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Główny mięsień ruchu. Wartość z badania jednorącz, z lekkim ciężarem (25% 1RM): średni szczyt 63% MVIC w całym powtórzeniu. Kształt krzywej przyjęty.",
-    "en": "Prime mover. Value from a one-arm study with a light load (25% of 1RM): average peak 63% MVIC over the whole repetition. Curve shape assumed."
+    "pl": "Główny mięsień ruchu. Wartość z badania jednorącz, z lekkim ciężarem (25% 1RM): 63% MVIC, uśrednione z całego powtórzenia razem z zatrzymaniami. Kształt krzywej przyjęty; przy cięższych hantlach aktywność będzie wyższa.",
+    "en": "Prime mover. Value from a one-arm study with a light load (25% of 1RM): 63% MVIC, averaged over the whole repetition including the holds. Curve shape assumed; with heavier dumbbells the activity will be higher."
    },
    "sources": [
     "dicus2018",
@@ -524,8 +524,8 @@
    "range": "31 ± 20% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Pomaga i stabilizuje w dolnej części ruchu. Wartość z badania jednorącz, z lekkim ciężarem; kształt krzywej przyjęty.",
-    "en": "Assists and stabilises in the lower part of the press. Value from a one-arm study with a light load; curve shape assumed."
+    "pl": "Pomaga i stabilizuje w dolnej części ruchu. Wartość z badania jednorącz, z lekkim ciężarem (25% 1RM), uśredniona z całego powtórzenia; kształt krzywej przyjęty.",
+    "en": "Assists and stabilises in the lower part of the press. Value from a one-arm study with a light load (25% of 1RM), averaged over the whole repetition; curve shape assumed."
    },
    "sources": [
     "dicus2018"
@@ -544,8 +544,8 @@
    "role": "synergist",
    "estimate": true,
    "note": {
-    "pl": "Obracają łopatkę ku górze. W badaniu rosły z obciążeniem, ale bez normalizacji do MVIC. Silnik nie pokazuje ruchu łopatki.",
-    "en": "Rotate the scapula upward. They rose with load in the study, but without MVIC normalisation. The engine does not show scapular motion."
+    "pl": "Obracają łopatkę ku górze. W badaniu ich aktywność była wyższa przy większym obciążeniu, ale wyniki nie nadają się do podania jako % MVIC. Silnik nie pokazuje ruchu łopatki.",
+    "en": "Rotate the scapula upward. In the study their activity was higher with the heavier load, but the results cannot be given as % MVIC. The engine does not show scapular motion."
    },
    "sources": [
     "blazkiewicz2022"
@@ -562,8 +562,8 @@
    "role": "stabilizer",
    "estimate": true,
    "note": {
-    "pl": "Stabilizuje bark; siedząc pracuje ok. 25% słabiej niż stojąc. Brak wartości % MVIC w otwartych źródłach.",
-    "en": "Stabilises the shoulder; about 25% less active seated than standing. No % MVIC values in the sources that were opened."
+    "pl": "Stabilizuje bark; w badaniu z hantlami siedząc pracowała ok. 24% słabiej niż stojąc. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Stabilises the shoulder; in the dumbbell study it was about 24% less active seated than standing. No % MVIC values in the sources that were opened."
    },
    "sources": [
     "saeterbakken2013"
@@ -614,19 +614,19 @@
    "id": "dicus2018",
    "cite": "Dicus JR, Holmstrup ME, Shuler KT, Rice TT, Raybuck SD, Siddons CA. Stability of resistance training implement alters EMG activity during the overhead press. Int J Exerc Sci 2018;11(1):708–716.",
    "url": "https://doi.org/10.70252/CUDK5288",
-   "evidence": "Full text (PMC6033506), Table 2: 21 subjects, one-arm dumbbell overhead press from 90° abduction with the forearm vertical, load 25% of the two-arm machine 1RM, 2 s up and 2 s down; average peak amplitude: anterior deltoid 63.3 ± 13.3% MVIC, pectoralis major 31.0 ± 20.0% MVIC."
+   "evidence": "Full text (PMC6033506), Table 2: 21 subjects (14 men, 7 women), one-arm dumbbell overhead press from 90° abduction with the forearm vertical, load 25% of the two-arm machine 1RM, 2 s up and 2 s down; EMG normalised to MVIC and averaged over the whole 7 s recording (holds, concentric and eccentric phase together): anterior deltoid 63.3 ± 13.3% MVIC, pectoralis major 31.0 ± 20.0% MVIC."
   },
   {
    "id": "saeterbakken2013",
    "cite": "Saeterbakken AH, Fimland MS. Effects of body position and loading modality on muscle activity and strength in shoulder presses. J Strength Cond Res 2013;27(7):1824–1831.",
    "url": "https://doi.org/10.1519/JSC.0b013e318276b873",
-   "evidence": "Abstract: 15 men, 80% of 1RM, anterior, medial and posterior deltoid, biceps and triceps; only relative differences are given: anterior deltoid about 11% lower seated barbell vs dumbbells and 15% lower standing barbell vs dumbbells, medial deltoid 15% lower seated vs standing dumbbells, posterior deltoid about 25% lower seated vs standing, triceps about 39% greater standing barbell vs dumbbells. No % MVIC values in the abstract."
+   "evidence": "Abstract: 15 men, 80% of 1RM, anterior, medial and posterior deltoid, biceps and triceps; only relative differences are given: anterior deltoid about 11% lower seated barbell vs dumbbells and 15% lower standing barbell vs dumbbells, medial deltoid 15% lower seated vs standing dumbbells, posterior deltoid about 25% lower seated vs standing with a barbell and about 24% with dumbbells, triceps about 39% greater standing barbell vs dumbbells. No % MVIC values in the abstract."
   },
   {
    "id": "blazkiewicz2022",
    "cite": "Błażkiewicz M, Hadamus A. The effect of the weight and type of equipment on shoulder and back muscle activity in surface electromyography during the overhead press: preliminary report. Sensors 2022;22(24):9762.",
    "url": "https://doi.org/10.3390/s22249762",
-   "evidence": "Full text (PMC9781216): 20 men, seated one-arm dumbbell and kettlebell press, 6 kg and 70% of 1RM; anterior and posterior deltoid, upper and lower trapezius, serratus anterior and thoracic erector spinae all rose with load. EMG was normalised to the highest trial, not to MVIC, so no % MVIC values."
+   "evidence": "Full text (PMC9781216): 20 subjects, dumbbell and kettlebell press in sitting, 6 kg and 70% of 1RM, six muscles of the dominant right arm; anterior and posterior deltoid, lower trapezius, serratus anterior and thoracic erector spinae were clearly higher at 70% of 1RM than at 6 kg, upper trapezius was high in every trial. Values are medians on a 0–100 scale that reach 100 in the heaviest trial, so they are not used here as % MVIC."
   }
  ]
 }

@@ -328,6 +328,214 @@
    ]
   ]
  },
- "muscles": [],
- "sources": []
+ "anglesSources": [
+  "mckenzie2022"
+ ],
+ "anglesNote": {
+  "pl": "McKenzie i in. zmierzyli w tym ćwiczeniu szczytowy wyprost w barku 88°, pochylenie klatki ok. 13° i dolną pozycję w 59% czasu powtórzenia. Tu wyprost w barku sięga 78°, bo przy ławce 42 cm i prostych nogach głębszy ruch oparłby miednicę o podłogę; pochylenie tułowia w dole ok. 11°.",
+  "en": "McKenzie et al. measured a peak shoulder extension of 88°, a thoracic lean of about 13° and the bottom position at 59% of repetition time in this exercise. Here shoulder extension reaches 78°, because with a 42 cm bench and straight legs a deeper movement would rest the pelvis on the floor; trunk lean at the bottom is about 11°."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "long_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokcie i wypycha ciało w górę; to główny mięsień tego ćwiczenia. Szczyt EMG głowy bocznej 0,83 mV (na poręczach 1,04 mV). Badania podają tu mV albo wartości względne, bez % MVIC.",
+    "en": "Extends the elbows and presses the body up; the main muscle of this exercise. Peak EMG of the lateral head is 0.83 mV (1.04 mV on bars). Studies report mV or relative values here, not % MVIC."
+   },
+   "sources": [
+    "mckenzie2022",
+    "boehler2011"
+   ],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "anconeus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga w końcowym wyproście łokcia i stabilizuje staw.",
+    "en": "Assists terminal elbow extension and stabilises the joint."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina ramię w barku przy wypychaniu, z pozycji dużego wyprostu. Pracuje wyraźnie słabiej niż w pompkach na poręczach.",
+    "en": "Flexes the shoulder during the press, starting from deep extension. Works clearly less than in bar dips."
+   },
+   "sources": [
+    "mckenzie2022"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle",
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga zgiąć ramię w barku przy wypychaniu. W dole jest rozciągnięty i pracuje w niekorzystnym ustawieniu; aktywność mała w porównaniu z poręczami.",
+    "en": "Helps flex the shoulder during the press. At the bottom it is stretched and works at a mechanical disadvantage; activity is low compared with bar dips."
+   },
+   "sources": [
+    "mckenzie2022"
+   ],
+   "label": {
+    "pl": "Piersiowy większy",
+    "en": "Pectoralis major"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle",
+    "pectoralis_minor_muscle",
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Obniżają obręcz barkową i nie pozwalają barkom unieść się do uszu, gdy ciało wisi na rękach. Silnik nie pokazuje ruchu łopatek.",
+    "en": "Depress the shoulder girdle and keep the shoulders from shrugging up while the body hangs on the arms. The engine does not show scapular motion."
+   },
+   "sources": [
+    "mckenzie2022"
+   ],
+   "label": {
+    "pl": "Najszerszy grzbietu, piersiowy mniejszy i dolna część czworobocznego",
+    "en": "Latissimus dorsi, pectoralis minor and lower trapezius"
+   }
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle",
+    "transverse_part_of_trapezius_muscle",
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizują łopatki przy dużym wyproście ramion w tył.",
+    "en": "Stabilise the scapulae during deep shoulder extension."
+   },
+   "sources": [
+    "mckenzie2022"
+   ],
+   "label": {
+    "pl": "Równoległoboczne, środkowa część czworobocznego i zębaty przedni",
+    "en": "Rhomboids, middle trapezius and serratus anterior"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle",
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stożek rotatorów i dwugłowy ramienia trzymają głowę kości ramiennej w panewce; w dole ruchu przednia torebka stawu jest mocno napięta.",
+    "en": "The rotator cuff and biceps brachii keep the humeral head in the socket; at the bottom the anterior joint capsule is under high tension."
+   },
+   "sources": [
+    "mckenzie2022"
+   ],
+   "label": {
+    "pl": "Stożek rotatorów i dwugłowy ramienia",
+    "en": "Rotator cuff and biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "flexor_carpi_radialis",
+    "humeral_head_of_flexor_carpi_ulnaris",
+    "ulnar_head_of_flexor_carpi_ulnaris",
+    "flexor_digitorum_profundus"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Podpierają dłoń na krawędzi ławki przy nadgarstku odgiętym w tył.",
+    "en": "Support the hand on the bench edge with the wrist bent back."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze nadgarstka i palców",
+    "en": "Wrist and finger flexors"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają tułów blisko ławki i kontrolują zgięcie w biodrach.",
+    "en": "Keep the trunk close to the bench and control hip flexion."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "boehler2011",
+   "cite": "Boehler B. Electromyographic analysis of the triceps brachii muscle during a variety of triceps exercises. Praca magisterska, University of Wisconsin–La Crosse, 2011 (promotor J. Porcari; badanie dla ACE).",
+   "url": "https://minds.wisc.edu/items/4876923b-3a14-47c3-9a69-decf731bd027",
+   "evidence": "15 kobiet, 70% 1RM (pompki i podpór tyłem z masą ciała), średnie EMG głowy długiej i bocznej w odniesieniu do pompki diamentowej = 100: prostowanie w opadzie 87, pompki w podporze tyłem 87, prostowanie zza głowy 76, wyciąg z liną 74, wyciąg z drążkiem 67 (długa 75, boczna 59), wyciskanie francuskie 62 (długa 70, boczna 55), wyciskanie wąsko 62. Wartości względne, nie % MVIC."
+  },
+  {
+   "id": "mckenzie2022",
+   "cite": "McKenzie A, Crowley-McHattan Z, Meir R, Whitting J, Volschenk W. Bench, Bar, and Ring Dips: Do Kinematics and Muscle Activity Differ? Int J Environ Res Public Health 2022;19(20):13211.",
+   "url": "https://doi.org/10.3390/ijerph192013211",
+   "evidence": "13 mężczyzn, masa ciała: w podporze tyłem na ławce szczytowy wyprost w barku 88,1° (101% zakresu z testu ruchomości), pochylenie klatki w przód 12,6°, dolna pozycja w 58,6% czasu powtórzenia (2,17 s); szczyt EMG głowy bocznej trójgłowego 0,83 mV (poręcze 1,04 mV); piersiowy większy, naramienny przedni, czworoboczny górny, zębaty przedni i najszerszy grzbietu wyraźnie słabiej niż na poręczach. EMG w mV, bez % MVIC."
+  }
+ ]
 }

@@ -473,49 +473,14 @@
     "latissimus_dorsi_muscle"
    ],
    "role": "stabilizer",
-   "curve": [
-    [
-     0,
-     10
-    ],
-    [
-     0.1,
-     10
-    ],
-    [
-     0.25,
-     21
-    ],
-    [
-     0.45,
-     21
-    ],
-    [
-     0.55,
-     21
-    ],
-    [
-     0.75,
-     21
-    ],
-    [
-     0.9,
-     10
-    ],
-    [
-     1,
-     10
-    ]
-   ],
-   "range": "21% MVIC (wariant w pasach)",
-   "estimate": false,
+   "curve": null,
+   "range": null,
+   "estimate": true,
    "note": {
-    "pl": "Stabilizuje barki i tułów w zwisie. Wartość z wariantu z łokciami w pasach (Escamilla 2006), nie ze zwisu na drążku. W zwisie na drążku obciążenie barków jest inne.",
-    "en": "Stabilises the shoulders and trunk while hanging. Value from the variant with the elbows in straps (Escamilla 2006), not from hanging on a bar. Hanging from a bar loads the shoulders differently."
+    "pl": "Stabilizuje barki i tułów w zwisie i hamuje bujanie. Brak liczb dla zwisu na drążku: Escamilla 2006 mierzył wariant z ramionami podpartymi w pasach (21% MVIC), gdzie barki pracują inaczej.",
+    "en": "Stabilises the shoulders and trunk while hanging and limits swinging. No numbers for hanging from a bar: Escamilla 2006 measured the variant with the arms supported in straps (21% MVIC), where the shoulders work differently."
    },
-   "sources": [
-    "escamilla2006"
-   ]
+   "sources": []
   },
   {
    "ids": [

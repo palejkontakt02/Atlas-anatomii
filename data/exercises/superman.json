@@ -6,8 +6,8 @@
   "en": "Superman"
  },
  "summary": {
-  "pl": "Leżenie przodem z rękami wyciągniętymi przed głowę: jednocześnie unieś klatkę piersiową, ręce i proste nogi kilkanaście centymetrów nad podłogę, zatrzymaj i opuść. Miednica zostaje na podłodze, głowa w przedłużeniu tułowia.",
-  "en": "Lying prone with the arms stretched beyond the head: lift the chest, arms and straight legs a hand's width off the floor together, pause and lower. The pelvis stays on the floor, head in line with the trunk."
+  "pl": "Leżenie przodem z rękami wyciągniętymi przed głowę: jednocześnie unieś klatkę piersiową, ręce i proste nogi nad podłogę, zatrzymaj i opuść. Miednica zostaje na podłodze, głowa w przedłużeniu tułowia.",
+  "en": "Lying prone with the arms stretched beyond the head: lift the chest, arms and straight legs off the floor together, pause and lower. The pelvis stays on the floor, head in line with the trunk."
  },
  "category": "plecy",
  "status": "do_weryfikacji",
@@ -276,7 +276,7 @@
      77
     ],
     [
-     0.7250000000000001,
+     0.725,
      37
     ],
     [
@@ -384,7 +384,7 @@
   },
   {
    "ids": [
-    "scapular_spinal_part_of_deltoid_muscle",
+    "clavicular_part_of_deltoid_muscle",
     "acromial_part_of_deltoid_muscle"
    ],
    "role": "synergist",
@@ -392,8 +392,8 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Unoszą wyprostowane ramiona nad podłogę.",
-    "en": "Lift the straight arms off the floor."
+    "pl": "Unoszą wyprostowane ramiona nad podłogę (dalsze zgięcie barku przy rękach nad głową).",
+    "en": "Lift the straight arms off the floor (further shoulder flexion with the arms overhead)."
    },
    "sources": [],
    "label": {

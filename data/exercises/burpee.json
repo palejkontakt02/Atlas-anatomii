@@ -1,0 +1,1015 @@
+{
+ "id": "burpee",
+ "version": 2,
+ "name": {
+  "pl": "Burpee",
+  "en": "Burpee"
+ },
+ "summary": {
+  "pl": "Wariant bez pompki: przysiad z dłońmi na podłodze, wyrzut nóg do podporu przodem, doskok stóp do dłoni i wyskok w górę z ramionami nad głową. W animacji stopy stoją w miejscu, a przesuwa się tułów; w rzeczywistości dłonie zostają na podłodze, a odskakują stopy.",
+  "en": "Version without a push-up: squat with hands on the floor, kick the legs back to a plank, jump the feet to the hands and jump up with arms overhead. In the animation the feet stay in place and the trunk travels; in reality the hands stay planted and the feet jump back."
+ },
+ "category": "cale_cialo",
+ "status": "do_weryfikacji",
+ "duration": 4.0,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "equipment": [],
+ "show": [
+  "hip",
+  "knee",
+  "shoulder",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.04,
+   "contraction": "none"
+  },
+  {
+   "id": "crouch",
+   "name": {
+    "pl": "Przysiad, dłonie na podłogę",
+    "en": "Squat down, hands to floor"
+   },
+   "from": 0.04,
+   "to": 0.2,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "kickback",
+   "name": {
+    "pl": "Wyrzut nóg do podporu",
+    "en": "Kick back to plank"
+   },
+   "from": 0.2,
+   "to": 0.32,
+   "contraction": "concentric"
+  },
+  {
+   "id": "plank",
+   "name": {
+    "pl": "Podpór przodem",
+    "en": "Plank"
+   },
+   "from": 0.32,
+   "to": 0.42,
+   "contraction": "isometric"
+  },
+  {
+   "id": "tuck",
+   "name": {
+    "pl": "Doskok stóp do dłoni",
+    "en": "Jump feet in"
+   },
+   "from": 0.42,
+   "to": 0.56,
+   "contraction": "concentric"
+  },
+  {
+   "id": "jump",
+   "name": {
+    "pl": "Wyprost i wyskok",
+    "en": "Extension and jump"
+   },
+   "from": 0.56,
+   "to": 0.7,
+   "contraction": "concentric"
+  },
+  {
+   "id": "flight",
+   "name": {
+    "pl": "Lot",
+    "en": "Flight"
+   },
+   "from": 0.7,
+   "to": 0.82,
+   "contraction": "none"
+  },
+  {
+   "id": "landing",
+   "name": {
+    "pl": "Lądowanie",
+    "en": "Landing"
+   },
+   "from": 0.82,
+   "to": 1,
+   "contraction": "eccentric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    66
+   ],
+   [
+    0.26,
+    76
+   ],
+   [
+    0.32,
+    74
+   ],
+   [
+    0.42,
+    74
+   ],
+   [
+    0.49,
+    76
+   ],
+   [
+    0.56,
+    66
+   ],
+   [
+    0.63,
+    22
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.76,
+    0
+   ],
+   [
+    0.82,
+    4
+   ],
+   [
+    0.92,
+    10
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    138
+   ],
+   [
+    0.26,
+    82
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
+    0.42,
+    0
+   ],
+   [
+    0.49,
+    82
+   ],
+   [
+    0.56,
+    138
+   ],
+   [
+    0.63,
+    60
+   ],
+   [
+    0.7,
+    3
+   ],
+   [
+    0.76,
+    3
+   ],
+   [
+    0.82,
+    16
+   ],
+   [
+    0.92,
+    45
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    30
+   ],
+   [
+    0.26,
+    -15
+   ],
+   [
+    0.32,
+    -15
+   ],
+   [
+    0.42,
+    -15
+   ],
+   [
+    0.49,
+    -15
+   ],
+   [
+    0.56,
+    30
+   ],
+   [
+    0.63,
+    22
+   ],
+   [
+    0.7,
+    -38
+   ],
+   [
+    0.76,
+    -42
+   ],
+   [
+    0.82,
+    -22
+   ],
+   [
+    0.92,
+    18
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    35
+   ],
+   [
+    0.26,
+    18
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
+    0.42,
+    0
+   ],
+   [
+    0.49,
+    18
+   ],
+   [
+    0.56,
+    35
+   ],
+   [
+    0.63,
+    6
+   ],
+   [
+    0.7,
+    -3
+   ],
+   [
+    0.76,
+    -3
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    -40
+   ],
+   [
+    0.26,
+    -30
+   ],
+   [
+    0.32,
+    -20
+   ],
+   [
+    0.42,
+    -20
+   ],
+   [
+    0.49,
+    -30
+   ],
+   [
+    0.56,
+    -40
+   ],
+   [
+    0.63,
+    -12
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.76,
+    0
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    98
+   ],
+   [
+    0.26,
+    88
+   ],
+   [
+    0.32,
+    72
+   ],
+   [
+    0.42,
+    72
+   ],
+   [
+    0.49,
+    88
+   ],
+   [
+    0.56,
+    98
+   ],
+   [
+    0.63,
+    40
+   ],
+   [
+    0.7,
+    160
+   ],
+   [
+    0.76,
+    172
+   ],
+   [
+    0.82,
+    120
+   ],
+   [
+    0.92,
+    25
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    3
+   ],
+   [
+    0.04,
+    3
+   ],
+   [
+    0.2,
+    8
+   ],
+   [
+    0.26,
+    4
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
+    0.42,
+    0
+   ],
+   [
+    0.49,
+    4
+   ],
+   [
+    0.56,
+    8
+   ],
+   [
+    0.63,
+    3
+   ],
+   [
+    0.7,
+    3
+   ],
+   [
+    0.76,
+    3
+   ],
+   [
+    0.82,
+    3
+   ],
+   [
+    0.92,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    8
+   ],
+   [
+    0.04,
+    8
+   ],
+   [
+    0.2,
+    0
+   ],
+   [
+    0.26,
+    2
+   ],
+   [
+    0.32,
+    2
+   ],
+   [
+    0.42,
+    2
+   ],
+   [
+    0.49,
+    2
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.63,
+    20
+   ],
+   [
+    0.7,
+    12
+   ],
+   [
+    0.76,
+    12
+   ],
+   [
+    0.82,
+    12
+   ],
+   [
+    0.92,
+    15
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    0.04,
+    90
+   ],
+   [
+    0.2,
+    170
+   ],
+   [
+    0.26,
+    170
+   ],
+   [
+    0.32,
+    170
+   ],
+   [
+    0.42,
+    170
+   ],
+   [
+    0.49,
+    170
+   ],
+   [
+    0.56,
+    170
+   ],
+   [
+    0.63,
+    90
+   ],
+   [
+    0.7,
+    90
+   ],
+   [
+    0.76,
+    90
+   ],
+   [
+    0.82,
+    90
+   ],
+   [
+    0.92,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    -95
+   ],
+   [
+    0.26,
+    -92
+   ],
+   [
+    0.32,
+    -89.3
+   ],
+   [
+    0.42,
+    -89.3
+   ],
+   [
+    0.49,
+    -92
+   ],
+   [
+    0.56,
+    -95
+   ],
+   [
+    0.63,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.76,
+    0
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "rootLift": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    0
+   ],
+   [
+    0.26,
+    0
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
+    0.42,
+    0
+   ],
+   [
+    0.49,
+    0
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.63,
+    0
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.76,
+    0.2
+   ],
+   [
+    0.82,
+    0
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    0.04,
+    0
+   ],
+   [
+    0.2,
+    132
+   ],
+   [
+    0.26,
+    45
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
+    0.42,
+    0
+   ],
+   [
+    0.49,
+    45
+   ],
+   [
+    0.56,
+    132
+   ],
+   [
+    0.63,
+    60
+   ],
+   [
+    0.7,
+    0
+   ],
+   [
+    0.76,
+    0
+   ],
+   [
+    0.82,
+    12
+   ],
+   [
+    0.92,
+    37
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesSources": [],
+ "anglesNote": {
+  "pl": "Kąty dobrane z obserwacji techniki i sprawdzone na arkuszu póz; nie pochodzą z pomiaru kinematycznego.",
+  "en": "Angles chosen from technique observation and checked on the pose sheet; not taken from kinematic measurement."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Hamuje zejście do przysiadu, prostuje kolana w wyskoku i amortyzuje lądowanie.",
+    "en": "Brakes the drop into the squat, extends the knees in the jump and absorbs the landing."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień czworogłowy uda",
+    "en": "Quadriceps femoris"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodra przy wyrzucie nóg w tył i w wyskoku.",
+    "en": "Extends the hips in the kick-back and in the jump."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują prostą linię ciała w podporze i hamują opadanie bioder po wyrzucie nóg; przy doskoku stóp zginają tułów.",
+    "en": "Hold a straight body line in the plank and stop the hips from sagging after the kick-back; flex the trunk as the feet jump in."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przyciąga uda pod tułów przy doskoku stóp do dłoni.",
+    "en": "Pulls the thighs under the trunk as the feet jump to the hands."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odbicie w wyskoku i amortyzacja lądowania.",
+    "en": "Push-off in the jump and landing absorption."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki (brzuchaty i płaszczkowaty)",
+    "en": "Calf muscles (gastrocnemius and soleus)"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle",
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Przejmują ciężar tułowia na ręce w podporze. Badanie interwałów z burpee wykazało większe zmęczenie górnej części ciała niż po sprintach.",
+    "en": "Take the trunk weight on the arms in the plank. A burpee interval study found more upper-body fatigue than after sprints."
+   },
+   "sources": [
+    "jsams2019"
+   ],
+   "label": {
+    "pl": "Naramienny (część przednia) i piersiowy większy",
+    "en": "Anterior deltoid and pectoralis major"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje wyprost łokci w podporze.",
+    "en": "Keeps the elbows extended in the plank."
+   },
+   "sources": [
+    "jsams2019"
+   ],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje łopatki przy lądowaniu na dłoniach i w podporze.",
+    "en": "Stabilises the shoulder blades when landing on the hands and in the plank."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomagają prostować biodra i hamują zgięcie bioder w przysiadzie.",
+    "en": "Assist hip extension and brake hip flexion in the squat."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje tułów przy wstawaniu z przysiadu do wyskoku.",
+    "en": "Extends the trunk when rising from the squat into the jump."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "jsams2019",
+   "cite": "Bingley S, Witchalls J, McKune A, Humberstone C i in. Sprint running & burpees: comparison of acute physiological and neuromuscular effects of two high intensity interval training protocols (streszczenie konferencyjne O32). J Sci Med Sport 2019;22(Suppl 2):S31.",
+   "url": "https://www.jsams.org/article/S1440-2440(19)31097-7/fulltext",
+   "evidence": "Protokół burpee dał większe zmęczenie górnej części ciała niż sprinty: spadek mocy w rzucie ze sztangą leżąc 14,95% wobec 7,91%."
+  }
+ ]
+}

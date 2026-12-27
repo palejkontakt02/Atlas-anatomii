@@ -148,12 +148,44 @@
     -3
    ],
    [
+    0.18,
+    -2
+   ],
+   [
+    0.26,
+    2.5
+   ],
+   [
+    0.34,
+    6
+   ],
+   [
+    0.42,
+    7
+   ],
+   [
     0.5,
-    0
+    3
    ],
    [
     0.56,
-    0
+    3
+   ],
+   [
+    0.628,
+    7
+   ],
+   [
+    0.696,
+    6
+   ],
+   [
+    0.764,
+    2.5
+   ],
+   [
+    0.832,
+    -2
    ],
    [
     0.9,
@@ -419,8 +451,8 @@
   "youdas2010"
  ],
  "anglesNote": {
-  "pl": "Ruch w płaszczyźnie strzałkowej: ramię prostuje się z pozycji nad głową. Zakres ruchu łokcia w badaniu Youdas 2010 wynosił średnio 101°, tu ruch pokazano do pełnego zwisu.",
-  "en": "Movement in the sagittal plane: the arm extends from overhead. Elbow range of motion in Youdas 2010 averaged 101°, here the movement is shown down to a full hang."
+  "pl": "Ruch w płaszczyźnie strzałkowej: ramię prostuje się z pozycji nad głową. Zakres ruchu łokcia w badaniu Youdas 2010 wynosił średnio 101°, tu ruch pokazano do pełnego zwisu. Odwiedzenie ramienia dobrano tak, żeby rozstaw dłoni na drążku był stały.",
+  "en": "Movement in the sagittal plane: the arm extends from overhead. Elbow range of motion in Youdas 2010 averaged 101°, here the movement is shown down to a full hang. Shoulder abduction was tuned so that the hand spacing on the bar stays constant."
  },
  "muscles": [
   {

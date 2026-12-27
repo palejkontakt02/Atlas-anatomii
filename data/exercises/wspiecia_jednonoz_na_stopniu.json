@@ -227,45 +227,12 @@
    ],
    "role": "main",
    "side": "l",
-   "curve": [
-    [
-     0,
-     0
-    ],
-    [
-     0.1,
-     0
-    ],
-    [
-     0.27,
-     15
-    ],
-    [
-     0.45,
-     23
-    ],
-    [
-     0.55,
-     23
-    ],
-    [
-     0.72,
-     13
-    ],
-    [
-     0.9,
-     0
-    ],
-    [
-     1,
-     0
-    ]
-   ],
-   "range": "średnio 23% MVIC (cały trójgłowy łydki)",
-   "estimate": false,
+   "curve": null,
+   "range": null,
+   "estimate": true,
    "note": {
-    "pl": "Cały ciężar ciała dźwiga jedna łydka. Liczba to średnia aktywność całego trójgłowego w czasie wspięć jednonóż z prostym kolanem (średnia z ruchu, nie szczyt; badanie nie podaje w streszczeniu wartości osobno dla głów). Dla porównania szczyty głów brzuchatego we wspięciach obunóż na podwyższeniu sięgały 84–86% MVIC.",
-    "en": "One calf lifts the whole body weight. The number is the mean activity of the whole triceps surae during single-leg raises with a straight knee (movement average, not a peak; the abstract gives no per-head values). For comparison, gastrocnemius peaks in two-leg raises on a block reached 84–86% MVIC."
+    "pl": "Cały ciężar ciała dźwiga jedna łydka. Badanie wspięć jednonóż z prostym kolanem podaje w streszczeniu tylko średnią aktywność całego trójgłowego w czasie ruchu (23% MVIC), bez wartości szczytowych i bez podziału na głowy, dlatego bez krzywej. Dla porównania szczyty głów brzuchatego we wspięciach obunóż na podwyższeniu sięgały 84–86% MVIC.",
+    "en": "One calf lifts the whole body weight. The study of single-leg raises with a straight knee gives in its abstract only the mean activity of the whole triceps surae over the movement (23% MVIC), with no peak values and no split by head, hence no curve. For comparison, gastrocnemius peaks in two-leg raises on a block reached 84–86% MVIC."
    },
    "sources": [
     "hebertlosier2012",

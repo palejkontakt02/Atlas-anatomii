@@ -303,6 +303,533 @@
    ]
   ]
  },
- "muscles": [],
- "sources": []
+ "anglesSources": [
+  "saeterbakken2021"
+ ],
+ "anglesNote": {
+  "pl": "Technika jak w badaniu Saeterbakkena i in.: start z wyprostowanymi łokciami, sztanga opuszczana do lekkiego dotknięcia klatki, powrót do wyprostu; chwyt wąski, tutaj 38 cm między dłońmi (nieco szerzej niż barki modelu). Rotację i odwiedzenie ramion dobrano tak, żeby rozstaw dłoni był stały, a łokcie szły blisko tułowia.",
+  "en": "Technique as in Saeterbakken et al.: start with straight elbows, bar lowered to lightly touch the chest, pressed back to straight elbows; narrow grip, here 38 cm between the hands (slightly wider than the model's shoulders). Arm rotation and abduction were tuned so the hand spacing is constant and the elbows travel close to the trunk."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "long_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     7.0
+    ],
+    [
+     0.1,
+     7.0
+    ],
+    [
+     0.3,
+     31.6
+    ],
+    [
+     0.5,
+     42.2
+    ],
+    [
+     0.6,
+     70.3
+    ],
+    [
+     0.75,
+     59.8
+    ],
+    [
+     0.9,
+     10.5
+    ],
+    [
+     1,
+     7.0
+    ]
+   ],
+   "range": "61–78% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje łokieć w drugiej połowie wyciskania. Przy wąskim chwycie 70,3% MVIC (61,3% u początkujących, 77,6% u trenujących); przy szerokim chwycie mniej (62,7%). Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "Extends the elbow in the second half of the press. With a narrow grip 70.3% MVIC (61.3% in novices, 77.6% in trained lifters); less with a wide grip (62.7%). Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021"
+   ]
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostują łokieć. Węższy chwyt zwiększa moment w łokciu i aktywność głowy bocznej; w cytowanych badaniach brak dla nich wartości % MVIC przy wąskim chwycie.",
+    "en": "Extend the elbow. A narrower grip increases the elbow moment and lateral head activity; the cited studies give no % MVIC values for them with a narrow grip."
+   },
+   "sources": [
+    "mausehund2022",
+    "boehler2011"
+   ],
+   "label": {
+    "pl": "Głowa boczna i przyśrodkowa trójgłowego",
+    "en": "Lateral and medial heads of triceps"
+   }
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     10.0
+    ],
+    [
+     0.1,
+     10.0
+    ],
+    [
+     0.3,
+     45.0
+    ],
+    [
+     0.5,
+     60.0
+    ],
+    [
+     0.6,
+     100.0
+    ],
+    [
+     0.75,
+     85.0
+    ],
+    [
+     0.9,
+     15.0
+    ],
+    [
+     1,
+     10.0
+    ]
+   ],
+   "range": "70–126% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Przywodzi i zgina ramię przy wyciskaniu. Mimo wąskiego chwytu pracuje bardzo mocno: 100% MVIC (część mostkowa), bez istotnej różnicy względem szerszych chwytów. Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "Adducts and flexes the arm during the press. Works very hard despite the narrow grip: 100% MVIC (sternal part), not significantly different from wider grips. Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021"
+   ],
+   "label": {
+    "pl": "Piersiowy większy (część mostkowo-żebrowa)",
+    "en": "Pectoralis major (sternocostal part)"
+   }
+  },
+  {
+   "ids": [
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dolne włókna piersiowego większego pomagają przywodzić ramię. Przy wąskim chwycie pracują słabiej niż przy szerokim; brak wartości % MVIC dla tego chwytu w otwartych źródłach.",
+    "en": "The lower fibres of pectoralis major assist arm adduction. They work less with a narrow grip than with a wide one; no % MVIC value for this grip in the sources opened."
+   },
+   "sources": [
+    "mausehund2022"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     8.8
+    ],
+    [
+     0.1,
+     8.8
+    ],
+    [
+     0.3,
+     39.6
+    ],
+    [
+     0.5,
+     52.8
+    ],
+    [
+     0.6,
+     88.0
+    ],
+    [
+     0.75,
+     74.8
+    ],
+    [
+     0.9,
+     13.2
+    ],
+    [
+     1,
+     8.8
+    ]
+   ],
+   "range": "70–104% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina ramię w barku; przy łokciach prowadzonych blisko tułowia ruch w barku to głównie zgięcie. 88,0% MVIC. Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "Flexes the shoulder; with the elbows kept close to the trunk the shoulder movement is mostly flexion. 88.0% MVIC. Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021",
+    "mausehund2022"
+   ]
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     9.0
+    ],
+    [
+     0.1,
+     9.0
+    ],
+    [
+     0.3,
+     40.5
+    ],
+    [
+     0.5,
+     54.0
+    ],
+    [
+     0.6,
+     90.0
+    ],
+    [
+     0.75,
+     76.5
+    ],
+    [
+     0.9,
+     13.5
+    ],
+    [
+     1,
+     9.0
+    ]
+   ],
+   "range": "65–111% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina ramię w barku razem z górną częścią piersiowego. 90,0% MVIC przy wąskim chwycie (65,4% u początkujących, 111,4% u trenujących). Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "Flexes the shoulder together with the upper pectoralis. 90.0% MVIC with a narrow grip (65.4% in novices, 111.4% in trained lifters). Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021"
+   ]
+  },
+  {
+   "ids": [
+    "anconeus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga w końcowym wyproście łokcia i stabilizuje staw.",
+    "en": "Assists terminal elbow extension and stabilises the joint."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     2.9
+    ],
+    [
+     0.1,
+     2.9
+    ],
+    [
+     0.3,
+     13.2
+    ],
+    [
+     0.5,
+     17.6
+    ],
+    [
+     0.6,
+     29.4
+    ],
+    [
+     0.75,
+     25.0
+    ],
+    [
+     0.9,
+     4.4
+    ],
+    [
+     1,
+     2.9
+    ]
+   ],
+   "range": "29–30% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Środkowa część naramiennego stabilizuje staw ramienny: 29,4% MVIC. Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "The middle deltoid stabilises the shoulder joint: 29.4% MVIC. Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021"
+   ]
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     2.1
+    ],
+    [
+     0.1,
+     2.1
+    ],
+    [
+     0.3,
+     9.6
+    ],
+    [
+     0.5,
+     12.8
+    ],
+    [
+     0.6,
+     21.4
+    ],
+    [
+     0.75,
+     18.2
+    ],
+    [
+     0.9,
+     3.2
+    ],
+    [
+     1,
+     2.1
+    ]
+   ],
+   "range": "16–26% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje ramię i łopatkę na ławce, kontroluje tor sztangi przy opuszczaniu: 21,4% MVIC. Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "Stabilises the arm and scapula on the bench and controls the bar path during lowering: 21.4% MVIC. Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     1.3
+    ],
+    [
+     0.1,
+     1.3
+    ],
+    [
+     0.3,
+     5.7
+    ],
+    [
+     0.5,
+     7.6
+    ],
+    [
+     0.6,
+     12.6
+    ],
+    [
+     0.75,
+     10.7
+    ],
+    [
+     0.9,
+     1.9
+    ],
+    [
+     1,
+     1.3
+    ]
+   ],
+   "range": "10–15% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje łokieć i bark. Przy wąskim chwycie pracuje najsłabiej (12,6% MVIC), przy szerokim dwa razy mocniej (24,9%). Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "Stabilises the elbow and shoulder. Works least with a narrow grip (12.6% MVIC), twice as much with a wide grip (24.9%). Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021"
+   ],
+   "label": {
+    "pl": "Dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     1.2
+    ],
+    [
+     0.1,
+     1.2
+    ],
+    [
+     0.3,
+     5.2
+    ],
+    [
+     0.5,
+     7.0
+    ],
+    [
+     0.6,
+     11.6
+    ],
+    [
+     0.75,
+     9.9
+    ],
+    [
+     0.9,
+     1.7
+    ],
+    [
+     1,
+     1.2
+    ]
+   ],
+   "range": "8–14% MVIC (6RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Tylna część naramiennego stabilizuje bark: 11,6% MVIC. Średnia z sześciu powtórzeń przy 6RM, więc chwilowe szczyty są wyższe.",
+    "en": "The posterior deltoid stabilises the shoulder: 11.6% MVIC. Mean of six repetitions at 6RM, so momentary peaks are higher."
+   },
+   "sources": [
+    "saeterbakken2021"
+   ]
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle",
+    "transverse_part_of_trapezius_muscle",
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięśnie łopatki i stożek rotatorów ustawiają łopatki na ławce i centrują głowę kości ramiennej. Silnik nie pokazuje ruchu łopatek.",
+    "en": "Scapular muscles and the rotator cuff set the scapulae on the bench and centre the humeral head. The engine does not show scapular motion."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łopatki i stożek rotatorów",
+    "en": "Scapular muscles and rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "flexor_carpi_radialis",
+    "humeral_head_of_flexor_carpi_ulnaris",
+    "ulnar_head_of_flexor_carpi_ulnaris",
+    "flexor_digitorum_profundus"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają sztangę; wąski chwyt mocniej obciąża nadgarstki.",
+    "en": "Grip the bar; the narrow grip loads the wrists more."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze nadgarstka i palców",
+    "en": "Wrist and finger flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "saeterbakken2021",
+   "cite": "Saeterbakken AH, Stien N, Pedersen H, Solstad TEJ, Cumming KT, Andersen V. The Effect of Grip Width on Muscle Strength and Electromyographic Activity in Bench Press among Novice- and Resistance-Trained Men. Int J Environ Res Public Health 2021;18(12):6444.",
+   "url": "https://doi.org/10.3390/ijerph18126444",
+   "evidence": "28 mężczyzn, 6RM, średnia z sześciu powtórzeń, chwyt wąski (na szerokość pach): trójgłowy (głowa długa) 70,3% MVIC, naramienny przedni 90,0%, piersiowy większy część obojczykowa 88,0% i mostkowa 100%, naramienny środkowy 29,4%, najszerszy grzbietu 21,4%, dwugłowy 12,6%, naramienny tylny 11,6% MVIC; obciążenie 6RM o 7–8% mniejsze niż przy chwycie średnim i szerokim."
+  },
+  {
+   "id": "mausehund2022",
+   "cite": "Mausehund L, Werkhausen A, Bartsch J, Krosshaug T. Understanding Bench Press Biomechanics: The Necessity of Measuring Lateral Barbell Forces. J Strength Cond Res 2022;36(10):2685–2695.",
+   "url": "https://doi.org/10.1519/JSC.0000000000003948",
+   "evidence": "35 osób, 6–8RM: węższy chwyt daje większy moment w łokciu i większą aktywność głowy bocznej trójgłowego, naramiennego przedniego i części obojczykowej piersiowego większego (streszczenie, bez wartości % MVIC)."
+  },
+  {
+   "id": "boehler2011",
+   "cite": "Boehler B. Electromyographic analysis of the triceps brachii muscle during a variety of triceps exercises. Praca magisterska, University of Wisconsin–La Crosse, 2011 (promotor J. Porcari; badanie dla ACE).",
+   "url": "https://minds.wisc.edu/items/4876923b-3a14-47c3-9a69-decf731bd027",
+   "evidence": "15 kobiet, 70% 1RM (pompki i podpór tyłem z masą ciała), średnie EMG głowy długiej i bocznej w odniesieniu do pompki diamentowej = 100: prostowanie w opadzie 87, pompki w podporze tyłem 87, prostowanie zza głowy 76, wyciąg z liną 74, wyciąg z drążkiem 67 (długa 75, boczna 59), wyciskanie francuskie 62 (długa 70, boczna 55), wyciskanie wąsko 62. Wartości względne, nie % MVIC."
+  }
+ ]
 }

@@ -5,8 +5,8 @@
   "en": "Child’s pose"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Z klęku podpartego cofasz biodra na pięty, tułów opada na uda, ręce zostają wyciągnięte w przód, czoło na podłodze. Pozycja rozluźniająca: oddychaj spokojnie, potem wróć do klęku podpartego.",
+  "en": "From hands and knees, sit the hips back onto the heels, let the trunk sink onto the thighs, arms stay stretched forward, forehead on the floor. A relaxation pose: breathe calmly, then return to hands and knees."
  },
  "duration": 10,
  "support": {
@@ -328,6 +328,168 @@
  "version": 2,
  "status": "do_weryfikacji",
  "category": "mobilnosc",
- "muscles": [],
- "sources": []
+ "muscles": [
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozluźniony i łagodnie rozciągany w zgięciu kręgosłupa; to główny cel pozycji. Brak pomiarów EMG.",
+    "en": "Relaxed and gently stretched in spinal flexion; this is the main aim of the pose. No EMG measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu (rozciągany)",
+    "en": "Erector spinae (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągany razem z prostownikiem grzbietu w odcinku lędźwiowym.",
+    "en": "Stretched together with the erector spinae in the lumbar region."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworoboczny lędźwi (rozciągany)",
+    "en": "Quadratus lumborum (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle",
+    "teres_major_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągane przy rękach wyciągniętych nad głowę i cofniętych biodrach.",
+    "en": "Stretched with the arms reaching overhead and the hips sitting back."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Najszerszy grzbietu i obły większy (rozciągane)",
+    "en": "Latissimus dorsi and teres major (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągany w głębokim zgięciu bioder; przy powrocie do klęku podpartego prostuje biodra.",
+    "en": "Stretched in deep hip flexion; extends the hips on the return to hands and knees."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy wielki (rozciągany)",
+    "en": "Gluteus maximus (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągany w pełnym zgięciu kolan; hamuje siadanie na pięty i prostuje kolana przy powrocie.",
+    "en": "Stretched in full knee flexion; brakes the sit-back and extends the knees on the return."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworogłowy uda (rozciągany)",
+    "en": "Quadriceps (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle",
+    "extensor_digitorum_longus"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągane, gdy stopy leżą grzbietem na podłodze w zgięciu podeszwowym.",
+    "en": "Stretched as the feet rest on their tops in plantar flexion."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki stopy (rozciągane)",
+    "en": "Ankle dorsiflexors (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginają kolana i pomagają cofnąć biodra na pięty. Brak pomiarów.",
+    "en": "Flex the knees and help draw the hips back onto the heels. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii",
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Podpierają tułów w klęku podpartym i przy przejściach; w samej pozycji dziecka są rozluźnione. Brak pomiarów.",
+    "en": "Support the trunk on hands and knees and during the transitions; relaxed in the pose itself. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Trójgłowy ramienia i zębaty przedni",
+    "en": "Triceps and serratus anterior"
+   }
+  }
+ ],
+ "sources": [],
+ "anglesNote": {
+  "pl": "Zgięcie bioder i kolan ok. 150°, zgięcie kręgosłupa ok. 30° w jednym miejscu, więc plecy wyglądają na mniej zaokrąglone niż w rzeczywistości; pośladki nie dochodzą całkiem do pięt.",
+  "en": "Hip and knee flexion of about 150°, spinal flexion of about 30° at one point, so the back looks less rounded than in reality; the buttocks do not quite reach the heels."
+ }
 }

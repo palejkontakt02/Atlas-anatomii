@@ -5,8 +5,8 @@
   "en": "Cat-cow"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "W klęku podpartym na przemian wyginasz kręgosłup w dół z uniesieniem głowy i zaokrąglasz go w górę z opuszczeniem głowy; ruch powolny, w bezbolesnym zakresie, dłonie i kolana nie zmieniają miejsca.",
+  "en": "On hands and knees, alternately let the spine sag with the head lifted and round it upward with the head lowered; move slowly within a pain-free range, hands and knees stay in place."
  },
  "duration": 7,
  "support": {
@@ -444,6 +444,193 @@
  "version": 2,
  "status": "do_weryfikacji",
  "category": "mobilnosc",
- "muscles": [],
- "sources": []
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zaokrągla kręgosłup i podwija miednicę w fazie kociego grzbietu; w fazie wygięcia w dół jest rozciągany. W badaniu Dewan i in. aktywność poniżej 20% MVC, bez dokładnej liczby.",
+    "en": "Rounds the spine and tucks the pelvis in the cat phase; it is stretched in the cow phase. Dewan et al. report activity below 20% MVC, without an exact figure."
+   },
+   "sources": [
+    "dewan2023"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Wygina kręgosłup w dół i przodopochyla miednicę w fazie krowy; w kocim grzbiecie jest rozciągany. Aktywność poniżej 20% MVC (Dewan i in.), bez dokładnej liczby.",
+    "en": "Extends the spine and tilts the pelvis forward in the cow phase; it is stretched in the cat phase. Activity below 20% MVC (Dewan et al.), without an exact figure."
+   },
+   "sources": [
+    "dewan2023"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Skośne brzucha pomagają zgiąć kręgosłup i wciągnąć brzuch w kocim grzbiecie. Brak pomiarów.",
+    "en": "The obliques help flex the spine and draw the belly in during the cat phase. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie skośne brzucha",
+    "en": "Abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Wciąga ścianę brzucha i stabilizuje odcinek lędźwiowy. Aktywność poniżej 20% MVC (Dewan i in.).",
+    "en": "Draws in the abdominal wall and stabilises the lumbar spine. Activity below 20% MVC (Dewan et al.)."
+   },
+   "sources": [
+    "dewan2023"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga podwinąć miednicę (tyłopochylenie) w kocim grzbiecie. Brak pomiarów.",
+    "en": "Helps tuck the pelvis (posterior tilt) in the cat phase. No measurements."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Biodrowo-lędźwiowy pomaga pochylić miednicę w przód w fazie krowy. Brak pomiarów.",
+    "en": "Iliopsoas helps tilt the pelvis forward in the cow phase. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "splenius_capitis_muscle",
+    "longissimus_capitis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki szyi unoszą głowę w fazie krowy i są rozciągane, gdy głowa opada w kocim grzbiecie. Brak pomiarów.",
+    "en": "Neck extensors lift the head in the cow phase and are stretched as the head drops in the cat phase. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki szyi",
+    "en": "Neck extensors"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dociska łopatki do klatki i wypycha barki w kocim grzbiecie (silnik nie pokazuje ruchu łopatek). Brak pomiarów.",
+    "en": "Holds the shoulder blades on the rib cage and pushes the shoulders away in the cat phase (the engine does not show scapular motion). No measurements."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje wyprostowane łokcie w podporze. Brak pomiarów.",
+    "en": "Keeps the elbows straight in support. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje miednicę nad kolanami. Aktywność poniżej 20% MVC (Dewan i in.).",
+    "en": "Stabilises the pelvis over the knees. Activity below 20% MVC (Dewan et al.)."
+   },
+   "sources": [
+    "dewan2023"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dewan2023",
+   "cite": "Dewan M, Nijhawan M, Chhabra HS, Shandilya S, Kumar P, Phadke V. Electromyographic analysis of trunk and hip muscles during Yoga poses prescribed for treating chronic low back pain. J Bodyw Mov Ther 2023;36:117-124.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37949547/",
+   "evidence": "n=22 (streszczenie): koci grzbiet i pies z głową w dół aktywują prosty brzucha, poprzeczny brzucha, pośladkowy średni i prostownik grzbietu poniżej 20% MVC; w desce zginacze tułowia ok. 30% MVC."
+  }
+ ],
+ "anglesNote": {
+  "pl": "Silnik zgina kręgosłup w jednym miejscu (odcinek lędźwiowy) i w szyi, więc łuk pleców jest uproszczony; brak też ruchu łopatek (wypchnięcie barków w fazie kociego grzbietu). Zakres przyjęty: ok. 22° wyprostu i 38° zgięcia.",
+  "en": "The engine bends the spine at one point (lumbar) and at the neck, so the arch of the back is simplified; scapular motion (pushing the shoulders away in the cat phase) is not shown either. Assumed range: about 22° of extension and 38° of flexion."
+ }
 }

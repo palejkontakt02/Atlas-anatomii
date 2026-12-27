@@ -6,8 +6,8 @@
   "en": "Lateral lunge"
  },
  "summary": {
-  "pl": "Z pozycji stojącej szeroki krok lewą nogą w bok, biodra w tył i w dół nad lewą stopę, prawa noga prosta, tułów pochylony z prostymi plecami, odepchnięcie i powrót. Obie stopy skierowane w przód. Silnik nie ma ruchu stopy na boki, więc stopa prostej nogi jest w animacji przechylona na krawędź.",
-  "en": "From standing, a wide step to the side with the left leg, hips back and down over the left foot, right leg straight, trunk inclined with a flat back, then push off and return. Both feet point forward. The engine has no side-to-side foot motion, so the foot of the straight leg appears rolled onto its edge."
+  "pl": "Z pozycji stojącej szeroki krok lewą nogą w bok, biodra w tył i w dół nad lewą stopę, prawa noga prosta, tułów pochylony z prostymi plecami, odepchnięcie i powrót. Stopy skierowane w przód albo lekko na zewnątrz. Silnik nie ma ruchu stopy na boki, więc stopa prostej nogi jest w animacji przechylona na krawędź.",
+  "en": "From standing, a wide step to the side with the left leg, hips back and down over the left foot, right leg straight, trunk inclined with a flat back, then push off and return. Feet point forward or slightly outward. The engine has no side-to-side foot motion, so the foot of the straight leg appears rolled onto its edge."
  },
  "category": "nogi",
  "status": "do_weryfikacji",
@@ -287,11 +287,11 @@
    ],
    [
     0.52,
-    62
+    85
    ],
    [
     0.6,
-    62
+    85
    ],
    [
     0.82,
@@ -321,11 +321,11 @@
    ],
    [
     0.52,
-    12
+    20
    ],
    [
     0.6,
-    12
+    20
    ],
    [
     0.82,
@@ -419,19 +419,19 @@
    ],
    [
     0.3,
-    0
+    -2
    ],
    [
     0.52,
-    0
+    -27
    ],
    [
     0.6,
-    0
+    -27
    ],
    [
     0.82,
-    0
+    -2
    ],
    [
     0.94,
@@ -580,8 +580,8 @@
   ]
  },
  "anglesNote": {
-  "pl": "Kąty dobrane geometrycznie: rozstaw stóp ok. 0,8 m, biodra ok. 20 cm za stopami. Kąt lewego kolana i obu stawów skokowych wylicza silnik (level).",
-  "en": "Angles set geometrically: stance about 0.8 m wide, hips about 20 cm behind the feet. The left knee and both ankle angles are solved by the engine (level)."
+  "pl": "Kąty dobrane geometrycznie: rozstaw stóp ok. 0,9 m, biodra ok. 15 cm za piętami. Kąt lewego kolana i obu stawów skokowych wylicza silnik (level).",
+  "en": "Angles set geometrically: stance about 0.9 m wide, hips about 15 cm behind the heels. The left knee and both ankle angles are solved by the engine (level)."
  },
  "muscles": [
   {
@@ -979,18 +979,17 @@
   },
   {
    "ids": [
-    "rectus_abdominis_muscle",
-    "external_abdominal_oblique_muscle"
+    "rectus_abdominis_muscle"
    ],
    "role": "stabilizer",
    "curve": [
     [
      0,
-     0
+     0.0
     ],
     [
      0.08,
-     0
+     0.0
     ],
     [
      0.3,
@@ -998,11 +997,11 @@
     ],
     [
      0.52,
-     15
+     15.0
     ],
     [
      0.6,
-     15
+     15.0
     ],
     [
      0.82,
@@ -1014,22 +1013,67 @@
     ],
     [
      1,
-     0
+     0.0
     ]
    ],
-   "range": "12–15% MVIC",
+   "range": "13–15% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Stabilizują tułów. Prosty brzucha 13–15%, skośny zewnętrzny 12–13% MVIC. Kształt krzywej przyjęty, poziom ze źródła.",
-    "en": "Stabilise the trunk. Rectus abdominis 13–15%, external oblique 12–13% MVIC. Curve shape assumed, level from the source."
+    "pl": "Stabilizuje tułów przy pochyleniu. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stabilises the inclined trunk. Curve shape assumed, level from the source."
    },
    "sources": [
     "bouillon2012"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
    ],
-   "label": {
-    "pl": "Prosty i skośny zewnętrzny brzucha",
-    "en": "Rectus abdominis and external oblique"
-   }
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0.0
+    ],
+    [
+     0.08,
+     0.0
+    ],
+    [
+     0.3,
+     9.1
+    ],
+    [
+     0.52,
+     13.0
+    ],
+    [
+     0.6,
+     13.0
+    ],
+    [
+     0.82,
+     9.1
+    ],
+    [
+     0.94,
+     1.3
+    ],
+    [
+     1,
+     0.0
+    ]
+   ],
+   "range": "12–13% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje tułów i hamuje jego skręt przy przenoszeniu ciężaru w bok. Kształt krzywej przyjęty, poziom ze źródła.",
+    "en": "Stabilises the trunk and resists its rotation as the weight shifts sideways. Curve shape assumed, level from the source."
+   },
+   "sources": [
+    "bouillon2012"
+   ]
   },
   {
    "ids": [

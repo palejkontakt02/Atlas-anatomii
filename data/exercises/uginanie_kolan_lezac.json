@@ -258,13 +258,12 @@
    "range": "szczyt 77–86% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Najaktywniejszy z mierzonych zginaczy kolana w tym ćwiczeniu: szczyt 86% MVIC przy 8 RM (77–79% przy 16–24 RM). Faza ekscentryczna przyjęta jako ok. 60% koncentrycznej, zgodnie z proporcją z badania HD-EMG.",
-    "en": "The most active of the recorded knee flexors here: peak 86% MVIC at 8 RM (77–79% at 16–24 RM). The eccentric phase is set to about 60% of the concentric one, following the ratio in the HD-EMG study."
+    "pl": "Najaktywniejszy z mierzonych zginaczy kolana w tym ćwiczeniu: szczyt 86% MVIC przy 8 RM (77–79% przy 16–24 RM). Badano wariant z gumą na leżance, do 90° zgięcia. Faza ekscentryczna przyjęta jako ok. 60% koncentrycznej, zgodnie z proporcją z badania HD-EMG.",
+    "en": "The most active of the recorded knee flexors here: peak 86% MVIC at 8 RM (77–79% at 16–24 RM). The variant studied used an elastic band on a treatment bed, up to 90° of flexion. The eccentric phase is set to about 60% of the concentric one, following the ratio in the HD-EMG study."
    },
    "sources": [
     "krommes2021",
-    "hegyi2019",
-    "beuchat2019"
+    "hegyi2019"
    ]
   },
   {
@@ -317,8 +316,8 @@
    "range": "szczyt 64–68% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Szczyt 68% MVIC przy 8 RM (64–65% przy 16–24 RM), przy ok. 75° zgięcia kolana. Faza ekscentryczna przyjęta jako ok. 60% koncentrycznej.",
-    "en": "Peak 68% MVIC at 8 RM (64–65% at 16–24 RM), at about 75° of knee flexion. The eccentric phase is set to about 60% of the concentric one."
+    "pl": "Szczyt 68% MVIC przy 8 RM (64–65% przy 16–24 RM), przy ok. 75° zgięcia kolana; badano wariant z gumą, do 90° zgięcia. Faza ekscentryczna przyjęta jako ok. 60% koncentrycznej.",
+    "en": "Peak 68% MVIC at 8 RM (64–65% at 16–24 RM), at about 75° of knee flexion; the variant studied used an elastic band, up to 90° of flexion. The eccentric phase is set to about 60% of the concentric one."
    },
    "sources": [
     "krommes2021",
@@ -442,13 +441,13 @@
    "id": "krommes2021",
    "cite": "Krommes K, Jakobsen MD, Bandholm T, Andersen LL, Zebis M, Shield A, Hölmich P, Thorborg K. Cross-sectional Study of EMG and EMG Rise During Fast and Slow Hamstring Exercises. Int J Sports Phys Ther 2021;16(4):1033–1042.",
    "url": "https://doi.org/10.26603/001c.25364",
-   "evidence": "Uginanie kolan leżąc przodem, szczyt EMG: głowa długa dwugłowego uda 68% MVIC przy 8 RM (95% CI 60–76), 64,8% przy 16 RM, 64% przy 24 RM; półścięgnisty 85,9% (67–105), 79,1%, 76,7%; szczyt głowy długiej przy ok. 75° zgięcia kolana."
+   "evidence": "Uginanie kolan leżąc przodem z gumą (do 90° zgięcia, tempo 3-2-3 s), 23 mężczyzn, szczyt EMG: głowa długa dwugłowego uda 68% MVIC przy 8 RM (95% CI 60–76), 64,8% przy 16 RM, 64% przy 24 RM; półścięgnisty 85,9% (67–105), 79,1%, 76,7%; szczyt głowy długiej przy ok. 75° zgięcia kolana."
   },
   {
    "id": "hegyi2019",
-   "cite": "Hegyi A, Csala D, Péter A, Finni T, Cronin NJ. High-density electromyography activity in various hamstring exercises. Scand J Med Sci Sports 2019.",
-   "url": "https://doi.org/10.1111/sms.13303",
-   "evidence": "19 sportowców, 9 ćwiczeń: uginania kolan należały do ćwiczeń o najwyższej aktywności mięśni kulszowo-goleniowych, 40–54% MVIC w fazie ekscentrycznej i 69–85% w koncentrycznej; w uginaniu leżąc półścięgnisty nieco aktywniejszy od głowy długiej dwugłowego."
+   "cite": "Hegyi A, Csala D, Péter A, Finni T, Cronin NJ. High-density electromyography activity in various hamstring exercises. Scand J Med Sci Sports 2019;29(1):34–43.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30230042/",
+   "evidence": "19 sportowców, 9 ćwiczeń, głowa długa dwugłowego i półścięgnisty: uginania kolan należały do ćwiczeń o najwyższej aktywności, 40–54% MVIC w fazie ekscentrycznej i 69–85% w koncentrycznej; jedynym ćwiczeniem z przewagą dwugłowego był wyprost biodra."
   },
   {
    "id": "beuchat2019",

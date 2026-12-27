@@ -184,27 +184,27 @@
   "shoulder": [
    [
     0,
-    64
+    66
    ],
    [
     0.08,
-    64
+    66
    ],
    [
     0.45,
-    0
+    9
    ],
    [
     0.55,
-    0
+    9
    ],
    [
     0.92,
-    64
+    66
    ],
    [
     1,
-    64
+    66
    ]
   ],
   "hipAbd": [
@@ -313,8 +313,8 @@
   ]
  },
  "anglesNote": {
-  "pl": "Kąty przyjęte z opisu techniki (start: kolano ok. 80°, tułów ok. 75° od pionu), bez źródła pomiarowego zakresu ruchu. Model zgina kręgosłup w jednym punkcie lędźwi, dlatego plecy wyglądają na lekko załamane zamiast równo proste.",
-  "en": "Angles follow the technique description (start: knee about 80°, trunk about 75° from vertical), with no measured range-of-motion source. The model bends the spine at a single lumbar point, so the back looks slightly kinked instead of evenly flat."
+  "pl": "Kąty przyjęte z opisu techniki (start: kolano ok. 80°, tułów ok. 75° od pionu), bez źródła pomiarowego zakresu ruchu. Model zgina kręgosłup w jednym punkcie lędźwi, dlatego plecy wyglądają na lekko załamane zamiast równo proste. W wyproście ramiona są lekko wysunięte w przód, żeby gryf leżał przed udami, a nie w nich.",
+  "en": "Angles follow the technique description (start: knee about 80°, trunk about 75° from vertical), with no measured range-of-motion source. The model bends the spine at a single lumbar point, so the back looks slightly kinked instead of evenly flat. At lockout the arms are held slightly forward so the bar rests in front of the thighs rather than inside them."
  },
  "anglesSources": [],
  "muscles": [
@@ -830,7 +830,7 @@
  "sources": [
   {
    "id": "kwon2026",
-   "cite": "Kwon M, An, Lee. Effects of anterior-posterior center of pressure position on knee and hip joint biomechanics, external load variables, and muscle activation during the conventional deadlift. BMC Sports Sci Med Rehabil 2026;18(1).",
+   "cite": "Kwon M, An S, Lee J. Effects of anterior-posterior center of pressure position on knee and hip joint biomechanics, external load variables, and muscle activation during the conventional deadlift. BMC Sports Sci Med Rehabil 2026;18(1).",
    "url": "https://doi.org/10.1186/s13102-026-02119-4",
    "evidence": "28 trenujących mężczyzn, 70% 1RM, ustawienie nawykowe; mediana % MVIC w fazie podnoszenia / opuszczania: prostownik grzbietu 81,7 / 61,7, dwugłowy uda (głowa długa) 51,7 / 21,4, pośladkowy wielki 45,2 / 18,7, obszerny boczny 33,0 / 21,1, obszerny przyśrodkowy 31,6 / 20,9, prosty uda 7,5 / 5,4, prosty brzucha 5,5 / 5,2."
   },

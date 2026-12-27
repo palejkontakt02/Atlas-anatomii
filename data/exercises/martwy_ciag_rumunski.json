@@ -184,11 +184,11 @@
   "shoulder": [
    [
     0,
-    0
+    9
    ],
    [
     0.1,
-    0
+    9
    ],
    [
     0.5,
@@ -200,11 +200,11 @@
    ],
    [
     0.9,
-    0
+    9
    ],
    [
     1,
-    0
+    9
    ]
   ],
   "hipAbd": [
@@ -313,8 +313,8 @@
   ]
  },
  "anglesNote": {
-  "pl": "Kąty przyjęte z opisu techniki (kolano ok. 25°, tułów prawie poziomo), bez źródła pomiarowego. Ramiona są odchylone do tyłu, żeby sztanga została przy nogach.",
-  "en": "Angles follow the technique description (knee about 25°, trunk nearly horizontal), with no measured source. The arms are angled back so the bar stays close to the legs."
+  "pl": "Kąty przyjęte z opisu techniki (kolano ok. 25°, tułów prawie poziomo), bez źródła pomiarowego. W skłonie ramiona są odchylone do tyłu, żeby sztanga została przy nogach, a w staniu lekko wysunięte w przód, żeby gryf leżał przed udami.",
+  "en": "Angles follow the technique description (knee about 25°, trunk nearly horizontal), with no measured source. In the hinge the arms are angled back so the bar stays close to the legs; in standing they are held slightly forward so the bar rests in front of the thighs."
  },
  "anglesSources": [],
  "muscles": [
@@ -619,9 +619,9 @@
  "sources": [
   {
    "id": "yona2026",
-   "cite": "Yona, Kalifa, Gildar, Margi, Har-Nir, Fischer. Surface EMG Characterization of the Jefferson Curl at a Submaximal Load Matched to the Romanian Deadlift: A Cross-Sectional Study in Resistance-Trained Adults. Int J Sports Phys Ther 2026;21(11):1100–1116.",
+   "cite": "Yona T, Kalifa B, Gildar S, Margi R, Har-Nir I, Fischer AG. Surface EMG Characterization of the Jefferson Curl at a Submaximal Load Matched to the Romanian Deadlift: A Cross-Sectional Study in Resistance-Trained Adults. Int J Sports Phys Ther 2026;21(11):1100–1116.",
    "url": "https://doi.org/10.26603/001c.172559",
-   "evidence": "21 trenujących osób, martwy ciąg rumuński ze sztangą 41,9±19,3 kg do połowy goleni; średnia z całego powtórzenia: prostownik grzbietu górny 44,5, środkowy 56,5, dolny 47,9% MVIC, pośladkowy wielki 31,1% MVIC, dwugłowy uda 41,5% MVIC."
+   "evidence": "21 trenujących osób, martwy ciąg rumuński ze sztangą 41,9±19,3 kg do połowy goleni, stojąc na podwyższeniu 30 cm; średnia z całego powtórzenia: prostownik grzbietu górny 44,5, środkowy 56,5, dolny 47,9% MVIC, pośladkowy wielki 31,1% MVIC, dwugłowy uda 41,5% MVIC."
   },
   {
    "id": "mcallister2014",

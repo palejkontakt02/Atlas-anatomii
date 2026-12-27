@@ -6,8 +6,8 @@
   "en": "Standing calf raise"
  },
  "summary": {
-  "pl": "Stanie na całych stopach, kolana proste, dłoń lekko przy ścianie dla równowagi. Wspięcie na palce jak najwyżej, krótka pauza i powolne opuszczenie pięt. Wariant bez obciążenia, taki jak w badaniu EMG.",
-  "en": "Stand on flat feet with straight knees, one hand lightly on a wall for balance. Rise onto the toes as high as possible, pause briefly and lower the heels slowly. Unloaded variant, as in the EMG study."
+  "pl": "Stanie na całych stopach, kolana proste, prawa dłoń lekko przy ścianie dla równowagi. Wspięcie na palce jak najwyżej, krótka pauza i powolne opuszczenie pięt. Wariant bez obciążenia, taki jak w badaniu EMG.",
+  "en": "Stand on flat feet with straight knees, the right hand lightly on a wall for balance. Rise onto the toes as high as possible, pause briefly and lower the heels slowly. Unloaded variant, as in the EMG study."
  },
  "category": "nogi",
  "status": "do_weryfikacji",
@@ -152,6 +152,36 @@
    [
     1,
     6
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    45
+   ],
+   [
+    1,
+    45
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
    ]
   ]
  },

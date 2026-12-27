@@ -391,9 +391,7 @@
   },
   {
    "ids": [
-    "vastus_lateralis_muscle",
-    "vastus_medialis_muscle",
-    "vastus_intermedius_muscle"
+    "vastus_lateralis_muscle"
    ],
    "role": "synergist",
    "curve": [
@@ -430,19 +428,36 @@
      8
     ]
    ],
-   "range": "99,5% MVIC (obszerny boczny, średnio, ok. 10RM)",
+   "range": "99,5% MVIC (średnio, ok. 10RM)",
    "estimate": false,
    "note": {
-    "pl": "Prostowniki kolana: utrzymują kąt kolan i przenoszą nacisk stóp na podłoże. W badaniu obszerny boczny pracował średnio na 99,5% MVIC, podobnie jak w przysiadzie; pozostałe głowy przyjęto tak samo.",
-    "en": "Knee extensors: hold the knee angle and transmit foot pressure to the floor. Vastus lateralis averaged 99.5% MVIC in the study, similar to the back squat; the other heads are assumed alike."
+    "pl": "Prostownik kolana: utrzymuje kąt kolan i przenosi nacisk stóp na podłoże. W badaniu pracował średnio na 99,5% MVIC, podobnie jak w przysiadzie (110%).",
+    "en": "Knee extensor: holds the knee angle and transmits foot pressure to the floor. It averaged 99.5% MVIC in the study, similar to the back squat (110%)."
    },
    "sources": [
     "contreras2015",
     "kennedy2022"
+   ]
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pozostałe głowy prostownika kolana pracują razem z obszernym bocznym. W otwartych źródłach nie ma dla nich wartości % MVIC (obszerny przyśrodkowy mierzono tylko przy 40% 1RM, bez liczb w streszczeniu).",
+    "en": "The other knee extensor heads work with vastus lateralis. The sources opened give no % MVIC for them (vastus medialis was recorded only at 40% 1RM, with no numbers in the abstract)."
+   },
+   "sources": [
+    "collazo2020"
    ],
    "label": {
-    "pl": "Mięśnie obszerne uda",
-    "en": "Vasti"
+    "pl": "Obszerny przyśrodkowy i pośredni",
+    "en": "Vastus medialis and intermedius"
    }
   },
   {

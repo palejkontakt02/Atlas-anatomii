@@ -5,8 +5,8 @@
   "en": "Downward dog"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Z podporu przodem wypychasz biodra w górę i w tył do odwróconej litery V: ręce w linii z tułowiem, kolana proste, pięty opadają w stronę podłogi. Stopy przesuwają się kilkanaście centymetrów bliżej dłoni; potem powrót do podporu.",
+  "en": "From a high plank, push the hips up and back into an inverted V: arms in line with the trunk, knees straight, heels sinking toward the floor. The feet slide a little over ten centimetres closer to the hands; then return to the plank."
  },
  "duration": 9,
  "support": {
@@ -95,12 +95,36 @@
     82
    ],
    [
+    0.16,
+    93.25
+   ],
+   [
+    0.24,
+    104.5
+   ],
+   [
+    0.32,
+    115.75
+   ],
+   [
     0.4,
-    120
+    127
    ],
    [
     0.75,
-    120
+    127
+   ],
+   [
+    0.797,
+    115.75
+   ],
+   [
+    0.845,
+    104.5
+   ],
+   [
+    0.893,
+    93.25
    ],
    [
     0.94,
@@ -121,12 +145,36 @@
     0
    ],
    [
+    0.16,
+    0
+   ],
+   [
+    0.24,
+    0
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
     0.4,
-    5
+    0
    ],
    [
     0.75,
-    5
+    0
+   ],
+   [
+    0.797,
+    0
+   ],
+   [
+    0.845,
+    0
+   ],
+   [
+    0.893,
+    0
    ],
    [
     0.94,
@@ -147,12 +195,36 @@
     0
    ],
    [
+    0.16,
+    20.0
+   ],
+   [
+    0.24,
+    40.0
+   ],
+   [
+    0.32,
+    60.0
+   ],
+   [
     0.4,
-    100
+    80
    ],
    [
     0.75,
-    100
+    80
+   ],
+   [
+    0.797,
+    60.0
+   ],
+   [
+    0.845,
+    40.0
+   ],
+   [
+    0.893,
+    20.0
    ],
    [
     0.94,
@@ -173,11 +245,35 @@
     0
    ],
    [
+    0.16,
+    0
+   ],
+   [
+    0.24,
+    0
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
     0.4,
     0
    ],
    [
     0.75,
+    0
+   ],
+   [
+    0.797,
+    0
+   ],
+   [
+    0.845,
+    0
+   ],
+   [
+    0.893,
     0
    ],
    [
@@ -199,12 +295,36 @@
     -10
    ],
    [
+    0.16,
+    -1.25
+   ],
+   [
+    0.24,
+    7.5
+   ],
+   [
+    0.32,
+    16.25
+   ],
+   [
     0.4,
-    20
+    25
    ],
    [
     0.75,
-    20
+    25
+   ],
+   [
+    0.797,
+    16.25
+   ],
+   [
+    0.845,
+    7.5
+   ],
+   [
+    0.893,
+    -1.25
    ],
    [
     0.94,
@@ -225,12 +345,36 @@
     85
    ],
    [
+    0.16,
+    108.25
+   ],
+   [
+    0.24,
+    131.5
+   ],
+   [
+    0.32,
+    154.75
+   ],
+   [
     0.4,
-    170
+    178
    ],
    [
     0.75,
-    170
+    178
+   ],
+   [
+    0.797,
+    154.75
+   ],
+   [
+    0.845,
+    131.5
+   ],
+   [
+    0.893,
+    108.25
    ],
    [
     0.94,
@@ -251,11 +395,35 @@
     3
    ],
    [
+    0.16,
+    3
+   ],
+   [
+    0.24,
+    3
+   ],
+   [
+    0.32,
+    3
+   ],
+   [
     0.4,
     3
    ],
    [
     0.75,
+    3
+   ],
+   [
+    0.797,
+    3
+   ],
+   [
+    0.845,
+    3
+   ],
+   [
+    0.893,
     3
    ],
    [
@@ -277,11 +445,35 @@
     0
    ],
    [
+    0.16,
+    0
+   ],
+   [
+    0.24,
+    0
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
     0.4,
     0
    ],
    [
     0.75,
+    0
+   ],
+   [
+    0.797,
+    0
+   ],
+   [
+    0.845,
+    0
+   ],
+   [
+    0.893,
     0
    ],
    [
@@ -303,11 +495,35 @@
     170
    ],
    [
+    0.16,
+    170
+   ],
+   [
+    0.24,
+    170
+   ],
+   [
+    0.32,
+    170
+   ],
+   [
     0.4,
     170
    ],
    [
     0.75,
+    170
+   ],
+   [
+    0.797,
+    170
+   ],
+   [
+    0.845,
+    170
+   ],
+   [
+    0.893,
     170
    ],
    [
@@ -329,12 +545,36 @@
     -80
    ],
    [
+    0.16,
+    -73.75
+   ],
+   [
+    0.24,
+    -67.5
+   ],
+   [
+    0.32,
+    -61.25
+   ],
+   [
     0.4,
-    -70
+    -55
    ],
    [
     0.75,
-    -70
+    -55
+   ],
+   [
+    0.797,
+    -61.25
+   ],
+   [
+    0.845,
+    -67.5
+   ],
+   [
+    0.893,
+    -73.75
    ],
    [
     0.94,
@@ -355,12 +595,36 @@
     -10
    ],
    [
+    0.16,
+    -5.0
+   ],
+   [
+    0.24,
+    0.0
+   ],
+   [
+    0.32,
+    5.0
+   ],
+   [
     0.4,
     10
    ],
    [
     0.75,
     10
+   ],
+   [
+    0.797,
+    5.0
+   ],
+   [
+    0.845,
+    0.0
+   ],
+   [
+    0.893,
+    -5.0
    ],
    [
     0.94,
@@ -375,6 +639,286 @@
  "version": 2,
  "status": "do_weryfikacji",
  "category": "mobilnosc",
- "muscles": [],
- "sources": []
+ "muscles": [
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle",
+    "acromial_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Naramienny utrzymuje ramiona nad głową i odpycha podłogę, przenosząc ciężar na nogi. Brak pomiarów.",
+    "en": "The deltoid holds the arms overhead and pushes the floor away, shifting weight to the legs. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Naramienny (część przednia i środkowa)",
+    "en": "Deltoid (anterior and middle)"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Obracają łopatki ku górze przy rękach nad głową (silnik nie pokazuje ruchu łopatek). Brak pomiarów.",
+    "en": "Rotate the shoulder blades upward with the arms overhead (the engine does not show scapular motion). No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zębaty przedni i górny czworoboczny",
+    "en": "Serratus anterior and upper trapezius"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje wyprostowane łokcie pod obciążeniem. Brak pomiarów.",
+    "en": "Keeps the elbows straight under load. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     34.6
+    ],
+    [
+     1,
+     34.6
+    ]
+   ],
+   "range": "34,6% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Pracuje w wydłużeniu, stabilizując barki i tułów: 34,6% MVC w utrzymanej pozycji (Parvatasana, 8 osób). Zmierzono tylko psa z głową w dół; wartość w podporze jest nieznana, więc krzywa jest płaska.",
+    "en": "Works at length, stabilising the shoulders and trunk: 34.6% MVC in the held pose (Parvatasana, 8 people). Only the downward dog was measured; the value in the plank is unknown, so the curve is flat."
+   },
+   "sources": [
+    "mullerpatan2020"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     30
+    ],
+    [
+     0.08,
+     30
+    ],
+    [
+     0.4,
+     22.8
+    ],
+    [
+     0.75,
+     22.8
+    ],
+    [
+     0.94,
+     30
+    ],
+    [
+     1,
+     30
+    ]
+   ],
+   "range": "22,8–30% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "W podporze zginacze tułowia ok. 30% MVC (Dewan i in.); w psie z głową w dół 22,8% MVC (Mullerpatan i in.), a według Dewan i in. poniżej 20% MVC.",
+    "en": "In the plank the trunk flexors work at about 30% MVC (Dewan et al.); in downward dog 22.8% MVC (Mullerpatan et al.), and below 20% MVC according to Dewan et al."
+   },
+   "sources": [
+    "mullerpatan2020",
+    "dewan2023"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ni i in. wskazują psa z głową w dół i deski jako pozycje skutecznie angażujące skośny zewnętrzny brzucha (w streszczeniu bez liczb).",
+    "en": "Ni et al. name downward dog and the planks as poses that effectively engage the external oblique (no numbers in the abstract)."
+   },
+   "sources": [
+    "ni2014"
+   ],
+   "label": {
+    "pl": "Mięśnie skośne brzucha",
+    "en": "Abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje długi, prosty kręgosłup; Mullerpatan i in. opisują go jako najaktywniejszy w utrzymaniu tej pozycji (bez liczby), Dewan i in. podają poniżej 20% MVC.",
+    "en": "Keeps the spine long and straight; Mullerpatan et al. describe it as the most active muscle in holding this pose (no figure), Dewan et al. report below 20% MVC."
+   },
+   "sources": [
+    "mullerpatan2020",
+    "dewan2023"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle",
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze bioder unoszą miednicę przy przejściu z podporu; prosty uda dodatkowo utrzymuje proste kolana. Brak liczb.",
+    "en": "Hip flexors lift the pelvis in the move from the plank; rectus femoris also keeps the knees straight. No figures."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze bioder",
+    "en": "Hip flexors"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina grzbietowo stopy, pomagając opuścić pięty; z pięciu mięśni nogi badanych przez Kelley i in. był w tej pozycji najaktywniejszy (bez liczb w streszczeniu).",
+    "en": "Dorsiflexes the ankles, helping the heels drop; of the five leg muscles studied by Kelley et al. it was the most active in this pose (no numbers in the abstract)."
+   },
+   "sources": [
+    "kelley2018"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągane przy zgiętych biodrach i prostych kolanach; aktywność dwugłowego uda niska (Kelley i in.).",
+    "en": "Stretched with the hips flexed and the knees straight; biceps femoris activity is low (Kelley et al.)."
+   },
+   "sources": [
+    "kelley2018"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe (rozciągane)",
+    "en": "Hamstrings (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągane, gdy pięty opadają do podłogi; aktywność brzuchatego łydki niska (Kelley i in.).",
+    "en": "Stretched as the heels sink toward the floor; gastrocnemius activity is low (Kelley et al.)."
+   },
+   "sources": [
+    "kelley2018"
+   ],
+   "label": {
+    "pl": "Mięśnie łydki (rozciągane)",
+    "en": "Calf muscles (stretched)"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "mullerpatan2020",
+   "cite": "Mullerpatan RP, Agarwal BM, Shetty TV. Exploration of Muscle Activity Using Surface Electromyography While Performing Surya Namaskar. Int J Yoga 2020;13(2):137-143.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32669768/",
+   "evidence": "n=8, utrzymanie pozycji w sekwencji powitania słońca: prostownik grzbietu 64,7% MVC i dolna część czworobocznego 41,9% MVC w skłonie (Hastapadasana); najszerszy grzbietu 37,4% MVC w kobrze (Bhujangasana) i 34,6% MVC w psie z głową w dół (Parvatasana); prosty brzucha 22,8% MVC w Parvatasanie."
+  },
+  {
+   "id": "dewan2023",
+   "cite": "Dewan M, Nijhawan M, Chhabra HS, Shandilya S, Kumar P, Phadke V. Electromyographic analysis of trunk and hip muscles during Yoga poses prescribed for treating chronic low back pain. J Bodyw Mov Ther 2023;36:117-124.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37949547/",
+   "evidence": "n=22 (streszczenie): koci grzbiet i pies z głową w dół aktywują prosty brzucha, poprzeczny brzucha, pośladkowy średni i prostownik grzbietu poniżej 20% MVC; w desce zginacze tułowia ok. 30% MVC."
+  },
+  {
+   "id": "ni2014",
+   "cite": "Ni M, Mooney K, Harriell K, Balachandran A, Signorile J. Core muscle function during specific yoga poses. Complement Ther Med 2014;22(2):235-243.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24731894/",
+   "evidence": "n=30 (streszczenie, bez liczb): deska wysoka, deska niska i pies z głową w dół skutecznie angażują skośny zewnętrzny brzucha; badano też skłon w przód."
+  },
+  {
+   "id": "kelley2018",
+   "cite": "Kelley K, Slattery K, Apollo K. An electromyographic analysis of selected asana in experienced yogic practitioners. J Bodyw Mov Ther 2018;22(1):152-158.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29332740/",
+   "evidence": "n=13 (streszczenie, bez liczb): w psie z głową w dół największą aktywność z pięciu badanych mięśni nogi ma piszczelowy przedni; brzuchaty łydki, dwugłowy uda i pośladkowy średni pracują słabo."
+  }
+ ],
+ "anglesNote": {
+  "pl": "Zgięcie bioder ok. 80°, barki ok. 178°, pięty zostają ok. 9 cm nad podłogą, jak u osoby o przeciętnej gibkości. Silnik nie pokazuje ruchu łopatek (rotacja w górę), a palce stóp są sztywne.",
+  "en": "Hip flexion of about 80°, shoulders at about 178°, heels stay about 9 cm above the floor, as in a person of average flexibility. The engine does not show scapular motion (upward rotation) and the toes are rigid."
+ }
 }

@@ -6,8 +6,8 @@
   "en": "Dumbbell bench press"
  },
  "summary": {
-  "pl": "Leżenie tyłem na ławce poziomej, stopy na podłodze, hantle w nachwycie. Hantle schodzą po bokach klatki niżej niż sztanga (łokcie poniżej linii ławki), a w górze zbliżają się do siebie nad barkami. Model nie pokazuje ściągnięcia łopatek.",
-  "en": "Supine on a flat bench, feet on the floor, dumbbells held overhand. The dumbbells come down beside the chest lower than a barbell would (elbows below bench level) and converge over the shoulders at the top. The model does not show scapular retraction."
+  "pl": "Leżenie tyłem na ławce poziomej, stopy na podłodze, hantle w nachwycie. Hantle schodzą po bokach klatki nieco niżej niż sztanga (łokcie poniżej barków, na wysokości ławki), a w górze zbliżają się do siebie nad barkami. Model nie pokazuje ściągnięcia łopatek.",
+  "en": "Supine on a flat bench, feet on the floor, dumbbells held overhand. The dumbbells come down beside the chest slightly lower than a barbell would (elbows below the shoulders, at bench level) and converge over the shoulders at the top. The model does not show scapular retraction."
  },
  "category": "klatka",
  "status": "do_weryfikacji",
@@ -132,137 +132,237 @@
   "shoulder": [
    [
     0,
-    88
+    80
    ],
    [
     0.1,
-    88
+    80
+   ],
+   [
+    0.2,
+    56
    ],
    [
     0.3,
-    40
+    31
+   ],
+   [
+    0.4,
+    -6
    ],
    [
     0.5,
-    -14
+    -44
+   ],
+   [
+    0.6,
+    -6
    ],
    [
     0.7,
-    40
+    31
+   ],
+   [
+    0.8,
+    56
    ],
    [
     0.9,
-    88
+    80
    ],
    [
     1,
-    88
+    80
    ]
   ],
   "shoulderAbd": [
    [
     0,
-    -4
+    3
    ],
    [
     0.1,
-    -4
+    3
+   ],
+   [
+    0.2,
+    31
    ],
    [
     0.3,
-    32
+    48
+   ],
+   [
+    0.4,
+    59
    ],
    [
     0.5,
-    60
+    53
+   ],
+   [
+    0.6,
+    59
    ],
    [
     0.7,
-    32
+    48
+   ],
+   [
+    0.8,
+    31
    ],
    [
     0.9,
-    -4
+    3
    ],
    [
     1,
-    -4
+    3
    ]
   ],
   "shoulderRot": [
    [
     0,
-    0
+    -45
    ],
    [
     0.1,
-    0
+    -45
+   ],
+   [
+    0.2,
+    -41
    ],
    [
     0.3,
-    -8
+    -28
+   ],
+   [
+    0.4,
+    -4
    ],
    [
     0.5,
-    -15
+    22
+   ],
+   [
+    0.6,
+    -4
    ],
    [
     0.7,
-    -8
+    -28
+   ],
+   [
+    0.8,
+    -41
    ],
    [
     0.9,
-    0
+    -45
    ],
    [
     1,
-    0
+    -45
    ]
   ],
   "elbow": [
    [
     0,
-    0
+    2
    ],
    [
     0.1,
-    0
+    2
+   ],
+   [
+    0.2,
+    49
    ],
    [
     0.3,
-    58
+    73
+   ],
+   [
+    0.4,
+    90
    ],
    [
     0.5,
+    104
+   ],
+   [
+    0.6,
     90
    ],
    [
     0.7,
-    58
+    73
+   ],
+   [
+    0.8,
+    49
    ],
    [
     0.9,
-    0
+    2
    ],
    [
     1,
-    0
+    2
    ]
   ],
   "pronation": [
    [
     0,
-    160
+    136
+   ],
+   [
+    0.1,
+    136
+   ],
+   [
+    0.2,
+    133
+   ],
+   [
+    0.3,
+    129
+   ],
+   [
+    0.4,
+    124
+   ],
+   [
+    0.5,
+    125
+   ],
+   [
+    0.6,
+    124
+   ],
+   [
+    0.7,
+    129
+   ],
+   [
+    0.8,
+    133
+   ],
+   [
+    0.9,
+    136
    ],
    [
     1,
-    160
+    136
    ]
   ]
  },
  "anglesNote": {
-  "pl": "Brak źródła kinematycznego; kąty dobrano do typowej techniki: w dole łokcie ok. 60° od tułowia i kilka centymetrów poniżej barków, w górze hantle nad barkami.",
-  "en": "No kinematic source; angles follow common technique: at the bottom the elbows are about 60° from the trunk and a few centimetres below the shoulders, at the top the dumbbells are over the shoulders."
+  "pl": "Brak źródła kinematycznego; kąty dobrano do typowej techniki: w dole łokcie ok. 50° od tułowia i ok. 13 cm poniżej barków, przedramiona w pionie, rękojeści w poprzek ciała; w górze hantle nad barkami.",
+  "en": "No kinematic source; angles follow common technique: at the bottom the elbows are about 50° from the trunk and about 13 cm below the shoulders, the forearms vertical and the handles across the body; at the top the dumbbells are over the shoulders."
  },
  "muscles": [
   {
@@ -434,7 +534,7 @@
   },
   {
    "id": "welsch_lifts",
-   "cite": "Welsch EA, Bird M i in. Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts. J Strength Cond Res (PMID 15903389).",
+   "cite": "Welsch EA, Bird M, Mayhew JL. Electromyographic activity of the pectoralis major and anterior deltoid muscles during three upper-body lifts. J Strength Cond Res 2005;19(2):449–452.",
    "url": "https://doi.org/10.1519/14513.1",
    "evidence": "12 osób, 6RM: poziom pobudzenia piersiowego większego i naramiennego przedniego bez istotnych różnic między wyciskaniem sztangi, wyciskaniem hantli i rozpiętkami; w rozpiętkach krótszy względny czas aktywności."
   }

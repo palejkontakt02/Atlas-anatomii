@@ -1,0 +1,761 @@
+{
+ "id": "stanie_na_jednej_nodze",
+ "version": 2,
+ "name": {
+  "pl": "Stanie na jednej nodze",
+  "en": "Single-leg stance"
+ },
+ "summary": {
+  "pl": "Stanie na lewej nodze: prawa stopa odrywa się od podłogi, udo unosi się do ok. 50°, a ciężar ciała przesuwa się nad stopę podporową. Pozycję utrzymuje się 20 do 30 sekund z poziomą miednicą i wyprostowanym tułowiem, potem stopa wraca na podłogę.",
+  "en": "Standing on the left leg: the right foot leaves the floor, the thigh rises to about 50° and body weight shifts over the stance foot. The position is held for 20 to 30 seconds with a level pelvis and an upright trunk, then the foot returns to the floor."
+ },
+ "category": "mobilnosc",
+ "status": "do_weryfikacji",
+ "duration": 12,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "footl",
+ "show": [
+  "hip_r",
+  "knee_r",
+  "hipAbd_l"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "none"
+  },
+  {
+   "id": "lift",
+   "name": {
+    "pl": "Oderwanie stopy",
+    "en": "Lifting the foot"
+   },
+   "from": 0.08,
+   "to": 0.25,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Stanie na jednej nodze",
+    "en": "Single-leg hold"
+   },
+   "from": 0.25,
+   "to": 0.75,
+   "contraction": "isometric"
+  },
+  {
+   "id": "lower",
+   "name": {
+    "pl": "Opuszczanie stopy",
+    "en": "Lowering the foot"
+   },
+   "from": 0.75,
+   "to": 0.92,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.92,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "hip_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    50
+   ],
+   [
+    0.75,
+    50
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    95
+   ],
+   [
+    0.75,
+    95
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    -5
+   ],
+   [
+    0.75,
+    -5
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    3
+   ],
+   [
+    0.75,
+    3
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    1.5
+   ],
+   [
+    0.75,
+    1.5
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    -4
+   ],
+   [
+    0.75,
+    -4
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    4
+   ],
+   [
+    0.75,
+    4
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "rootRoll": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.25,
+    0
+   ],
+   [
+    0.75,
+    0
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    4
+   ],
+   [
+    0.08,
+    4
+   ],
+   [
+    0.25,
+    10
+   ],
+   [
+    0.75,
+    10
+   ],
+   [
+    0.92,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "muscles": [
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "gluteus_minimus_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują miednicę poziomo nad nogą podporową; bez nich biodro po stronie uniesionej nogi opada. Rodrigues i in. mierzyli aktywność pośladkowego średniego w tym zadaniu (jako % MVIC), ale artykuł nie podaje średniej wartości, tylko jej związek z siłą odwodzicieli.",
+    "en": "Keep the pelvis level over the stance leg; without them the hip on the lifted side drops. Rodrigues et al. recorded gluteus medius activity in this task (as % MVIC), but the paper reports no mean value, only its relationship with abductor strength."
+   },
+   "sources": [
+    "rodrigues2025"
+   ],
+   "label": {
+    "pl": "Pośladkowy średni i mały",
+    "en": "Gluteus medius and minimus"
+   }
+  },
+  {
+   "ids": [
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga odwodzicielom trzymać miednicę poziomo przy wyprostowanym biodrze. Rodrigues i in. mierzyli jego aktywność, ale średniej wartości % MVIC nie podają.",
+    "en": "Helps the abductors keep the pelvis level with the hip extended. Rodrigues et al. recorded its activity but report no mean % MVIC value."
+   },
+   "sources": [
+    "rodrigues2025"
+   ]
+  },
+  {
+   "ids": [
+    "fibularis_longus_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     47.7
+    ],
+    [
+     0.75,
+     47.7
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "47,7 ± 18,4% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Koryguje przechyły stopy do wewnątrz i dociska pierwszą kość śródstopia do podłoża. Wartość to szczyt sygnału z 10 s stania boso na podłodze; w staniu obunóż źródło nie mierzyło (przyjęto 0).",
+    "en": "Corrects inward tilting of the foot and presses the first metatarsal into the floor. The value is the signal peak over 10 s of barefoot standing on the floor; two-leg standing was not measured (set to 0)."
+   },
+   "sources": [
+    "sanchez2025"
+   ]
+  },
+  {
+   "ids": [
+    "fibularis_brevis_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     42.4
+    ],
+    [
+     0.75,
+     42.4
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "42,4 ± 12,8% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Razem ze strzałkowym długim hamuje przechył stopy na zewnętrzną krawędź. Wartość to szczyt sygnału z 10 s stania boso na podłodze; w staniu obunóż źródło nie mierzyło (przyjęto 0).",
+    "en": "Together with fibularis longus it stops the foot rolling onto its outer edge. The value is the signal peak over 10 s of barefoot standing on the floor; two-leg standing was not measured (set to 0)."
+   },
+   "sources": [
+    "sanchez2025"
+   ]
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     38.1
+    ],
+    [
+     0.75,
+     38.1
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "38,1 ± 17,3% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Koryguje wychylenia ciała do tyłu i przechył stopy na zewnątrz. Wartość to szczyt sygnału z 10 s stania boso na podłodze; w staniu obunóż źródło nie mierzyło (przyjęto 0).",
+    "en": "Corrects backward sway and outward tilting of the foot. The value is the signal peak over 10 s of barefoot standing on the floor; two-leg standing was not measured (set to 0)."
+   },
+   "sources": [
+    "sanchez2025"
+   ]
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     35.2
+    ],
+    [
+     0.75,
+     35.2
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "35,2 ± 15,3% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Hamuje wychylenia ciała do przodu. Wartość to szczyt sygnału z 10 s stania boso na podłodze; w staniu obunóż źródło nie mierzyło (przyjęto 0).",
+    "en": "Brakes forward sway of the body. The value is the signal peak over 10 s of barefoot standing on the floor; two-leg standing was not measured (set to 0)."
+   },
+   "sources": [
+    "sanchez2025"
+   ]
+  },
+  {
+   "ids": [
+    "soleus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     32.8
+    ],
+    [
+     0.75,
+     32.8
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "32,8 ± 16,1% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Stale napięty utrzymuje goleń nad stopą. Wartość to szczyt sygnału z 10 s stania boso na podłodze; w staniu obunóż źródło nie mierzyło (przyjęto 0).",
+    "en": "Constantly active, it holds the shank over the foot. The value is the signal peak over 10 s of barefoot standing on the floor; two-leg standing was not measured (set to 0)."
+   },
+   "sources": [
+    "sanchez2025"
+   ]
+  },
+  {
+   "ids": [
+    "lateral_head_of_gastrocnemius"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     37.4
+    ],
+    [
+     0.75,
+     37.4
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "37,4 ± 19,2% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Razem z głową przyśrodkową hamuje wychylenia ciała do przodu. Wartość to szczyt sygnału z 10 s stania boso na podłodze; w staniu obunóż źródło nie mierzyło (przyjęto 0).",
+    "en": "Together with the medial head it brakes forward sway of the body. The value is the signal peak over 10 s of barefoot standing on the floor; two-leg standing was not measured (set to 0)."
+   },
+   "sources": [
+    "sanchez2025"
+   ]
+  },
+  {
+   "ids": [
+    "tibialis_posterior_muscle",
+    "flexor_hallucis_longus",
+    "flexor_digitorum_longus"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głębokie mięśnie goleni pomagają trzymać łuk stopy i palce na podłożu. Źródło ich nie mierzyło.",
+    "en": "The deep lower-leg muscles help hold the arch and keep the toes on the floor. The source did not record them."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głębokie mięśnie goleni",
+    "en": "Deep lower-leg muscles"
+   }
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_intermedius_muscle",
+    "rectus_femoris_muscle",
+    "gluteus_maximus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują kolano i biodro nogi podporowej prawie wyprostowane.",
+    "en": "Keep the knee and hip of the stance leg almost straight."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworogłowy uda i pośladkowy wielki",
+    "en": "Quadriceps and gluteus maximus"
+   }
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major",
+    "rectus_femoris_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Unoszą i trzymają w górze udo nogi wolnej.",
+    "en": "Lift the thigh of the free leg and hold it up."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze biodra nogi uniesionej",
+    "en": "Hip flexors of the lifted leg"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle",
+    "quadratus_lumborum_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują tułów pionowo nad miednicą.",
+    "en": "Keep the trunk upright over the pelvis."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie tułowia",
+    "en": "Trunk muscles"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "sanchez2025",
+   "cite": "Sánchez-Barbadora M, Alepuz-Moner V, Moreno-Segura N, Martín-San Agustín R. Comparison of lower-leg muscle activation and establishment of muscle activation patterns during single-leg stance under various instability conditions in healthy active subjects: a cross-sectional study. PeerJ 2025;13:e19461.",
+   "url": "https://doi.org/10.7717/peerj.19461",
+   "evidence": "30 zdrowych aktywnych osób, stanie na jednej nodze boso na podłodze (biodro i kolano proste, dłonie na biodrach), szczyt EMG ze środkowych 10 s próby jako % MVIC: płaszczkowaty 32,83 ± 16,08, brzuchaty przyśrodkowy 35,17 ± 15,32, brzuchaty boczny 37,39 ± 19,19, piszczelowy przedni 38,11 ± 17,25, strzałkowy długi 47,68 ± 18,41, strzałkowy krótki 42,37 ± 12,81."
+  },
+  {
+   "id": "rodrigues2025",
+   "cite": "Rodrigues R, Sonda FC, Frigotto MF, Gaviraghi P, Molinari T, Pereira NDS, Marques MI, Guimarães RF, Cabral EB, Rabello R. Sex as a moderator of the relationship between hip abduction strength and muscle activation during single-leg stance. PLoS One 2025;20(9):e0331553.",
+   "url": "https://doi.org/10.1371/journal.pone.0331553",
+   "evidence": "36 dorosłych, dwie próby stania na jednej nodze po 10 s, EMG pośladkowego średniego i naprężacza powięzi szerokiej normalizowane do MVIC; siła odwodzicieli, płeć i ich interakcja wyjaśniały 51% zmienności aktywności pośladkowego średniego (R² = 0,51), dla naprężacza 2%. Średnich wartości % MVIC artykuł nie podaje."
+  }
+ ],
+ "anglesNote": {
+  "pl": "Wysokość uniesienia nogi jest dowolna; pokazano udo pod kątem ok. 50°. Przeniesienie ciężaru nad stopę to ok. 4° przywiedzenia biodra nogi podporowej. Drobnych ruchów korekcyjnych stopy i miednicy animacja nie pokazuje.",
+  "en": "The height of the lifted leg is free; a thigh angle of about 50° is shown. Shifting the weight over the foot is about 4° of adduction at the stance hip. The small corrective movements of the foot and pelvis are not animated."
+ }
+}

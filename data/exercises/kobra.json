@@ -5,8 +5,8 @@
   "en": "Prone press-up"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Leżąc przodem z dłońmi na wysokości głowy, prostujesz łokcie i unosisz tułów, a miednica i uda zostają na podłodze. W wersji McKenziego plecy i pośladki są rozluźnione, pracują ręce; zakres tylko bezbolesny.",
+  "en": "Lying prone with the hands level with the head, straighten the elbows and lift the trunk while the pelvis and thighs stay on the floor. In the McKenzie version the back and glutes stay relaxed and the arms do the work; pain-free range only."
  },
  "duration": 6,
  "support": {
@@ -15,16 +15,10 @@
  "pin": "pelvis",
  "level": [
   {
-   "adjust": "shoulder",
-   "a": "hands",
-   "b": "kneel",
-   "range": 45
-  },
-  {
    "adjust": "wrist",
    "a": "fingersl",
    "b": "wristl",
-   "range": 60
+   "range": 70
   }
  ],
  "show": [
@@ -88,27 +82,51 @@
   "rootPitch": [
    [
     0,
-    90
+    84
    ],
    [
     0.08,
-    90
+    84
+   ],
+   [
+    0.16,
+    81.5
+   ],
+   [
+    0.24,
+    79
+   ],
+   [
+    0.32,
+    76.5
    ],
    [
     0.4,
-    78
+    74
    ],
    [
     0.6,
-    78
+    74
+   ],
+   [
+    0.68,
+    76.5
+   ],
+   [
+    0.76,
+    79
+   ],
+   [
+    0.84,
+    81.5
    ],
    [
     0.92,
-    90
+    84
    ],
    [
     1,
-    90
+    84
    ]
   ],
   "lumbar": [
@@ -121,12 +139,36 @@
     0
    ],
    [
+    0.16,
+    -11.25
+   ],
+   [
+    0.24,
+    -22.5
+   ],
+   [
+    0.32,
+    -33.75
+   ],
+   [
     0.4,
-    -38
+    -45
    ],
    [
     0.6,
-    -38
+    -45
+   ],
+   [
+    0.68,
+    -33.75
+   ],
+   [
+    0.76,
+    -22.5
+   ],
+   [
+    0.84,
+    -11.25
    ],
    [
     0.92,
@@ -140,11 +182,23 @@
   "hip": [
    [
     0,
-    0
+    -2
    ],
    [
     0.08,
-    0
+    -2
+   ],
+   [
+    0.16,
+    -4.5
+   ],
+   [
+    0.24,
+    -7
+   ],
+   [
+    0.32,
+    -9.5
    ],
    [
     0.4,
@@ -155,12 +209,24 @@
     -12
    ],
    [
+    0.68,
+    -9.5
+   ],
+   [
+    0.76,
+    -7
+   ],
+   [
+    0.84,
+    -4.5
+   ],
+   [
     0.92,
-    0
+    -2
    ],
    [
     1,
-    0
+    -2
    ]
   ],
   "knee": [
@@ -173,11 +239,35 @@
     0
    ],
    [
+    0.16,
+    0
+   ],
+   [
+    0.24,
+    0
+   ],
+   [
+    0.32,
+    0
+   ],
+   [
     0.4,
     0
    ],
    [
     0.6,
+    0
+   ],
+   [
+    0.68,
+    0
+   ],
+   [
+    0.76,
+    0
+   ],
+   [
+    0.84,
     0
    ],
    [
@@ -192,89 +282,173 @@
   "ankle": [
    [
     0,
-    -50
+    -45
    ],
    [
     0.08,
-    -50
+    -45
+   ],
+   [
+    0.16,
+    -45
+   ],
+   [
+    0.24,
+    -45
+   ],
+   [
+    0.32,
+    -45
    ],
    [
     0.4,
-    -50
+    -45
    ],
    [
     0.6,
-    -50
+    -45
+   ],
+   [
+    0.68,
+    -45
+   ],
+   [
+    0.76,
+    -45
+   ],
+   [
+    0.84,
+    -45
    ],
    [
     0.92,
-    -50
+    -45
    ],
    [
     1,
-    -50
+    -45
    ]
   ],
   "shoulder": [
    [
     0,
-    -25
+    27
    ],
    [
     0.08,
-    -25
+    27
+   ],
+   [
+    0.16,
+    28.3
+   ],
+   [
+    0.24,
+    31.6
+   ],
+   [
+    0.32,
+    35.9
    ],
    [
     0.4,
-    60
+    45.5
    ],
    [
     0.6,
-    60
+    45.5
+   ],
+   [
+    0.68,
+    35.9
+   ],
+   [
+    0.76,
+    31.6
+   ],
+   [
+    0.84,
+    28.3
    ],
    [
     0.92,
-    -25
+    27
    ],
    [
     1,
-    -25
+    27
    ]
   ],
   "shoulderAbd": [
    [
     0,
-    8
+    29
    ],
    [
     0.08,
-    8
+    29
+   ],
+   [
+    0.16,
+    23.25
+   ],
+   [
+    0.24,
+    17.5
+   ],
+   [
+    0.32,
+    11.75
    ],
    [
     0.4,
-    8
+    6
    ],
    [
     0.6,
-    8
+    6
+   ],
+   [
+    0.68,
+    11.75
+   ],
+   [
+    0.76,
+    17.5
+   ],
+   [
+    0.84,
+    23.25
    ],
    [
     0.92,
-    8
+    29
    ],
    [
     1,
-    8
+    29
    ]
   ],
   "elbow": [
    [
     0,
-    150
+    120
    ],
    [
     0.08,
-    150
+    120
+   ],
+   [
+    0.16,
+    96.8
+   ],
+   [
+    0.24,
+    73.1
+   ],
+   [
+    0.32,
+    47.7
    ],
    [
     0.4,
@@ -285,12 +459,24 @@
     10
    ],
    [
+    0.68,
+    47.7
+   ],
+   [
+    0.76,
+    73.1
+   ],
+   [
+    0.84,
+    96.8
+   ],
+   [
     0.92,
-    150
+    120
    ],
    [
     1,
-    150
+    120
    ]
   ],
   "pronation": [
@@ -303,11 +489,35 @@
     170
    ],
    [
+    0.16,
+    170
+   ],
+   [
+    0.24,
+    170
+   ],
+   [
+    0.32,
+    170
+   ],
+   [
     0.4,
     170
    ],
    [
     0.6,
+    170
+   ],
+   [
+    0.68,
+    170
+   ],
+   [
+    0.76,
+    170
+   ],
+   [
+    0.84,
     170
    ],
    [
@@ -329,12 +539,36 @@
     -60
    ],
    [
+    0.16,
+    -65
+   ],
+   [
+    0.24,
+    -70
+   ],
+   [
+    0.32,
+    -75
+   ],
+   [
     0.4,
     -80
    ],
    [
     0.6,
     -80
+   ],
+   [
+    0.68,
+    -75
+   ],
+   [
+    0.76,
+    -70
+   ],
+   [
+    0.84,
+    -65
    ],
    [
     0.92,
@@ -355,12 +589,36 @@
     -5
    ],
    [
+    0.16,
+    -8.75
+   ],
+   [
+    0.24,
+    -12.5
+   ],
+   [
+    0.32,
+    -16.25
+   ],
+   [
     0.4,
-    -25
+    -20
    ],
    [
     0.6,
-    -25
+    -20
+   ],
+   [
+    0.68,
+    -16.25
+   ],
+   [
+    0.76,
+    -12.5
+   ],
+   [
+    0.84,
+    -8.75
    ],
    [
     0.92,
@@ -375,6 +633,216 @@
  "version": 2,
  "status": "do_weryfikacji",
  "category": "mobilnosc",
- "muscles": [],
- "sources": []
+ "muscles": [
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokcie i wypycha tułów w górę; w wersji McKenziego to główna praca. Brak pomiarów dla tego ćwiczenia.",
+    "en": "Straightens the elbows and pushes the trunk up; in the McKenzie version this is the main work. No measurements for this exercise."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Piersiowy większy i przednia część naramiennego pomagają odepchnąć tułów od podłogi. Brak pomiarów.",
+    "en": "Pectoralis major and the anterior deltoid help push the trunk off the floor. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Piersiowy większy i przedni naramienny",
+    "en": "Pectoralis major and anterior deltoid"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.24,
+     22
+    ],
+    [
+     0.4,
+     37.4
+    ],
+    [
+     0.6,
+     37.4
+    ],
+    [
+     0.76,
+     22
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "37,4% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga barki w dół i stabilizuje tułów na podpartych rękach: 37,4% MVC w utrzymanej kobrze w sekwencji powitania słońca (8 osób, wariant czynny). Przy wchodzeniu w kobrę z pozycji ośmiu punktów chwilowo do 82,3% MVC. W leżeniu przyjęto 0.",
+    "en": "Draws the shoulders down and stabilises the trunk on the supporting arms: 37.4% MVC in the held cobra within a sun salutation (8 people, active variant). Briefly up to 82.3% MVC when entering cobra from the eight-limbed pose. Lying is set to 0."
+   },
+   "sources": [
+    "mullerpatan2020"
+   ]
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dolna część czworobocznego ustala łopatki przy obciążonych rękach; według Mullerpatan i in. utrzymuje kobrę razem z prostownikiem grzbietu i najszerszym grzbietu (dla utrzymania brak liczby).",
+    "en": "The lower trapezius sets the shoulder blades under load; according to Mullerpatan et al. it sustains the cobra together with the erector spinae and latissimus dorsi (no figure for the hold)."
+   },
+   "sources": [
+    "mullerpatan2020"
+   ]
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dociska łopatki do klatki piersiowej w podporze. Brak pomiarów.",
+    "en": "Holds the shoulder blades against the rib cage in support. No measurements."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "W czynnej kobrze z jogi prostuje kręgosłup (Mullerpatan i in., bez liczby dla tej pozycji); w biernym wyproście McKenziego ma pozostać rozluźniony.",
+    "en": "In the active yoga cobra it extends the spine (Mullerpatan et al., no figure for this pose); in the passive McKenzie press-up it should stay relaxed."
+   },
+   "sources": [
+    "mullerpatan2020"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągane w wyproście kręgosłupa.",
+    "en": "Stretched in spinal extension."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha (rozciągane)",
+    "en": "Abdominal muscles (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Rozciągany w wyproście bioder, gdy miednica zostaje na podłodze.",
+    "en": "Stretched in hip extension as the pelvis stays on the floor."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Biodrowo-lędźwiowy (rozciągany)",
+    "en": "Iliopsoas (stretched)"
+   }
+  },
+  {
+   "ids": [
+    "splenius_capitis_muscle",
+    "longissimus_capitis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki szyi utrzymują głowę w przedłużeniu tułowia. Brak pomiarów.",
+    "en": "Neck extensors hold the head in line with the trunk. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostowniki szyi",
+    "en": "Neck extensors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "mullerpatan2020",
+   "cite": "Mullerpatan RP, Agarwal BM, Shetty TV. Exploration of Muscle Activity Using Surface Electromyography While Performing Surya Namaskar. Int J Yoga 2020;13(2):137-143.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32669768/",
+   "evidence": "n=8, utrzymanie pozycji w sekwencji powitania słońca: prostownik grzbietu 64,7% MVC i dolna część czworobocznego 41,9% MVC w skłonie (Hastapadasana); najszerszy grzbietu 37,4% MVC w kobrze (Bhujangasana) i 34,6% MVC w psie z głową w dół (Parvatasana); prosty brzucha 22,8% MVC w Parvatasanie. Przy przejściu z pozycji ośmiu punktów do kobry najszerszy grzbietu chwilowo 82,3% MVC."
+  }
+ ],
+ "anglesNote": {
+  "pl": "Wyprost kręgosłupa ok. 45° skupiony w jednym miejscu (w rzeczywistości rozkłada się na cały odcinek lędźwiowy i piersiowy), dlatego dłonie leżą nieco przed barkami, a łokcie na górze są lekko ugięte. Dłonie nie przesuwają się podczas ruchu.",
+  "en": "About 45° of spinal extension concentrated at one point (in reality it is spread over the lumbar and thoracic spine), which is why the hands lie slightly ahead of the shoulders and the elbows stay slightly bent at the top. The hands do not slide during the movement."
+ }
 }

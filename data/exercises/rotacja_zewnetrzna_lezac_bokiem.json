@@ -514,8 +514,8 @@
    "range": "36 ± 23% MVIC (szczyt)",
    "estimate": false,
    "note": {
-    "pl": "Środkowa część naramiennego utrzymuje ramię przeciw sile ciężkości.",
-    "en": "The middle deltoid holds the arm against gravity."
+    "pl": "Środkowa część naramiennego stabilizuje ramię przy tułowiu podczas rotacji.",
+    "en": "The middle deltoid steadies the arm at the side during the rotation."
    },
    "sources": [
     "reinold2004"
@@ -584,7 +584,7 @@
    "id": "reinold2004",
    "cite": "Reinold MM, Wilk KE, Fleisig GS, Zheng N, Barrentine SW, Chmielewski T, Cody RC, Jameson GG, Andrews JR. Electromyographic analysis of the rotator cuff and deltoid musculature during common shoulder external rotation exercises. J Orthop Sports Phys Ther 2004;34(7):385–394.",
    "url": "https://doi.org/10.2519/jospt.2004.34.7.385",
-   "evidence": "Szczytowe % MVIC (elektrody igłowe, 10 osób): rotacja zewnętrzna w leżeniu bokiem: podgrzebieniowy 62 ± 13, obły mniejszy 67 ± 34, nadgrzebieniowy 51 ± 47, naramienny tylny 52 ± 42, środkowy 36 ± 23; stojąc przy 0° odwiedzenia bez wałka i z wałkiem: obły mniejszy 34 i 46, nadgrzebieniowy 41 i 41, naramienny tylny 27 i 31, środkowy 11 i 11; podgrzebieniowy w tych dwóch wariantach ok. 40 i 50 (pełna tabela 1 odczytana z przedruku)."
+   "evidence": "Szczytowe % MVIC (elektrody igłowe, 10 osób, hantel dobrany na 10 powtórzeń): rotacja zewnętrzna w leżeniu bokiem (4,0 ± 1,9 kg): podgrzebieniowy 62 ± 13, obły mniejszy 67 ± 34, nadgrzebieniowy 51 ± 47, naramienny tylny 52 ± 42, środkowy 36 ± 23; stojąc przy 0° odwiedzenia (7,1 ± 2,7 kg) bez wałka i z wałkiem: podgrzebieniowy 40 ± 14 i 50 ± 14, obły mniejszy 34 i 46, nadgrzebieniowy 41 i 41, naramienny tylny 27 i 31, środkowy 11 i 11."
   },
   {
    "id": "alizadehkhaiyat2015er",

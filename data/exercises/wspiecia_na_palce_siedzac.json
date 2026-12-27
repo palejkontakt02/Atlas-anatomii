@@ -6,8 +6,8 @@
   "en": "Seated calf raise"
  },
  "summary": {
-  "pl": "Siad z kolanami zgiętymi ok. 90°, przodostopie na niskim podwyższeniu, opór na kolanach (maszyna albo sztanga, nierysowane). Pięty opadają poniżej podwyższenia, potem wspięcie jak najwyżej. Zgięte kolano skraca mięsień brzuchaty, więc więcej pracy przejmuje płaszczkowaty.",
-  "en": "Sit with knees bent about 90°, forefeet on a low block, resistance on the knees (machine pad or barbell, not drawn). Let the heels drop below the block, then rise as high as possible. The bent knee shortens gastrocnemius, so soleus takes more of the work."
+  "pl": "Siad z kolanami zgiętymi ok. 90°, przodostopie na niskim podwyższeniu, opór na kolanach (maszyna albo sztanga, nierysowane), dłonie oparte na udach. Pięty opadają poniżej podwyższenia, potem wspięcie jak najwyżej. Zgięte kolano skraca mięsień brzuchaty, więc więcej pracy przejmuje płaszczkowaty.",
+  "en": "Sit with knees bent about 90°, forefeet on a low block, resistance on the knees (machine pad or barbell, not drawn), hands resting on the thighs. Let the heels drop below the block, then rise as high as possible. The bent knee shortens gastrocnemius, so soleus takes more of the work."
  },
  "category": "nogi",
  "status": "do_weryfikacji",
@@ -183,21 +183,21 @@
   "shoulder": [
    [
     0,
-    35
+    15
    ],
    [
     1,
-    35
+    15
    ]
   ],
   "elbow": [
    [
     0,
-    55
+    40
    ],
    [
     1,
-    55
+    40
    ]
   ],
   "pronation": [
@@ -213,11 +213,21 @@
   "shoulderAbd": [
    [
     0,
-    8
+    0
    ],
    [
     1,
-    8
+    0
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -45
+   ],
+   [
+    1,
+    -45
    ]
   ]
  },
@@ -242,7 +252,7 @@
    "sources": [
     "azevedo2023",
     "hebertlosier2012",
-    "pmc10753835"
+    "kinoshita2023"
    ]
   },
   {
@@ -261,7 +271,7 @@
    "sources": [
     "azevedo2023",
     "hebertlosier2012",
-    "pmc10753835"
+    "kinoshita2023"
    ],
    "label": {
     "pl": "Mięsień brzuchaty łydki",
@@ -346,8 +356,8 @@
  "sources": [
   {
    "id": "azevedo2023",
-   "cite": "de Azevedo JB, Barros BM, dos Santos LEPR, Biasotto-Gonzalez DA, Gomes CAFP, Baker JS, Rica RL, Bocalini DS, Politti F. Activation of triceps surae during exercises on leg press, Smith and seated calf raise machines. J Phys Educ Sport 2023; art. 260.",
-   "url": "https://efsupit.ro/index.php/jpes/article/view/962",
+   "cite": "de Azevedo JB, Barros BM, dos Santos LEPR, Biasotto-Gonzalez DA, Gomes CAFP, Baker JS, Rica RL, Bocalini DS, Politti F. Activation of triceps surae during exercises on leg press, Smith and seated calf raise machines. J Phys Educ Sport 2023;23(8):2266–2273.",
+   "url": "https://doi.org/10.7752/jpes.2023.08260",
    "evidence": "15 mężczyzn, 50% obciążenia 10 RM: głowy brzuchatego istotnie mniej aktywne na maszynie do wspięć siedząc niż na suwnicy Smitha stojąc, płaszczkowaty bez różnic między maszynami; ustawienie stóp bez wpływu. Wartości % MVIC tylko na wykresie."
   },
   {
@@ -357,10 +367,10 @@
    "evidence": "Wspięcia jednonóż, 48 osób: średnia aktywność trójgłowego łydki 23% MVIC przy prostym kolanie i 21% przy kolanie zgiętym 45°; przy zgiętym kolanie płaszczkowaty o 4 punkty proc. wyżej, obie głowy brzuchatego o 5 niżej."
   },
   {
-   "id": "pmc10753835",
-   "cite": "Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training, 2023 (PMC10753835).",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10753835",
-   "evidence": "Po treningu przyrost objętości brzuchatego bocznego 12,4% (stojąc) wobec 1,7% (siedząc), przyśrodkowego 9,2% wobec 0,6%, płaszczkowatego 2,1% wobec 2,9% (bez różnicy)."
+   "id": "kinoshita2023",
+   "cite": "Kinoshita M, Maeo S, Kobayashi Y, Eihara Y, Ono M, Sato M, Sugiyama T, Kanehisa H, Isaka T. Triceps surae muscle hypertrophy is greater after standing versus seated calf-raise training. Front Physiol 2023;14:1272106.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38156065/",
+   "evidence": "14 osób, 12 tygodni, 70% 1 RM: przyrost objętości brzuchatego bocznego 12,4% (stojąc) wobec 1,7% (siedząc), przyśrodkowego 9,2% wobec 0,6%, płaszczkowatego 2,1% wobec 2,9% (bez różnicy). Badanie przyrostu mięśni, nie EMG."
   }
  ]
 }

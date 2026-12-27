@@ -331,11 +331,11 @@
      0.0
     ]
    ],
-   "range": "ok. 55% MVIC (faza koncentryczna)",
+   "range": "ok. 55% MVIC",
    "estimate": false,
    "note": {
-    "pl": "Główny odwodziciel ramienia. Średnia z fazy unoszenia ok. 55% maksymalnej aktywacji (siedząc, 8RM, kulturyści); w opuszczaniu mniej. Kształt krzywej przyjęty.",
-    "en": "Main abductor of the arm. Mean over the lifting phase about 55% of maximal activation (seated, 8-RM, bodybuilders); lower while lowering. Curve shape assumed."
+    "pl": "Główny odwodziciel ramienia. W badaniu ok. 55% maksymalnej aktywacji izometrycznej (siedząc, 8RM, kulturyści); w opuszczaniu mniej niż w unoszeniu. Kształt krzywej przyjęty.",
+    "en": "Main abductor of the arm. About 55% of maximal isometric activation in the study (seated, 8-RM, bodybuilders); lower while lowering than while raising. Curve shape assumed."
    },
    "sources": [
     "coratella2020"
@@ -388,7 +388,7 @@
      0.0
     ]
    ],
-   "range": "ok. 52% MVIC (faza koncentryczna)",
+   "range": "ok. 52% MVIC",
    "estimate": false,
    "note": {
     "pl": "Pomaga odwodzić i trzyma ramię w płaszczyźnie czołowej; w badaniu ok. 52%, prawie tyle co część barkowa. Kształt krzywej przyjęty.",
@@ -445,7 +445,7 @@
      0.0
     ]
    ],
-   "range": "ok. 36% MVIC (faza koncentryczna)",
+   "range": "ok. 36% MVIC",
    "estimate": false,
    "note": {
     "pl": "Pomaga odwodzić; ok. 36% przy neutralnej rotacji, więcej przy kciukach w górę (ok. 80%). Kształt krzywej przyjęty.",
@@ -517,12 +517,11 @@
    "range": "97 ± 6% MVC",
    "estimate": false,
    "note": {
-    "pl": "Unosi i obraca łopatkę. Wartość z badania kobiet z bólem karku (3–10 kg): 97 ± 6% MVC, czyli bardzo wysoka; u osób wytrenowanych zwykle niższa. Kształt krzywej przyjęty.",
-    "en": "Elevates and rotates the scapula. Value from a study of women with neck pain (3–10 kg): 97 ± 6% MVC, which is very high; usually lower in trained lifters. Curve shape assumed."
+    "pl": "Unosi i obraca łopatkę. Wartość z badania kobiet z bólem karku (3–10 kg): 97 ± 6% MVC, czyli bardzo wysoka; u osób wytrenowanych może być niższa. Kształt krzywej przyjęty.",
+    "en": "Elevates and rotates the scapula. Value from a study of women with neck pain (3–10 kg): 97 ± 6% MVC, which is very high; it may be lower in trained lifters. Curve shape assumed."
    },
    "sources": [
-    "andersen2008",
-    "coratella2020"
+    "andersen2008"
    ]
   },
   {
@@ -597,7 +596,7 @@
    "id": "coratella2020",
    "cite": "Coratella G, Tornatore G, Longo S, Esposito F, Cè E. An electromyographic analysis of lateral raise variations and frontal raise in competitive bodybuilders. Int J Environ Res Public Health 2020;17(17):6015.",
    "url": "https://doi.org/10.3390/ijerph17176015",
-   "evidence": "Full text (PMC7503819): 10 bodybuilders, seated, 8-RM load, RMS normalised to maximal isometric activation. Lateral raise with neutral humerus, concentric phase: medial deltoid about 55%, posterior deltoid about 52%, anterior deltoid about 36%; concentric above eccentric in most muscles. Frontal raise: highest anterior deltoid and clavicular pectoralis major of all tested exercises, medial and posterior deltoid negligible, upper trapezius and triceps low (frontal raise values shown only in a figure)."
+   "evidence": "Full text (PMC7503819): 10 male bodybuilders, seated, 8-RM load, RMS normalised to maximal voluntary isometric activation and averaged over each 2 s phase. Lateral raise with neutral humerus (thumbs forward), values quoted in the discussion: medial deltoid about 55%, posterior deltoid about 52%, anterior deltoid about 36%; with thumbs up anterior deltoid about 80%; concentric above eccentric in most muscles. Frontal raise (neutral grip): highest anterior deltoid and clavicular pectoralis major of all tested exercises, medial and posterior deltoid negligible, upper trapezius and triceps low (frontal raise values shown only in a figure)."
   },
   {
    "id": "andersen2008",

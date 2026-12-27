@@ -283,8 +283,8 @@
    "range": "ok. 18% MVIC (30% masy ciała)",
    "estimate": false,
    "note": {
-    "pl": "Główny mięsień ruchu: prostuje ramię w stawie ramiennym przy prawie prostym łokciu. Ok. 18% MVIC przy obciążeniu 30% masy ciała i pionowym tułowiu (Muyor 2022); aktywność wyższa w fazie koncentrycznej niż ekscentrycznej (151 wobec 93 µV).",
-    "en": "Prime mover: extends the arm at the shoulder with the elbow almost straight. About 18% MVIC with a load of 30% of body mass and a vertical trunk (Muyor 2022); more active in the concentric than the eccentric phase (151 vs 93 µV)."
+    "pl": "Główny mięsień ruchu: prostuje ramię w stawie ramiennym przy prawie prostym łokciu. Ok. 18% MVIC przy obciążeniu 30% masy ciała i pionowym tułowiu (Muyor 2022); aktywność istotnie wyższa w fazie koncentrycznej niż ekscentrycznej.",
+    "en": "Prime mover: extends the arm at the shoulder with the elbow almost straight. About 18% MVIC with a load of 30% of body mass and a vertical trunk (Muyor 2022); significantly more active in the concentric than the eccentric phase."
    },
    "sources": [
     "muyor2022"
@@ -352,8 +352,8 @@
    "range": "ok. 19% MVIC (30% masy ciała)",
    "estimate": false,
    "note": {
-    "pl": "Utrzymuje łokieć w wyproście, a głowa długa dodatkowo prostuje ramię. Najaktywniejszy mięsień w badaniu: ok. 19% MVIC przy 30% masy ciała (Muyor 2022), w fazie ekscentrycznej o ok. połowę mniej.",
-    "en": "Keeps the elbow extended, and the long head also extends the arm. The most active muscle in the study: about 19% MVIC with 30% of body mass (Muyor 2022), roughly half as much in the eccentric phase."
+    "pl": "Utrzymuje łokieć w wyproście, a głowa długa dodatkowo prostuje ramię. Najaktywniejszy mięsień w badaniu: ok. 19% MVIC przy 30% masy ciała (Muyor 2022), w fazie ekscentrycznej istotnie mniej.",
+    "en": "Keeps the elbow extended, and the long head also extends the arm. The most active muscle in the study: about 19% MVIC with 30% of body mass (Muyor 2022), significantly less in the eccentric phase."
    },
    "sources": [
     "muyor2022"
@@ -484,7 +484,7 @@
    "id": "muyor2022",
    "cite": "Muyor JM, López-Miñarro PA, Alacid F. Comparison of Electromyographic Activity during Barbell Pullover and Straight Arm Pulldown Exercises. Appl Sci 2022;12(21):11138.",
    "url": "https://doi.org/10.3390/app122111138",
-   "evidence": "20 active adults, standing straight arm pulldown with 30% of body mass, bar from earlobe height to the navel, 2 s each way: highest activity in triceps brachii (about 19% MVIC) and latissimus dorsi (about 18% MVIC); anterior deltoid lowest; all muscles more active in the concentric than in the eccentric phase (latissimus dorsi 151 vs 93 µV at 100% biacromial width); grip width 100% vs 150% made no difference."
+   "evidence": "20 active adults, standing straight arm pulldown with a vertical trunk and 30% of body mass, bar from earlobe height to the navel, 2 s each way: highest activity in triceps brachii (about 19% MVIC) and latissimus dorsi (about 18% MVIC); anterior deltoid lowest; all muscles significantly more active in the concentric than in the eccentric phase; grip width 100% vs 150% of biacromial width made no difference. Not indexed in PubMed; checked on the publisher's page."
   }
  ]
 }

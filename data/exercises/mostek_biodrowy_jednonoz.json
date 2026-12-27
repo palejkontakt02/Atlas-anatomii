@@ -137,11 +137,27 @@
   "ankle_r": [
    [
     0,
+    -25
+   ],
+   [
+    0.1,
+    -25
+   ],
+   [
+    0.45,
     -10
    ],
    [
-    1,
+    0.55,
     -10
+   ],
+   [
+    0.9,
+    -25
+   ],
+   [
+    1,
+    -25
    ]
   ],
   "lumbar": [
@@ -460,7 +476,6 @@
   },
   {
    "ids": [
-    "iliocostalis_lumborum_muscle",
     "longissimus_thoracis_muscle",
     "multifidus_lumborum_muscle"
    ],
@@ -510,9 +525,24 @@
     "ekstrom2007"
    ],
    "label": {
-    "pl": "Prostownik grzbietu i wielodzielny",
-    "en": "Erector spinae and multifidus"
+    "pl": "Najdłuższy klatki piersiowej i wielodzielny lędźwi",
+    "en": "Longissimus thoracis and lumbar multifidus"
    }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Część prostownika grzbietu leżąca bocznie od najdłuższego; usztywnia tułów razem z nim. W badaniu nie miał osobnej elektrody.",
+    "en": "The part of erector spinae lateral to longissimus; stiffens the trunk with it. It had no separate electrode in the study."
+   },
+   "sources": [],
+   "side": "l"
   },
   {
    "ids": [

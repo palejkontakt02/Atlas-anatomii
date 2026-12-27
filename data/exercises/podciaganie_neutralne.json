@@ -148,12 +148,44 @@
     -3
    ],
    [
+    0.18,
+    -0.5
+   ],
+   [
+    0.26,
+    4
+   ],
+   [
+    0.34,
+    8
+   ],
+   [
+    0.42,
+    10.5
+   ],
+   [
     0.5,
-    0
+    7
    ],
    [
     0.56,
-    0
+    7
+   ],
+   [
+    0.628,
+    10.5
+   ],
+   [
+    0.696,
+    8
+   ],
+   [
+    0.764,
+    4
+   ],
+   [
+    0.832,
+    -0.5
    ],
    [
     0.9,
@@ -419,8 +451,8 @@
   "dickie2017"
  ],
  "anglesNote": {
-  "pl": "Tor ruchu przyjęty jak w podchwycie (płaszczyzna strzałkowa), przedramię w pozycji pośredniej. Źródła nie podają kątów dla tego chwytu.",
-  "en": "Movement path assumed as for the chin-up (sagittal plane), forearm in mid position. The sources give no joint angles for this grip."
+  "pl": "Tor ruchu przyjęty jak w podchwycie (płaszczyzna strzałkowa), przedramię w pozycji pośredniej. Źródła nie podają kątów dla tego chwytu. Odwiedzenie ramienia dobrano tak, żeby rozstaw dłoni był stały.",
+  "en": "Movement path assumed as for the chin-up (sagittal plane), forearm in mid position. The sources give no joint angles for this grip. Shoulder abduction was tuned so that the hand spacing stays constant."
  },
  "muscles": [
   {

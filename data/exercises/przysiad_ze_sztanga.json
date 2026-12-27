@@ -749,8 +749,8 @@
    "role": "stabilizer",
    "estimate": true,
    "note": {
-    "pl": "Mięśnie brzucha usztywniają tułów pod sztangą; skośne są aktywniejsze w zejściu. Brak wartości % MVIC.",
-    "en": "Abdominal muscles brace the trunk under the bar; the obliques are more active in the descent. No % MVIC values."
+    "pl": "Mięśnie brzucha usztywniają tułów pod sztangą; skośne pracują tu słabiej niż w przysiadzie przednim. Brak wartości % MVIC.",
+    "en": "Abdominal muscles brace the trunk under the bar; the obliques work less here than in the front squat. No % MVIC values."
    },
    "sources": [
     "mccormick2023"
@@ -802,13 +802,13 @@
   },
   {
    "id": "coratella2021",
-   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders. Int J Environ Res Public Health 2021;18(2):772.",
+   "cite": "Coratella G, Tornatore G, Caccavale F, Longo S, Esposito F, Cè E. The Activation of Gluteal, Thigh, and Lower Back Muscles in Different Squat Variations Performed by Competitive Bodybuilders: Implications for Resistance Training. Int J Environ Res Public Health 2021;18(2):772.",
    "url": "https://doi.org/10.3390/ijerph18020772",
    "evidence": "80% 1RM: w przysiadzie przednim pośladkowy wielki ok. 70% maksymalnej aktywacji w zejściu (więcej niż w przysiadach tylnych, różnica 40–47 pkt proc.); w przysiadach sumo większa aktywność obszernego bocznego i przywodziciela długiego we wstawaniu niż w przysiadzie przednim."
   },
   {
    "id": "mccormick2023",
-   "cite": "McCormick JB, Drusch AS, Lynch DJ, Seeber GH i in. The Effect of Volitional Preemptive Abdominal Contraction on Biomechanical Measures During A Front Versus Back Loaded Barbell Squat. Int J Sports Phys Ther 2023;18(4).",
+   "cite": "McCormick JB, Drusch AS, Lynch DJ, Seeber GH i in. The Effect of Volitional Preemptive Abdominal Contraction on Biomechanical Measures During A Front Versus Back Loaded Barbell Squat. Int J Sports Phys Ther 2023;18(4):831–844.",
    "url": "https://doi.org/10.26603/001c.84306",
    "evidence": "Przysiad przedni: istotnie większa aktywność skośnych brzucha (wewnętrznego p=0,018, zewnętrznego p<0,001) i biodrowo-żebrowego lędźwi (p<0,001) niż w tylnym; bez liczb % MVIC w tekście."
   }

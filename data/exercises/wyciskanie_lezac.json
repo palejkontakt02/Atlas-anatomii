@@ -6,8 +6,8 @@
   "en": "Barbell bench press"
  },
  "summary": {
-  "pl": "Leżenie tyłem na ławce poziomej, stopy na podłodze, nachwyt nieco szerzej niż barki. Sztanga schodzi do dolnej części mostka z łokciami odwiedzionymi ok. 55° od tułowia i wraca nad barki do wyprostu łokci. Model nie pokazuje ściągnięcia łopatek ani mostka lędźwiowego.",
-  "en": "Supine on a flat bench, feet on the floor, overhand grip slightly wider than the shoulders. The bar is lowered to the lower sternum with the elbows about 55° away from the trunk and pressed back over the shoulders to straight elbows. The model does not show scapular retraction or a lumbar arch."
+  "pl": "Leżenie tyłem na ławce poziomej, stopy na podłodze, nachwyt nieco szerzej niż barki. Sztanga schodzi prawie do dolnej części mostka z łokciami odwiedzionymi ok. 50° od tułowia i przedramionami w pionie, po czym wraca nad barki do wyprostu łokci. Model nie pokazuje ściągnięcia łopatek ani mostka lędźwiowego.",
+  "en": "Supine on a flat bench, feet on the floor, overhand grip slightly wider than the shoulders. The bar is lowered almost to the lower sternum with the elbows about 50° away from the trunk and the forearms vertical, then pressed back over the shoulders to straight elbows. The model does not show scapular retraction or a lumbar arch."
  },
  "category": "klatka",
  "status": "do_weryfikacji",
@@ -133,131 +133,231 @@
   "shoulder": [
    [
     0,
-    86
+    79
    ],
    [
     0.1,
-    86
+    79
+   ],
+   [
+    0.2,
+    54
    ],
    [
     0.3,
-    42
+    29
+   ],
+   [
+    0.4,
+    -3
    ],
    [
     0.5,
-    -5
+    -35
+   ],
+   [
+    0.6,
+    -3
    ],
    [
     0.7,
-    42
+    29
+   ],
+   [
+    0.8,
+    54
    ],
    [
     0.9,
-    86
+    79
    ],
    [
     1,
-    86
+    79
    ]
   ],
   "shoulderAbd": [
    [
     0,
-    12
+    19
    ],
    [
     0.1,
-    12
+    19
+   ],
+   [
+    0.2,
+    43
    ],
    [
     0.3,
-    30
+    53
+   ],
+   [
+    0.4,
+    58
    ],
    [
     0.5,
-    55
+    53
+   ],
+   [
+    0.6,
+    58
    ],
    [
     0.7,
-    30
+    53
+   ],
+   [
+    0.8,
+    43
    ],
    [
     0.9,
-    12
+    19
    ],
    [
     1,
-    12
+    19
    ]
   ],
   "shoulderRot": [
    [
     0,
-    0
+    -45
    ],
    [
     0.1,
-    0
+    -45
+   ],
+   [
+    0.2,
+    -44
    ],
    [
     0.3,
-    -10
+    -28
+   ],
+   [
+    0.4,
+    -7
    ],
    [
     0.5,
-    -20
+    13
+   ],
+   [
+    0.6,
+    -7
    ],
    [
     0.7,
-    -10
+    -28
+   ],
+   [
+    0.8,
+    -44
    ],
    [
     0.9,
-    0
+    -45
    ],
    [
     1,
-    0
+    -45
    ]
   ],
   "elbow": [
    [
     0,
-    0
+    2
    ],
    [
     0.1,
-    0
+    2
+   ],
+   [
+    0.2,
+    49
    ],
    [
     0.3,
-    62
+    73
+   ],
+   [
+    0.4,
+    91
    ],
    [
     0.5,
-    92
+    104
+   ],
+   [
+    0.6,
+    91
    ],
    [
     0.7,
-    62
+    73
+   ],
+   [
+    0.8,
+    49
    ],
    [
     0.9,
-    0
+    2
    ],
    [
     1,
-    0
+    2
    ]
   ],
   "pronation": [
    [
     0,
-    170
+    132
+   ],
+   [
+    0.1,
+    132
+   ],
+   [
+    0.2,
+    125
+   ],
+   [
+    0.3,
+    126
+   ],
+   [
+    0.4,
+    126
+   ],
+   [
+    0.5,
+    129
+   ],
+   [
+    0.6,
+    126
+   ],
+   [
+    0.7,
+    126
+   ],
+   [
+    0.8,
+    125
+   ],
+   [
+    0.9,
+    132
    ],
    [
     1,
-    170
+    132
    ]
   ]
  },
@@ -265,8 +365,8 @@
   "rodriguezridao2020"
  ],
  "anglesNote": {
-  "pl": "Technika jak w badaniu Rodríguez-Ridao i in.: sztanga do ok. 1 cm nad mostkiem, ramiona odwiedzione ok. 45°, powrót do wyprostu łokci. Pozostałe kąty dobrano tak, żeby dłonie trzymały stałą szerokość chwytu, a sztanga szła lekkim łukiem od barków do dolnej części mostka.",
-  "en": "Technique as in Rodríguez-Ridao et al.: bar to about 1 cm above the sternum, arms abducted about 45°, back to straight elbows. The remaining angles were tuned so the hands keep a constant grip width and the bar travels in a slight arc from above the shoulders to the lower sternum."
+  "pl": "Technika jak w badaniu Rodríguez-Ridao i in.: chwyt 150% szerokości barków, sztanga do ok. 1 cm nad mostkiem, ramiona odwiedzione ok. 45°, powrót do wyprostu łokci. Samych kątów badanie nie podaje; dobrano je tak, żeby szerokość chwytu była stała, przedramiona zostały w pionie pod sztangą, a sztanga szła po prostej od barków do dolnej części mostka. Model ma sztywne łopatki i płaskie plecy, dlatego w dole łokcie schodzą ok. 10 cm poniżej barków.",
+  "en": "Technique as in Rodríguez-Ridao et al.: grip at 150% of shoulder width, bar to about 1 cm above the sternum, arms abducted about 45°, back to straight elbows. The study does not report joint angles; they were tuned so the grip width stays constant, the forearms stay vertical under the bar, and the bar travels in a straight line from above the shoulders to the lower sternum. The model has fixed scapulae and a flat back, so at the bottom the elbows drop about 10 cm below the shoulders."
  },
  "muscles": [
   {
@@ -469,8 +569,8 @@
    "range": "12–15% MVIC (60% 1RM)",
    "estimate": false,
    "note": {
-    "pl": "Prostuje łokieć, najmocniej w górnej połowie wyciskania. Głowa przyśrodkowa ok. 15% MVIC, głowa długa ok. 12% MVIC przy 60% 1RM; węższy chwyt zwiększa udział (ok. 16%). Wartość ze źródła to średnia z całego powtórzenia, więc chwilowe szczyty są wyższe.",
-    "en": "Extends the elbow, most in the upper half of the press. Medial head about 15% MVIC, long head about 12% MVIC at 60% 1RM; a narrower grip raises it (about 16%). The source value is a whole-repetition mean, so momentary peaks are higher."
+    "pl": "Prostuje łokieć, najmocniej w górnej połowie wyciskania. Rodríguez-Ridao i in. (głowa przyśrodkowa) podają ok. 15% MVIC, Muyor i in. ok. 12% MVIC przy 60% 1RM; węższy chwyt zwiększa udział (ok. 16%). Wartość ze źródła to średnia z całego powtórzenia, więc chwilowe szczyty są wyższe.",
+    "en": "Extends the elbow, most in the upper half of the press. Rodríguez-Ridao et al. (medial head) report about 15% MVIC, Muyor et al. about 12% MVIC at 60% 1RM; a narrower grip raises it (about 16%). The source value is a whole-repetition mean, so momentary peaks are higher."
    },
    "sources": [
     "rodriguezridao2020",
@@ -669,15 +769,15 @@
  "sources": [
   {
    "id": "rodriguezridao2020",
-   "cite": "Rodríguez-Ridao D, Antequera-Vique JA i in. Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise. Int J Environ Res Public Health 2020;17(19):7339.",
+   "cite": "Rodríguez-Ridao D, Antequera-Vique JA, Martín-Fuentes I, Muyor JM. Effect of Five Bench Inclinations on the Electromyographic Activity of the Pectoralis Major, Anterior Deltoid, and Triceps Brachii during the Bench Press Exercise. Int J Environ Res Public Health 2020;17(19):7339.",
    "url": "https://doi.org/10.3390/ijerph17197339",
    "evidence": "30 osób, 60% 1RM, średnia z całego powtórzenia: przy 0° trzy części piersiowego większego ok. 27% MVIC, naramienny przedni ok. 26%, trójgłowy (głowa przyśrodkowa) ok. 15%; przy 30° część obojczykowa ok. 30%, naramienny przedni ok. 33%, trójgłowy ok. 15% MVIC."
   },
   {
    "id": "muyor_grips",
-   "cite": "Muyor JM, Rodríguez-Ridao D, Oliva-Lozano JM. Comparison of Muscle Activity between the Horizontal Bench Press and the Seated Chest Press Exercises Using Several Grips. J Hum Kinet (PMID 37229415).",
+   "cite": "Muyor JM, Rodríguez-Ridao D, Oliva-Lozano JM. Comparison of Muscle Activity between the Horizontal Bench Press and the Seated Chest Press Exercises Using Several Grips. J Hum Kinet 2023;87:23–34.",
    "url": "https://doi.org/10.5114/jhk/161468",
-   "evidence": "20 osób, 60% 1RM, chwyt 150% szerokości barków: część obojczykowa piersiowego większego ok. 25% MVIC, naramienny przedni ok. 24%, trójgłowy (głowa długa) ok. 12% MVIC (ok. 16% przy wąskim chwycie)."
+   "evidence": "20 osób, 8 powtórzeń przy 60% 1RM, chwyt 150% szerokości barków: część obojczykowa piersiowego większego ok. 25% MVIC, naramienny przedni ok. 24%, trójgłowy ramienia ok. 12% MVIC (ok. 16% przy wąskim chwycie)."
   },
   {
    "id": "campos2020",
@@ -687,7 +787,7 @@
   },
   {
    "id": "lauver_angle",
-   "cite": "Lauver JD, Cayot TE i in. Influence of bench angle on upper extremity muscular activation during bench press exercise. Eur J Sport Sci (PMID 25799093).",
+   "cite": "Lauver JD, Cayot TE, Scheuermann BW. Influence of bench angle on upper extremity muscular activation during bench press exercise. Eur J Sport Sci 2016;16(3):309–316.",
    "url": "https://doi.org/10.1080/17461391.2015.1022605",
    "evidence": "14 mężczyzn, 65% 1RM, faza koncentryczna: dolna część piersiowego 100,1% MVIC na ławce poziomej, 86,6% przy 30°, 71,9% przy 45°; górna część w 26–50% fazy koncentrycznej 98,2% (0°), 122,5% (30°), 124% (45°)."
   },

@@ -302,6 +302,178 @@
    ]
   ]
  },
- "muscles": [],
- "sources": []
+ "anglesNote": {
+  "pl": "Kąty dobrano geometrycznie: ramiona stałe, odchylone ok. 4° w stronę głowy, łokcie zginają się do ok. 98°, aż sztanga znajdzie się kilka centymetrów nad czołem. Rotację i odwiedzenie ramion dobrano tak, żeby dłonie trzymały stały rozstaw 30 cm.",
+  "en": "Angles were set geometrically: upper arms fixed, tilted about 4° towards the head, elbows bending to about 98° until the bar is a few centimetres above the forehead. Arm rotation and abduction were tuned so the hands keep a constant 30 cm spacing."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "long_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje łokieć; przy ramieniu uniesionym do pionu jest lekko rozciągnięta. W badaniu Boehler pracowała tu mocniej niż głowa boczna (70 wobec 55 w skali względnej do pompki diamentowej), brak % MVIC.",
+    "en": "Extends the elbow; with the upper arm vertical it is slightly stretched. In Boehler's study it worked harder here than the lateral head (70 versus 55 relative to the triangle push-up), no % MVIC."
+   },
+   "sources": [
+    "boehler2011",
+    "alves2018"
+   ]
+  },
+  {
+   "ids": [
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostują łokieć. Aktywność jest większa w fazie koncentrycznej niż przy opuszczaniu, a w prostowaniu największa w początkowej i środkowej części zakresu (dane z wariantu z hantlem).",
+    "en": "Extend the elbow. Activity is higher in the concentric phase than during lowering, and during extension it is highest in the initial and middle part of the range (data from the dumbbell variant)."
+   },
+   "sources": [
+    "alves2018",
+    "boehler2011"
+   ],
+   "label": {
+    "pl": "Głowa boczna i przyśrodkowa trójgłowego",
+    "en": "Lateral and medial heads of triceps"
+   }
+  },
+  {
+   "ids": [
+    "anconeus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga w końcowym wyproście łokcia i stabilizuje staw.",
+    "en": "Assists terminal elbow extension and stabilises the joint."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle",
+    "scapular_spinal_part_of_deltoid_muscle",
+    "clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają ramiona nieruchomo blisko pionu, gdy sztanga przesuwa się za głowę i z powrotem.",
+    "en": "Keep the upper arms still near vertical as the bar moves behind the head and back."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Naramienny i górna część piersiowego większego",
+    "en": "Deltoid and upper pectoralis major"
+   }
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle",
+    "teres_major_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Hamują opadanie ramion w stronę głowy w dolnej pozycji.",
+    "en": "Stop the upper arms from drifting towards the head in the bottom position."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Najszerszy grzbietu i obły większy",
+    "en": "Latissimus dorsi and teres major"
+   }
+  },
+  {
+   "ids": [
+    "supraspinatus_muscle",
+    "infraspinatus_muscle",
+    "teres_minor_muscle",
+    "subscapularis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stożek rotatorów centruje głowę kości ramiennej przy obciążeniu trzymanym nad barkami.",
+    "en": "The rotator cuff centres the humeral head with the load held above the shoulders."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stożek rotatorów",
+    "en": "Rotator cuff"
+   }
+  },
+  {
+   "ids": [
+    "flexor_carpi_radialis",
+    "humeral_head_of_flexor_carpi_ulnaris",
+    "ulnar_head_of_flexor_carpi_ulnaris",
+    "flexor_digitorum_profundus"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają sztangę i nie pozwalają nadgarstkom odgiąć się w tył w dolnej pozycji.",
+    "en": "Grip the bar and keep the wrists from bending back in the bottom position."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze nadgarstka i palców",
+    "en": "Wrist and finger flexors"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii",
+    "brachialis_muscle"
+   ],
+   "role": "antagonist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze łokcia rozluźniają się przy prostowaniu; nie one opuszczają sztangę, tylko trójgłowy pracujący ekscentrycznie.",
+    "en": "Elbow flexors relax during extension; the bar is lowered by the triceps working eccentrically, not by them."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze łokcia",
+    "en": "Elbow flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "boehler2011",
+   "cite": "Boehler B. Electromyographic analysis of the triceps brachii muscle during a variety of triceps exercises. Praca magisterska, University of Wisconsin–La Crosse, 2011 (promotor J. Porcari; badanie dla ACE).",
+   "url": "https://minds.wisc.edu/items/4876923b-3a14-47c3-9a69-decf731bd027",
+   "evidence": "15 kobiet, 70% 1RM (pompki i podpór tyłem z masą ciała), średnie EMG głowy długiej i bocznej w odniesieniu do pompki diamentowej = 100: prostowanie w opadzie 87, pompki w podporze tyłem 87, prostowanie zza głowy 76, wyciąg z liną 74, wyciąg z drążkiem 67 (długa 75, boczna 59), wyciskanie francuskie 62 (długa 70, boczna 55), wyciskanie wąsko 62. Wartości względne, nie % MVIC."
+  },
+  {
+   "id": "alves2018",
+   "cite": "Alves D, Matta T, Oliveira L. Effect of shoulder position on triceps brachii heads activity in dumbbell elbow extension exercises. J Sports Med Phys Fitness 2018;58(9):1247–1252.",
+   "url": "https://doi.org/10.23736/S0022-4707.17.06849-9",
+   "evidence": "21 trenujących mężczyzn, prostowanie łokci z hantlem nad głową i leżąc, obciążenie 40% siły maksymalnej: faza ekscentryczna słabsza niż koncentryczna; w fazie koncentrycznej początkowa i środkowa część zakresu aktywniejsze niż końcowa; wzorzec obu ćwiczeń podobny (streszczenie, bez % MVIC)."
+  }
+ ]
 }

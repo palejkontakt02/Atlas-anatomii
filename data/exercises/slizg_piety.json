@@ -6,8 +6,8 @@
   "en": "Heel slide"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Leżenie tyłem z prostymi nogami. Pięta prawej nogi sunie po podłodze w stronę pośladka, aż kolano zegnie się do ok. 125°, chwila zatrzymania i powolny powrót do wyprostu. Pięta cały czas dotyka podłoża, miednica i lędźwie leżą nieruchomo.",
+  "en": "Lying supine with both legs straight. The right heel slides along the floor towards the buttock until the knee bends to about 125°, a short hold, then a slow return to full extension. The heel stays on the floor and the pelvis and lower back do not move."
  },
  "category": "mobilnosc",
  "status": "do_weryfikacji",
@@ -253,6 +253,180 @@
    ]
   ]
  },
- "muscles": [],
- "sources": []
+ "muscles": [
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "side": "r",
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginają kolano i przyciągają piętę do pośladka; przy powrocie hamują ruch.",
+    "en": "Bend the knee and pull the heel towards the buttock; they brake the movement on the way back."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "iliacus_muscle",
+    "psoas_major"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina biodro, dzięki czemu kolano unosi się, a pięta może sunąć po podłodze.",
+    "en": "Flexes the hip so the knee rises and the heel can slide along the floor."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień biodrowo-lędźwiowy",
+    "en": "Iliopsoas"
+   }
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga zgiąć biodro, a przy wysuwaniu pięty prostuje kolano.",
+    "en": "Helps flex the hip and extends the knee as the heel slides out."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "vastus_medialis_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostują kolano przy wysuwaniu pięty; w pełnym zgięciu są rozciągane, co po urazie zwykle ogranicza zakres.",
+    "en": "Extend the knee as the heel slides out; they are stretched in full flexion, which usually limits the range after injury."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego",
+    "en": "Vasti of the quadriceps"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Mięsień dwustawowy, pomaga zginać kolano.",
+    "en": "Two-joint muscle that assists knee flexion."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięsień brzuchaty łydki",
+    "en": "Gastrocnemius"
+   }
+  },
+  {
+   "ids": [
+    "sartorius_muscle",
+    "gracilis_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomocnicze zginacze kolana po stronie przyśrodkowej.",
+    "en": "Accessory knee flexors on the medial side."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Krawiecki i smukły",
+    "en": "Sartorius and gracilis"
+   }
+  },
+  {
+   "ids": [
+    "popliteus_muscle"
+   ],
+   "side": "r",
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Odblokowuje wyprostowane kolano na początku zgięcia.",
+    "en": "Unlocks the extended knee at the start of flexion."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje stopę lekko zadartą, żeby po podłodze sunęła tylko pięta.",
+    "en": "Keeps the foot slightly pulled up so that only the heel slides on the floor."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują miednicę i lędźwie nieruchomo, gdy noga się porusza.",
+    "en": "Keep the pelvis and lower back still while the leg moves."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  }
+ ],
+ "sources": [],
+ "anglesNote": {
+  "pl": "Zakres 0 do ok. 125° zgięcia kolana to pełny cel ćwiczenia; po operacji kolana zakres jest mniejszy i rośnie stopniowo. Kąt kolana dobiera silnik tak, żeby pięta leżała na podłodze. Brak badań EMG z wartościami % MVIC dla tego ćwiczenia, więc wszystkie mięśnie mają tylko rolę.",
+  "en": "A range of 0 to about 125° of knee flexion is the full target of the exercise; after knee surgery the range is smaller and grows gradually. The engine solves the knee angle so that the heel rests on the floor. No EMG study with % MVIC values was found for this exercise, so every muscle has a role only."
+ }
 }

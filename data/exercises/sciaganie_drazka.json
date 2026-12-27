@@ -110,43 +110,43 @@
    ],
    [
     0.18,
-    132
+    129.6
    ],
    [
     0.26,
-    106
+    101.2
    ],
    [
     0.34,
-    80
+    72.8
    ],
    [
     0.42,
-    55
+    45.4
    ],
    [
     0.5,
-    30
+    18.0
    ],
    [
     0.56,
-    30
+    18
    ],
    [
     0.628,
-    55
+    45.4
    ],
    [
     0.696,
-    80
+    72.8
    ],
    [
     0.764,
-    106
+    101.2
    ],
    [
     0.832,
-    132
+    129.6
    ],
    [
     0.9,
@@ -168,43 +168,43 @@
    ],
    [
     0.18,
-    2
+    0.4
    ],
    [
     0.26,
-    14
+    10.8
    ],
    [
     0.34,
-    22
+    17.2
    ],
    [
     0.42,
-    18
+    11.6
    ],
    [
     0.5,
-    8
+    0.0
    ],
    [
     0.56,
-    8
+    0
    ],
    [
     0.628,
-    18
+    11.6
    ],
    [
     0.696,
-    22
+    17.2
    ],
    [
     0.764,
-    14
+    10.8
    ],
    [
     0.832,
-    2
+    0.4
    ],
    [
     0.9,
@@ -531,12 +531,12 @@
   ]
  },
  "anglesSources": [
-  "lu2026",
+  "lehman2004",
   "andersen2014"
  ],
  "anglesNote": {
-  "pl": "Rozstaw dłoni ok. 1,5 szerokości barków, drążek do górnej części klatki, lekkie odchylenie tułowia bez pogłębiania go w kolejnych powtórzeniach (opis techniki w Lu 2026). Kąty stawów przyjęte.",
-  "en": "Grip about 1.5 times shoulder width, bar to the upper chest, slight trunk recline without progressive layback (technique description in Lu 2026). Joint angles assumed."
+  "pl": "Rozstaw dłoni ok. 1,5 szerokości barków (średni chwyt w Andersen 2014, szeroki nachwyt w Lehman 2004), drążek do górnej części klatki, lekkie odchylenie tułowia. Kąty stawów przyjęte.",
+  "en": "Grip about 1.5 times shoulder width (the medium grip in Andersen 2014, the wide overhand grip in Lehman 2004), bar to the upper chest, slight trunk recline. Joint angles assumed."
  },
  "muscles": [
   {
@@ -657,12 +657,11 @@
    "range": "15 ± 8% MVC (zatrzymanie izometryczne, 10–12RM)",
    "estimate": false,
    "note": {
-    "pl": "Zgina łokieć. 15% MVC w izometrycznym zatrzymaniu (Lehman 2004), bez różnicy między nachwytem a podchwytem. Aktywniejszy podczas ściągania niż powrotu (Lu 2026).",
-    "en": "Flexes the elbow. 15% MVC in the isometric hold (Lehman 2004), no difference between overhand and underhand grips. More active while pulling than while returning (Lu 2026)."
+    "pl": "Zgina łokieć. 15% MVC w izometrycznym zatrzymaniu (Lehman 2004), bez istotnej różnicy między nachwytem a podchwytem. Kształt krzywej przyjęty: narasta w ściąganiu, niższy w powrocie.",
+    "en": "Flexes the elbow. 15% MVC in the isometric hold (Lehman 2004), no significant difference between overhand and underhand grips. Curve shape assumed: rising while pulling, lower while returning."
    },
    "sources": [
-    "lehman2004",
-    "lu2026"
+    "lehman2004"
    ],
    "label": {
     "pl": "Mięsień dwugłowy ramienia",
@@ -771,8 +770,8 @@
    "range": null,
    "estimate": true,
    "note": {
-    "pl": "Prostuje ramię i ciągnie łokieć w tył. Badany w Signorile 2002 i Lu 2026; wartości tylko na wykresach.",
-    "en": "Extends the arm and pulls the elbow back. Recorded by Signorile 2002 and Lu 2026; values only in figures."
+    "pl": "Prostuje ramię i ciągnie łokieć w tył. Badany w Signorile 2002 i Lu 2026; streszczenia nie podają wartości bezwzględnych.",
+    "en": "Extends the arm and pulls the elbow back. Recorded by Signorile 2002 and Lu 2026; the abstracts give no absolute values."
    },
    "sources": [
     "signorile2002",
@@ -882,9 +881,9 @@
   },
   {
    "id": "lu2026",
-   "cite": "Lu D, Chen C, He T, He J, Sun J, Li D. Effects of Attachment Type on Phase-Specific Surface Electromyographic Amplitude During The Front Lat Pulldown: A Randomized Crossover Study. J Sports Sci Med 2026.",
+   "cite": "Lu D, Chen C, He T, He J, Sun J, Li D. Effects of Attachment Type on Phase-Specific Surface Electromyographic Amplitude During The Front Lat Pulldown: A Randomized Crossover Study. J Sports Sci Med 2026;25(4):934–949.",
    "url": "https://doi.org/10.52082/jssm.2026.934",
-   "evidence": "16 trained men, 70% 1RM, 2 s down and 2 s up: no consistent difference in latissimus dorsi amplitude between a straight bar, V handle, cambered bar and rope; biceps more active while pulling than while returning; middle trapezius 6.2% MVIC higher in the return interval (PMID 43129335). Absolute values only in figures and supplement."
+   "evidence": "16 trained men, 70% 1RM, nominal 2 s lifting and 2 s lowering: no consistent difference in latissimus dorsi amplitude between a straight bar, wide V handle, cambered bar and rope; biceps brachii 11.0–15.7% MVIC higher with the V handle than with the other attachments in the lifting interval; middle trapezius 6.2% MVIC higher in the lowering than in the lifting interval. The abstract gives no absolute % MVIC values (PMID 43129335)."
   },
   {
    "id": "signorile2002",

@@ -235,27 +235,27 @@
   "shoulderAbd": [
    [
     0,
-    0
+    -12
    ],
    [
     0.1,
-    0
+    -12
    ],
    [
     0.45,
-    12
+    10
    ],
    [
     0.55,
-    12
+    10
    ],
    [
     0.9,
-    0
+    -12
    ],
    [
     1,
-    0
+    -12
    ]
   ],
   "elbow": [
@@ -293,6 +293,32 @@
     1,
     90
    ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.45,
+    -35
+   ],
+   [
+    0.55,
+    -35
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
   ]
  },
  "anglesSources": [
@@ -300,8 +326,8 @@
   "padovan2026"
  ],
  "anglesNote": {
-  "pl": "Końcowa pozycja jak w badaniach: uchwyt przy brzuchu, tułów prostopadle do podłoża, bez odchylania.",
-  "en": "End position as in the studies: handle at the abdomen, trunk perpendicular to the floor, no leaning back."
+  "pl": "Końcowa pozycja jak w badaniach: uchwyt przy brzuchu, tułów prostopadle do podłoża, bez odchylania. Dłonie blisko siebie przez cały ruch, jak przy wąskim uchwycie neutralnym (u Lehmana i in. ok. 15 cm odstępu).",
+  "en": "End position as in the studies: handle at the abdomen, trunk perpendicular to the floor, no leaning back. The hands stay close together throughout, as with a narrow neutral handle (about 15 cm apart in Lehman et al.)."
  },
  "muscles": [
   {
@@ -574,7 +600,7 @@
    "id": "padovan2026",
    "cite": "Padovan R, Cè E, Longo S, Tornatore G, Trentin C, Esposito F, Coratella G. High-Density Surface Electromyography Excitation of Prime Movers in the Narrow vs. Wide Grip Seated Row Exercise. J Hum Kinet 2026;104:71–86.",
    "url": "https://doi.org/10.5114/jhk/209550",
-   "evidence": "14 mężczyzn, 8RM: w fazie koncentrycznej wąski chwyt daje wyższą aktywność najszerszego grzbietu (o 23,7 punktu procentowego), szeroki chwyt wyższą aktywność trzech części czworobocznego (o 16,7–19,2) i naramiennego środkowego; aktywność w fazie koncentrycznej jest wyższa niż w ekscentrycznej."
+   "evidence": "14 mężczyzn, 8RM: w fazie koncentrycznej wąski chwyt daje wyższą aktywność najszerszego grzbietu (o 23,7 punktu procentowego), a szeroki chwyt wyższą aktywność trzech części czworobocznego (o 16,7–19,2) i naramiennego środkowego (o 19,8); naramienny tylny i dwugłowy ramienia bez różnicy między chwytami. Wartości bezwzględne tylko na wykresach."
   }
  ]
 }

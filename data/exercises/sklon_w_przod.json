@@ -5,8 +5,8 @@
   "en": "Standing forward fold"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Ze stania powoli schodzisz tułowiem w dół, kręg po kręgu, do dotknięcia palcami podłogi przy stopach, kolana prawie proste; chwila rozciągania i powolny powrót. Nie sprężynuj.",
+  "en": "From standing, slowly roll the trunk down until the fingertips touch the floor by the feet, knees almost straight; hold the stretch briefly and return slowly. Do not bounce."
  },
  "duration": 9,
  "pin": "feet",
@@ -44,7 +44,7 @@
    },
    "from": 0.45,
    "to": 0.75,
-   "contraction": "none"
+   "contraction": "isometric"
   },
   {
    "id": "up",
@@ -78,16 +78,36 @@
     0
    ],
    [
-    0.3,
-    85
+    0.191,
+    40.5
+   ],
+   [
+    0.302,
+    81
+   ],
+   [
+    0.395,
+    114.8
    ],
    [
     0.45,
-    140
+    135
    ],
    [
     0.75,
-    140
+    135
+   ],
+   [
+    0.775,
+    114.8
+   ],
+   [
+    0.818,
+    81
+   ],
+   [
+    0.869,
+    40.5
    ],
    [
     0.92,
@@ -108,8 +128,16 @@
     0
    ],
    [
-    0.3,
-    25
+    0.191,
+    10.5
+   ],
+   [
+    0.302,
+    25.7
+   ],
+   [
+    0.395,
+    40.5
    ],
    [
     0.45,
@@ -118,6 +146,18 @@
    [
     0.75,
     50
+   ],
+   [
+    0.775,
+    40.5
+   ],
+   [
+    0.818,
+    25.7
+   ],
+   [
+    0.869,
+    10.5
    ],
    [
     0.92,
@@ -138,7 +178,15 @@
     3
    ],
    [
-    0.3,
+    0.191,
+    3
+   ],
+   [
+    0.302,
+    3
+   ],
+   [
+    0.395,
     3
    ],
    [
@@ -147,6 +195,18 @@
    ],
    [
     0.75,
+    3
+   ],
+   [
+    0.775,
+    3
+   ],
+   [
+    0.818,
+    3
+   ],
+   [
+    0.869,
     3
    ],
    [
@@ -161,31 +221,51 @@
   "ankle": [
    [
     0,
-    0.0
+    0
    ],
    [
     0.08,
-    0.0
+    0
    ],
    [
-    0.3,
-    -3.642857142857143
+    0.191,
+    -3
+   ],
+   [
+    0.302,
+    -6
+   ],
+   [
+    0.395,
+    -8.5
    ],
    [
     0.45,
-    -6.0
+    -10
    ],
    [
     0.75,
-    -6.0
+    -10
+   ],
+   [
+    0.775,
+    -8.5
+   ],
+   [
+    0.818,
+    -6
+   ],
+   [
+    0.869,
+    -3
    ],
    [
     0.92,
-    0.0
+    0
    ],
    [
     1,
-    0.0
+    0
    ]
   ],
   "shoulder": [
@@ -198,16 +278,36 @@
     0
    ],
    [
-    0.3,
-    85
+    0.191,
+    39.8
+   ],
+   [
+    0.302,
+    75.1
+   ],
+   [
+    0.395,
+    97.9
    ],
    [
     0.45,
-    140
+    107.6
    ],
    [
     0.75,
-    140
+    107.6
+   ],
+   [
+    0.775,
+    97.9
+   ],
+   [
+    0.818,
+    75.1
+   ],
+   [
+    0.869,
+    39.8
    ],
    [
     0.92,
@@ -228,7 +328,15 @@
     2
    ],
    [
-    0.3,
+    0.191,
+    2
+   ],
+   [
+    0.302,
+    2
+   ],
+   [
+    0.395,
     2
    ],
    [
@@ -237,6 +345,18 @@
    ],
    [
     0.75,
+    2
+   ],
+   [
+    0.775,
+    2
+   ],
+   [
+    0.818,
+    2
+   ],
+   [
+    0.869,
     2
    ],
    [
@@ -258,7 +378,15 @@
     5
    ],
    [
-    0.3,
+    0.191,
+    5
+   ],
+   [
+    0.302,
+    5
+   ],
+   [
+    0.395,
     5
    ],
    [
@@ -267,6 +395,18 @@
    ],
    [
     0.75,
+    5
+   ],
+   [
+    0.775,
+    5
+   ],
+   [
+    0.818,
+    5
+   ],
+   [
+    0.869,
     5
    ],
    [
@@ -288,7 +428,15 @@
     120
    ],
    [
-    0.3,
+    0.191,
+    120
+   ],
+   [
+    0.302,
+    120
+   ],
+   [
+    0.395,
     120
    ],
    [
@@ -297,6 +445,18 @@
    ],
    [
     0.75,
+    120
+   ],
+   [
+    0.775,
+    120
+   ],
+   [
+    0.818,
+    120
+   ],
+   [
+    0.869,
     120
    ],
    [
@@ -311,37 +471,276 @@
   "neck": [
    [
     0,
-    0.0
+    0
    ],
    [
     0.08,
-    0.0
+    0
    ],
    [
-    0.3,
-    15.178571428571429
+    0.191,
+    7.5
+   ],
+   [
+    0.302,
+    15
+   ],
+   [
+    0.395,
+    21.3
    ],
    [
     0.45,
-    25.0
+    25
    ],
    [
     0.75,
-    25.0
+    25
+   ],
+   [
+    0.775,
+    21.3
+   ],
+   [
+    0.818,
+    15
+   ],
+   [
+    0.869,
+    7.5
    ],
    [
     0.92,
-    0.0
+    0
    ],
    [
     1,
-    0.0
+    0
    ]
   ]
  },
  "version": 2,
  "status": "do_weryfikacji",
  "category": "mobilnosc",
- "muscles": [],
- "sources": []
+ "muscles": [
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     35
+    ],
+    [
+     0.45,
+     64.7
+    ],
+    [
+     0.75,
+     64.7
+    ],
+    [
+     0.85,
+     35
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "64,7% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Hamuje opadanie tułowia i unosi go przy powrocie. 64,7% MVC w utrzymanej pozycji skłonu w sekwencji powitania słońca (krótkie zatrzymanie, 8 osób). W długim, rozluźnionym skłonie opisano wyciszenie tego mięśnia (fleksja-relaksacja, Olson i in., bez liczb), więc przy biernym rozciąganiu aktywność może być dużo niższa. W staniu przyjęto 0.",
+    "en": "Brakes the trunk on the way down and raises it on the way back. 64.7% MVC in the held forward fold within a sun salutation (short hold, 8 people). In a long relaxed fold this muscle has been described as going silent (flexion-relaxation, Olson et al., no numbers), so activity in passive stretching may be much lower. Standing is set to 0."
+   },
+   "sources": [
+    "mullerpatan2020",
+    "olson2006"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     0
+    ],
+    [
+     0.08,
+     0
+    ],
+    [
+     0.25,
+     22
+    ],
+    [
+     0.45,
+     41.9
+    ],
+    [
+     0.75,
+     41.9
+    ],
+    [
+     0.85,
+     22
+    ],
+    [
+     0.92,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "range": "41,9% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Dolna część czworobocznego ustala łopatki przy rękach sięgających w dół: 41,9% MVC w utrzymanym skłonie w sekwencji powitania słońca. W staniu przyjęto 0.",
+    "en": "The lower trapezius sets the shoulder blades while the arms reach down: 41.9% MVC in the held fold within a sun salutation. Standing is set to 0."
+   },
+   "sources": [
+    "mullerpatan2020"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_femoris",
+    "short_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Główna grupa rozciągana w skłonie; hamują zgięcie bioder przy schodzeniu i prostują biodra przy powrocie. W głębokim skłonie opisano ich wyciszenie (Olson i in.), bez liczb.",
+    "en": "The main group stretched in the fold; they brake hip flexion on the way down and extend the hips on the way back. They have been described as going silent in deep flexion (Olson et al.), no numbers."
+   },
+   "sources": [
+    "olson2006"
+   ],
+   "label": {
+    "pl": "Mięśnie kulszowo-goleniowe",
+    "en": "Hamstrings"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje biodra przy powrocie do stania i jest rozciągany w skłonie. Brak liczb dla samego skłonu.",
+    "en": "Extends the hips on the return to standing and is stretched in the fold. No figures for the fold itself."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "W głębokim skłonie, gdy prostownik grzbietu milknie, aktywne są mięśnie brzucha (Olson i in.), bez liczb.",
+    "en": "In deep flexion, when the erector spinae goes silent, the abdominal muscles are active (Olson et al.), no numbers."
+   },
+   "sources": [
+    "olson2006"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "medial_head_of_gastrocnemius",
+    "lateral_head_of_gastrocnemius",
+    "soleus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Łydki utrzymują równowagę, gdy biodra cofają się nad pięty, i są lekko rozciągane przy prostych kolanach. Brak pomiarów.",
+    "en": "The calves keep balance as the hips shift back over the heels and are mildly stretched with straight knees. No measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie łydki",
+    "en": "Calf muscles"
+   }
+  },
+  {
+   "ids": [
+    "tibialis_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Koryguje wychylenia w przód i w tył przy przesuniętym środku ciężkości. Brak pomiarów.",
+    "en": "Corrects forward and backward sway as the centre of mass shifts. No measurements."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "mullerpatan2020",
+   "cite": "Mullerpatan RP, Agarwal BM, Shetty TV. Exploration of Muscle Activity Using Surface Electromyography While Performing Surya Namaskar. Int J Yoga 2020;13(2):137-143.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32669768/",
+   "evidence": "n=8, utrzymanie pozycji w sekwencji powitania słońca: prostownik grzbietu 64,7% MVC i dolna część czworobocznego 41,9% MVC w skłonie (Hastapadasana); najszerszy grzbietu 37,4% MVC w kobrze (Bhujangasana) i 34,6% MVC w psie z głową w dół (Parvatasana); prosty brzucha 22,8% MVC w Parvatasanie. Przejście do skłonu kończy się na 57,6° zgięcia kręgosłupa; pozycje utrzymywano przez 1 s."
+  },
+  {
+   "id": "olson2006",
+   "cite": "Olson M, Solomonow M, Li L. Flexion-relaxation response to gravity. J Biomech 2006;39(14):2545-2554.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16256121/",
+   "evidence": "n=13 (streszczenie, bez liczb): w głębokim skłonie ze stania prostownik grzbietu w odcinku lędźwiowym i mięśnie kulszowo-goleniowe milkną (zjawisko fleksji-relaksacji), a aktywne są mięśnie brzucha."
+  }
+ ],
+ "anglesNote": {
+  "pl": "Przyjęto ok. 85° zgięcia bioder i 50° zgięcia kręgosłupa (cały kręgosłup zgina się w silniku w jednym miejscu). Mullerpatan i in. podają dla tej pozycji 57,6° zgięcia kręgosłupa.",
+  "en": "About 85° of hip flexion and 50° of spinal flexion were assumed (the engine bends the whole spine at one point). Mullerpatan et al. report 57.6° of spinal flexion for this pose."
+ },
+ "anglesSources": [
+  "mullerpatan2020"
+ ]
 }
