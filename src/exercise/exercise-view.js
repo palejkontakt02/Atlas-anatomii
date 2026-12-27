@@ -121,14 +121,16 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     const cam = exercise.camera || {};
     controls.target.copy(cam.target ? camFrom.fromArray(cam.target) : c);
     // domyślnie widok z przodu z boku, lekko z góry; przy leżeniu trochę wyżej
-    const dir = cam.position ? camFrom.fromArray(cam.position).sub(controls.target) : camFrom.set(0.62, size.y < 0.8 ? 0.42 : 0.16, 0.68).normalize().multiplyScalar(r * 1.72);
+    const dir = cam.position ? camFrom.fromArray(cam.position).sub(controls.target) : camFrom.set(0.62, size.y < 0.8 ? 0.42 : 0.16, 0.68).normalize().multiplyScalar(r * 2.0 * Math.max(1, 0.85 / camera.aspect));
     camera.position.copy(controls.target).add(dir);
     controls.update();
   }
 
   function setExercise(next) {
     exercise = next;
+    const wasPlaying = player.playing;
     player = createPlayer({ duration: exercise.duration });
+    if (!wasPlaying) player.pause(); // zatrzymany widok (np. ukryta zakładka) zostaje zatrzymany
     support = createSupport(exercise);
     if (props) props.dispose();
     props = createProps(exercise, support);
