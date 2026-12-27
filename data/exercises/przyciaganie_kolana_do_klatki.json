@@ -1,0 +1,323 @@
+{
+ "id": "przyciaganie_kolana_do_klatki",
+ "version": 2,
+ "name": {
+  "pl": "Przyciąganie kolana do klatki w leżeniu",
+  "en": "Knee-to-chest stretch"
+ },
+ "summary": {
+  "pl": "x",
+  "en": "x"
+ },
+ "category": "mobilnosc",
+ "status": "do_weryfikacji",
+ "duration": 8,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "level": [],
+ "show": [
+  "hip_r",
+  "knee_r",
+  "lumbar"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Przyciąganie kolana",
+    "en": "Pulling the knee in"
+   },
+   "from": 0.1,
+   "to": 0.4,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Rozciąganie",
+    "en": "Stretch hold"
+   },
+   "from": 0.4,
+   "to": 0.7,
+   "contraction": "isometric"
+  },
+  {
+   "id": "release",
+   "name": {
+    "pl": "Powrót",
+    "en": "Release"
+   },
+   "from": 0.7,
+   "to": 0.92,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Pozycja końcowa",
+    "en": "End position"
+   },
+   "from": 0.92,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    55
+   ],
+   [
+    0.1,
+    55
+   ],
+   [
+    0.4,
+    120
+   ],
+   [
+    0.7,
+    120
+   ],
+   [
+    0.92,
+    55
+   ],
+   [
+    1,
+    55
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    110
+   ],
+   [
+    0.1,
+    110
+   ],
+   [
+    0.4,
+    135
+   ],
+   [
+    0.7,
+    135
+   ],
+   [
+    0.92,
+    110
+   ],
+   [
+    1,
+    110
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -20
+   ],
+   [
+    0.1,
+    -20
+   ],
+   [
+    0.4,
+    -10
+   ],
+   [
+    0.7,
+    -10
+   ],
+   [
+    0.92,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    -4
+   ],
+   [
+    1,
+    -4
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.4,
+    8
+   ],
+   [
+    0.7,
+    8
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    40
+   ],
+   [
+    0.1,
+    40
+   ],
+   [
+    0.4,
+    35
+   ],
+   [
+    0.7,
+    35
+   ],
+   [
+    0.92,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.4,
+    5
+   ],
+   [
+    0.7,
+    5
+   ],
+   [
+    0.92,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    40
+   ],
+   [
+    0.1,
+    40
+   ],
+   [
+    0.4,
+    95
+   ],
+   [
+    0.7,
+    95
+   ],
+   [
+    0.92,
+    40
+   ],
+   [
+    1,
+    40
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    150
+   ],
+   [
+    1,
+    150
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "muscles": [],
+ "sources": []
+}

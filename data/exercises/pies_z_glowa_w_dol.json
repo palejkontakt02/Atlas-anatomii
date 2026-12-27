@@ -1,0 +1,380 @@
+{
+ "id": "pies_z_glowa_w_dol",
+ "name": {
+  "pl": "Pies z głową w dół",
+  "en": "Downward dog"
+ },
+ "summary": {
+  "pl": "x",
+  "en": "x"
+ },
+ "duration": 9,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "hands",
+   "b": "toes",
+   "range": 60
+  },
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl",
+   "range": 40
+  }
+ ],
+ "show": [
+  "hip",
+  "shoulder",
+  "ankle"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Podpór przodem",
+    "en": "Plank start"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Uniesienie bioder",
+    "en": "Lifting the hips"
+   },
+   "from": 0.08,
+   "to": 0.4,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Pies z głową w dół",
+    "en": "Downward dog hold"
+   },
+   "from": 0.4,
+   "to": 0.75,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Powrót do podporu",
+    "en": "Return to plank"
+   },
+   "from": 0.75,
+   "to": 0.94,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Podpór przodem",
+    "en": "Plank"
+   },
+   "from": 0.94,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    82
+   ],
+   [
+    0.08,
+    82
+   ],
+   [
+    0.4,
+    120
+   ],
+   [
+    0.75,
+    120
+   ],
+   [
+    0.94,
+    82
+   ],
+   [
+    1,
+    82
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    5
+   ],
+   [
+    0.75,
+    5
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    100
+   ],
+   [
+    0.75,
+    100
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    0.75,
+    0
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.08,
+    -10
+   ],
+   [
+    0.4,
+    20
+   ],
+   [
+    0.75,
+    20
+   ],
+   [
+    0.94,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    85
+   ],
+   [
+    0.08,
+    85
+   ],
+   [
+    0.4,
+    170
+   ],
+   [
+    0.75,
+    170
+   ],
+   [
+    0.94,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    3
+   ],
+   [
+    0.08,
+    3
+   ],
+   [
+    0.4,
+    3
+   ],
+   [
+    0.75,
+    3
+   ],
+   [
+    0.94,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    0.75,
+    0
+   ],
+   [
+    0.94,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    0.08,
+    170
+   ],
+   [
+    0.4,
+    170
+   ],
+   [
+    0.75,
+    170
+   ],
+   [
+    0.94,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -80
+   ],
+   [
+    0.08,
+    -80
+   ],
+   [
+    0.4,
+    -70
+   ],
+   [
+    0.75,
+    -70
+   ],
+   [
+    0.94,
+    -80
+   ],
+   [
+    1,
+    -80
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.08,
+    -10
+   ],
+   [
+    0.4,
+    10
+   ],
+   [
+    0.75,
+    10
+   ],
+   [
+    0.94,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ]
+ },
+ "version": 2,
+ "status": "do_weryfikacji",
+ "category": "mobilnosc",
+ "muscles": [],
+ "sources": []
+}

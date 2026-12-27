@@ -2,20 +2,21 @@
  "id": "podciaganie",
  "version": 2,
  "name": {
-  "pl": "Podciąganie na drążku",
+  "pl": "Podciąganie nachwytem",
   "en": "Pull-up"
  },
  "summary": {
-  "pl": "",
-  "en": ""
+  "pl": "Ze zwisu na prostych rękach, nachwytem nieco szerzej niż barki, podciągnij się, aż broda znajdzie się nad drążkiem; łokcie idą w dół i do boków, tułów lekko odchylony. Opuszczaj się powoli do pełnego zwisu, bez bujania.",
+  "en": "From a dead hang with an overhand grip slightly wider than the shoulders, pull up until the chin clears the bar; the elbows travel down and out, the trunk leans back slightly. Lower slowly to a full hang without swinging."
  },
  "category": "plecy",
  "status": "do_weryfikacji",
- "duration": 4,
+ "duration": 4.5,
  "support": {
   "type": "hang",
   "height": 2.25
  },
+ "pin": "hands",
  "equipment": [
   {
    "type": "pullup_bar"
@@ -23,18 +24,39 @@
  ],
  "show": [
   "elbow",
-  "shoulder"
+  "shoulderAbd",
+  "rootPitch"
  ],
  "phases": [
   {
    "id": "start",
    "name": {
-    "pl": "Start",
-    "en": "Start"
+    "pl": "Zwis",
+    "en": "Dead hang"
    },
    "from": 0,
    "to": 0.1,
-   "contraction": "none"
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Podciąganie",
+    "en": "Pulling up"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "top",
+   "name": {
+    "pl": "Broda nad drążkiem",
+    "en": "Chin over the bar"
+   },
+   "from": 0.5,
+   "to": 0.56,
+   "contraction": "isometric"
   },
   {
    "id": "down",
@@ -42,135 +64,413 @@
     "pl": "Opuszczanie",
     "en": "Lowering"
    },
-   "from": 0.1,
-   "to": 0.5,
-   "contraction": "eccentric"
-  },
-  {
-   "id": "up",
-   "name": {
-    "pl": "Podciąganie",
-    "en": "Pulling"
-   },
-   "from": 0.5,
+   "from": 0.56,
    "to": 0.9,
-   "contraction": "concentric"
+   "contraction": "eccentric"
   },
   {
    "id": "end",
    "name": {
-    "pl": "Koniec",
-    "en": "End"
+    "pl": "Zwis",
+    "en": "Dead hang"
    },
    "from": 0.9,
    "to": 1,
-   "contraction": "none"
+   "contraction": "isometric"
   }
  ],
  "angles": {
-  "shoulder": [
-   [
-    0,
-    60
-   ],
-   [
-    0.1,
-    60
-   ],
-   [
-    0.5,
-    170
-   ],
-   [
-    0.9,
-    60
-   ],
-   [
-    1,
-    60
-   ]
-  ],
   "shoulderAbd": [
    [
     0,
-    75
+    150
    ],
    [
     0.1,
-    75
+    150
+   ],
+   [
+    0.18,
+    132
+   ],
+   [
+    0.26,
+    106
+   ],
+   [
+    0.34,
+    80
+   ],
+   [
+    0.42,
+    55
    ],
    [
     0.5,
-    15
+    30
+   ],
+   [
+    0.56,
+    30
+   ],
+   [
+    0.628,
+    55
+   ],
+   [
+    0.696,
+    80
+   ],
+   [
+    0.764,
+    106
+   ],
+   [
+    0.832,
+    132
    ],
    [
     0.9,
-    75
+    150
    ],
    [
     1,
-    75
+    150
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -15
+   ],
+   [
+    0.1,
+    -15
+   ],
+   [
+    0.18,
+    2
+   ],
+   [
+    0.26,
+    14
+   ],
+   [
+    0.34,
+    22
+   ],
+   [
+    0.42,
+    18
+   ],
+   [
+    0.5,
+    8
+   ],
+   [
+    0.56,
+    8
+   ],
+   [
+    0.628,
+    18
+   ],
+   [
+    0.696,
+    22
+   ],
+   [
+    0.764,
+    14
+   ],
+   [
+    0.832,
+    2
+   ],
+   [
+    0.9,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    20
+   ],
+   [
+    0.1,
+    20
+   ],
+   [
+    0.18,
+    20
+   ],
+   [
+    0.26,
+    18
+   ],
+   [
+    0.34,
+    15
+   ],
+   [
+    0.42,
+    12
+   ],
+   [
+    0.5,
+    12
+   ],
+   [
+    0.56,
+    12
+   ],
+   [
+    0.628,
+    12
+   ],
+   [
+    0.696,
+    15
+   ],
+   [
+    0.764,
+    18
+   ],
+   [
+    0.832,
+    20
+   ],
+   [
+    0.9,
+    20
+   ],
+   [
+    1,
+    20
    ]
   ],
   "elbow": [
    [
     0,
-    140
+    0
    ],
    [
     0.1,
-    140
+    0
+   ],
+   [
+    0.18,
+    56
+   ],
+   [
+    0.26,
+    90
+   ],
+   [
+    0.34,
+    109
+   ],
+   [
+    0.42,
+    120
    ],
    [
     0.5,
-    5
+    127
+   ],
+   [
+    0.56,
+    127
+   ],
+   [
+    0.628,
+    120
+   ],
+   [
+    0.696,
+    109
+   ],
+   [
+    0.764,
+    90
+   ],
+   [
+    0.832,
+    56
    ],
    [
     0.9,
-    140
+    0
    ],
    [
     1,
-    140
+    0
    ]
   ],
-  "knee": [
+  "pronation": [
    [
     0,
-    40
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    0
    ],
    [
     0.1,
-    40
+    0
+   ],
+   [
+    0.18,
+    -3
+   ],
+   [
+    0.26,
+    -6
+   ],
+   [
+    0.34,
+    -9
+   ],
+   [
+    0.42,
+    -12
    ],
    [
     0.5,
-    40
+    -15
+   ],
+   [
+    0.56,
+    -15
+   ],
+   [
+    0.628,
+    -12
+   ],
+   [
+    0.696,
+    -9
+   ],
+   [
+    0.764,
+    -6
+   ],
+   [
+    0.832,
+    -3
    ],
    [
     0.9,
-    40
+    0
    ],
    [
     1,
-    40
+    0
    ]
   ],
-  "neck": [
+  "lumbar": [
    [
     0,
-    -20
+    0
    ],
    [
     0.1,
-    -20
+    0
    ],
    [
     0.5,
     -5
    ],
    [
+    0.56,
+    -5
+   ],
+   [
     0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.1,
+    -10
+   ],
+   [
+    0.5,
+    -15
+   ],
+   [
+    0.56,
+    -15
+   ],
+   [
+    0.9,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.56,
+    10
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "ankle": [
+   [
+    0,
     -20
    ],
    [
@@ -179,16 +479,80 @@
    ]
   ]
  },
+ "anglesSources": [
+  "youdas2010",
+  "snarr2017"
+ ],
+ "anglesNote": {
+  "pl": "Rozstaw dłoni ok. 1,5 szerokości barków (Snarr 2017) i stały w całym ruchu; zakres ruchu łokcia w badaniu Youdas 2010 wynosił średnio 93°, tu ruch pokazano do pełnego zwisu. Model ma w spoczynku lekko ugięty łokieć, więc kąt 0° nie oznacza idealnie prostej ręki.",
+  "en": "Grip about 1.5 times shoulder width (Snarr 2017) and constant through the movement; elbow range of motion in Youdas 2010 averaged 93°, here the movement is shown down to a full hang. The model has a slightly bent elbow at rest, so 0° is not a perfectly straight arm."
+ },
  "muscles": [
   {
    "ids": [
     "latissimus_dorsi_muscle"
    ],
    "role": "main",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.24,
+     48.0
+    ],
+    [
+     0.4,
+     73.6
+    ],
+    [
+     0.5,
+     80
+    ],
+    [
+     0.56,
+     72.0
+    ],
+    [
+     0.73,
+     48.0
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "80% MVC (Snarr 2017); 117–130% MVIC (Youdas 2010)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny mięsień ruchu: przywodzi i prostuje ramię, czyli ściąga łokcie w dół do tułowia. Średnio 80% MVC w całym powtórzeniu (Snarr 2017); Youdas 2010 podaje 117–130% przy normalizacji do szczytu MVIC. Kształt krzywej przyjęty: narasta w podciąganiu, niższy w opuszczaniu.",
+    "en": "Prime mover: adducts and extends the arm, pulling the elbows down to the trunk. Mean 80% MVC over the repetition (Snarr 2017); Youdas 2010 report 117–130% when normalised to peak MVIC activity. Curve shape assumed: rising while pulling, lower while lowering."
+   },
+   "sources": [
+    "snarr2017",
+    "youdas2010"
+   ]
+  },
+  {
+   "ids": [
+    "teres_major_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
    "estimate": true,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Pracuje razem z najszerszym grzbietu: przywodzi i prostuje ramię. Brak wartości % MVIC dla podciągania w otwartych źródłach.",
+    "en": "Works with the latissimus dorsi to adduct and extend the arm. No % MVIC values for the pull-up in the sources opened."
    },
    "sources": []
   },
@@ -198,13 +562,502 @@
     "short_head_of_biceps_brachii"
    ],
    "role": "synergist",
+   "curve": [
+    [
+     0,
+     6
+    ],
+    [
+     0.1,
+     6
+    ],
+    [
+     0.24,
+     46.8
+    ],
+    [
+     0.4,
+     71.8
+    ],
+    [
+     0.5,
+     78
+    ],
+    [
+     0.56,
+     70.2
+    ],
+    [
+     0.73,
+     39.0
+    ],
+    [
+     0.9,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "range": "78–96% MVIC (trzy warianty, Youdas 2010); 44% MVC (Snarr 2017)",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina łokieć. W nachwycie pracuje słabiej niż w podchwycie (różnica istotna w Youdas 2010); przyjęto dolny koniec zakresu 78–96% MVIC. Snarr 2017 podaje średnio 44% MVC. Aktywniejszy w podciąganiu niż w opuszczaniu (Dickie 2017).",
+    "en": "Flexes the elbow. Less active with the overhand than with the underhand grip (significant in Youdas 2010); the lower end of the 78–96% MVIC range is used. Snarr 2017 report a mean of 44% MVC. More active while pulling than while lowering (Dickie 2017)."
+   },
+   "sources": [
+    "youdas2010",
+    "snarr2017",
+    "dickie2017"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
    "estimate": true,
    "note": {
-    "pl": "",
-    "en": ""
+    "pl": "Zginacze łokcia, które w nachwycie przejmują część pracy bicepsa. Ramienno-promieniowy był aktywniejszy w fazie koncentrycznej (Dickie 2017); streszczenie nie podaje wartości.",
+    "en": "Elbow flexors that take over part of the work from the biceps with an overhand grip. Brachioradialis was more active in the concentric phase (Dickie 2017); the abstract gives no values."
    },
-   "sources": []
+   "sources": [
+    "dickie2017"
+   ],
+   "label": {
+    "pl": "Ramienny i ramienno-promieniowy",
+    "en": "Brachialis and brachioradialis"
+   }
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     6
+    ],
+    [
+     0.1,
+     6
+    ],
+    [
+     0.24,
+     36.0
+    ],
+    [
+     0.4,
+     55.2
+    ],
+    [
+     0.5,
+     60
+    ],
+    [
+     0.56,
+     54.0
+    ],
+    [
+     0.73,
+     36.0
+    ],
+    [
+     0.9,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "range": "48–60% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga łopatki do kręgosłupa. Średnio 60,5% MVC (Snarr 2017); w Dickie 2017 szczyt 60,1% i średnia 48,0% MVIC, wyraźnie więcej niż w chwycie neutralnym. Głębiej leżące mięśnie równoległoboczne pracują razem z nim, ale nie mają osobnych pomiarów.",
+    "en": "Retracts the shoulder blades. Mean 60.5% MVC (Snarr 2017); in Dickie 2017 peak 60.1% and mean 48.0% MVIC, clearly more than with a neutral grip. The deeper rhomboids work with it but have no separate measurements."
+   },
+   "sources": [
+    "snarr2017",
+    "dickie2017"
+   ]
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     6
+    ],
+    [
+     0.1,
+     6
+    ],
+    [
+     0.22,
+     47.6
+    ],
+    [
+     0.32,
+     56
+    ],
+    [
+     0.5,
+     47.6
+    ],
+    [
+     0.56,
+     44.8
+    ],
+    [
+     0.73,
+     33.6
+    ],
+    [
+     0.9,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "range": "45–56% MVIC (trzy warianty)",
+   "estimate": false,
+   "note": {
+    "pl": "Opuszcza łopatki i zaczyna ruch ze zwisu. W nachwycie istotnie aktywniejszy niż w podchwycie, przyjęto górny koniec zakresu 45–56% MVIC; szczyt aktywności na początku podciągania (Youdas 2010).",
+    "en": "Depresses the shoulder blades and starts the movement from the hang. Significantly more active with the overhand than the underhand grip, so the upper end of the 45–56% MVIC range is used; activity peaks early in the pull (Youdas 2010)."
+   },
+   "sources": [
+    "youdas2010"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.24,
+     60.0
+    ],
+    [
+     0.4,
+     92.0
+    ],
+    [
+     0.5,
+     100
+    ],
+    [
+     0.56,
+     90.0
+    ],
+    [
+     0.73,
+     60.0
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "106 ± 70% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostuje ramię i ciągnie łokieć w tył. Snarr 2017 podaje średnio 106% MVC przy bardzo dużym rozrzucie (± 70); krzywa jest obcięta do 100%.",
+    "en": "Extends the arm and pulls the elbow back. Snarr 2017 report a mean of 106% MVC with a very wide spread (± 70); the curve is capped at 100%."
+   },
+   "sources": [
+    "snarr2017"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.24,
+     45.0
+    ],
+    [
+     0.4,
+     69.0
+    ],
+    [
+     0.5,
+     75
+    ],
+    [
+     0.56,
+     67.5
+    ],
+    [
+     0.73,
+     45.0
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "71–79% MVIC (trzy warianty)",
+   "estimate": false,
+   "note": {
+    "pl": "Stabilizuje głowę kości ramiennej w panewce pod dużym obciążeniem. Zakres 71–79% MVIC dla trzech wariantów podciągania; przyjęto środek zakresu.",
+    "en": "Stabilises the humeral head in the socket under high load. Range 71–79% MVIC across three pull-up variants; the middle of the range is used."
+   },
+   "sources": [
+    "youdas2010"
+   ]
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     4
+    ],
+    [
+     0.1,
+     4
+    ],
+    [
+     0.22,
+     37.4
+    ],
+    [
+     0.32,
+     44
+    ],
+    [
+     0.5,
+     37.4
+    ],
+    [
+     0.56,
+     35.2
+    ],
+    [
+     0.73,
+     22.0
+    ],
+    [
+     0.9,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "range": "44–57% MVIC (trzy warianty)",
+   "estimate": false,
+   "note": {
+    "pl": "Dolne włókna pomagają przywodzić ramię na początku ruchu. W nachwycie słabiej niż w podchwycie (różnica istotna), przyjęto dolny koniec zakresu 44–57% MVIC; szczyt na początku podciągania (Youdas 2010).",
+    "en": "The lower fibres help adduct the arm early in the movement. Less active than with the underhand grip (significant), so the lower end of the 44–57% MVIC range is used; peaks early in the pull (Youdas 2010)."
+   },
+   "sources": [
+    "youdas2010"
+   ],
+   "label": {
+    "pl": "Piersiowy większy (część mostkowo-żebrowa i brzuszna)",
+    "en": "Pectoralis major (sternocostal and abdominal parts)"
+   }
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.24,
+     24.0
+    ],
+    [
+     0.4,
+     36.8
+    ],
+    [
+     0.5,
+     40
+    ],
+    [
+     0.56,
+     36.0
+    ],
+    [
+     0.73,
+     32.0
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "39–41% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje lekko odchylony, wyprostowany tułów. Zakres 39–41% MVIC (Youdas 2010).",
+    "en": "Holds the trunk extended and slightly leaning back. Range 39–41% MVIC (Youdas 2010)."
+   },
+   "sources": [
+    "youdas2010"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     6
+    ],
+    [
+     0.1,
+     6
+    ],
+    [
+     0.24,
+     19.8
+    ],
+    [
+     0.4,
+     30.4
+    ],
+    [
+     0.5,
+     33
+    ],
+    [
+     0.56,
+     29.7
+    ],
+    [
+     0.73,
+     26.4
+    ],
+    [
+     0.9,
+     6
+    ],
+    [
+     1,
+     6
+    ]
+   ],
+   "range": "31–35% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Usztywnia tułów i ogranicza bujanie. Zakres 31–35% MVIC (Youdas 2010).",
+    "en": "Stiffens the trunk and limits swinging. Range 31–35% MVIC (Youdas 2010)."
+   },
+   "sources": [
+    "youdas2010"
+   ]
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują chwyt na drążku przez całe powtórzenie; często to one męczą się pierwsze. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Hold the grip on the bar through the whole repetition and often fatigue first. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców",
+    "en": "Finger flexors"
+   }
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "id": "snarr2017",
+   "cite": "Snarr RL, Hallmark AV, Casey JC, Esco MR. Electromyographical Comparison of a Traditional, Suspension Device, and Towel Pull-Up. J Hum Kinet 2017;58:5–13.",
+   "url": "https://doi.org/10.1515/hukin-2017-0068",
+   "evidence": "15 trained adults, pronated pull-up at 1.5 x biacromial width, 2 s up and 2 s down, mean over the repetition (Table 1): latissimus dorsi 79.8 ± 22.0, biceps brachii 43.9 ± 13.9, middle trapezius 60.5 ± 18.1, posterior deltoid 106.1 ± 69.6% MVC (PMID 28828073)."
+  },
+  {
+   "id": "youdas2010",
+   "cite": "Youdas JW, Amundson CL, Cicero KS, Hahn JJ, Harezlak DT, Hollman JH. Surface electromyographic activation patterns and elbow joint motion during a pull-up, chin-up, or Perfect-Pullup rotational exercise. J Strength Cond Res 2010;24(12):3404–3414.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+   "evidence": "25 adults; ranges of mean activation across pull-up, chin-up and rotating-handle pull-up (EMG normalised to peak MVIC activity): latissimus dorsi 117–130, biceps brachii 78–96, infraspinatus 71–79, lower trapezius 45–56, pectoralis major 44–57, erector spinae 39–41, external oblique 31–35% MVIC. Pectoralis major and biceps significantly higher in the chin-up, lower trapezius higher in the pull-up. Elbow range of motion 93.4° (pull-up) and 100.6° (chin-up). Abstract only (DOI 10.1519/JSC.0b013e3181f1598c)."
+  },
+  {
+   "id": "dickie2017",
+   "cite": "Dickie JA, Faulkner JA, Barnes MJ, Lark SD. Electromyographic analysis of muscle activation during pull-up variations. J Electromyogr Kinesiol 2017;32:30–36.",
+   "url": "https://doi.org/10.1016/j.jelekin.2016.11.004",
+   "evidence": "19 strength-trained men; supinated, pronated, neutral and rope pull-ups. Middle trapezius over a full repetition: pronated peak 60.1 ± 22.5 and mean 48.0 ± 21.2% MVIC, neutral grip peak 37.1 ± 13.1 and mean 27.4 ± 10.7% MVIC. Peak and mean activation of the other muscles were similar between grips; brachioradialis, biceps and pectoralis major were more active in the concentric than in the eccentric phase. Abstract only (PMID 28011412)."
+  }
+ ]
 }

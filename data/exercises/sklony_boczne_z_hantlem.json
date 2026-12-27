@@ -1,0 +1,417 @@
+{
+ "id": "sklony_boczne_z_hantlem",
+ "version": 2,
+ "name": {
+  "pl": "Skłony boczne z hantlem",
+  "en": "Dumbbell side bend"
+ },
+ "summary": {
+  "pl": "Stanie w lekkim rozkroku, hantel w prawej dłoni przy udzie, lewa dłoń na biodrze. Tułów powoli skłania się w stronę hantla (ok. 25–30°), wraca do pionu i lekko przechyla się w stronę przeciwną. Ruch tylko w płaszczyźnie czołowej: bez pochylania w przód i skręcania, biodra nie uciekają w bok; potem zmiana strony.",
+  "en": "Standing with the feet slightly apart, a dumbbell in the right hand by the thigh and the left hand on the hip. The trunk bends slowly towards the dumbbell (about 25–30°), returns to upright and tilts slightly to the other side. Movement only in the frontal plane: no leaning forward or twisting, and the hips do not shift sideways; then switch sides."
+ },
+ "category": "brzuch",
+ "status": "do_weryfikacji",
+ "duration": 5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "dumbbells",
+   "side": "r"
+  }
+ ],
+ "show": [
+  "lumbarSide",
+  "shoulderAbd_r"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Pozycja wyjściowa",
+    "en": "Starting position"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "none"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Skłon w stronę hantla",
+    "en": "Bend towards the dumbbell"
+   },
+   "from": 0.08,
+   "to": 0.4,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Dół",
+    "en": "Bottom"
+   },
+   "from": 0.4,
+   "to": 0.48,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Powrót i skłon w przeciwną stronę",
+    "en": "Return and bend to the other side"
+   },
+   "from": 0.48,
+   "to": 0.8,
+   "contraction": "concentric"
+  },
+  {
+   "id": "top",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.8,
+   "to": 0.86,
+   "contraction": "isometric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Powrót do pionu",
+    "en": "Back to upright"
+   },
+   "from": 0.86,
+   "to": 1,
+   "contraction": "eccentric"
+  }
+ ],
+ "angles": {
+  "lumbarSide": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    -28
+   ],
+   [
+    0.48,
+    -28
+   ],
+   [
+    0.8,
+    12
+   ],
+   [
+    0.86,
+    12
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neckSide": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    -6
+   ],
+   [
+    0.48,
+    -6
+   ],
+   [
+    0.8,
+    3
+   ],
+   [
+    0.86,
+    3
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hipAbd": [
+   [
+    0,
+    7
+   ],
+   [
+    1,
+    7
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "shoulderAbd_r": [
+   [
+    0,
+    4
+   ],
+   [
+    0.08,
+    4
+   ],
+   [
+    0.4,
+    30
+   ],
+   [
+    0.48,
+    30
+   ],
+   [
+    0.8,
+    -6
+   ],
+   [
+    0.86,
+    -6
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "elbow_r": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderAbd_l": [
+   [
+    0,
+    30
+   ],
+   [
+    1,
+    30
+   ]
+  ],
+  "elbow_l": [
+   [
+    0,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "shoulderRot_l": [
+   [
+    0,
+    -70
+   ],
+   [
+    1,
+    -70
+   ]
+  ],
+  "pronation_l": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Hantel w prawej dłoni. Skłon ok. 28° w stronę hantla i ok. 12° w stronę przeciwną; silnik zgina kręgosłup w bok w jednym miejscu, w rzeczywistości ruch rozkłada się na odcinek lędźwiowy i piersiowy.",
+  "en": "Dumbbell in the right hand. About 28° of bend towards the dumbbell and about 12° away from it; the engine side-bends the spine at a single point, while in reality the movement is spread over the lumbar and thoracic spine."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Skośne po stronie przeciwnej do hantla hamują skłon w dół i podnoszą tułów do pionu. W badaniu stania w skłonie bocznym to przeciwny skośny zewnętrzny reagował najsilniej (bez % MVIC w streszczeniu).",
+    "en": "The obliques on the side opposite the dumbbell brake the bend and lift the trunk back to upright. In a study of standing side-bent postures the opposite external oblique responded most strongly (no % MVIC in the abstract)."
+   },
+   "sources": [
+    "lavender1995"
+   ],
+   "label": {
+    "pl": "Mięśnie skośne brzucha (strona przeciwna do hantla)",
+    "en": "Abdominal obliques (side opposite the dumbbell)"
+   }
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Czworoboczny lędźwi po stronie przeciwnej do hantla zgina tułów w bok i stabilizuje kręgosłup pod obciążeniem. Brak % MVIC dla skłonów w otwartym źródle.",
+    "en": "Quadratus lumborum on the side opposite the dumbbell side-bends the trunk and stabilises the loaded spine. No % MVIC for side bends in the source opened."
+   },
+   "sources": [
+    "mcgill1996"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Prostownik po stronie przeciwnej do hantla pomaga w powrocie do pionu. Brak wartości % MVIC.",
+    "en": "The erector on the side opposite the dumbbell helps the return to upright. No % MVIC values."
+   },
+   "sources": [
+    "lavender1995"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Lumbar erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Pilnuje, żeby tułów nie pochylał się w przód ani nie wyginał w tył; lewa połowa pomaga też w skłonie. Brak wartości % MVIC.",
+    "en": "Stops the trunk leaning forward or arching back; its left half also assists the side bend. No % MVIC values."
+   },
+   "sources": [
+    "lavender1995"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle",
+    "quadratus_lumborum_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Strona hantla: mięśnie wydłużają się i współnapinają, a pracują czynnie tylko przy krótkim przechyle w stronę przeciwną do pionu. Brak wartości liczbowych.",
+    "en": "Dumbbell side: the muscles lengthen and co-contract, working actively only in the short tilt past upright. No numeric values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie boczne tułowia (strona hantla)",
+    "en": "Lateral trunk muscles (dumbbell side)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle",
+    "gluteus_minimus_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają miednicę poziomo i nie pozwalają biodrom uciekać w bok. Brak wartości liczbowych.",
+    "en": "Keep the pelvis level and stop the hips shifting sideways. No numeric values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy średni i mały",
+    "en": "Gluteus medius and minimus"
+   }
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle",
+    "flexor_digitorum_profundus"
+   ],
+   "side": "r",
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Strona hantla: czworoboczny dźwiga bark, a zginacze palców trzymają chwyt. Brak wartości liczbowych.",
+    "en": "Dumbbell side: trapezius carries the shoulder and the finger flexors hold the grip. No numeric values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworoboczny (część zstępująca) i zginacze palców",
+    "en": "Upper trapezius and finger flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "lavender1995",
+   "cite": "Lavender SA, Chen IH, Trafimow J, Andersson GB. The effects of lateral trunk bending on muscle recruitments when resisting nonsagittally symmetric bending moments. Spine 1995;20(2):184-190.",
+   "url": "https://doi.org/10.1097/00007632-199501150-00009",
+   "evidence": "15 osób stojących w skłonie bocznym 20° w prawo, momenty 20 i 40 Nm. Mięśnie były najbardziej aktywne, gdy przeciwstawiały się przyłożonemu momentowi; najsilniej reagował lewy (przeciwny do skłonu) skośny zewnętrzny. Streszczenie nie podaje % MVIC."
+  },
+  {
+   "id": "mcgill1996",
+   "cite": "McGill S, Juker D, Kropf P. Quantitative intramuscular myoelectric activity of quadratus lumborum during a wide variety of tasks. Clin Biomech 1996;11(3):170-172.",
+   "url": "https://doi.org/10.1016/0268-0033(95)00056-9",
+   "evidence": "4 osoby, elektrody igłowe. W izometrycznym podporze bokiem na łokciu i stopach czworoboczny lędźwi osiągał 54% aktywności maksymalnej, więcej niż pozostałe badane mięśnie. Badano też skłony boczne, ale streszczenie nie podaje dla nich liczb."
+  }
+ ]
+}

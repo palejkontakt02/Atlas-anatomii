@@ -1,0 +1,729 @@
+{
+ "id": "podciaganie_neutralne",
+ "version": 2,
+ "name": {
+  "pl": "Podciąganie chwytem neutralnym",
+  "en": "Neutral-grip pull-up"
+ },
+ "summary": {
+  "pl": "Ze zwisu na równoległych uchwytach, dłonie zwrócone do siebie, podciągnij się, aż broda znajdzie się nad dłońmi; łokcie idą przodem w dół. Opuszczaj się powoli do pełnego zwisu. Silnik rysuje prosty drążek zamiast równoległych uchwytów.",
+  "en": "From a dead hang on parallel handles, palms facing each other, pull up until the chin is above the hands; the elbows travel down in front. Lower slowly to a full hang. The engine draws a straight bar instead of parallel handles."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4.5,
+ "support": {
+  "type": "hang",
+  "height": 2.25
+ },
+ "pin": "hands",
+ "equipment": [
+  {
+   "type": "pullup_bar"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder",
+  "pronation"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Zwis",
+    "en": "Dead hang"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Podciąganie",
+    "en": "Pulling up"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "top",
+   "name": {
+    "pl": "Broda nad uchwytami",
+    "en": "Chin over the handles"
+   },
+   "from": 0.5,
+   "to": 0.56,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.56,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Zwis",
+    "en": "Dead hang"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "shoulder": [
+   [
+    0,
+    172
+   ],
+   [
+    0.1,
+    172
+   ],
+   [
+    0.18,
+    145
+   ],
+   [
+    0.26,
+    115
+   ],
+   [
+    0.34,
+    85
+   ],
+   [
+    0.42,
+    55
+   ],
+   [
+    0.5,
+    26
+   ],
+   [
+    0.56,
+    26
+   ],
+   [
+    0.628,
+    55
+   ],
+   [
+    0.696,
+    85
+   ],
+   [
+    0.764,
+    115
+   ],
+   [
+    0.832,
+    145
+   ],
+   [
+    0.9,
+    172
+   ],
+   [
+    1,
+    172
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -3
+   ],
+   [
+    0.1,
+    -3
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.56,
+    0
+   ],
+   [
+    0.9,
+    -3
+   ],
+   [
+    1,
+    -3
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -20
+   ],
+   [
+    0.1,
+    -20
+   ],
+   [
+    0.5,
+    -17
+   ],
+   [
+    0.56,
+    -17
+   ],
+   [
+    0.9,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.18,
+    13
+   ],
+   [
+    0.26,
+    42
+   ],
+   [
+    0.34,
+    70
+   ],
+   [
+    0.42,
+    99
+   ],
+   [
+    0.5,
+    126
+   ],
+   [
+    0.56,
+    126
+   ],
+   [
+    0.628,
+    99
+   ],
+   [
+    0.696,
+    70
+   ],
+   [
+    0.764,
+    42
+   ],
+   [
+    0.832,
+    13
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.18,
+    -2
+   ],
+   [
+    0.26,
+    -4
+   ],
+   [
+    0.34,
+    -6
+   ],
+   [
+    0.42,
+    -8
+   ],
+   [
+    0.5,
+    -10
+   ],
+   [
+    0.56,
+    -10
+   ],
+   [
+    0.628,
+    -8
+   ],
+   [
+    0.696,
+    -6
+   ],
+   [
+    0.764,
+    -4
+   ],
+   [
+    0.832,
+    -2
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -4
+   ],
+   [
+    0.56,
+    -4
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.1,
+    -10
+   ],
+   [
+    0.5,
+    -14
+   ],
+   [
+    0.56,
+    -14
+   ],
+   [
+    0.9,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    5
+   ],
+   [
+    0.1,
+    5
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.56,
+    10
+   ],
+   [
+    0.9,
+    5
+   ],
+   [
+    1,
+    5
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ]
+ },
+ "anglesSources": [
+  "dickie2017"
+ ],
+ "anglesNote": {
+  "pl": "Tor ruchu przyjęty jak w podchwycie (płaszczyzna strzałkowa), przedramię w pozycji pośredniej. Źródła nie podają kątów dla tego chwytu.",
+  "en": "Movement path assumed as for the chin-up (sagittal plane), forearm in mid position. The sources give no joint angles for this grip."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     8
+    ],
+    [
+     0.1,
+     8
+    ],
+    [
+     0.24,
+     48.0
+    ],
+    [
+     0.4,
+     73.6
+    ],
+    [
+     0.5,
+     80
+    ],
+    [
+     0.56,
+     72.0
+    ],
+    [
+     0.73,
+     48.0
+    ],
+    [
+     0.9,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ],
+   "range": "80% MVC w nachwycie (Snarr 2017)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny mięsień ruchu: prostuje ramię z pozycji nad głową. Dickie 2017 nie stwierdzili różnic między chwytami, ale streszczenie nie podaje wartości; krzywa używa średniej 80% MVC zmierzonej w nachwycie (Snarr 2017), czyli w bliskim wariancie.",
+    "en": "Prime mover: extends the arm from overhead. Dickie 2017 found no differences between grips, but the abstract gives no values; the curve uses the mean of 80% MVC measured with the overhand grip (Snarr 2017), a close variant."
+   },
+   "sources": [
+    "dickie2017",
+    "snarr2017"
+   ]
+  },
+  {
+   "ids": [
+    "teres_major_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię razem z najszerszym grzbietu. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Extends the arm together with the latissimus dorsi. No % MVIC values in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "W pośrednim ustawieniu przedramienia mają najlepsze warunki do zginania łokcia. Ramienno-promieniowy był aktywniejszy w fazie koncentrycznej (Dickie 2017); streszczenie nie podaje wartości.",
+    "en": "With the forearm in mid position they are best placed to flex the elbow. Brachioradialis was more active in the concentric phase (Dickie 2017); the abstract gives no values."
+   },
+   "sources": [
+    "dickie2017"
+   ],
+   "label": {
+    "pl": "Ramienny i ramienno-promieniowy",
+    "en": "Brachialis and brachioradialis"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina łokieć. Aktywność szczytowa i średnia podobna jak w innych chwytach, wyższa w fazie koncentrycznej (Dickie 2017); streszczenie nie podaje wartości.",
+    "en": "Flexes the elbow. Peak and mean activity similar to the other grips, higher in the concentric phase (Dickie 2017); the abstract gives no values."
+   },
+   "sources": [
+    "dickie2017"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     4
+    ],
+    [
+     0.1,
+     4
+    ],
+    [
+     0.24,
+     22.2
+    ],
+    [
+     0.4,
+     34.0
+    ],
+    [
+     0.5,
+     37
+    ],
+    [
+     0.56,
+     33.3
+    ],
+    [
+     0.73,
+     22.2
+    ],
+    [
+     0.9,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "range": "27–37% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Ściąga łopatki. W chwycie neutralnym pracuje wyraźnie słabiej niż w nachwycie: szczyt 37,1% i średnia 27,4% MVIC wobec 60,1% i 48,0% (Dickie 2017).",
+    "en": "Retracts the shoulder blades. Clearly less active with the neutral than with the overhand grip: peak 37.1% and mean 27.4% MVIC versus 60.1% and 48.0% (Dickie 2017)."
+   },
+   "sources": [
+    "dickie2017"
+   ]
+  },
+  {
+   "ids": [
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają i obracają łopatki w dół. Brak osobnych pomiarów.",
+    "en": "Retract and downwardly rotate the shoulder blades. No separate measurements."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie równoległoboczne",
+    "en": "Rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Opuszcza łopatki i zaczyna ruch ze zwisu. Aktywność podobna jak w innych chwytach (Dickie 2017); streszczenie nie podaje wartości.",
+    "en": "Depresses the shoulder blades and starts the movement from the hang. Activity similar to the other grips (Dickie 2017); the abstract gives no values."
+   },
+   "sources": [
+    "dickie2017"
+   ]
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię i ciągnie łokieć w tył w górnej części ruchu. Brak wartości % MVIC dla tego chwytu.",
+    "en": "Extends the arm and pulls the elbow back in the upper part of the movement. No % MVIC values for this grip."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga prostować ramię na początku ruchu; aktywniejszy w fazie koncentrycznej niż ekscentrycznej (Dickie 2017).",
+    "en": "Helps extend the arm early in the movement; more active in the concentric than the eccentric phase (Dickie 2017)."
+   },
+   "sources": [
+    "dickie2017"
+   ],
+   "label": {
+    "pl": "Piersiowy większy (część mostkowo-żebrowa i brzuszna)",
+    "en": "Pectoralis major (sternocostal and abdominal parts)"
+   }
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje głowę kości ramiennej w panewce. Aktywność podobna jak w innych chwytach (Dickie 2017); streszczenie nie podaje wartości.",
+    "en": "Stabilises the humeral head in the socket. Activity similar to the other grips (Dickie 2017); the abstract gives no values."
+   },
+   "sources": [
+    "dickie2017"
+   ]
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Usztywniają tułów i ograniczają bujanie. Brak wartości % MVIC dla tego chwytu.",
+    "en": "Stiffen the trunk and limit swinging. No % MVIC values for this grip."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują chwyt na drążku przez całe powtórzenie; często to one męczą się pierwsze. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Hold the grip on the bar through the whole repetition and often fatigue first. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców",
+    "en": "Finger flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "dickie2017",
+   "cite": "Dickie JA, Faulkner JA, Barnes MJ, Lark SD. Electromyographic analysis of muscle activation during pull-up variations. J Electromyogr Kinesiol 2017;32:30–36.",
+   "url": "https://doi.org/10.1016/j.jelekin.2016.11.004",
+   "evidence": "19 strength-trained men; supinated, pronated, neutral and rope pull-ups. Middle trapezius over a full repetition: pronated peak 60.1 ± 22.5 and mean 48.0 ± 21.2% MVIC, neutral grip peak 37.1 ± 13.1 and mean 27.4 ± 10.7% MVIC. Peak and mean activation of the other muscles were similar between grips; brachioradialis, biceps and pectoralis major were more active in the concentric than in the eccentric phase. Abstract only (PMID 28011412)."
+  },
+  {
+   "id": "snarr2017",
+   "cite": "Snarr RL, Hallmark AV, Casey JC, Esco MR. Electromyographical Comparison of a Traditional, Suspension Device, and Towel Pull-Up. J Hum Kinet 2017;58:5–13.",
+   "url": "https://doi.org/10.1515/hukin-2017-0068",
+   "evidence": "15 trained adults, pronated pull-up at 1.5 x biacromial width, 2 s up and 2 s down, mean over the repetition (Table 1): latissimus dorsi 79.8 ± 22.0, biceps brachii 43.9 ± 13.9, middle trapezius 60.5 ± 18.1, posterior deltoid 106.1 ± 69.6% MVC (PMID 28828073)."
+  }
+ ]
+}

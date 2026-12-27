@@ -1,0 +1,612 @@
+{
+ "id": "wioslowanie_pod_drazkiem",
+ "version": 2,
+ "name": {
+  "pl": "Wiosłowanie pod drążkiem (australijskie)",
+  "en": "Inverted row"
+ },
+ "summary": {
+  "pl": "Zawiśnij pod drążkiem na wysokości bioder, nachwytem nieco szerzej niż barki, ciało proste jak deska, pięty na podłodze. Przyciągnij klatkę do drążka, ściągając łopatki, i opuść się powoli do prostych rąk. Biodra nie opadają.",
+  "en": "Hang under a hip-height bar with an overhand grip slightly wider than the shoulders, body straight as a plank, heels on the floor. Pull the chest to the bar while squeezing the shoulder blades together, then lower slowly to straight arms. The hips do not sag."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "support": {
+  "type": "hang",
+  "height": 1.1
+ },
+ "pin": "hands",
+ "level": [
+  {
+   "adjust": "rootPitch",
+   "a": "hands",
+   "b": "heell",
+   "offset": 1.1,
+   "range": 40
+  }
+ ],
+ "equipment": [
+  {
+   "type": "pullup_bar"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulder",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Zwis pod drążkiem",
+    "en": "Hang under the bar"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "isometric"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Przyciąganie",
+    "en": "Pulling"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "top",
+   "name": {
+    "pl": "Klatka przy drążku",
+    "en": "Chest at the bar"
+   },
+   "from": 0.5,
+   "to": 0.56,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.56,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Zwis pod drążkiem",
+    "en": "Hang under the bar"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -60
+   ],
+   [
+    1,
+    -60
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    73
+   ],
+   [
+    0.1,
+    73
+   ],
+   [
+    0.18,
+    60
+   ],
+   [
+    0.26,
+    48
+   ],
+   [
+    0.34,
+    36
+   ],
+   [
+    0.42,
+    25
+   ],
+   [
+    0.5,
+    13
+   ],
+   [
+    0.56,
+    13
+   ],
+   [
+    0.628,
+    25
+   ],
+   [
+    0.696,
+    36
+   ],
+   [
+    0.764,
+    48
+   ],
+   [
+    0.832,
+    60
+   ],
+   [
+    0.9,
+    73
+   ],
+   [
+    1,
+    73
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    3
+   ],
+   [
+    0.1,
+    3
+   ],
+   [
+    0.18,
+    4
+   ],
+   [
+    0.26,
+    4
+   ],
+   [
+    0.34,
+    6
+   ],
+   [
+    0.42,
+    9
+   ],
+   [
+    0.5,
+    16
+   ],
+   [
+    0.56,
+    16
+   ],
+   [
+    0.628,
+    9
+   ],
+   [
+    0.696,
+    6
+   ],
+   [
+    0.764,
+    4
+   ],
+   [
+    0.832,
+    4
+   ],
+   [
+    0.9,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.18,
+    25
+   ],
+   [
+    0.26,
+    50
+   ],
+   [
+    0.34,
+    75
+   ],
+   [
+    0.42,
+    95
+   ],
+   [
+    0.5,
+    112
+   ],
+   [
+    0.56,
+    112
+   ],
+   [
+    0.628,
+    95
+   ],
+   [
+    0.696,
+    75
+   ],
+   [
+    0.764,
+    50
+   ],
+   [
+    0.832,
+    25
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Kąty barku dobrano tak, żeby dłonie i pięty stały w miejscu przy drążku na 1,1 m: ciało obraca się wokół pięt, drążek trafia w dolną część klatki. Nachylenie ciała (rootPitch) wylicza silnik.",
+  "en": "Shoulder angles were chosen so that the hands and heels stay in place with the bar at 1.1 m: the body pivots about the heels and the bar meets the lower chest. Body inclination (rootPitch) is solved by the engine."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię i przyciąga łokcie do tułowia. Aktywność szczytowa powyżej 61% MVIC we wszystkich wariantach (Youdas 2016), wyższa w podchwycie niż w nachwycie; streszczenie nie podaje dokładnych wartości. Najwyższa aktywność spośród trzech rodzajów wiosłowania (Fenwick 2009).",
+    "en": "Extends the arm and draws the elbows to the trunk. Peak activity above 61% MVIC in all variants (Youdas 2016), higher with the underhand than the overhand grip; the abstract gives no exact values. Highest activity of three rowing exercises (Fenwick 2009)."
+   },
+   "sources": [
+    "youdas2016",
+    "fenwick2009"
+   ]
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściągają łopatki do kręgosłupa w końcowej części ruchu. Środkowy czworoboczny: aktywność szczytowa 41–60% MVIC (przedział, Youdas 2016).",
+    "en": "Retract the shoulder blades in the final part of the movement. Middle trapezius: peak activity 41–60% MVIC (band, Youdas 2016)."
+   },
+   "sources": [
+    "youdas2016"
+   ],
+   "label": {
+    "pl": "Czworoboczny (część środkowa) i równoległoboczne",
+    "en": "Middle trapezius and rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię i ciągnie łokieć za tułów. Aktywność szczytowa powyżej 61% MVIC (Youdas 2016).",
+    "en": "Extends the arm and pulls the elbow behind the trunk. Peak activity above 61% MVIC (Youdas 2016)."
+   },
+   "sources": [
+    "youdas2016"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zgina łokieć. Aktywność szczytowa powyżej 61% MVIC (Youdas 2016).",
+    "en": "Flexes the elbow. Peak activity above 61% MVIC (Youdas 2016)."
+   },
+   "sources": [
+    "youdas2016"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze łokcia wspierające biceps w nachwycie. Brak pomiarów w otwartych źródłach.",
+    "en": "Elbow flexors that support the biceps with an overhand grip. Not measured in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Ramienny i ramienno-promieniowy",
+    "en": "Brachialis and brachioradialis"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Ściąga i opuszcza łopatki. Aktywność szczytowa powyżej 61% MVIC (Youdas 2016).",
+    "en": "Retracts and depresses the shoulder blades. Peak activity above 61% MVIC (Youdas 2016)."
+   },
+   "sources": [
+    "youdas2016"
+   ]
+  },
+  {
+   "ids": [
+    "descending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga ściągać łopatki. Aktywność szczytowa 41–60% MVIC (przedział, Youdas 2016).",
+    "en": "Helps retract the shoulder blades. Peak activity 41–60% MVIC (band, Youdas 2016)."
+   },
+   "sources": [
+    "youdas2016"
+   ]
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     54
+    ],
+    [
+     0.1,
+     54
+    ],
+    [
+     0.3,
+     60.0
+    ],
+    [
+     0.5,
+     66
+    ],
+    [
+     0.56,
+     66
+    ],
+    [
+     0.73,
+     60.0
+    ],
+    [
+     0.9,
+     54
+    ],
+    [
+     1,
+     54
+    ]
+   ],
+   "range": "54–66% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Trzymają ciało w linii prostej, nie pozwalają biodrom opaść. Najdłuższy klatki piersiowej i wielodzielny: 54–66% MVIC na stabilnym i niestabilnym podparciu (Youdas 2020). Pracują przez całe powtórzenie; przyjęto wzrost od dolnej do górnej wartości zakresu.",
+    "en": "Keep the body in a straight line and stop the hips from sagging. Longissimus thoracis and multifidus: 54–66% MVIC on stable and unstable supports (Youdas 2020). They work through the whole repetition; a rise from the lower to the upper value of the range is assumed."
+   },
+   "sources": [
+    "youdas2020",
+    "youdas2016"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu i wielodzielny",
+    "en": "Erector spinae and multifidus"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     34
+    ],
+    [
+     0.1,
+     34
+    ],
+    [
+     0.3,
+     37.0
+    ],
+    [
+     0.5,
+     40
+    ],
+    [
+     0.56,
+     40
+    ],
+    [
+     0.73,
+     37.0
+    ],
+    [
+     0.9,
+     34
+    ],
+    [
+     1,
+     34
+    ]
+   ],
+   "range": "34–40% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Współpracują z prostownikami grzbietu, usztywniając tułów. Prosty brzucha i skośny zewnętrzny: 34–40% MVIC (Youdas 2020). Pracują przez całe powtórzenie; przyjęto wzrost od dolnej do górnej wartości zakresu.",
+    "en": "Work with the back extensors to stiffen the trunk. Rectus abdominis and external oblique: 34–40% MVIC (Youdas 2020). They work through the whole repetition; a rise from the lower to the upper value of the range is assumed."
+   },
+   "sources": [
+    "youdas2020"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "long_head_of_biceps_femoris",
+    "semitendinosus_muscle",
+    "semimembranosus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostowniki biodra utrzymują biodra w linii z tułowiem. W wiosłowaniu pod drążkiem ich aktywność była najwyższa spośród trzech rodzajów wiosłowania (Fenwick 2009); streszczenie nie podaje wartości.",
+    "en": "The hip extensors keep the hips in line with the trunk. Their activity was the highest of three rowing exercises (Fenwick 2009); the abstract gives no values."
+   },
+   "sources": [
+    "fenwick2009"
+   ],
+   "label": {
+    "pl": "Prostowniki biodra",
+    "en": "Hip extensors"
+   }
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują chwyt na drążku. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Hold the grip on the bar. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców",
+    "en": "Finger flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "youdas2016",
+   "cite": "Youdas JW, Keith JM, Nonn DE, Squires AC, Hollman JH. Activation of Spinal Stabilizers and Shoulder Complex Muscles During an Inverted Row Using a Portable Pull-up Device and Body Weight Resistance. J Strength Cond Res 2016;30(7):1933–1941.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26422610/",
+   "evidence": "26 adults, inverted row with pronated and supinated grip, on two feet and on one foot (peak EMG): biceps brachii, latissimus dorsi, lower trapezius and posterior deltoid above 61% MVIC in all conditions; upper trapezius, middle trapezius and lumbar multifidus 41–60% MVIC; thoracic erector spinae and rectus abdominis 21–40% MVIC. Abstract only (DOI 10.1519/JSC.0000000000001210)."
+  },
+  {
+   "id": "youdas2020",
+   "cite": "Youdas JW, Hubble JW, Johnson PG, McCarthy MM, Saenz MM, Hollman JH. Scapular muscle balance and spinal stabilizer recruitment during an inverted row. Physiother Theory Pract 2020;36(3):432–443.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29944029/",
+   "evidence": "26 healthy adults, inverted row on stable and unstable supports: rectus abdominis and external oblique 34–40% MVIC, longissimus thoracis and multifidus 54–66% MVIC. Abstract only (DOI 10.1080/09593985.2018.1486491)."
+  },
+  {
+   "id": "fenwick2009",
+   "cite": "Fenwick CMJ, Brown SHM, McGill SM. Comparison of different rowing exercises: trunk muscle activation and lumbar spine motion, load, and stiffness. J Strength Cond Res 2009;23(2):350–358.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19197209/",
+   "evidence": "7 men: the inverted row gave the highest latissimus dorsi, upper back and hip extensor activation and the lowest lumbar erector spinae activation and spine load of three rowing exercises. The abstract gives no % MVIC values."
+  }
+ ]
+}

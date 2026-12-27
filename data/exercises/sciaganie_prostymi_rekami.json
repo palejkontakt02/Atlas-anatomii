@@ -1,0 +1,490 @@
+{
+ "id": "sciaganie_prostymi_rekami",
+ "version": 2,
+ "name": {
+  "pl": "Ściąganie drążka prostymi rękami",
+  "en": "Straight-arm pulldown"
+ },
+ "summary": {
+  "pl": "Stojąc przodem do wyciągu górnego, z lekko pochylonym tułowiem i lekko ugiętymi kolanami, chwyć drążek nachwytem na szerokość barków. Prawie prostymi rękami ściągnij go łukiem od wysokości głowy do ud i wróć powoli. Łokcie nie zmieniają kąta, tułów się nie kołysze. Silnik rysuje sam drążek, bez liny.",
+  "en": "Standing facing a high pulley with the trunk leaning slightly forward and the knees slightly bent, take the bar with a shoulder-width overhand grip. With almost straight arms pull it in an arc from head height to the thighs and return slowly. The elbow angle does not change and the trunk does not rock. The engine draws only the bar, without the cable."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4,
+ "pin": "feet",
+ "equipment": [
+  {
+   "type": "bar",
+   "length": 0.9
+  },
+  {
+   "type": "cable"
+  }
+ ],
+ "show": [
+  "shoulder",
+  "elbow",
+  "trunk"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Ręce w górze",
+    "en": "Arms up"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "isometric"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Ściąganie",
+    "en": "Pulling down"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Drążek przy udach",
+    "en": "Bar at the thighs"
+   },
+   "from": 0.5,
+   "to": 0.56,
+   "contraction": "isometric"
+  },
+  {
+   "id": "return",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.56,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Ręce w górze",
+    "en": "Arms up"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "trunk": [
+   [
+    0,
+    20
+   ],
+   [
+    1,
+    20
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    18
+   ],
+   [
+    1,
+    18
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -12
+   ],
+   [
+    1,
+    -12
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    125
+   ],
+   [
+    0.1,
+    125
+   ],
+   [
+    0.18,
+    100
+   ],
+   [
+    0.26,
+    75
+   ],
+   [
+    0.34,
+    50
+   ],
+   [
+    0.42,
+    28
+   ],
+   [
+    0.5,
+    8
+   ],
+   [
+    0.56,
+    8
+   ],
+   [
+    0.628,
+    28
+   ],
+   [
+    0.696,
+    50
+   ],
+   [
+    0.764,
+    75
+   ],
+   [
+    0.832,
+    100
+   ],
+   [
+    0.9,
+    125
+   ],
+   [
+    1,
+    125
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ]
+ },
+ "anglesSources": [
+  "muyor2022"
+ ],
+ "anglesNote": {
+  "pl": "W badaniu Muyor 2022 tułów był pionowy, a drążek szedł od wysokości ucha do pępka; tu pokazano popularny wariant z lekkim pochyleniem tułowia i pełniejszym zakresem, do ud.",
+  "en": "In Muyor 2022 the trunk was vertical and the bar travelled from earlobe height to the navel; shown here is the common variant with a slight forward lean and a fuller range, down to the thighs."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     2
+    ],
+    [
+     0.1,
+     2
+    ],
+    [
+     0.24,
+     10.8
+    ],
+    [
+     0.4,
+     16.6
+    ],
+    [
+     0.5,
+     18
+    ],
+    [
+     0.56,
+     16.2
+    ],
+    [
+     0.73,
+     10.8
+    ],
+    [
+     0.9,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "range": "ok. 18% MVIC (30% masy ciała)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny mięsień ruchu: prostuje ramię w stawie ramiennym przy prawie prostym łokciu. Ok. 18% MVIC przy obciążeniu 30% masy ciała i pionowym tułowiu (Muyor 2022); aktywność wyższa w fazie koncentrycznej niż ekscentrycznej (151 wobec 93 µV).",
+    "en": "Prime mover: extends the arm at the shoulder with the elbow almost straight. About 18% MVIC with a load of 30% of body mass and a vertical trunk (Muyor 2022); more active in the concentric than the eccentric phase (151 vs 93 µV)."
+   },
+   "sources": [
+    "muyor2022"
+   ]
+  },
+  {
+   "ids": [
+    "teres_major_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię razem z najszerszym grzbietu. Brak pomiarów w otwartych źródłach.",
+    "en": "Extends the arm together with the latissimus dorsi. Not measured in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii",
+    "lateral_head_of_triceps_brachii",
+    "medial_head_of_triceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     2
+    ],
+    [
+     0.1,
+     2
+    ],
+    [
+     0.24,
+     11.4
+    ],
+    [
+     0.4,
+     17.5
+    ],
+    [
+     0.5,
+     19
+    ],
+    [
+     0.56,
+     17.1
+    ],
+    [
+     0.73,
+     9.5
+    ],
+    [
+     0.9,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "range": "ok. 19% MVIC (30% masy ciała)",
+   "estimate": false,
+   "note": {
+    "pl": "Utrzymuje łokieć w wyproście, a głowa długa dodatkowo prostuje ramię. Najaktywniejszy mięsień w badaniu: ok. 19% MVIC przy 30% masy ciała (Muyor 2022), w fazie ekscentrycznej o ok. połowę mniej.",
+    "en": "Keeps the elbow extended, and the long head also extends the arm. The most active muscle in the study: about 19% MVIC with 30% of body mass (Muyor 2022), roughly half as much in the eccentric phase."
+   },
+   "sources": [
+    "muyor2022"
+   ],
+   "label": {
+    "pl": "Mięsień trójgłowy ramienia",
+    "en": "Triceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pomaga prostować ramię w końcowej części ruchu, przy udach. Brak pomiarów w otwartych źródłach.",
+    "en": "Helps extend the arm in the final part of the movement, near the thighs. Not measured in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dolne włókna pomagają ściągać ramię z góry w pierwszej części ruchu. Mierzony w Muyor 2022, ale aktywność niższa niż w pulloverze ze sztangą; wartości % MVIC tylko na wykresie.",
+    "en": "The lower fibres help pull the arm down from overhead in the first part of the movement. Recorded by Muyor 2022, but less active than in the barbell pullover; % MVIC values only in a figure."
+   },
+   "sources": [
+    "muyor2022"
+   ],
+   "label": {
+    "pl": "Piersiowy większy (część mostkowo-żebrowa i brzuszna)",
+    "en": "Pectoralis major (sternocostal and abdominal parts)"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Trzymają łopatki opuszczone i ściągnięte, żeby barki nie unosiły się do uszu. Brak pomiarów w otwartych źródłach.",
+    "en": "Keep the shoulder blades depressed and retracted so the shoulders do not shrug. Not measured in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Czworoboczny (część dolna) i równoległoboczne",
+    "en": "Lower trapezius and rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle",
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Nie pozwalają, by ciężar odchylił tułów w tył. Prosty brzucha mierzony w Muyor 2022: aktywność niska, niższa niż w pulloverze.",
+    "en": "Stop the load from pulling the trunk backwards. Rectus abdominis was recorded by Muyor 2022: low activity, lower than in the pullover."
+   },
+   "sources": [
+    "muyor2022"
+   ],
+   "label": {
+    "pl": "Mięśnie brzucha",
+    "en": "Abdominal muscles"
+   }
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje lekko pochylony, prosty tułów. Brak pomiarów w otwartych źródłach.",
+    "en": "Holds the trunk straight in a slight forward lean. Not measured in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu",
+    "en": "Erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują chwyt na drążku. Brak pomiarów w otwartych źródłach.",
+    "en": "Hold the grip on the bar. Not measured in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców",
+    "en": "Finger flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "muyor2022",
+   "cite": "Muyor JM, López-Miñarro PA, Alacid F. Comparison of Electromyographic Activity during Barbell Pullover and Straight Arm Pulldown Exercises. Appl Sci 2022;12(21):11138.",
+   "url": "https://doi.org/10.3390/app122111138",
+   "evidence": "20 active adults, standing straight arm pulldown with 30% of body mass, bar from earlobe height to the navel, 2 s each way: highest activity in triceps brachii (about 19% MVIC) and latissimus dorsi (about 18% MVIC); anterior deltoid lowest; all muscles more active in the concentric than in the eccentric phase (latissimus dorsi 151 vs 93 µV at 100% biacromial width); grip width 100% vs 150% made no difference."
+  }
+ ]
+}

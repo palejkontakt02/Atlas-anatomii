@@ -1,0 +1,414 @@
+{
+ "id": "skrety_rosyjskie",
+ "version": 2,
+ "name": {
+  "pl": "Skręty rosyjskie",
+  "en": "Russian twist"
+ },
+ "summary": {
+  "pl": "Siad z tułowiem odchylonym w tył o ok. 30°, kolana ugięte, pięty na podłodze, dłonie złączone przed klatką. Tułów skręca się na przemian w lewo i w prawo o ok. 40°, dłonie wędrują w stronę biodra. Skręca się klatka piersiowa, nie same ręce, a plecy pozostają proste. Trudniejsza wersja: stopy nad podłogą albo ciężar w dłoniach.",
+  "en": "Seated with the trunk leaning back about 30°, knees bent, heels on the floor, hands clasped in front of the chest. The trunk rotates alternately left and right by about 40° and the hands travel towards the hip. The rib cage turns, not just the arms, and the back stays long. Harder versions: feet off the floor or a weight in the hands."
+ },
+ "category": "brzuch",
+ "status": "do_weryfikacji",
+ "duration": 5,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "seat",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "heels",
+   "b": "seat"
+  }
+ ],
+ "equipment": [],
+ "show": [
+  "lumbarRot",
+  "rootPitch",
+  "hip"
+ ],
+ "phases": [
+  {
+   "id": "left",
+   "name": {
+    "pl": "Skręt w lewo",
+    "en": "Twist left"
+   },
+   "from": 0,
+   "to": 0.25,
+   "contraction": "concentric"
+  },
+  {
+   "id": "holdl",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.25,
+   "to": 0.3,
+   "contraction": "isometric"
+  },
+  {
+   "id": "backl",
+   "name": {
+    "pl": "Powrót do środka",
+    "en": "Back to centre"
+   },
+   "from": 0.3,
+   "to": 0.5,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "right",
+   "name": {
+    "pl": "Skręt w prawo",
+    "en": "Twist right"
+   },
+   "from": 0.5,
+   "to": 0.75,
+   "contraction": "concentric"
+  },
+  {
+   "id": "holdr",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.75,
+   "to": 0.8,
+   "contraction": "isometric"
+  },
+  {
+   "id": "backr",
+   "name": {
+    "pl": "Powrót do środka",
+    "en": "Back to centre"
+   },
+   "from": 0.8,
+   "to": 1,
+   "contraction": "eccentric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    95
+   ],
+   [
+    1,
+    95
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "lumbarRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.05,
+    0
+   ],
+   [
+    0.25,
+    40
+   ],
+   [
+    0.3,
+    40
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.75,
+    -40
+   ],
+   [
+    0.8,
+    -40
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neckRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.05,
+    0
+   ],
+   [
+    0.25,
+    -15
+   ],
+   [
+    0.3,
+    -15
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.55,
+    0
+   ],
+   [
+    0.75,
+    15
+   ],
+   [
+    0.8,
+    15
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -30
+   ],
+   [
+    1,
+    -30
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Pokazano wersję bez obciążenia z piętami na podłodze. Skręt ok. 40° w każdą stronę to cały skręt tułowia; silnik wykonuje go w jednym miejscu (odcinek lędźwiowy), a w rzeczywistości większość skrętu pochodzi z odcinka piersiowego.",
+  "en": "Shown without load and with the heels on the floor. About 40° each way is the whole trunk rotation; the engine performs it at a single point (the lumbar spine), while in reality most of it comes from the thoracic spine."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Skręcają tułów: przy skręcie w lewo pracuje prawy skośny zewnętrzny i lewy skośny wewnętrzny, przy skręcie w prawo odwrotnie; hamują też ruch powrotny. Brak % MVIC dla tej pozycji. W zbliżonym ćwiczeniu w klęku z piłką 5 kg i maksymalną szybkością skośny zewnętrzny osiągał ok. 59% MVC, ale to inny wariant, więc bez krzywej.",
+    "en": "They rotate the trunk: twisting left uses the right external and left internal oblique, twisting right the opposite pair; they also brake the return. No % MVIC for this position. In a related kneeling twist with a 5 kg ball at maximal speed the external oblique reached about 59% MVC, but that is a different variant, so no curve is given."
+   },
+   "sources": [
+    "uchiyama2014",
+    "andersson2002"
+   ],
+   "label": {
+    "pl": "Mięśnie skośne brzucha",
+    "en": "Abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Trzyma tułów odchylony w tył przez całe ćwiczenie (praca izometryczna); w samym skręcie udział ma niewielki. Brak wartości % MVIC dla tej pozycji.",
+    "en": "Holds the trunk leaning back throughout (isometric work); it contributes little to the rotation itself. No % MVIC values for this position."
+   },
+   "sources": [
+    "andersson2002",
+    "uchiyama2014"
+   ]
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Usztywnia ścianę brzucha podczas skrętu. Brak wartości liczbowych.",
+    "en": "Stiffens the abdominal wall during rotation. No numeric values."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "psoas_major",
+    "iliacus_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze biodra trzymają miednicę i tułów w odchyleniu, żeby nie opaść na plecy; pracują mocniej, gdy stopy są w powietrzu. Brak wartości % MVIC.",
+    "en": "The hip flexors hold the pelvis and trunk in the lean so the body does not fall back; they work harder with the feet off the floor. No % MVIC values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze biodra (biodrowo-lędźwiowy i prosty uda)",
+    "en": "Hip flexors (iliopsoas and rectus femoris)"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle",
+    "rotatores"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują proste plecy i współpracują w skręcie po stronie ruchu. Brak % MVIC dla tej pozycji.",
+    "en": "Keep the back long and assist rotation on the side of the movement. No % MVIC for this position."
+   },
+   "sources": [
+    "andersson2002"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu i mięśnie skręcające",
+    "en": "Erector spinae and rotatores"
+   }
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje odcinek lędźwiowy po stronie skrętu. Brak wartości liczbowych.",
+    "en": "Stabilises the lumbar spine on the side of the twist. No numeric values."
+   },
+   "sources": [
+    "andersson2002"
+   ]
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Łączy ruch ramion z tułowiem i pomaga przenosić skręt. Brak wartości liczbowych.",
+    "en": "Links the arms to the trunk and helps transmit the rotation. No numeric values."
+   },
+   "sources": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "uchiyama2014",
+   "cite": "Uchiyama S, Suwabe K, Mizushima S. The Trunk Muscle Activities during the Trunk Twisting with the Exercise-ball Containing Water. Tokai J Sports Med Sci 2014;26:7-16.",
+   "url": "https://www.u-tokai.ac.jp/uploads/2024/02/P007-016.pdf",
+   "evidence": "10 mężczyzn, skręty tułowia z piłką lekarską 5 kg w klęku (nie w siadzie równoważnym), z maksymalną szybkością. W fazie rozpędzania skośny zewnętrzny 58,9 ± 17,3% MVC, prosty brzucha 52,3 ± 20,6% MVC; skośne pracowały w tej fazie około dwa razy mocniej niż w fazie hamowania i utrzymania."
+  },
+  {
+   "id": "andersson2002",
+   "cite": "Andersson EA, Grundström H, Thorstensson A. Diverging intramuscular activity patterns in back and abdominal muscles during trunk rotation. Spine 2002;27(6):E152-E160.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11884920/",
+   "evidence": "10 osób, elektrody igłowe. Przy skręcie tułowia większość mięśni pracuje mocniej po stronie skrętu, wyjątkiem jest skośny zewnętrzny (dominuje strona przeciwna); prosty brzucha był słabo aktywny we wszystkich rotacjach. Streszczenie nie podaje % MVIC."
+  }
+ ]
+}

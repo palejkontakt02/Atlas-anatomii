@@ -2,12 +2,12 @@
  "id": "deska_bokiem",
  "version": 2,
  "name": {
-  "pl": "deska_bokiem",
-  "en": "deska_bokiem"
+  "pl": "Deska bokiem",
+  "en": "Side plank"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Podpór bokiem na lewym przedramieniu i krawędzi lewej stopy, łokieć pod barkiem, stopy jedna na drugiej. Biodra unoszą się z niskiej pozycji do linii prostej od stóp do głowy, zatrzymują i wracają. Miednica nie obraca się w przód ani w tył; potem zmiana strony.",
+  "en": "Side support on the left forearm and the edge of the left foot, elbow under the shoulder, feet stacked. The hips rise from a low position to a straight line from feet to head, hold and return. The pelvis does not roll forwards or backwards; then switch sides."
  },
  "category": "brzuch",
  "status": "do_weryfikacji",
@@ -38,7 +38,7 @@
    },
    "from": 0,
    "to": 0.1,
-   "contraction": "none"
+   "contraction": "isometric"
   },
   {
    "id": "lift",
@@ -78,7 +78,7 @@
    },
    "from": 0.9,
    "to": 1,
-   "contraction": "none"
+   "contraction": "isometric"
   }
  ],
  "angles": {
@@ -141,11 +141,11 @@
   "lumbarSide": [
    [
     0,
-    -18
+    -13
    ],
    [
     0.1,
-    -18
+    -13
    ],
    [
     0.3,
@@ -157,21 +157,21 @@
    ],
    [
     0.9,
-    -18
+    -13
    ],
    [
     1,
-    -18
+    -13
    ]
   ],
   "hipAbd_l": [
    [
     0,
-    -14
+    -10
    ],
    [
     0.1,
-    -14
+    -10
    ],
    [
     0.3,
@@ -183,21 +183,21 @@
    ],
    [
     0.9,
-    -14
+    -10
    ],
    [
     1,
-    -14
+    -10
    ]
   ],
   "hipAbd_r": [
    [
     0,
-    14
+    10
    ],
    [
     0.1,
-    14
+    10
    ],
    [
     0.3,
@@ -209,41 +209,51 @@
    ],
    [
     0.9,
-    14
+    10
    ],
    [
     1,
-    14
+    10
    ]
   ],
   "shoulderAbd_r": [
    [
     0,
-    25
+    18
    ],
    [
     1,
-    25
+    18
    ]
   ],
   "elbow_r": [
    [
     0,
-    110
+    75
    ],
    [
     1,
-    110
+    75
    ]
   ],
   "shoulderRot_r": [
    [
     0,
-    -40
+    -65
    ],
    [
     1,
-    -40
+    -65
+   ]
+  ],
+  "pronation_r": [
+   [
+    0,
+    120
+   ],
+   [
+    1,
+    120
    ]
   ],
   "neckSide": [
@@ -273,19 +283,348 @@
    ]
   ]
  },
+ "anglesNote": {
+  "pl": "Pokazano podpór na lewym boku. Uniesienie bioder to ok. 13° skłonu bocznego tułowia i 10° ruchu w biodrach; silnik dobiera przechylenie ciała tak, żeby łokieć i stopa leżały na podłodze.",
+  "en": "Shown on the left side. The hip lift is about 13° of trunk side bending and 10° at the hips; the engine sets the body roll so that the elbow and foot rest on the floor."
+ },
  "muscles": [
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     21.7
+    ],
+    [
+     0.1,
+     21.7
+    ],
+    [
+     0.3,
+     62
+    ],
+    [
+     0.7,
+     62
+    ],
+    [
+     0.9,
+     21.7
+    ],
+    [
+     1,
+     21.7
+    ]
+   ],
+   "range": "62–69% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Skośny zewnętrzny po stronie podporu unosi biodra i nie pozwala im opaść. Escamilla i in. 62%, Ekstrom i in. 69% MVIC. Wartość to średnia z całego powtórzenia, przypisana do fazy utrzymania. Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
+    "en": "The external oblique on the support side lifts the hips and stops them dropping. Escamilla et al. 62%, Ekstrom et al. 69% MVIC. The value is the mean over the whole repetition, assigned here to the hold. The source opened does not state the electrode side; the support side is assumed from the mechanics."
+   },
+   "sources": [
+    "escamilla2016",
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "quadratus_lumborum_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     18.9
+    ],
+    [
+     0.1,
+     18.9
+    ],
+    [
+     0.3,
+     54
+    ],
+    [
+     0.7,
+     54
+    ],
+    [
+     0.9,
+     18.9
+    ],
+    [
+     1,
+     18.9
+    ]
+   ],
+   "range": "54% MVC",
+   "estimate": false,
+   "note": {
+    "pl": "Czworoboczny lędźwi po stronie podporu zgina tułów w bok i stabilizuje kręgosłup; w podporze bokiem pracuje mocniej niż inne badane mięśnie (elektrody igłowe, 54% maksimum). Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
+    "en": "Quadratus lumborum on the support side side-bends the trunk and stabilises the spine; in the side support it works harder than the other muscles studied (fine-wire electrodes, 54% of maximum). The source opened does not state the electrode side; the support side is assumed from the mechanics."
+   },
+   "sources": [
+    "mcgill1996"
+   ]
+  },
+  {
+   "ids": [
+    "gluteus_medius_muscle"
+   ],
+   "side": "l",
+   "role": "main",
+   "curve": [
+    [
+     0,
+     25.9
+    ],
+    [
+     0.1,
+     25.9
+    ],
+    [
+     0.3,
+     74
+    ],
+    [
+     0.7,
+     74
+    ],
+    [
+     0.9,
+     25.9
+    ],
+    [
+     1,
+     25.9
+    ]
+   ],
+   "range": "74 ± 30% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Odwodziciel biodra nogi podporowej unosi miednicę nad stopę. Najwyższa wartość spośród mięśni badanych przez Ekstroma i in. Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
+    "en": "The hip abductor of the support leg lifts the pelvis above the foot. The highest value among the muscles studied by Ekstrom et al. The source opened does not state the electrode side; the support side is assumed from the mechanics."
+   },
+   "sources": [
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     9.8
+    ],
+    [
+     0.1,
+     9.8
+    ],
+    [
+     0.3,
+     28
+    ],
+    [
+     0.7,
+     28
+    ],
+    [
+     0.9,
+     9.8
+    ],
+    [
+     1,
+     9.8
+    ]
+   ],
+   "range": "28% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Pomaga w skłonie bocznym i usztywnia ścianę brzucha. Wartość to średnia z całego powtórzenia, przypisana do fazy utrzymania. Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
+    "en": "Assists side bending and stiffens the abdominal wall. The value is the mean over the whole repetition, assigned here to the hold. The source opened does not state the electrode side; the support side is assumed from the mechanics."
+   },
+   "sources": [
+    "escamilla2016"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     10.1
+    ],
+    [
+     0.1,
+     10.1
+    ],
+    [
+     0.3,
+     29
+    ],
+    [
+     0.7,
+     29
+    ],
+    [
+     0.9,
+     10.1
+    ],
+    [
+     1,
+     10.1
+    ]
+   ],
+   "range": "29% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Prostownik po stronie podporu pomaga unosić tułów w bok; w podporach bokiem pracuje wyraźnie mocniej niż w desce przodem (29% wobec 5%). Otwarte źródło nie podaje strony elektrod; stronę podporową przyjęto z mechaniki ruchu.",
+    "en": "The erector on the support side helps lift the trunk sideways; it works clearly harder in side supports than in a front plank (29% versus 5%). The source opened does not state the electrode side; the support side is assumed from the mechanics."
+   },
+   "sources": [
+    "escamilla2016"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Lumbar erector spinae"
+   }
+  },
   {
    "ids": [
     "rectus_abdominis_muscle"
    ],
-   "role": "main",
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     9.1
+    ],
+    [
+     0.1,
+     9.1
+    ],
+    [
+     0.3,
+     26
+    ],
+    [
+     0.7,
+     26
+    ],
+    [
+     0.9,
+     9.1
+    ],
+    [
+     1,
+     9.1
+    ]
+   ],
+   "range": "21–34% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Usztywnia tułów i pilnuje, żeby miednica nie obracała się w tył. Escamilla i in. 21–26%, Ekstrom i in. 34% MVIC.",
+    "en": "Stiffens the trunk and stops the pelvis rolling back. Escamilla et al. 21–26%, Ekstrom et al. 34% MVIC."
+   },
+   "sources": [
+    "escamilla2016",
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "side": "r",
+   "role": "stabilizer",
    "estimate": true,
    "note": {
-    "pl": "x",
-    "en": "x"
+    "pl": "Skośne po stronie górnej współpracują w usztywnianiu tułowia; brak osobnych wartości dla tej strony.",
+    "en": "The obliques on the top side help stiffen the trunk; no separate values for this side."
    },
-   "sources": []
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie skośne brzucha (strona górna)",
+    "en": "Abdominal obliques (top side)"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_minimus_muscle",
+    "tensor_fasciae_latae"
+   ],
+   "side": "l",
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Pomagają pośladkowemu średniemu odwodzić biodro nogi podporowej. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Assist gluteus medius in abducting the support hip. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy mały i naprężacz powięzi szerokiej",
+    "en": "Gluteus minimus and tensor fasciae latae"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "latissimus_dorsi_muscle",
+    "acromial_part_of_deltoid_muscle",
+    "infraspinatus_muscle",
+    "supraspinatus_muscle"
+   ],
+   "side": "l",
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Bark ręki podporowej: trzymają łopatkę przy żebrach i głowę kości ramiennej w panewce. Brak wartości % MVIC w otwartych źródłach (najszerszy grzbietu 12% wg Escamilli i in., bez podanej strony).",
+    "en": "The support shoulder: they hold the shoulder blade against the ribs and the humeral head in the socket. No % MVIC values in the sources opened (latissimus dorsi 12% in Escamilla et al., side not stated)."
+   },
+   "sources": [
+    "escamilla2016"
+   ],
+   "label": {
+    "pl": "Stabilizatory barku podporowego",
+    "en": "Support shoulder stabilisers"
+   }
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "id": "escamilla2016",
+   "cite": "Escamilla RF, Lewis C, Pecson A, Imamura R, Andrews JR. Muscle Activation Among Supine, Prone, and Side Position Exercises With and Without a Swiss Ball. Sports Health 2016;8(4):372-379.",
+   "url": "https://doi.org/10.1177/1941738116653931",
+   "evidence": "18 osób, średnia z całego powtórzenia (1 s wejście, 1 s utrzymanie, 1 s powrót), % MVIC, Tabela 1. Deska na przedramionach i palcach stóp: górna część prostego brzucha 34, dolna 40, skośny zewnętrzny 40, skośny wewnętrzny 29, prostownik lędźwiowy 5, najszerszy grzbietu 18, prosty uda 20. Deska bokiem na stopach: górna część prostego brzucha 26, dolna 21, skośny zewnętrzny 62, skośny wewnętrzny 28, prostownik lędźwiowy 29, najszerszy grzbietu 12, prosty uda 14."
+  },
+  {
+   "id": "ekstrom2007",
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther 2007;37(12):754-762.",
+   "url": "https://doi.org/10.2519/jospt.2007.2471",
+   "evidence": "30 zdrowych osób, EMG powierzchniowe, % MVIC (średnia ± SD). Deska bokiem: pośladkowy średni 74 ± 30, skośny zewnętrzny 69 ± 26, prosty brzucha 34 ± 13. Deska przodem na łokciach i palcach stóp: skośny zewnętrzny 47 ± 21, prosty brzucha 43 ± 21."
+  },
+  {
+   "id": "mcgill1996",
+   "cite": "McGill S, Juker D, Kropf P. Quantitative intramuscular myoelectric activity of quadratus lumborum during a wide variety of tasks. Clin Biomech 1996;11(3):170-172.",
+   "url": "https://doi.org/10.1016/0268-0033(95)00056-9",
+   "evidence": "4 osoby, elektrody igłowe. W izometrycznym podporze bokiem na łokciu i stopach czworoboczny lędźwi osiągał 54% aktywności maksymalnej, więcej niż pozostałe badane mięśnie. Badano też skłony boczne, ale streszczenie nie podaje dla nich liczb."
+  }
+ ]
 }

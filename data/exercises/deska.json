@@ -2,12 +2,12 @@
  "id": "deska",
  "version": 2,
  "name": {
-  "pl": "deska",
-  "en": "deska"
+  "pl": "Deska na przedramionach",
+  "en": "Forearm plank"
  },
  "summary": {
-  "pl": "x",
-  "en": "x"
+  "pl": "Podpór przodem na przedramionach i palcach stóp, łokcie pod barkami, ciało w jednej linii od pięt do głowy. Pozycję utrzymuje się nieruchomo: biodra nie opadają i nie unoszą się, brzuch i pośladki napięte, oddech spokojny.",
+  "en": "Front support on the forearms and toes with the elbows under the shoulders and the body in one line from heels to head. The position is held still: the hips neither sag nor pike, abdominals and glutes stay braced, breathing stays calm."
  },
  "category": "brzuch",
  "status": "do_weryfikacji",
@@ -19,7 +19,7 @@
  "level": [
   {
    "adjust": "rootPitch",
-   "a": "elbows",
+   "a": "elbowl",
    "b": "toes"
   }
  ],
@@ -143,19 +143,230 @@
    ]
   ]
  },
+ "anglesNote": {
+  "pl": "Ćwiczenie statyczne, kąty są stałe. Silnik sam dobiera pochylenie ciała tak, żeby łokcie i palce stóp leżały na podłodze.",
+  "en": "A static exercise, so the angles are constant. The engine sets the body pitch so that the elbows and toes rest on the floor."
+ },
  "muscles": [
   {
    "ids": [
     "rectus_abdominis_muscle"
    ],
    "role": "main",
+   "curve": [
+    [
+     0,
+     40
+    ],
+    [
+     1,
+     40
+    ]
+   ],
+   "range": "34–43% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Główny mięsień: nie pozwala, żeby biodra opadły, a odcinek lędźwiowy się wygiął. Wartość to średnia z badania (część górna 34%, dolna 40% MVIC); Ekstrom i in. podają 43%.",
+    "en": "The main muscle: it stops the hips sagging and the lower back arching. The value is the study mean (upper part 34%, lower part 40% MVIC); Ekstrom et al. report 43%."
+   },
+   "sources": [
+    "escamilla2016",
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     40
+    ],
+    [
+     1,
+     40
+    ]
+   ],
+   "range": "40–47% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Razem z prostym brzucha usztywnia tułów i trzyma żebra przy miednicy. Escamilla i in. 40%, Ekstrom i in. 47% MVIC.",
+    "en": "Together with rectus abdominis it stiffens the trunk and keeps the ribs down towards the pelvis. Escamilla et al. 40%, Ekstrom et al. 47% MVIC."
+   },
+   "sources": [
+    "escamilla2016",
+    "ekstrom2007"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     29
+    ],
+    [
+     1,
+     29
+    ]
+   ],
+   "range": "29% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Usztywnia ścianę brzucha od wewnątrz; umiarkowana aktywność.",
+    "en": "Stiffens the abdominal wall from within; moderate activity."
+   },
+   "sources": [
+    "escamilla2016"
+   ]
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
    "estimate": true,
    "note": {
-    "pl": "x",
-    "en": "x"
+    "pl": "Głęboki mięsień ściany brzucha, niedostępny dla EMG powierzchniowego; rola jak skośny wewnętrzny.",
+    "en": "Deep abdominal wall muscle, not reachable by surface EMG; role as the internal oblique."
    },
    "sources": []
+  },
+  {
+   "ids": [
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     20
+    ],
+    [
+     1,
+     20
+    ]
+   ],
+   "range": "20% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Zginacz biodra: trzyma biodra w linii i prostuje kolana.",
+    "en": "A hip flexor: keeps the hips in line and the knees straight."
+   },
+   "sources": [
+    "escamilla2016"
+   ]
+  },
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": [
+    [
+     0,
+     18
+    ],
+    [
+     1,
+     18
+    ]
+   ],
+   "range": "18% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "Dociska ramiona do tułowia i przez powięź piersiowo-lędźwiową pomaga usztywnić tułów.",
+    "en": "Pulls the arms towards the trunk and helps stiffen the trunk through the thoracolumbar fascia."
+   },
+   "sources": [
+    "escamilla2016"
+   ]
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "curve": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "range": "5% MVIC",
+   "estimate": false,
+   "note": {
+    "pl": "W desce przodem prawie nie pracuje: ciężar ciała zgina tułów w stronę wyprostu, więc trzymają go mięśnie brzucha.",
+    "en": "Barely active in a front plank: body weight pulls the trunk into extension, so the abdominals hold it."
+   },
+   "sources": [
+    "escamilla2016"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Lumbar erector spinae"
+   }
+  },
+  {
+   "ids": [
+    "serratus_anterior_muscle",
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "clavicular_part_of_deltoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują klatkę piersiową nad łokciami i łopatki przy żebrach. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Hold the chest above the elbows and the shoulder blades against the ribs. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Stabilizatory obręczy barkowej",
+    "en": "Shoulder girdle stabilisers"
+   }
+  },
+  {
+   "ids": [
+    "gluteus_maximus_muscle",
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Pośladki i czworogłowe trzymają biodra i kolana wyprostowane. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Glutes and quadriceps keep the hips and knees straight. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Pośladkowy wielki i czworogłowy uda",
+    "en": "Gluteus maximus and quadriceps"
+   }
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "id": "escamilla2016",
+   "cite": "Escamilla RF, Lewis C, Pecson A, Imamura R, Andrews JR. Muscle Activation Among Supine, Prone, and Side Position Exercises With and Without a Swiss Ball. Sports Health 2016;8(4):372-379.",
+   "url": "https://doi.org/10.1177/1941738116653931",
+   "evidence": "18 osób, średnia z całego powtórzenia (1 s wejście, 1 s utrzymanie, 1 s powrót), % MVIC, Tabela 1. Deska na przedramionach i palcach stóp: górna część prostego brzucha 34, dolna 40, skośny zewnętrzny 40, skośny wewnętrzny 29, prostownik lędźwiowy 5, najszerszy grzbietu 18, prosty uda 20. Deska bokiem na stopach: górna część prostego brzucha 26, dolna 21, skośny zewnętrzny 62, skośny wewnętrzny 28, prostownik lędźwiowy 29, najszerszy grzbietu 12, prosty uda 14."
+  },
+  {
+   "id": "ekstrom2007",
+   "cite": "Ekstrom RA, Donatelli RA, Carp KC. Electromyographic analysis of core trunk, hip, and thigh muscles during 9 rehabilitation exercises. J Orthop Sports Phys Ther 2007;37(12):754-762.",
+   "url": "https://doi.org/10.2519/jospt.2007.2471",
+   "evidence": "30 zdrowych osób, EMG powierzchniowe, % MVIC (średnia ± SD). Deska bokiem: pośladkowy średni 74 ± 30, skośny zewnętrzny 69 ± 26, prosty brzucha 34 ± 13. Deska przodem na łokciach i palcach stóp: skośny zewnętrzny 47 ± 21, prosty brzucha 43 ± 21."
+  }
+ ]
 }

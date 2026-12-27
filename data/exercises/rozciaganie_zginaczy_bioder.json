@@ -1,0 +1,398 @@
+{
+ "id": "rozciaganie_zginaczy_bioder",
+ "name": {
+  "pl": "Rozciąganie zginaczy bioder w klęku",
+  "en": "Kneeling hip flexor stretch"
+ },
+ "summary": {
+  "pl": "x",
+  "en": "x"
+ },
+ "duration": 10,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "kneer",
+ "level": [
+  {
+   "adjust": "knee_l",
+   "a": "balll",
+   "b": "kneer",
+   "range": 40
+  },
+  {
+   "adjust": "ankle_l",
+   "a": "heell",
+   "b": "balll",
+   "range": 30
+  },
+  {
+   "adjust": "ankle_r",
+   "a": "toer",
+   "b": "kneer",
+   "range": 45
+  }
+ ],
+ "show": [
+  "hip_r",
+  "knee_l",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Klęk jednonóż",
+    "en": "Half-kneeling start"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "none"
+  },
+  {
+   "id": "in",
+   "name": {
+    "pl": "Wysunięcie miednicy w przód",
+    "en": "Shifting the pelvis forward"
+   },
+   "from": 0.1,
+   "to": 0.4,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Rozciąganie",
+    "en": "Stretch hold"
+   },
+   "from": 0.4,
+   "to": 0.8,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.8,
+   "to": 1,
+   "contraction": "concentric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.4,
+    -6
+   ],
+   [
+    0.8,
+    -6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.4,
+    4
+   ],
+   [
+    0.8,
+    4
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.4,
+    102
+   ],
+   [
+    0.8,
+    102
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.4,
+    110
+   ],
+   [
+    0.8,
+    110
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle_l": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.4,
+    18
+   ],
+   [
+    0.8,
+    18
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.4,
+    -22
+   ],
+   [
+    0.8,
+    -22
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.1,
+    90
+   ],
+   [
+    0.4,
+    74
+   ],
+   [
+    0.8,
+    74
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle_r": [
+   [
+    0,
+    -50
+   ],
+   [
+    0.1,
+    -50
+   ],
+   [
+    0.4,
+    -50
+   ],
+   [
+    0.8,
+    -50
+   ],
+   [
+    1,
+    -50
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    0.8,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -18
+   ],
+   [
+    0.1,
+    -18
+   ],
+   [
+    0.4,
+    -18
+   ],
+   [
+    0.8,
+    -18
+   ],
+   [
+    1,
+    -18
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    42
+   ],
+   [
+    0.1,
+    42
+   ],
+   [
+    0.4,
+    42
+   ],
+   [
+    0.8,
+    42
+   ],
+   [
+    1,
+    42
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    -40
+   ],
+   [
+    0.1,
+    -40
+   ],
+   [
+    0.4,
+    -40
+   ],
+   [
+    0.8,
+    -40
+   ],
+   [
+    1,
+    -40
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    112
+   ],
+   [
+    0.1,
+    112
+   ],
+   [
+    0.4,
+    112
+   ],
+   [
+    0.8,
+    112
+   ],
+   [
+    1,
+    112
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    120
+   ],
+   [
+    0.1,
+    120
+   ],
+   [
+    0.4,
+    120
+   ],
+   [
+    0.8,
+    120
+   ],
+   [
+    1,
+    120
+   ]
+  ]
+ },
+ "version": 2,
+ "status": "do_weryfikacji",
+ "category": "mobilnosc",
+ "muscles": [],
+ "sources": []
+}

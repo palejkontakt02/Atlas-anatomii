@@ -1,0 +1,380 @@
+{
+ "id": "kobra",
+ "name": {
+  "pl": "Wyprost tułowia w leżeniu przodem (kobra, McKenzie)",
+  "en": "Prone press-up"
+ },
+ "summary": {
+  "pl": "x",
+  "en": "x"
+ },
+ "duration": 6,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "level": [
+  {
+   "adjust": "shoulder",
+   "a": "hands",
+   "b": "kneel",
+   "range": 45
+  },
+  {
+   "adjust": "wrist",
+   "a": "fingersl",
+   "b": "wristl",
+   "range": 60
+  }
+ ],
+ "show": [
+  "lumbar",
+  "elbow",
+  "hip"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Leżenie przodem",
+    "en": "Prone lying"
+   },
+   "from": 0,
+   "to": 0.08,
+   "contraction": "none"
+  },
+  {
+   "id": "up",
+   "name": {
+    "pl": "Wyprost ramion",
+    "en": "Pressing up"
+   },
+   "from": 0.08,
+   "to": 0.4,
+   "contraction": "concentric"
+  },
+  {
+   "id": "hold",
+   "name": {
+    "pl": "Zatrzymanie w wyproście",
+    "en": "Hold in extension"
+   },
+   "from": 0.4,
+   "to": 0.6,
+   "contraction": "isometric"
+  },
+  {
+   "id": "down",
+   "name": {
+    "pl": "Opuszczanie",
+    "en": "Lowering"
+   },
+   "from": 0.6,
+   "to": 0.92,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Leżenie przodem",
+    "en": "Prone lying"
+   },
+   "from": 0.92,
+   "to": 1,
+   "contraction": "none"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    90
+   ],
+   [
+    0.08,
+    90
+   ],
+   [
+    0.4,
+    78
+   ],
+   [
+    0.6,
+    78
+   ],
+   [
+    0.92,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    -38
+   ],
+   [
+    0.6,
+    -38
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    -12
+   ],
+   [
+    0.6,
+    -12
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    0
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    0.6,
+    0
+   ],
+   [
+    0.92,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -50
+   ],
+   [
+    0.08,
+    -50
+   ],
+   [
+    0.4,
+    -50
+   ],
+   [
+    0.6,
+    -50
+   ],
+   [
+    0.92,
+    -50
+   ],
+   [
+    1,
+    -50
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -25
+   ],
+   [
+    0.08,
+    -25
+   ],
+   [
+    0.4,
+    60
+   ],
+   [
+    0.6,
+    60
+   ],
+   [
+    0.92,
+    -25
+   ],
+   [
+    1,
+    -25
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    8
+   ],
+   [
+    0.08,
+    8
+   ],
+   [
+    0.4,
+    8
+   ],
+   [
+    0.6,
+    8
+   ],
+   [
+    0.92,
+    8
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    150
+   ],
+   [
+    0.08,
+    150
+   ],
+   [
+    0.4,
+    10
+   ],
+   [
+    0.6,
+    10
+   ],
+   [
+    0.92,
+    150
+   ],
+   [
+    1,
+    150
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    0.08,
+    170
+   ],
+   [
+    0.4,
+    170
+   ],
+   [
+    0.6,
+    170
+   ],
+   [
+    0.92,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "wrist": [
+   [
+    0,
+    -60
+   ],
+   [
+    0.08,
+    -60
+   ],
+   [
+    0.4,
+    -80
+   ],
+   [
+    0.6,
+    -80
+   ],
+   [
+    0.92,
+    -60
+   ],
+   [
+    1,
+    -60
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -5
+   ],
+   [
+    0.08,
+    -5
+   ],
+   [
+    0.4,
+    -25
+   ],
+   [
+    0.6,
+    -25
+   ],
+   [
+    0.92,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ]
+ },
+ "version": 2,
+ "status": "do_weryfikacji",
+ "category": "mobilnosc",
+ "muscles": [],
+ "sources": []
+}

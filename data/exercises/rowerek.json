@@ -1,0 +1,447 @@
+{
+ "id": "rowerek",
+ "version": 2,
+ "name": {
+  "pl": "Rowerek",
+  "en": "Bicycle crunch"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, dłonie przy głowie, łopatki uniesione nad podłogę, nogi w powietrzu. Na przemian jedno kolano zbliża się do klatki, druga noga prostuje się nisko, a tułów skręca się tak, że przeciwny łokieć kieruje się do zgiętego kolana. Lędźwie zostają na podłodze, a dłonie nie ciągną głowy.",
+  "en": "Lying on the back with the hands by the head, the shoulder blades lifted off the floor and the legs in the air. Alternately one knee comes towards the chest while the other leg straightens low, and the trunk rotates so that the opposite elbow points to the bent knee. The lower back stays down and the hands do not pull on the head."
+ },
+ "category": "brzuch",
+ "status": "do_weryfikacji",
+ "duration": 3,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "equipment": [],
+ "show": [
+  "lumbarRot",
+  "hip_l",
+  "knee_l"
+ ],
+ "phases": [
+  {
+   "id": "left",
+   "name": {
+    "pl": "Skręt w lewo, lewe kolano do klatki",
+    "en": "Twist left, left knee in"
+   },
+   "from": 0,
+   "to": 0.22,
+   "contraction": "concentric"
+  },
+  {
+   "id": "holdl",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.22,
+   "to": 0.28,
+   "contraction": "isometric"
+  },
+  {
+   "id": "right",
+   "name": {
+    "pl": "Zmiana: skręt w prawo, prawe kolano do klatki",
+    "en": "Switch: twist right, right knee in"
+   },
+   "from": 0.28,
+   "to": 0.72,
+   "contraction": "concentric"
+  },
+  {
+   "id": "holdr",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.72,
+   "to": 0.78,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back",
+   "name": {
+    "pl": "Zmiana strony",
+    "en": "Switch sides"
+   },
+   "from": 0.78,
+   "to": 1,
+   "contraction": "concentric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    28
+   ],
+   [
+    1,
+    28
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    15
+   ],
+   [
+    1,
+    15
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    -20
+   ],
+   [
+    1,
+    -20
+   ]
+  ],
+  "lumbarRot": [
+   [
+    0,
+    0
+   ],
+   [
+    0.22,
+    25
+   ],
+   [
+    0.28,
+    25
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.72,
+    -25
+   ],
+   [
+    0.78,
+    -25
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    70
+   ],
+   [
+    0.22,
+    105
+   ],
+   [
+    0.28,
+    105
+   ],
+   [
+    0.5,
+    70
+   ],
+   [
+    0.72,
+    35
+   ],
+   [
+    0.78,
+    35
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    65
+   ],
+   [
+    0.22,
+    110
+   ],
+   [
+    0.28,
+    110
+   ],
+   [
+    0.5,
+    65
+   ],
+   [
+    0.72,
+    12
+   ],
+   [
+    0.78,
+    12
+   ],
+   [
+    1,
+    65
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    70
+   ],
+   [
+    0.22,
+    35
+   ],
+   [
+    0.28,
+    35
+   ],
+   [
+    0.5,
+    70
+   ],
+   [
+    0.72,
+    105
+   ],
+   [
+    0.78,
+    105
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    65
+   ],
+   [
+    0.22,
+    12
+   ],
+   [
+    0.28,
+    12
+   ],
+   [
+    0.5,
+    65
+   ],
+   [
+    0.72,
+    110
+   ],
+   [
+    0.78,
+    110
+   ],
+   [
+    1,
+    65
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    25
+   ],
+   [
+    1,
+    25
+   ]
+  ],
+  "shoulderAbd": [
+   [
+    0,
+    70
+   ],
+   [
+    1,
+    70
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    60
+   ],
+   [
+    1,
+    60
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    150
+   ],
+   [
+    1,
+    150
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Tułów jest stale zgięty o ok. 28° i skręca się o ok. 25° w każdą stronę. Silnik zgina i skręca kręgosłup w jednym miejscu, więc uniesienie łopatek wygląda bardziej kanciasto niż w rzeczywistości.",
+  "en": "The trunk stays flexed about 28° and rotates about 25° each way. The engine flexes and rotates the spine at a single point, so the shoulder blade lift looks more angular than in reality."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymuje łopatki nad podłogą przez całe ćwiczenie i dociska lędźwie. W badaniach ćwiczenia criss-cross pracował mocniej niż w zwykłych spięciach, ale otwarte streszczenia nie podają % MVIC.",
+    "en": "Keeps the shoulder blades off the floor throughout and holds the lower back down. In studies of the criss-cross it worked harder than in ordinary crunches, but the abstracts opened give no % MVIC."
+   },
+   "sources": [
+    "silva2015",
+    "pereira2017"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle",
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "estimate": true,
+   "note": {
+    "pl": "Skręcają zgięty tułów na przemian w obie strony: przy skręcie w lewo prawy skośny zewnętrzny i lewy wewnętrzny, potem odwrotnie. W criss-cross pracowały mocniej niż prosty brzucha; bez wartości % MVIC w otwartym źródle.",
+    "en": "They rotate the flexed trunk alternately both ways: twisting left uses the right external and left internal oblique, then the opposite pair. In the criss-cross they worked harder than rectus abdominis; no % MVIC in the source opened."
+   },
+   "sources": [
+    "pereira2017"
+   ],
+   "label": {
+    "pl": "Mięśnie skośne brzucha",
+    "en": "Abdominal obliques"
+   }
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Usztywnia ścianę brzucha i pomaga trzymać lędźwie przy podłodze. Brak wartości liczbowych.",
+    "en": "Stiffens the abdominal wall and helps keep the lower back down. No numeric values."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "psoas_major",
+    "iliacus_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze biodra przyciągają kolano do klatki i trzymają wyprostowaną nogę nad podłogą. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The hip flexors draw the knee towards the chest and hold the straight leg above the floor. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze biodra (biodrowo-lędźwiowy i prosty uda)",
+    "en": "Hip flexors (iliopsoas and rectus femoris)"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Prostują kolano nogi wysuwanej w przód. Brak wartości % MVIC.",
+    "en": "Straighten the knee of the leg that reaches out. No % MVIC values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego uda",
+    "en": "Vasti of the quadriceps"
+   }
+  },
+  {
+   "ids": [
+    "sternocleidomastoid_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Trzyma głowę uniesioną; dłonie mają ją tylko podpierać. Brak wartości liczbowych.",
+    "en": "Holds the head up; the hands should only support it. No numeric values."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje odcinek lędźwiowy; w criss-cross pracował słabiej niż mięśnie skośne (bez wartości % MVIC w streszczeniu).",
+    "en": "Stabilises the lumbar spine; in the criss-cross it worked less than the obliques (no % MVIC in the abstract)."
+   },
+   "sources": [
+    "pereira2017"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "pereira2017",
+   "cite": "Pereira ILR, Queiroz B, Loss J, Amorim C, Sacco ICN. Trunk Muscle EMG During Intermediate Pilates Mat Exercises in Beginner Healthy and Chronic Low Back Pain Individuals. J Manipulative Physiol Ther 2017;40(5):350-357.",
+   "url": "https://doi.org/10.1016/j.jmpt.2017.02.010",
+   "evidence": "19 zdrowych osób i 13 z bólem krzyża. Criss-cross (ruch jak w rowerku) dał najwyższe RMS zginaczy tułowia (prosty brzucha i skośne) spośród trzech ćwiczeń, a skośne pracowały mocniej niż prosty brzucha i wielodzielny. Streszczenie nie podaje wartości % MVC."
+  },
+  {
+   "id": "silva2015",
+   "cite": "Silva GB, Morgan MM, Gomes de Carvalho WR, Silva E, de Freitas WZ, da Silva FF, de Souza RA. Electromyographic activity of rectus abdominis muscles during dynamic Pilates abdominal exercises. J Bodyw Mov Ther 2015;19(4):629-635.",
+   "url": "https://doi.org/10.1016/j.jbmt.2014.11.010",
+   "evidence": "17 kobiet. Ćwiczenie crisscross aktywowało prosty brzucha (zwłaszcza część górną) mocniej niż tradycyjne skłony i spięcia brzucha. Streszczenie nie podaje wartości % MVIC."
+  }
+ ]
+}

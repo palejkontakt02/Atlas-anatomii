@@ -1,0 +1,572 @@
+{
+ "id": "martwy_robak",
+ "version": 2,
+ "name": {
+  "pl": "Martwy robak",
+  "en": "Dead bug"
+ },
+ "summary": {
+  "pl": "Leżenie tyłem, ramiona pionowo nad barkami, biodra i kolana zgięte pod kątem prostym. Na przemian prawa ręka sięga za głowę, a lewa noga prostuje się nisko nad podłogą, potem odwrotnie. Odcinek lędźwiowy cały czas przylega do podłogi, żebra nie unoszą się.",
+  "en": "Lying on the back with the arms vertical above the shoulders and the hips and knees at right angles. Alternately the right arm reaches overhead while the left leg straightens low above the floor, then the opposite pair. The lower back stays on the floor throughout and the ribs do not flare."
+ },
+ "category": "brzuch",
+ "status": "do_weryfikacji",
+ "duration": 6,
+ "support": {
+  "type": "floor"
+ },
+ "pin": "pelvis",
+ "equipment": [],
+ "show": [
+  "hip_l",
+  "knee_l",
+  "shoulder_r"
+ ],
+ "phases": [
+  {
+   "id": "out1",
+   "name": {
+    "pl": "Wyprost: prawa ręka, lewa noga",
+    "en": "Reach: right arm, left leg"
+   },
+   "from": 0,
+   "to": 0.25,
+   "contraction": "isometric"
+  },
+  {
+   "id": "hold1",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.25,
+   "to": 0.3,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back1",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.3,
+   "to": 0.5,
+   "contraction": "isometric"
+  },
+  {
+   "id": "out2",
+   "name": {
+    "pl": "Wyprost: lewa ręka, prawa noga",
+    "en": "Reach: left arm, right leg"
+   },
+   "from": 0.5,
+   "to": 0.75,
+   "contraction": "isometric"
+  },
+  {
+   "id": "hold2",
+   "name": {
+    "pl": "Zatrzymanie",
+    "en": "Hold"
+   },
+   "from": 0.75,
+   "to": 0.8,
+   "contraction": "isometric"
+  },
+  {
+   "id": "back2",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.8,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "rootPitch": [
+   [
+    0,
+    -90
+   ],
+   [
+    1,
+    -90
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hip_l": [
+   [
+    0,
+    90
+   ],
+   [
+    0.05,
+    90
+   ],
+   [
+    0.25,
+    12
+   ],
+   [
+    0.3,
+    12
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "knee_l": [
+   [
+    0,
+    90
+   ],
+   [
+    0.05,
+    90
+   ],
+   [
+    0.25,
+    5
+   ],
+   [
+    0.3,
+    5
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulder_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.05,
+    90
+   ],
+   [
+    0.25,
+    165
+   ],
+   [
+    0.3,
+    165
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "hip_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.55,
+    90
+   ],
+   [
+    0.75,
+    12
+   ],
+   [
+    0.8,
+    12
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "knee_r": [
+   [
+    0,
+    90
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.55,
+    90
+   ],
+   [
+    0.75,
+    5
+   ],
+   [
+    0.8,
+    5
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "shoulder_l": [
+   [
+    0,
+    90
+   ],
+   [
+    0.5,
+    90
+   ],
+   [
+    0.55,
+    90
+   ],
+   [
+    0.75,
+    165
+   ],
+   [
+    0.8,
+    165
+   ],
+   [
+    1,
+    90
+   ]
+  ]
+ },
+ "anglesNote": {
+  "pl": "Noga opuszcza się do ok. 12° zgięcia biodra (pięta około 20 cm nad podłogą), ramię do ok. 165°. Tułów jest w silniku sztywny, więc przyleganie lędźwi do podłogi jest pokazane jako brak ruchu.",
+  "en": "The leg lowers to about 12° of hip flexion (heel about 20 cm above the floor), the arm to about 165°. The trunk is rigid in the engine, so the lower back staying on the floor is shown as no movement."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "rectus_abdominis_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     14.2
+    ],
+    [
+     0.05,
+     14.2
+    ],
+    [
+     0.25,
+     31.5
+    ],
+    [
+     0.3,
+     31.5
+    ],
+    [
+     0.5,
+     14.2
+    ],
+    [
+     0.55,
+     14.2
+    ],
+    [
+     0.75,
+     31.5
+    ],
+    [
+     0.8,
+     31.5
+    ],
+    [
+     1,
+     14.2
+    ]
+   ],
+   "range": "31,5% MVIC (do 37,5% w szybkim tempie)",
+   "estimate": false,
+   "note": {
+    "pl": "Trzyma miednicę i żebra nieruchomo, gdy ciężar wyprostowanej nogi próbuje wygiąć lędźwie. Wartość to średnia z ruchu ręki i nogi w tempie 60 uderzeń na minutę; szczyt przypisano do wyprostu kończyn.",
+    "en": "Holds the pelvis and ribs still while the weight of the straightened leg tries to arch the lower back. The value is the mean for the arm and leg version at 60 beats per minute; the peak is placed at full limb extension."
+   },
+   "sources": [
+    "yun2017",
+    "souza2001"
+   ]
+  },
+  {
+   "ids": [
+    "external_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     16.1
+    ],
+    [
+     0.05,
+     16.1
+    ],
+    [
+     0.25,
+     35.8
+    ],
+    [
+     0.3,
+     35.8
+    ],
+    [
+     0.5,
+     16.1
+    ],
+    [
+     0.55,
+     16.1
+    ],
+    [
+     0.75,
+     35.8
+    ],
+    [
+     0.8,
+     35.8
+    ],
+    [
+     1,
+     16.1
+    ]
+   ],
+   "range": "35,8% MVIC (do 48,1% w szybkim tempie)",
+   "estimate": false,
+   "note": {
+    "pl": "Zapobiega wygięciu lędźwi i skręceniu miednicy przy ruchu kończyn po przekątnej. Wartość średnia z badania, szczyt przypisano do wyprostu kończyn.",
+    "en": "Prevents lumbar arching and pelvic rotation during the diagonal limb movement. Study mean; the peak is placed at full limb extension."
+   },
+   "sources": [
+    "yun2017",
+    "souza2001"
+   ]
+  },
+  {
+   "ids": [
+    "internal_abdominal_oblique_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     16.5
+    ],
+    [
+     0.05,
+     16.5
+    ],
+    [
+     0.25,
+     36.6
+    ],
+    [
+     0.3,
+     36.6
+    ],
+    [
+     0.5,
+     16.5
+    ],
+    [
+     0.55,
+     16.5
+    ],
+    [
+     0.75,
+     36.6
+    ],
+    [
+     0.8,
+     36.6
+    ],
+    [
+     1,
+     16.5
+    ]
+   ],
+   "range": "36,6% MVIC (do 50,0% w szybkim tempie)",
+   "estimate": false,
+   "note": {
+    "pl": "Usztywnia ścianę brzucha i przeciwdziała skręceniu tułowia. Wartość średnia z badania, szczyt przypisano do wyprostu kończyn.",
+    "en": "Stiffens the abdominal wall and resists trunk rotation. Study mean; the peak is placed at full limb extension."
+   },
+   "sources": [
+    "yun2017"
+   ]
+  },
+  {
+   "ids": [
+    "transversus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Głęboki mięsień ściany brzucha, niedostępny dla EMG powierzchniowego; napina się razem ze skośnym wewnętrznym.",
+    "en": "Deep abdominal wall muscle, not reachable by surface EMG; it tenses together with the internal oblique."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "psoas_major",
+    "iliacus_muscle",
+    "rectus_femoris_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze biodra hamują opuszczanie nogi i przyciągają ją z powrotem; to ich ciąg musi zrównoważyć brzuch. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "The hip flexors brake the lowering leg and bring it back; it is their pull that the abdominals must balance. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze biodra (biodrowo-lędźwiowy i prosty uda)",
+    "en": "Hip flexors (iliopsoas and rectus femoris)"
+   }
+  },
+  {
+   "ids": [
+    "vastus_lateralis_muscle",
+    "vastus_medialis_muscle",
+    "vastus_intermedius_muscle"
+   ],
+   "role": "synergist",
+   "estimate": true,
+   "note": {
+    "pl": "Prostują kolano opuszczanej nogi. Brak wartości % MVIC.",
+    "en": "Straighten the knee of the lowering leg. No % MVIC values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Głowy obszerne czworogłowego uda",
+    "en": "Vasti of the quadriceps"
+   }
+  },
+  {
+   "ids": [
+    "clavicular_part_of_deltoid_muscle",
+    "latissimus_dorsi_muscle",
+    "serratus_anterior_muscle"
+   ],
+   "role": "stabilizer",
+   "estimate": true,
+   "note": {
+    "pl": "Prowadzą ramię za głowę i z powrotem nad bark. Brak wartości % MVIC.",
+    "en": "Guide the arm overhead and back above the shoulder. No % MVIC values."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Mięśnie prowadzące ramię",
+    "en": "Muscles guiding the arm"
+   }
+  },
+  {
+   "ids": [
+    "iliocostalis_lumborum_muscle",
+    "longissimus_thoracis_muscle",
+    "multifidus_lumborum_muscle"
+   ],
+   "role": "antagonist",
+   "estimate": true,
+   "note": {
+    "pl": "Powinien pozostać rozluźniony: jego napięcie odrywa lędźwie od podłogi. W badaniu Souzy i in. pracował głównie w ćwiczeniu w klęku podpartym, nie w tym.",
+    "en": "Should stay relaxed: its tension lifts the lower back off the floor. In Souza et al. it worked mainly in the quadruped exercise, not in this one."
+   },
+   "sources": [
+    "souza2001"
+   ],
+   "label": {
+    "pl": "Prostownik grzbietu (odcinek lędźwiowy)",
+    "en": "Lumbar erector spinae"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "yun2017",
+   "cite": "Yun BG, Lee SJ, So HJ, Shin WS. Changes in muscle activity of the abdominal muscles according to exercise method and speed during dead bug exercise. Phys Ther Rehabil Sci 2017;6(1):1-6.",
+   "url": "https://doi.org/10.14474/ptrs.2017.6.1.1",
+   "evidence": "30 zdrowych osób, % MVIC (średnia), Tabela 2. Martwy robak z ruchem ręki i nogi w tempie 60 uderzeń na minutę: prosty brzucha 31,5, skośny zewnętrzny 35,8, skośny wewnętrzny 36,6; przy 120 uderzeniach: 37,5, 48,1 i 50,0. Sam ruch rąk (60 uderzeń): 8,9, 11,9 i 11,7."
+  },
+  {
+   "id": "souza2001",
+   "cite": "Souza GM, Baker LL, Powers CM. Electromyographic activity of selected trunk muscles during dynamic spine stabilization exercises. Arch Phys Med Rehabil 2001;82(11):1551-1557.",
+   "url": "https://doi.org/10.1053/apmr.2001.26082",
+   "evidence": "12 zdrowych osób. W ćwiczeniu Dying Bug prosty brzucha i skośne były aktywne w podobnym stopniu, a aktywność rosła z poziomem trudności; żaden badany mięsień nie przekroczył 41% MVIC. Prostownik grzbietu i pośladkowy wielki pracowały głównie w ćwiczeniu w klęku podpartym."
+  }
+ ]
+}

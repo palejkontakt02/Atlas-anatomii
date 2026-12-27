@@ -1,0 +1,902 @@
+{
+ "id": "sciaganie_drazka",
+ "version": 2,
+ "name": {
+  "pl": "Ściąganie drążka wyciągu do klatki",
+  "en": "Lat pulldown"
+ },
+ "summary": {
+  "pl": "Siedząc pod wyciągiem górnym, z udami pod wałkami, chwyć drążek nachwytem szerzej niż barki i ściągnij go do górnej części klatki; tułów lekko odchylony, łokcie idą w dół i do boków. Wracaj powoli do prostych rąk. Silnik rysuje sam drążek, bez liny, wałków i stosu.",
+  "en": "Seated under a high pulley with the thighs under the pads, take the bar with an overhand grip wider than the shoulders and pull it to the upper chest; trunk leaning back slightly, elbows travelling down and out. Return slowly to straight arms. The engine draws only the bar, without the cable, pads and weight stack."
+ },
+ "category": "plecy",
+ "status": "do_weryfikacji",
+ "duration": 4.5,
+ "support": {
+  "type": "bench",
+  "height": 0.36,
+  "points": [
+   "seat"
+  ]
+ },
+ "pin": "seat",
+ "level": [
+  {
+   "adjust": "knee",
+   "a": "seat",
+   "b": "feet",
+   "offset": 0.36,
+   "range": 30
+  }
+ ],
+ "equipment": [
+  {
+   "type": "bar",
+   "length": 1.2
+  },
+  {
+   "type": "cable"
+  },
+  {
+   "type": "machine"
+  }
+ ],
+ "show": [
+  "elbow",
+  "shoulderAbd",
+  "rootPitch"
+ ],
+ "phases": [
+  {
+   "id": "start",
+   "name": {
+    "pl": "Ręce w górze",
+    "en": "Arms overhead"
+   },
+   "from": 0,
+   "to": 0.1,
+   "contraction": "isometric"
+  },
+  {
+   "id": "pull",
+   "name": {
+    "pl": "Ściąganie",
+    "en": "Pulling down"
+   },
+   "from": 0.1,
+   "to": 0.5,
+   "contraction": "concentric"
+  },
+  {
+   "id": "bottom",
+   "name": {
+    "pl": "Drążek przy klatce",
+    "en": "Bar at the chest"
+   },
+   "from": 0.5,
+   "to": 0.56,
+   "contraction": "isometric"
+  },
+  {
+   "id": "return",
+   "name": {
+    "pl": "Powrót",
+    "en": "Return"
+   },
+   "from": 0.56,
+   "to": 0.9,
+   "contraction": "eccentric"
+  },
+  {
+   "id": "end",
+   "name": {
+    "pl": "Ręce w górze",
+    "en": "Arms overhead"
+   },
+   "from": 0.9,
+   "to": 1,
+   "contraction": "isometric"
+  }
+ ],
+ "angles": {
+  "shoulderAbd": [
+   [
+    0,
+    150
+   ],
+   [
+    0.1,
+    150
+   ],
+   [
+    0.18,
+    132
+   ],
+   [
+    0.26,
+    106
+   ],
+   [
+    0.34,
+    80
+   ],
+   [
+    0.42,
+    55
+   ],
+   [
+    0.5,
+    30
+   ],
+   [
+    0.56,
+    30
+   ],
+   [
+    0.628,
+    55
+   ],
+   [
+    0.696,
+    80
+   ],
+   [
+    0.764,
+    106
+   ],
+   [
+    0.832,
+    132
+   ],
+   [
+    0.9,
+    150
+   ],
+   [
+    1,
+    150
+   ]
+  ],
+  "shoulder": [
+   [
+    0,
+    -15
+   ],
+   [
+    0.1,
+    -15
+   ],
+   [
+    0.18,
+    2
+   ],
+   [
+    0.26,
+    14
+   ],
+   [
+    0.34,
+    22
+   ],
+   [
+    0.42,
+    18
+   ],
+   [
+    0.5,
+    8
+   ],
+   [
+    0.56,
+    8
+   ],
+   [
+    0.628,
+    18
+   ],
+   [
+    0.696,
+    22
+   ],
+   [
+    0.764,
+    14
+   ],
+   [
+    0.832,
+    2
+   ],
+   [
+    0.9,
+    -15
+   ],
+   [
+    1,
+    -15
+   ]
+  ],
+  "shoulderRot": [
+   [
+    0,
+    20
+   ],
+   [
+    0.1,
+    20
+   ],
+   [
+    0.18,
+    20
+   ],
+   [
+    0.26,
+    18
+   ],
+   [
+    0.34,
+    15
+   ],
+   [
+    0.42,
+    12
+   ],
+   [
+    0.5,
+    12
+   ],
+   [
+    0.56,
+    12
+   ],
+   [
+    0.628,
+    12
+   ],
+   [
+    0.696,
+    15
+   ],
+   [
+    0.764,
+    18
+   ],
+   [
+    0.832,
+    20
+   ],
+   [
+    0.9,
+    20
+   ],
+   [
+    1,
+    20
+   ]
+  ],
+  "elbow": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.18,
+    56
+   ],
+   [
+    0.26,
+    90
+   ],
+   [
+    0.34,
+    109
+   ],
+   [
+    0.42,
+    120
+   ],
+   [
+    0.5,
+    127
+   ],
+   [
+    0.56,
+    127
+   ],
+   [
+    0.628,
+    120
+   ],
+   [
+    0.696,
+    109
+   ],
+   [
+    0.764,
+    90
+   ],
+   [
+    0.832,
+    56
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "pronation": [
+   [
+    0,
+    170
+   ],
+   [
+    1,
+    170
+   ]
+  ],
+  "rootPitch": [
+   [
+    0,
+    -5
+   ],
+   [
+    0.1,
+    -5
+   ],
+   [
+    0.18,
+    -8
+   ],
+   [
+    0.26,
+    -11
+   ],
+   [
+    0.34,
+    -14
+   ],
+   [
+    0.42,
+    -17
+   ],
+   [
+    0.5,
+    -20
+   ],
+   [
+    0.56,
+    -20
+   ],
+   [
+    0.628,
+    -17
+   ],
+   [
+    0.696,
+    -14
+   ],
+   [
+    0.764,
+    -11
+   ],
+   [
+    0.832,
+    -8
+   ],
+   [
+    0.9,
+    -5
+   ],
+   [
+    1,
+    -5
+   ]
+  ],
+  "lumbar": [
+   [
+    0,
+    0
+   ],
+   [
+    0.1,
+    0
+   ],
+   [
+    0.5,
+    -5
+   ],
+   [
+    0.56,
+    -5
+   ],
+   [
+    0.9,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "neck": [
+   [
+    0,
+    -10
+   ],
+   [
+    0.1,
+    -10
+   ],
+   [
+    0.5,
+    5
+   ],
+   [
+    0.56,
+    5
+   ],
+   [
+    0.9,
+    -10
+   ],
+   [
+    1,
+    -10
+   ]
+  ],
+  "hip": [
+   [
+    0,
+    85
+   ],
+   [
+    0.1,
+    85
+   ],
+   [
+    0.18,
+    82
+   ],
+   [
+    0.26,
+    79
+   ],
+   [
+    0.34,
+    76
+   ],
+   [
+    0.42,
+    73
+   ],
+   [
+    0.5,
+    70
+   ],
+   [
+    0.56,
+    70
+   ],
+   [
+    0.628,
+    73
+   ],
+   [
+    0.696,
+    76
+   ],
+   [
+    0.764,
+    79
+   ],
+   [
+    0.832,
+    82
+   ],
+   [
+    0.9,
+    85
+   ],
+   [
+    1,
+    85
+   ]
+  ],
+  "knee": [
+   [
+    0,
+    90
+   ],
+   [
+    1,
+    90
+   ]
+  ],
+  "ankle": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ]
+ },
+ "anglesSources": [
+  "lu2026",
+  "andersen2014"
+ ],
+ "anglesNote": {
+  "pl": "Rozstaw dłoni ok. 1,5 szerokości barków, drążek do górnej części klatki, lekkie odchylenie tułowia bez pogłębiania go w kolejnych powtórzeniach (opis techniki w Lu 2026). Kąty stawów przyjęte.",
+  "en": "Grip about 1.5 times shoulder width, bar to the upper chest, slight trunk recline without progressive layback (technique description in Lu 2026). Joint angles assumed."
+ },
+ "muscles": [
+  {
+   "ids": [
+    "latissimus_dorsi_muscle"
+   ],
+   "role": "main",
+   "curve": [
+    [
+     0,
+     3
+    ],
+    [
+     0.1,
+     3
+    ],
+    [
+     0.24,
+     15.6
+    ],
+    [
+     0.4,
+     23.9
+    ],
+    [
+     0.5,
+     26
+    ],
+    [
+     0.56,
+     23.4
+    ],
+    [
+     0.73,
+     15.6
+    ],
+    [
+     0.9,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "range": "26 ± 10% MVC (zatrzymanie izometryczne, 10–12RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Główny mięsień ruchu: przywodzi i prostuje ramię. 26% MVC w izometrycznym zatrzymaniu w połowie ruchu z ciężarem na 10–12 powtórzeń (Lehman 2004); przy większym obciążeniu aktywność będzie wyższa. Szeroki nachwyt z przodu aktywuje go mocniej niż inne warianty (Signorile 2002).",
+    "en": "Prime mover: adducts and extends the arm. 26% MVC in an isometric hold at mid range with a 10–12RM load (Lehman 2004); heavier loads will give more. The wide overhand front pulldown activates it more than other variants (Signorile 2002)."
+   },
+   "sources": [
+    "lehman2004",
+    "signorile2002",
+    "lu2026"
+   ]
+  },
+  {
+   "ids": [
+    "teres_major_muscle"
+   ],
+   "role": "main",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Pracuje razem z najszerszym grzbietu. Badany w Signorile 2002, streszczenie nie podaje wartości % MVIC.",
+    "en": "Works together with the latissimus dorsi. Recorded by Signorile 2002, the abstract gives no % MVIC values."
+   },
+   "sources": [
+    "signorile2002"
+   ]
+  },
+  {
+   "ids": [
+    "long_head_of_biceps_brachii",
+    "short_head_of_biceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     2
+    ],
+    [
+     0.1,
+     2
+    ],
+    [
+     0.24,
+     9.0
+    ],
+    [
+     0.4,
+     13.8
+    ],
+    [
+     0.5,
+     15
+    ],
+    [
+     0.56,
+     13.5
+    ],
+    [
+     0.73,
+     7.5
+    ],
+    [
+     0.9,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "range": "15 ± 8% MVC (zatrzymanie izometryczne, 10–12RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Zgina łokieć. 15% MVC w izometrycznym zatrzymaniu (Lehman 2004), bez różnicy między nachwytem a podchwytem. Aktywniejszy podczas ściągania niż powrotu (Lu 2026).",
+    "en": "Flexes the elbow. 15% MVC in the isometric hold (Lehman 2004), no difference between overhand and underhand grips. More active while pulling than while returning (Lu 2026)."
+   },
+   "sources": [
+    "lehman2004",
+    "lu2026"
+   ],
+   "label": {
+    "pl": "Mięsień dwugłowy ramienia",
+    "en": "Biceps brachii"
+   }
+  },
+  {
+   "ids": [
+    "brachialis_muscle",
+    "brachioradialis_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Zginacze łokcia wspierające biceps w nachwycie. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Elbow flexors that support the biceps with an overhand grip. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Ramienny i ramienno-promieniowy",
+    "en": "Brachialis and brachioradialis"
+   }
+  },
+  {
+   "ids": [
+    "transverse_part_of_trapezius_muscle",
+    "rhomboid_major_muscle",
+    "rhomboid_minor_muscle"
+   ],
+   "role": "synergist",
+   "curve": [
+    [
+     0,
+     3
+    ],
+    [
+     0.1,
+     3
+    ],
+    [
+     0.24,
+     13.8
+    ],
+    [
+     0.4,
+     21.2
+    ],
+    [
+     0.5,
+     23
+    ],
+    [
+     0.56,
+     20.7
+    ],
+    [
+     0.73,
+     23.0
+    ],
+    [
+     0.9,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "range": "23 ± 12% MVC (zatrzymanie izometryczne, 10–12RM)",
+   "estimate": false,
+   "note": {
+    "pl": "Ściągają łopatki, gdy drążek zbliża się do klatki. 23% MVC w izometrycznym zatrzymaniu (elektroda nad środkową częścią czworobocznego i równoległobocznymi, Lehman 2004). W Lu 2026 środkowy czworoboczny był o 6,2% MVIC aktywniejszy w powrocie niż w ściąganiu, dlatego faza ekscentryczna nie jest tu niższa.",
+    "en": "Retract the shoulder blades as the bar approaches the chest. 23% MVC in the isometric hold (electrode over the middle trapezius and rhomboids, Lehman 2004). In Lu 2026 the middle trapezius was 6.2% MVIC more active in the return than in the pull, so the eccentric phase is not lower here."
+   },
+   "sources": [
+    "lehman2004",
+    "lu2026"
+   ],
+   "label": {
+    "pl": "Czworoboczny (część środkowa) i równoległoboczne",
+    "en": "Middle trapezius and rhomboids"
+   }
+  },
+  {
+   "ids": [
+    "ascending_part_of_trapezius_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Opuszcza łopatki na początku ściągania. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Depresses the shoulder blades at the start of the pull. No % MVIC values in the sources opened."
+   },
+   "sources": []
+  },
+  {
+   "ids": [
+    "scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Prostuje ramię i ciągnie łokieć w tył. Badany w Signorile 2002 i Lu 2026; wartości tylko na wykresach.",
+    "en": "Extends the arm and pulls the elbow back. Recorded by Signorile 2002 and Lu 2026; values only in figures."
+   },
+   "sources": [
+    "signorile2002",
+    "lu2026"
+   ]
+  },
+  {
+   "ids": [
+    "infraspinatus_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Stabilizuje głowę kości ramiennej. Aktywność podobna przy wąskim, średnim i szerokim chwycie (Andersen 2014); streszczenie nie podaje wartości.",
+    "en": "Stabilises the humeral head. Similar activity with narrow, medium and wide grips (Andersen 2014); the abstract gives no values."
+   },
+   "sources": [
+    "andersen2014"
+   ]
+  },
+  {
+   "ids": [
+    "sternocostal_head_of_pectoralis_major_muscle",
+    "abdominal_part_of_pectoralis_major_muscle"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Dolne włókna pomagają przywodzić ramię na początku ruchu. Badany w Signorile 2002, bez wartości w streszczeniu.",
+    "en": "The lower fibres help adduct the arm early in the movement. Recorded by Signorile 2002, no values in the abstract."
+   },
+   "sources": [
+    "signorile2002"
+   ],
+   "label": {
+    "pl": "Piersiowy większy (część mostkowo-żebrowa i brzuszna)",
+    "en": "Pectoralis major (sternocostal and abdominal parts)"
+   }
+  },
+  {
+   "ids": [
+    "long_head_of_triceps_brachii"
+   ],
+   "role": "synergist",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Głowa długa przechodzi przez staw ramienny i pomaga prostować ramię. Najaktywniejsza w szerokim chwycie z przodu (Signorile 2002); streszczenie nie podaje wartości.",
+    "en": "The long head crosses the shoulder and helps extend the arm. Most active in the wide front pulldown (Signorile 2002); the abstract gives no values."
+   },
+   "sources": [
+    "signorile2002"
+   ]
+  },
+  {
+   "ids": [
+    "longissimus_thoracis_muscle",
+    "iliocostalis_lumborum_muscle",
+    "rectus_abdominis_muscle"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują stałe, lekkie odchylenie tułowia. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Hold a constant, slight trunk recline. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Prostownik grzbietu i prosty brzucha",
+    "en": "Erector spinae and rectus abdominis"
+   }
+  },
+  {
+   "ids": [
+    "flexor_digitorum_profundus",
+    "humero_ulnar_head_of_flexor_digitorum_superficialis",
+    "radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "role": "stabilizer",
+   "curve": null,
+   "range": null,
+   "estimate": true,
+   "note": {
+    "pl": "Utrzymują chwyt na drążku. Brak wartości % MVIC w otwartych źródłach.",
+    "en": "Hold the grip on the bar. No % MVIC values in the sources opened."
+   },
+   "sources": [],
+   "label": {
+    "pl": "Zginacze palców",
+    "en": "Finger flexors"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "lehman2004",
+   "cite": "Lehman GJ, Buchan DD, Lundy A, Myers N, Nalborczyk A. Variations in muscle activation levels during traditional latissimus dorsi weight training exercises: An experimental study. Dyn Med 2004;3:4.",
+   "url": "https://doi.org/10.1186/1476-5918-3-4",
+   "evidence": "12 trained men, self-selected 10–12RM load, 10 s isometric hold in the middle of the pulldown (Table 1). Wide pronated grip: latissimus dorsi 26.2 ± 10.1, biceps brachii 15.2 ± 8.1, middle trapezius/rhomboids 22.7 ± 11.5% MVC. Supinated grip: 22.4, 19.9 and 20.5% MVC (PMID 15228624)."
+  },
+  {
+   "id": "lu2026",
+   "cite": "Lu D, Chen C, He T, He J, Sun J, Li D. Effects of Attachment Type on Phase-Specific Surface Electromyographic Amplitude During The Front Lat Pulldown: A Randomized Crossover Study. J Sports Sci Med 2026.",
+   "url": "https://doi.org/10.52082/jssm.2026.934",
+   "evidence": "16 trained men, 70% 1RM, 2 s down and 2 s up: no consistent difference in latissimus dorsi amplitude between a straight bar, V handle, cambered bar and rope; biceps more active while pulling than while returning; middle trapezius 6.2% MVIC higher in the return interval (PMID 43129335). Absolute values only in figures and supplement."
+  },
+  {
+   "id": "signorile2002",
+   "cite": "Signorile JF, Zink AJ, Szwed SP. A comparative electromyographical investigation of muscle utilization patterns using various hand positions during the lat pull-down. J Strength Cond Res 2002;16(4):539–546.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12423182/",
+   "evidence": "10 men, 10RM: the wide-grip front pulldown gave higher latissimus dorsi and long head of triceps activity than close, supinated and behind-the-neck variants in both phases; posterior deltoid, pectoralis major and teres major were also recorded. The abstract gives no % MVIC values."
+  },
+  {
+   "id": "andersen2014",
+   "cite": "Andersen V, Fimland MS, Wiik E, Skoglund A, Saeterbakken AH. Effects of grip width on muscle strength and activation in the lat pull-down. J Strength Cond Res 2014;28(4):1135–1142.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24662157/",
+   "evidence": "15 men, 6RM with narrow, medium and wide pronated grips (1, 1.5 and 2 x biacromial distance): similar latissimus, trapezius and infraspinatus activation between widths; 6RM load 80.3, 80.0 and 77.3 kg. The abstract gives no % MVIC values."
+  }
+ ]
+}
