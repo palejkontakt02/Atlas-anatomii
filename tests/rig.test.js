@@ -8,6 +8,8 @@ const J = {
   anklel: v(0.09, 0.08, -0.02), ankler: v(-0.09, 0.08, -0.02),
   shoulderl: v(0.19, 1.4, -0.02), shoulderr: v(-0.19, 1.4, -0.02), elbowl: v(0.22, 1.1, -0.03), elbowr: v(-0.22, 1.1, -0.03),
   wristl: v(0.25, 0.85, 0), wristr: v(-0.25, 0.85, 0), l2: v(0, 1.05, -0.08), l4: v(0, 0.97, -0.07), c7: v(0, 1.45, -0.06), c1: v(0, 1.58, -0.02),
+  s1: v(0, 0.95, -0.07), l5: v(0, 0.96, -0.07), l3: v(0, 1.01, -0.08), l1: v(0, 1.09, -0.08), c3: v(0, 1.52, -0.03),
+  scl: v(0.02, 1.42, 0.03), scr: v(-0.02, 1.42, 0.03), acromionl: v(0.16, 1.44, -0.03), acromionr: v(-0.16, 1.44, -0.03), scapInfl: v(0.1, 1.27, -0.1), scapInfr: v(-0.1, 1.27, -0.1),
 };
 const lines = segmentLines(J);
 const ctx = (name, isBone = false) => ({ name, side: name.endsWith('__l') ? 'l' : name.endsWith('__r') ? 'r' : null, isBone, lines, hipY: 0.9 });

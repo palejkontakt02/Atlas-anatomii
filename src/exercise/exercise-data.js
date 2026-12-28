@@ -1,6 +1,8 @@
 // Ćwiczenie jako dane: fazy, kąty w stawach i aktywność mięśni (% MVIC) w czasie cyklu t ∈ [0, 1].
 // Klucze kątów, podparcie i pin opisuje pose.js.
-import { ANGLE_KEYS, PIN_NAMES, SUPPORT_TYPES, expandAngles } from './pose.js';
+import { ANGLE_KEYS, PIN_NAMES, SUPPORT_TYPES, exerciseAngles, sampleCurve } from './pose.js';
+
+export { sampleCurve };
 
 export const CATEGORIES = ['nogi', 'posladki', 'plecy', 'klatka', 'barki', 'ramiona', 'brzuch', 'cale_cialo', 'mobilnosc'];
 /** Sprzęt: pierwsze siedem typów ma bryły w scenie (props.js), pozostałe są tylko informacją. */
@@ -17,22 +19,6 @@ export function parseExercise(json) {
   };
 }
 
-const smooth = (u) => u * u * (3 - 2 * u);
-
-/** Value of a keyframe list [[t, v], ...] at t (smoothstep between points, clamped at the ends). */
-export function sampleCurve(points, t) {
-  if (!points || !points.length) return 0;
-  if (t <= points[0][0]) return points[0][1];
-  for (let i = 1; i < points.length; i++) {
-    const [t1, v1] = points[i];
-    if (t <= t1) {
-      const [t0, v0] = points[i - 1];
-      return v0 + (v1 - v0) * smooth((t - t0) / (t1 - t0 || 1));
-    }
-  }
-  return points[points.length - 1][1];
-}
-
 /** Values of the curves present in the exercise at t. */
 export function sampleAngles(ex, t) {
   const out = {};
@@ -42,7 +28,7 @@ export function sampleAngles(ex, t) {
 
 /** Full angle set that drives the model (every limb joint per side, see pose.js expandAngles). */
 export function poseAngles(ex, t) {
-  return expandAngles(sampleAngles(ex, t));
+  return exerciseAngles(ex, t);
 }
 
 /** Angles shown in the UI: [{key, value}] for ex.show (default: the limb/trunk curves the exercise defines). */

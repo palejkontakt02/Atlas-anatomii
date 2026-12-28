@@ -47,7 +47,7 @@ function trunkAnchor(rig, at, target) {
     return contactWorld(rig, 'pelvisFront', target).add(a.set(0, 0, 0.03).applyQuaternion(rig.bones.pelvis.getWorldQuaternion(q)));
   }
   const local = at === 'front' ? a.set(0, -0.05, 0.13) : a.set(0, -0.015, -0.075);
-  return target.copy(rig.J.c7).sub(rig.J.l2).add(local).applyMatrix4(rig.bones.thorax.matrixWorld);
+  return target.copy(rig.J.c7).sub(rig.pivot.thorax).add(local).applyMatrix4(rig.bones.thorax.matrixWorld);
 }
 
 /**

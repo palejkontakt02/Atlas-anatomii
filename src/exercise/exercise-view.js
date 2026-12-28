@@ -10,7 +10,7 @@ import { HIDDEN_TISSUES } from '../config.js';
 import { isTap, pickWithTolerance } from '../pick.js';
 import { poseAngles, phaseAt, musclesNow, entryFor } from './exercise-data.js';
 import { createPlayer } from './player.js';
-import { segmentLines, skinWeights, worldVerts } from './rig.js';
+import { fingerLines, segmentLines, skinWeights, worldVerts } from './rig.js';
 import { createRig, createSupport, applyPose, contactWorld } from './pose.js';
 import { createProps } from './props.js';
 import REST from './rig-rest.json';
@@ -154,12 +154,12 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     const built = createRig(REST);
     const J = built.J;
     scene.add(built.root);
-    const lines = segmentLines(J);
+    const lines = segmentLines(J), fingers = fingerLines(J);
     const hipY = (J.hipl.y + J.hipr.y) / 2;
     const skin = (mesh, isBone) => {
       const { id, side } = resolveMeshName(mesh.name);
       const wv = worldVerts(mesh);
-      const { indices, weights } = skinWeights(wv, { name: mesh.name, side, isBone, lines, hipY });
+      const { indices, weights } = skinWeights(wv, { name: mesh.name, side, isBone, lines, fingers, hipY });
       mesh.geometry.setAttribute('skinIndex', new THREE.Uint16BufferAttribute(indices, 4));
       mesh.geometry.setAttribute('skinWeight', new THREE.Float32BufferAttribute(weights, 4));
       mesh.geometry.setAttribute('aDqs', new THREE.Float32BufferAttribute(dqsAttribute(indices, weights), 1));

@@ -3,13 +3,23 @@
 import * as THREE from 'three';
 
 // farm = kość łokciowa (zgięcie łokcia), rad = kość promieniowa (obrót przedramienia), hand = ręka (nadgarstek)
-export const SEGMENTS = ['footl', 'shankl', 'thighl', 'pelvis', 'thorax', 'head', 'uarml', 'farml', 'uarmr', 'farmr', 'thighr', 'shankr', 'footr', 'radl', 'handl', 'radr', 'handr'];
+// spl/spu = dolny i górny odcinek lędźwiowy, neck = szyja C3–C7, girdle = obojczyk z łopatką,
+// f{2..5}{a,b} = paliczek bliższy i paliczki dalsze palców II–V
+export const FINGER_SEGMENTS = ['l', 'r'].flatMap((s) => [2, 3, 4, 5].flatMap((f) => [`f${f}a${s}`, `f${f}b${s}`]));
+export const SEGMENTS = ['footl', 'shankl', 'thighl', 'pelvis', 'thorax', 'head', 'uarml', 'farml', 'uarmr', 'farmr', 'thighr', 'shankr', 'footr', 'radl', 'handl', 'radr', 'handr',
+  'spl', 'spu', 'neck', 'girdlel', 'girdler', ...FINGER_SEGMENTS];
 const IDX = Object.fromEntries(SEGMENTS.map((s, i) => [s, i]));
 
 /** Muscles that attach to the humerus, so their vertices may follow the upper arm. */
 export const SHOULDER_CROSSING = /(pector|latissimus|deltoid|teres_m|subscapularis|supraspinatus|infraspinatus|coracobrach|biceps_brachii|triceps|brachialis|brachioradialis|subacromial|subdeltoid|intertubercular|coracohumeral|glenohumeral|coraco_acromial)/;
 /** Trunk muscles that insert on the humerus: only the part near the insertion follows the arm. */
 export const TRUNK_TO_ARM = /(pector|latissimus|teres_m|subscapularis|supraspinatus|infraspinatus)/;
+/** Mięśnie z łopatki albo obojczyka na ramię: początek idzie za obręczą barkową, nie za klatką. */
+export const SCAPULAR = /(deltoid|supraspinatus|infraspinatus|teres_m|subscapularis|biceps_brachii|coracobrach|triceps)/;
+/** Mięśnie z kręgosłupa na łopatkę: rozpięte między klatką a obręczą barkową. */
+export const TO_SCAPULA = /(trapezius|rhomboid|levator_scapulae)/;
+export const FINGERS = ['second', 'third', 'fourth', 'fifth'];
+const RIB_R = 0.085; // promień walca wpisanego w klatkę piersiową
 const LEG_X = 0.198; // |x| granica nogi (≤ 0,16 m) i przedramienia (≥ 0,20 m) w modelu
 const ARM_MESH_X = 0.19;
 
@@ -21,8 +31,16 @@ const RIGID = [
   [/^humerus__/, 'uarm'],
   [/^ulna__/, 'farm'],
   [/^radius__/, 'rad'],
+  ...[2, 3, 4, 5].flatMap((f, i) => [
+    [new RegExp(`^proximal_phalanx_of_${FINGERS[i]}_finger_of_hand__`), `f${f}a`],
+    [new RegExp(`^(middle|distal)_phalanx_of_${FINGERS[i]}_finger_of_hand__`), `f${f}b`],
+  ]),
+  [/^(clavicle|scapula)__/, 'girdle'],
   [/^(scaphoid_bone|lunate_bone|triquetrum_bone|pisiform_bone|trapezium_bone|trapezoid_bone|capitate_bone|hamate_bone|\w*metacarpal_bone|\w*_finger_of_hand|sesamoid_bones_of_hand)__/, 'hand'],
-  [/^(hip_bone|sacrum|coccyx|vertebra_l[45])/, 'pelvis', true],
+  [/^(hip_bone|sacrum|coccyx)/, 'pelvis', true],
+  [/^vertebra_l[45]/, 'spl', true],
+  [/^vertebra_l[23]/, 'spu', true],
+  [/^vertebra_c[3-7]/, 'neck', true],
   [/^(occipital|parietal|frontal|temporal|sphenoid|ethmoid|nasal_bone|lacrimal|palatine|zygomatic|vomer|maxilla|mandible|inferior_nasal|\w*incisor|\w*canine|\w*premolar|\w*molar|malleus|incus|stapes|atlas_c1|axis_c2|\w*cells_of_ethmoid|sinus_of|arytenoid_cartilage|corniculate_cartilage|cricoid_cartilage|thyroid_cartilage|nasal_septal_cartilage|major_alar_cartilage|lateral_process_of_nasal)/, 'head', true],
 ];
 
@@ -61,10 +79,25 @@ export function findJoints(boneMeshes) {
     const r = verts(`radius__${s}`), rLo = Math.min(...r.map((p) => p.y));
     J[`wrist${s}`] = centroid(r.filter((p) => p.y < rLo + 0.02));
   }
-  J.l2 = centroid(verts('vertebra_l2'));
-  J.l4 = centroid(verts('vertebra_l4'));
-  J.c7 = centroid(verts('vertebra_c7'));
+  for (const s of ['l', 'r']) {
+    // obręcz barkowa: staw mostkowo-obojczykowy, koniec barkowy obojczyka, kąt dolny łopatki
+    const cl = verts(`clavicle__${s}`), ax = cl.map((p) => Math.abs(p.x)), cMin = Math.min(...ax), cMax = Math.max(...ax);
+    J[`sc${s}`] = centroid(cl.filter((p) => Math.abs(p.x) < cMin + 0.015));
+    J[`acromion${s}`] = centroid(cl.filter((p) => Math.abs(p.x) > cMax - 0.015));
+    const sc = verts(`scapula__${s}`), sLo = Math.min(...sc.map((p) => p.y));
+    J[`scapInf${s}`] = centroid(sc.filter((p) => p.y < sLo + 0.015));
+    // palce II–V: staw śródręczno-paliczkowy, międzypaliczkowy bliższy, opuszka
+    FINGERS.forEach((f, i) => {
+      const end = (name, sign) => { const v = verts(`${name}_phalanx_of_${f}_finger_of_hand__${s}`), e = sign * Math.max(...v.map((p) => sign * p.y)); return centroid(v.filter((p) => Math.abs(p.y - e) < 0.004)); };
+      J[`mcp${i + 2}${s}`] = end('proximal', 1);
+      J[`pip${i + 2}${s}`] = end('middle', 1);
+      J[`tip${i + 2}${s}`] = end('distal', -1);
+    });
+  }
+  for (const k of ['l1', 'l2', 'l3', 'l4', 'l5', 'c3', 'c7']) J[k] = centroid(verts(`vertebra_${k}`));
   J.c1 = centroid(verts('atlas_c1'));
+  const sac = verts('sacrum'), sHi = Math.max(...sac.map((p) => p.y));
+  J.s1 = centroid(sac.filter((p) => p.y > sHi - 0.015));
   return J;
 }
 
@@ -74,7 +107,10 @@ export function segmentLines(J) {
   const toe = (a) => a.clone().add(new THREE.Vector3(0, 0, 0.14)).setY(0.02);
   const hand = (s) => J[`wrist${s}`].clone().add(J[`wrist${s}`].clone().sub(J[`elbow${s}`]).multiplyScalar(0.7));
   return {
-    pelvis: [hipMid, J.l4], thorax: [J.l2, J.c7], head: [J.c1, J.c1.clone().add(new THREE.Vector3(0, 0.16, 0.02))],
+    pelvis: [hipMid, J.s1], spl: [J.l5, J.l4], spu: [J.l3, J.l2], thorax: [J.l1, J.c7], neck: [J.c7, J.c3],
+    head: [J.c1, J.c1.clone().add(new THREE.Vector3(0, 0.16, 0.02))],
+    ribs: [new THREE.Vector3(0, J.l1.y + 0.05, J.l1.z + 0.075), new THREE.Vector3(0, J.c7.y - 0.09, J.c7.z + 0.055)],
+    girdlel: [J.scl, J.acromionl, J.scapInfl], girdler: [J.scr, J.acromionr, J.scapInfr],
     thighl: [J.hipl, J.kneel], shankl: [J.kneel, J.anklel], footl: [J.anklel, toe(J.anklel)],
     thighr: [J.hipr, J.kneer], shankr: [J.kneer, J.ankler], footr: [J.ankler, toe(J.ankler)],
     uarml: [J.shoulderl, J.elbowl], farml: [J.elbowl, J.wristl], uarmr: [J.shoulderr, J.elbowr], farmr: [J.elbowr, J.wristr],
@@ -82,8 +118,19 @@ export function segmentLines(J) {
   };
 }
 
+/** Linie palców II–V w spoczynku: {'2l': [MCP, PIP, opuszka], ...}. */
+export function fingerLines(J) {
+  const out = {};
+  for (const s of ['l', 'r']) for (const f of [2, 3, 4, 5]) out[`${f}${s}`] = [J[`mcp${f}${s}`], J[`pip${f}${s}`], J[`tip${f}${s}`]];
+  return out;
+}
+
 const line3 = new THREE.Line3(), tmp = new THREE.Vector3();
-const dist = (v, [a, b]) => { line3.set(a, b); line3.closestPointToPoint(v, true, tmp); return tmp.distanceTo(v); };
+const dist = (v, pts) => { // odległość od łamanej
+  let d = Infinity;
+  for (let i = 0; i + 1 < pts.length; i++) { line3.set(pts[i], pts[i + 1]); line3.closestPointToPoint(v, true, tmp); d = Math.min(d, tmp.distanceTo(v)); }
+  return d;
+};
 
 /**
  * Skin indices/weights (4 per vertex, indices into SEGMENTS) for one mesh in rest pose.
@@ -99,6 +146,7 @@ export function skinWeights(vertices, ctx) {
   const reachesThigh = Math.min(...vertices.map((p) => p.y)) < ctx.hipY - 0.06;
   const armMesh = Math.abs(centroid(vertices.map((p) => p.clone())).x) > ARM_MESH_X;
   const crossesShoulder = SHOULDER_CROSSING.test(ctx.name);
+  const scapular = SCAPULAR.test(ctx.name), toScapula = TO_SCAPULA.test(ctx.name);
   // Mięsień z tułowia na kość ramienną (najszerszy grzbietu, piersiowy, stożek rotatorów): za ramieniem idzie
   // tylko okolica przyczepu, reszta zostaje na klatce i mięsień rozciąga się między nimi.
   let insertion = null, reach = 0;
@@ -117,10 +165,17 @@ export function skinWeights(vertices, ctx) {
     const s = ctx.side || (v.x >= 0 ? 'l' : 'r');
     const legOk = !armMesh && reachesThigh && Math.abs(v.x) < LEG_X;
     const armOk = armMesh || crossesShoulder;
-    const cand = ['pelvis', 'thorax', 'head', `thigh${s}`, `shank${s}`, `foot${s}`, `uarm${s}`, `farm${s}`, `hand${s}`]
-      .filter((k) => (/^(thigh|shank|foot)/.test(k) ? legOk : /arm|hand/.test(k) ? armOk : true))
+    const cand = ['pelvis', 'spl', 'spu', 'thorax', 'neck', 'head', `girdle${s}`, `thigh${s}`, `shank${s}`, `foot${s}`, `uarm${s}`, `farm${s}`, `hand${s}`]
+      .filter((k) => (/^(thigh|shank|foot)/.test(k) ? legOk : /arm|hand/.test(k) ? armOk : /^girdle/.test(k) ? scapular || toScapula
+        : scapular ? false : armMesh ? k === 'thorax' : true))
       .map((k) => {
-        let w = 1 / (dist(v, ctx.lines[k]) + 0.006) ** 4;
+        let d = dist(v, ctx.lines[k]);
+        if (k === 'thorax') {
+          // klatka to nie sama oś kręgosłupa: tkanki leżące na żebrach idą sztywno za klatką; mięśnie z kręgosłupa
+          // na łopatkę trzymają się klatki przy linii środkowej ciała
+          d = toScapula ? Math.abs(v.x) : Math.min(d, Math.max(dist(v, ctx.lines.ribs) - RIB_R, 0));
+        }
+        let w = 1 / (d + (toScapula && k !== 'thorax' ? 0.05 : 0.006)) ** 4;
         if (insertion && /arm|hand/.test(k)) {
           const u = Math.min(v.distanceTo(insertion) / reach, 1);
           w *= (1 - u * u * (3 - 2 * u)) ** 2;
@@ -129,7 +184,22 @@ export function skinWeights(vertices, ctx) {
       })
       .sort((a, b) => b.w - a.w)
       .slice(0, 3);
-    const tot = cand.reduce((a, c) => a + c.w, 0);
+    // palce: tkanki za stawem śródręczno-paliczkowym idą za najbliższym palcem
+    const ha = cand.find((c) => c.k === `hand${s}`);
+    if (ha && ctx.fingers) {
+      let bf = 0, bd = 0.02, bu = 0;
+      for (const f of [2, 3, 4, 5]) {
+        const [m, p, t] = ctx.fingers[`${f}${s}`];
+        const d = dist(v, [m, p, t]);
+        if (d < bd) { line3.set(m, p); bd = d; bf = f; bu = line3.closestPointToPointParameter(v, false); }
+      }
+      if (bf && bu > 0) {
+        // za stawem śródręczno-paliczkowym tkanka należy już tylko do ręki i palca
+        const tb = THREE.MathUtils.smoothstep(bu, 0.8, 1.2), th = 1 - THREE.MathUtils.smoothstep(bu, 0, 0.3);
+        cand.length = 0;
+        cand.push({ k: `hand${s}`, w: th }, { k: `f${bf}a${s}`, w: (1 - th) * (1 - tb) }, { k: `f${bf}b${s}`, w: (1 - th) * tb });
+      }
+    }
     // obrót przedramienia narasta od łokcia do nadgarstka: część wagi przedramienia przechodzi na kość promieniową
     const fa = cand.find((c) => c.k === `farm${s}`);
     if (fa) {
@@ -140,7 +210,8 @@ export function skinWeights(vertices, ctx) {
       cand.push({ k: `rad${s}`, w: fa.w * tw });
       fa.w *= 1 - tw;
     }
-    cand.forEach((c, j) => { indices[i * 4 + j] = IDX[c.k]; weights[i * 4 + j] = c.w / tot; });
+    const tot2 = cand.reduce((a, c) => a + c.w, 0) || 1;
+    cand.slice(0, 4).forEach((c, j) => { indices[i * 4 + j] = IDX[c.k]; weights[i * 4 + j] = c.w / tot2; });
   });
   return { indices, weights };
 }

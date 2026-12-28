@@ -13,15 +13,20 @@
 //   shoulder    zgięcie barku (ramię w przód i w górę), shoulderAbd odwiedzenie (przy zgięciu 90°
 //               działa jak odwiedzenie poziome), shoulderRot rotacja zewnętrzna
 //   elbow       zgięcie łokcia
+//   scapElev    uniesienie barku (wzruszenie), scapProtr wysunięcie barku w przód (ujemne = ściągnięcie łopatki);
+//               dodają się do ruchu obręczy, który silnik sam wylicza z uniesienia ramienia
+//   grip        zaciśnięcie palców: 0 = dłoń jak w spoczynku, 1 = pięść; bez klucza silnik dobiera chwyt do sprzętu
 //   pronation   obrót przedramienia: 0 = dłoń w przód (pozycja anatomiczna, podchwyt), 90 = chwyt neutralny
 //               (kciuk w przód), 170 = nachwyt. wrist: zgięcie dłoniowe nadgarstka (ujemne = wyprost)
 // Klucze stawów kończyn bez końcówki dotyczą obu stron; z _l / _r jednej strony (ma pierwszeństwo).
 import * as THREE from 'three';
 import { SEGMENTS } from './rig.js';
 
+const smooth = (u) => u * u * (3 - 2 * u);
+
 export const ROOT_KEYS = ['rootPitch', 'rootRoll', 'rootYaw', 'rootLift'];
 export const TRUNK_KEYS = ['lumbar', 'lumbarSide', 'lumbarRot', 'neck', 'neckSide', 'neckRot'];
-export const LIMB_KEYS = ['hip', 'hipAbd', 'hipRot', 'knee', 'ankle', 'shoulder', 'shoulderAbd', 'shoulderRot', 'elbow', 'pronation', 'wrist'];
+export const LIMB_KEYS = ['hip', 'hipAbd', 'hipRot', 'knee', 'ankle', 'shoulder', 'shoulderAbd', 'shoulderRot', 'elbow', 'pronation', 'wrist', 'scapElev', 'scapProtr', 'grip'];
 export const SIDES = ['l', 'r'];
 /** Wszystkie poprawne klucze kątów w danych ćwiczenia (wersja 2). */
 export const ANGLE_KEYS = [...ROOT_KEYS, ...TRUNK_KEYS, 'trunk', ...LIMB_KEYS, ...LIMB_KEYS.flatMap((k) => SIDES.map((s) => `${k}_${s}`))];
@@ -43,17 +48,22 @@ function setXZY(q, x, z, y) {
 export function createRig(rest) {
   const J = Object.fromEntries(Object.entries(rest.joints).map(([k, a]) => [k, V(a)]));
   const hipMid = J.hipl.clone().add(J.hipr).multiplyScalar(0.5);
+  const mid = (a, b) => a.clone().add(b).multiplyScalar(0.5);
   const pivot = {
-    pelvis: hipMid, thorax: J.l2, head: J.c1,
+    pelvis: hipMid, spl: mid(J.s1, J.l5), spu: mid(J.l4, J.l3), thorax: mid(J.l2, J.l1), neck: mid(J.c7, J.c7.clone().lerp(J.c3, -0.25)), head: mid(J.c3, J.c1),
+    girdlel: J.scl, girdler: J.scr,
     thighl: J.hipl, shankl: J.kneel, footl: J.anklel, thighr: J.hipr, shankr: J.kneer, footr: J.ankler,
     uarml: J.shoulderl, farml: J.elbowl, uarmr: J.shoulderr, farmr: J.elbowr,
     radl: J.elbowl, handl: J.wristl, radr: J.elbowr, handr: J.wristr,
   };
+  for (const s of SIDES) for (const f of [2, 3, 4, 5]) { pivot[`f${f}a${s}`] = J[`mcp${f}${s}`]; pivot[`f${f}b${s}`] = J[`pip${f}${s}`]; }
   const parent = {
-    thorax: 'pelvis', head: 'thorax', uarml: 'thorax', farml: 'uarml', uarmr: 'thorax', farmr: 'uarmr',
+    spl: 'pelvis', spu: 'spl', thorax: 'spu', neck: 'thorax', head: 'neck', girdlel: 'thorax', girdler: 'thorax',
+    uarml: 'girdlel', farml: 'uarml', uarmr: 'girdler', farmr: 'uarmr',
     radl: 'farml', handl: 'radl', radr: 'farmr', handr: 'radr',
     thighl: 'pelvis', shankl: 'thighl', footl: 'shankl', thighr: 'pelvis', shankr: 'thighr', footr: 'shankr',
   };
+  for (const s of SIDES) for (const f of [2, 3, 4, 5]) { parent[`f${f}a${s}`] = `hand${s}`; parent[`f${f}b${s}`] = `f${f}a${s}`; }
   const bones = {};
   for (const s of SEGMENTS) { bones[s] = new THREE.Bone(); bones[s].name = s; }
   for (const s of SEGMENTS) {
@@ -68,7 +78,69 @@ export function createRig(rest) {
   for (const [name, c] of Object.entries(rest.contacts)) contacts[name] = { bone: c.bone, local: V(c.p).sub(pivot[c.bone]) };
   // oś obrotu przedramienia: od łokcia do nadgarstka
   const twist = { l: J.wristl.clone().sub(J.elbowl).normalize(), r: J.wristr.clone().sub(J.elbowr).normalize() };
-  return { twist, bones, root, skeleton: new THREE.Skeleton(SEGMENTS.map((s) => bones[s])), contacts, restRoot: hipMid.clone(), J };
+  // oś zginania palców: wzdłuż stawów śródręczno-paliczkowych, zwrócona w lewo (+X)
+  const fingerAxis = {}, armDir = {};
+  for (const s of SIDES) {
+    fingerAxis[s] = J[`mcp2${s}`].clone().sub(J[`mcp5${s}`]).normalize();
+    if (fingerAxis[s].x < 0) fingerAxis[s].negate();
+    armDir[s] = J[`elbow${s}`].clone().sub(J[`shoulder${s}`]).normalize();
+  }
+  // noga do przypinania stopy: wektory udo i podudzie w spoczynku, wysokość stawu skokowego nad podeszwą
+  const leg = {};
+  for (const s of SIDES) {
+    const hb = V(rest.contacts[`ball${s}`].p).sub(V(rest.contacts[`heel${s}`].p));
+    leg[s] = { yaw0: Math.atan2(hb.x, hb.z), a: J[`knee${s}`].clone().sub(J[`hip${s}`]), b: J[`ankle${s}`].clone().sub(J[`knee${s}`]), ankleH: J[`ankle${s}`].y - rest.contacts[`heel${s}`].p[1] };
+  }
+  return { twist, fingerAxis, armDir, leg, pivot, bones, root, skeleton: new THREE.Skeleton(SEGMENTS.map((s) => bones[s])), contacts, restRoot: hipMid.clone(), J };
+}
+
+/**
+ * Wartość listy klatek [[t, v], ...] w chwili t: krzywa sześcienna przez wszystkie punkty, bez przestrzeleń
+ * (monotoniczna między klatkami) i bez zatrzymywania ruchu na każdej klatce; na końcach ruch wygasa.
+ */
+export function sampleCurve(points, t) {
+  const n = points ? points.length : 0;
+  if (!n) return 0;
+  if (t <= points[0][0]) return points[0][1];
+  if (t >= points[n - 1][0]) return points[n - 1][1];
+  let i = 1;
+  while (points[i][0] < t) i++;
+  const slope = (j) => { const h = points[j + 1][0] - points[j][0]; return h > 0 ? (points[j + 1][1] - points[j][1]) / h : 0; };
+  const tangent = (j) => {
+    if (j === 0 || j === n - 1) return 0;
+    const d0 = slope(j - 1), d1 = slope(j);
+    if (d0 * d1 <= 0) return 0;
+    const h0 = points[j][0] - points[j - 1][0], h1 = points[j + 1][0] - points[j][0];
+    return (3 * (h0 + h1)) / ((2 * h1 + h0) / d0 + (h1 + 2 * h0) / d1);
+  };
+  const [t0, v0] = points[i - 1], [t1, v1] = points[i], h = t1 - t0;
+  if (h <= 0) return v1;
+  const u = (t - t0) / h, u2 = u * u, u3 = u2 * u;
+  return (2 * u3 - 3 * u2 + 1) * v0 + (u3 - 2 * u2 + u) * h * tangent(i - 1) + (-2 * u3 + 3 * u2) * v1 + (u3 - u2) * h * tangent(i);
+}
+
+const HELD = ['barbell', 'bar', 'dumbbells', 'kettlebell'];
+const gripCache = new WeakMap();
+/** Chwyt, gdy dane go nie podają: zaciśnięta dłoń na sprzęcie i na drążku, poza tym dłoń jak w spoczynku. */
+export function autoGrip(ex) {
+  if (gripCache.has(ex)) return gripCache.get(ex);
+  const g = { l: 0, r: 0 };
+  for (const e of ex.equipment || []) {
+    if (!HELD.includes(e.type) || (e.at && e.at !== 'hands')) continue;
+    for (const s of e.side ? [e.side] : SIDES) g[s] = 0.92;
+  }
+  if (ex.support && ex.support.type === 'hang') g.l = g.r = 0.92;
+  gripCache.set(ex, g);
+  return g;
+}
+
+/** Pełny zestaw kątów ćwiczenia w chwili t (wszystkie krzywe, skróty i domyślny chwyt). */
+export function exerciseAngles(ex, t) {
+  const raw = {};
+  for (const k of Object.keys(ex.angles)) raw[k] = sampleCurve(ex.angles[k], t);
+  const A = expandAngles(raw), g = autoGrip(ex);
+  for (const s of SIDES) if (raw[`grip_${s}`] === undefined && raw.grip === undefined) A[`grip_${s}`] = g[s];
+  return A;
 }
 
 /**
@@ -91,7 +163,8 @@ export function expandAngles(a) {
   return out;
 }
 
-const _v = new THREE.Vector3();
+const _v = new THREE.Vector3(), _qa = new THREE.Quaternion(), _qb = new THREE.Quaternion();
+const SPINE_SHARE = [['spl', 0.3], ['spu', 0.35], ['thorax', 0.35]];
 
 /** Obroty kości z pełnego zestawu kątów (bez ustawiania pozycji korzenia). */
 export function setRotations(rig, A) {
@@ -99,17 +172,29 @@ export function setRotations(rig, A) {
   // korzeń: obrót w lewo, pochylenie w przód, przechylenie na lewy bok
   qy.setFromAxisAngle(Y, rad(A.rootYaw)); qx.setFromAxisAngle(X, rad(A.rootPitch)); qz.setFromAxisAngle(Z, rad(-A.rootRoll));
   b.pelvis.quaternion.copy(qy).multiply(qx).multiply(qz);
-  setXZY(b.thorax.quaternion, rad(A.lumbar), rad(-A.lumbarSide), rad(A.lumbarRot));
-  setXZY(b.head.quaternion, rad(A.neck), rad(-A.neckSide), rad(A.neckRot));
+  // zgięcie tułowia rozkłada się na trzy poziomy odcinka lędźwiowego, szyi na dwa: łuk zamiast załamania
+  for (const [seg, k] of SPINE_SHARE) setXZY(b[seg].quaternion, rad(A.lumbar * k), rad(-A.lumbarSide * k), rad(A.lumbarRot * k));
+  for (const seg of ['neck', 'head']) setXZY(b[seg].quaternion, rad(A.neck * 0.5), rad(-A.neckSide * 0.5), rad(A.neckRot * 0.5));
   for (const s of SIDES) {
     const m = s === 'l' ? 1 : -1; // lustrzane odbicie odwiedzenia i rotacji
     setXZY(b[`thigh${s}`].quaternion, rad(-A[`hip_${s}`]), rad(m * A[`hipAbd_${s}`]), rad(m * A[`hipRot_${s}`]));
     b[`shank${s}`].quaternion.setFromAxisAngle(X, rad(A[`knee_${s}`]));
     b[`foot${s}`].quaternion.setFromAxisAngle(X, rad(-A[`ankle_${s}`]));
-    setXZY(b[`uarm${s}`].quaternion, rad(-A[`shoulder_${s}`]), rad(m * A[`shoulderAbd_${s}`]), rad(m * A[`shoulderRot_${s}`]));
+    // ramię względem klatki jak w danych; obręcz barkowa idzie za nim (rytm łopatkowo-ramienny) i przenosi staw
+    const qT = setXZY(_qa, rad(-A[`shoulder_${s}`]), rad(m * A[`shoulderAbd_${s}`]), rad(m * A[`shoulderRot_${s}`]));
+    _v.copy(rig.armDir[s]).applyQuaternion(qT);
+    const up = Math.acos(THREE.MathUtils.clamp(-_v.y, -1, 1)); // 0 = ramię w dół, π = nad głową
+    const elev = THREE.MathUtils.clamp(26 * smooth(THREE.MathUtils.clamp((up - 0.5) / 2.1, 0, 1)) + A[`scapElev_${s}`], -10, 42);
+    const protr = THREE.MathUtils.clamp(14 * _v.z * Math.sin(up) + A[`scapProtr_${s}`], -25, 30);
+    qz.setFromAxisAngle(Z, rad(m * elev)); qy.setFromAxisAngle(Y, rad(-m * protr));
+    b[`girdle${s}`].quaternion.copy(qz).multiply(qy);
+    b[`uarm${s}`].quaternion.copy(b[`girdle${s}`].quaternion).invert().multiply(qT);
     b[`farm${s}`].quaternion.setFromAxisAngle(X, rad(-A[`elbow_${s}`]));
     b[`rad${s}`].quaternion.setFromAxisAngle(rig.twist[s], rad(m * Math.min(Math.max(A[`pronation_${s}`], -10), 175)));
     b[`hand${s}`].quaternion.setFromAxisAngle(X, rad(-A[`wrist_${s}`]));
+    const g = THREE.MathUtils.clamp(A[`grip_${s}`], 0, 1);
+    _qa.setFromAxisAngle(rig.fingerAxis[s], rad(-72 * g)); _qb.setFromAxisAngle(rig.fingerAxis[s], rad(-88 * g));
+    for (const f of [2, 3, 4, 5]) { b[`f${f}a${s}`].quaternion.copy(_qa); b[`f${f}b${s}`].quaternion.copy(_qb); }
   }
 }
 
@@ -160,7 +245,7 @@ export function createSupport(exercise) {
   const ground = {};
   for (const pl of platforms) { pl.points = pointsOf(pl.points); for (const n of pl.points) ground[n] = pl.height; }
   const level = (exercise.level || []).map((l) => ({ range: 45, offset: 0, ...l }));
-  return { support, platforms, ground, pin: exercise.pin || (support.type === 'hang' ? 'hands' : 'feet'), pinXZ: null, level };
+  return { support, platforms, ground, pin: exercise.pin || (support.type === 'hang' ? 'hands' : 'feet'), pinXZ: null, level, exercise: exercise.angles ? exercise : null, plant: undefined };
 }
 
 /** Wysokość punktu albo średnia wysokość grupy punktów. */
@@ -206,13 +291,113 @@ function solveLevel(rig, A, l) {
   }
 }
 
-const _p = new THREE.Vector3();
+const _p = new THREE.Vector3(), _h = new THREE.Vector3(), _t = new THREE.Vector3(), _d = new THREE.Vector3();
+const _qw = new THREE.Quaternion(), _qp = new THREE.Quaternion();
+const footYaw = (rig, s) => {
+  const h = contactWorld(rig, `heel${s}`, _h), b = contactWorld(rig, `ball${s}`, _t);
+  return Math.atan2(b.x - h.x, b.z - h.z);
+};
+
+/**
+ * Stopy, które przez cały cykl leżą płasko na podłożu i nie robią kroku, są „przypięte”: zostają dokładnie
+ * tam, gdzie stały na początku ruchu, a kolano i biodro dopasowują się do nich (patrz plantFeet).
+ * Bez tego przy szerokim rozstawie stopy ślizgały się po podłodze i stawały na krawędzi.
+ */
+function detectPlant(rig, state) {
+  state.plant = {};
+  const ex = state.exercise;
+  if (!ex || state.support.type === 'hang' || ex.plant === false) return;
+  const st = { ...state, pinXZ: null, plant: {} };
+  const rec = { l: [], r: [] }, N = 16;
+  const run = () => {
+    for (const s of SIDES) rec[s].length = 0;
+    for (let i = 0; i <= N; i++) {
+      applyPose(rig, exerciseAngles(ex, i / N), st);
+      for (const s of SIDES) {
+        // stopa stoi: pięta i śródstopie na tym samym poziomie, tuż nad podłożem (przechył na krawędź jest dozwolony,
+        // przypięcie go usuwa; wspięcie na palce i krok nie są)
+        const hy = contactWorld(rig, `heel${s}`, _h).y - (st.ground[`heel${s}`] || 0), by = contactWorld(rig, `ball${s}`, _t).y - (st.ground[`ball${s}`] || 0);
+        const lift = Math.abs(hy - by) < 0.04 ? Math.min(hy, by) : 1;
+        const up = _d.set(0, 1, 0).applyQuaternion(rig.bones[`foot${s}`].getWorldQuaternion(_qw)).y; // podeszwa w dół
+        rec[s].push({ lift: up > 0.6 ? lift : 1, p: rig.bones[`foot${s}`].getWorldPosition(new THREE.Vector3()), yaw: footYaw(rig, s) });
+      }
+    }
+  };
+  const flat = (s) => rec[s].every((r) => r.lift < 0.05 && Math.hypot(r.p.x - rec[s][0].p.x, r.p.z - rec[s][0].p.z) < 0.3);
+  run();
+  let sides = SIDES.filter(flat);
+  // jedna stopa stoi, druga pracuje: nieruchoma w poziomie ma być ta, która stoi
+  if (sides.length === 1 && st.pin === 'feet') { st.pin = state.pin = `foot${sides[0]}`; st.pinXZ = null; run(); sides = SIDES.filter(flat); }
+  state.pinXZ = st.pinXZ;
+  for (const s of sides) {
+    const r = rec[s][0];
+    state.plant[s] = { x: r.p.x, z: r.p.z, y: (st.ground[`heel${s}`] || 0) + rig.leg[s].ankleH, yaw: r.yaw - rig.leg[s].yaw0 };
+  }
+}
+
+/** Odległość biodro–staw skokowy przy zgięciu kolana k (stopnie). */
+function legReach(leg, k) {
+  qx.setFromAxisAngle(X, rad(k));
+  return _d.copy(leg.b).applyQuaternion(qx).add(leg.a).length();
+}
+
+/** Ustawia nogę tak, żeby staw skokowy był w punkcie T, a stopa miała obrót footQ (w świecie). Kierunek kolana zostaje z pozy. */
+function solveLeg(rig, s, T, footQ) {
+  const b = rig.bones, leg = rig.leg[s], thigh = b[`thigh${s}`], shank = b[`shank${s}`], foot = b[`foot${s}`];
+  const H = thigh.getWorldPosition(_h), d = T.distanceTo(H);
+  let lo = 0, hi = 165;
+  if (legReach(leg, lo) <= d) hi = lo; else if (legReach(leg, hi) >= d) lo = hi;
+  for (let i = 0; i < 20 && hi - lo > 0.02; i++) { const m = (lo + hi) / 2; if (legReach(leg, m) > d) lo = m; else hi = m; }
+  shank.quaternion.setFromAxisAngle(X, rad((lo + hi) / 2));
+  thigh.updateMatrixWorld(true);
+  foot.getWorldPosition(_d).sub(H).normalize();
+  _qw.setFromUnitVectors(_d, _p.copy(T).sub(H).normalize()).multiply(thigh.getWorldQuaternion(_qa));
+  thigh.quaternion.copy(b.pelvis.getWorldQuaternion(_qp).invert()).multiply(_qw);
+  thigh.updateMatrixWorld(true);
+  foot.quaternion.copy(shank.getWorldQuaternion(_qp).invert()).multiply(footQ);
+  thigh.updateMatrixWorld(true);
+}
+
+const _keep = { l: { p: new THREE.Vector3(), q: new THREE.Quaternion(), on: false }, r: { p: new THREE.Vector3(), q: new THREE.Quaternion(), on: false } };
+const _fq = new THREE.Quaternion(), _T = new THREE.Vector3();
+
+function plantFeet(rig, state) {
+  const sides = SIDES.filter((s) => state.plant[s]);
+  if (!sides.length) return;
+  const root = rig.root, b = rig.bones;
+  // stopa, która nie jest przypięta, ale w tej klatce stoi na podłożu, zostaje na nim, gdy biodra się obniżą
+  for (const s of SIDES) {
+    const k = _keep[s];
+    k.on = !state.plant[s] && Math.min(...['heel', 'ball', 'toe'].map((n) => contactWorld(rig, `${n}${s}`, _d).y - (state.ground[`${n}${s}`] || 0))) < 0.012;
+    if (k.on) { b[`foot${s}`].getWorldPosition(k.p); b[`foot${s}`].getWorldQuaternion(k.q); }
+  }
+  // biodra tak nisko, żeby wyprostowana noga sięgała przypiętej stopy
+  let drop = 0;
+  for (const s of sides) {
+    const P = state.plant[s], H = b[`thigh${s}`].getWorldPosition(_h), max = legReach(rig.leg[s], 0) - 0.002;
+    const hd = Math.hypot(P.x - H.x, P.z - H.z);
+    if (hd < max) drop = Math.max(drop, H.y - P.y - Math.sqrt(max * max - hd * hd));
+  }
+  if (drop > 0) {
+    // ciało oparte jeszcze o coś poza stopami (ławka, dłonie, kolana) nie może opaść: noga sięga tylko tak daleko, jak może
+    for (const n of Object.keys(rig.contacts)) {
+      if (!/^(heel|ball|toe)/.test(n) && contactWorld(rig, n, _d).y - (state.ground[n] || 0) < 0.01) { drop = 0; break; }
+    }
+  }
+  if (drop > 0) { root.position.y -= drop; root.updateMatrixWorld(true); }
+  for (const s of sides) {
+    const P = state.plant[s];
+    solveLeg(rig, s, _T.set(P.x, P.y, P.z), _fq.setFromAxisAngle(Y, P.yaw));
+  }
+  if (drop > 0) for (const s of SIDES) if (_keep[s].on) solveLeg(rig, s, _keep[s].p, _keep[s].q);
+}
 
 /**
  * Ustawia pozę: obroty z kątów, potem pozycję korzenia z podparcia i pinu.
  * state z createSupport (zapamiętuje poziome położenie pinu z pierwszego wywołania).
  */
 export function applyPose(rig, angles, state) {
+  if (state.plant === undefined) detectPlant(rig, state);
   const A = angles.rootPitch !== undefined && angles.hip_l !== undefined ? angles : expandAngles(angles);
   const root = rig.root;
   root.position.copy(rig.restRoot);
@@ -234,6 +419,7 @@ export function applyPose(rig, angles, state) {
   root.position.z += state.pinXZ.z - _p.z;
   root.position.y += dy + (A.rootLift || 0);
   root.updateMatrixWorld(true);
+  plantFeet(rig, state);
   return A;
 }
 
