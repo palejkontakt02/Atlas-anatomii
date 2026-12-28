@@ -249,6 +249,7 @@ export function createExerciseUI({ exercise: firstExercise, structures, handlers
     $('ex-title').textContent = exercise.name[L()];
     $('ex-summary').textContent = exercise.summary ? exercise.summary[L()] : '';
     $('ex-pick').setAttribute('aria-label', `${t().pickExercise}: ${exercise.name[L()]}`);
+    $('ex-pick-label').textContent = index.length ? `${t().pickExercise} · ${index.length}` : t().pickExercise;
     search.placeholder = t().searchExercise;
     search.setAttribute('aria-label', t().searchExercise);
     $('ex-browser-close').setAttribute('aria-label', t().close);
@@ -266,5 +267,5 @@ export function createExerciseUI({ exercise: firstExercise, structures, handlers
   }
 
   setExercise(exercise);
-  return { render, showCard, hideCard, setLang, setReady, setExercise, setIndex(list) { index = list; if (!browser.hidden) renderBrowser(); } };
+  return { render, showCard, hideCard, setLang, setReady, setExercise, setIndex(list) { index = list; setLang(lang); } };
 }

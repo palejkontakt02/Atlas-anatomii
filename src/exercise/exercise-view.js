@@ -72,6 +72,8 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     if (!w || !h) return;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
+    // na wąskim ekranie panele zasłaniają dół: przesuń obraz, żeby model był w wolnej, górnej części
+    if (w < 700 && w < h) camera.setViewOffset(w, h, 0, Math.round(h * 0.2), w, h); else camera.clearViewOffset();
     camera.updateProjectionMatrix();
     markDirty();
   }
@@ -121,7 +123,7 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     const cam = exercise.camera || {};
     controls.target.copy(cam.target ? camFrom.fromArray(cam.target) : c);
     // domyślnie widok z przodu z boku, lekko z góry; przy leżeniu trochę wyżej
-    const dir = cam.position ? camFrom.fromArray(cam.position).sub(controls.target) : camFrom.set(0.62, size.y < 0.8 ? 0.42 : 0.16, 0.68).normalize().multiplyScalar(r * 2.0 * Math.max(1, 0.85 / camera.aspect));
+    const dir = cam.position ? camFrom.fromArray(cam.position).sub(controls.target) : camFrom.set(0.62, size.y < 0.8 ? 0.42 : 0.16, 0.68).normalize().multiplyScalar(r * 2.0 * Math.max(1, 0.85 / camera.aspect) * (camera.view ? Math.min(1.8, Math.max(1, size.y / 0.8)) : 1)); // telefon: wysoka poza musi zmieścić się nad panelem
     camera.position.copy(controls.target).add(dir);
     controls.update();
   }
