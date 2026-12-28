@@ -153,8 +153,9 @@ Zwykle 6–12 wpisów na ćwiczenie: mięśnie główne, pomocnicze i stabilizat
 - **Krzywe.** Między klatkami prowadzi gładką krzywą bez przestrzeleń; ruch nie staje na każdej klatce. Zatrzymanie
   wymaga dwóch klatek o tej samej wartości.
 - **Kręgosłup.** `lumbar*` rozkłada na trzy poziomy odcinka lędźwiowego, `neck*` na dwa poziomy szyi.
-- **Obręcz barkowa.** Obojczyk z łopatką unosi się, gdy ramię idzie w górę (do ok. 26° nad głową), wysuwa przy sięganiu
-  w przód i cofa przy ramieniu za tułowiem. Kąty `shoulder*` nadal opisują ramię względem klatki piersiowej.
+- **Obręcz barkowa.** Obojczyk i łopatka to osobne segmenty. Gdy ramię idzie w górę, obojczyk unosi się (do 12°)
+  i cofa, a łopatka obraca się w górę (do 22°); przy sięganiu w przód bark się wysuwa. Proporcje pochodzą z pomiarów
+  (Ludewig 2009, McClure 2001), opis w `docs/zrodla-naukowe.md`. Kąty `shoulder*` nadal opisują ramię względem klatki piersiowej.
 - **Stopy.** Stopa, która przez cały cykl stoi na podłożu (pięta i śródstopie na jednym poziomie, bez kroku ponad 30 cm),
   jest przypięta do miejsca z t = 0 i leży płasko; kolano i biodro tej nogi dopasowują się do niej. Gdy stoi tylko jedna
   stopa, a `pin` to `feet`, nieruchoma zostaje stojąca stopa. `"plant": false` w ćwiczeniu wyłącza przypinanie.
@@ -163,6 +164,6 @@ Zwykle 6–12 wpisów na ćwiczenie: mięśnie główne, pomocnicze i stabilizat
 ## Ograniczenia silnika
 
 Żebra i odcinek piersiowy są jedną sztywną bryłą (brak zaokrąglenia pleców w odcinku piersiowym), kciuk i palce stóp
-są sztywne, łopatka nie obraca się niezależnie od obojczyka. Mięśnie są rozciągane między kośćmi, a nie symulowane:
+są sztywne, łopatka obraca się w górę mniej niż w pomiarach (ok. 34° zamiast 37–50°). Mięśnie są rozciągane między kośćmi, a nie symulowane:
 przy skrajnych zakresach mogą się nienaturalnie rozpłaszczać. Ćwiczenie, którego nie da się pokazać uczciwie, lepiej
 pominąć i zgłosić.

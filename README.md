@@ -23,6 +23,10 @@ Wszystkie nazwy są w jednym pliku: [`data/structures.csv`](data/structures.csv)
 
 Polskie nazwy są robocze. Łacina pochodzi z `TA2.csv` projektu Z-Anatomy i miejscami ma literówki, więc też wymaga sprawdzenia.
 
+## Sterowanie widokiem
+
+Mysz: lewy przycisk obraca, prawy albo środkowy (albo Shift + lewy) przesuwa, kółko przybliża w miejsce kursora, dwuklik ustawia środek obrotu na klikniętej strukturze. Klawiatura: strzałki obracają, Shift + strzałki przesuwają, `+` i `−` przybliżają, `0` wraca do widoku wyjściowego. Dotyk: jeden palec obraca, dwa palce przesuwają i przybliżają, dwa stuknięcia ustawiają środek obrotu. Ściąga jest pod przyciskiem ze znakiem zapytania w nagłówku. Kod: `src/camera-controls.js`.
+
 ## Atlas ćwiczeń
 
 Zakładka **Ćwiczenia** (adres `#cwiczenia`) pokazuje ćwiczenie w ruchu na modelu z atlasu. Mięśnie świecą według aktywności z badań (% MVIC) albo według roli (główny, pomocniczy, stabilizujący, antagonista). Panel „Teraz pracują” pokazuje listę mięśni w danej chwili ruchu, a karta mięśnia: rolę, typ skurczu, zakres z badań i źródła.
@@ -37,6 +41,8 @@ Każde ćwiczenie to jeden plik w [`data/exercises/`](data/exercises/), np. `prz
 - `sources`: każde źródło z `cite` i `url` (najlepiej DOI). **Bez źródła nie wpisujemy liczb.**
 
 Po zmianie uruchom `npm run check-data`: sprawdza identyfikatory mięśni, źródła i kolejność czasów. Na razie zakładka czyta `przysiad.json`.
+
+Źródła naukowe kształtu struktur i zasad ruchu: [docs/zrodla-naukowe.md](docs/zrodla-naukowe.md).
 
 ## Uruchomienie lokalnie
 

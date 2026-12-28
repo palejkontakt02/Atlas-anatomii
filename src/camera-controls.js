@@ -89,9 +89,19 @@ export function tuneControls(controls, camera, canvas, { raycastAt, onChange = (
   window.addEventListener('keydown', onKey);
 
   if (raycastAt) {
-    canvas.addEventListener('dblclick', (e) => {
-      const hit = raycastAt(e.clientX, e.clientY);
-      if (hit) focus(hit.point);
+    // dwuklik albo dwa stuknięcia: liczone z pointerów, bo dblclick nie wszędzie działa na dotyku
+    let start = null, lastTap = null;
+    canvas.addEventListener('pointerdown', (e) => { start = e.isPrimary && e.button === 0 ? { x: e.clientX, y: e.clientY, t: performance.now() } : null; });
+    canvas.addEventListener('pointerup', (e) => {
+      if (!start || !e.isPrimary) return;
+      const now = performance.now(), tap = now - start.t < 350 && Math.hypot(e.clientX - start.x, e.clientY - start.y) < 10;
+      start = null;
+      if (!tap) { lastTap = null; return; }
+      if (lastTap && now - lastTap.t < 450 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 30) {
+        lastTap = null;
+        const hit = raycastAt(e.clientX, e.clientY);
+        if (hit) focus(hit.point);
+      } else lastTap = { x: e.clientX, y: e.clientY, t: now };
     });
   }
   return { rotate, pan, zoom, reset, focus, saveHome, dispose: () => window.removeEventListener('keydown', onKey) };

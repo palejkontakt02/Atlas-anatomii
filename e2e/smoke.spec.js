@@ -130,3 +130,15 @@ test('view controls: wheel zooms in close, right drag pans, arrows orbit, 0 retu
   await expect(page.getByTestId('nav-help-panel')).toBeHidden();
   expect(errors).toEqual([]);
 });
+
+test('double click sets the pivot on the clicked bone', async ({ page }) => {
+  await page.goto('/?quality=low');
+  await expect(page.getByTestId('layer-bones')).toHaveAttribute('data-status', 'ready', { timeout: 180_000 });
+  const cam = () => page.evaluate(() => window.__atlas.viewer.cameraState());
+  const box = await page.locator('#scene').boundingBox();
+  const home = await cam();
+  // czaszka: górna część kadru, na osi ciała
+  const x = box.x + box.width / 2, y = box.y + box.height * 0.14;
+  await page.mouse.dblclick(x, y);
+  await expect.poll(async () => (await cam()).target[1] - home.target[1], { timeout: 60_000 }).toBeGreaterThan(0.3);
+});

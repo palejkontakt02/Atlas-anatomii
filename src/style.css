@@ -219,11 +219,13 @@ body[data-mode='exercise'] .hint { display: none !important; }
   .ex-bar { left: 0; right: 0; bottom: 46px; border-radius: 0; padding: 8px var(--gutter); }
   .ex-card { left: 0; right: 0; top: auto; bottom: 198px; width: auto; max-height: calc(100% - 198px - 110px); border-radius: var(--radius-xl) var(--radius-xl) 0 0; }
   .lang button { height: 38px; padding: 0 10px; }
+  .nav-help-btn { width: 44px; height: 44px; }
+  .nav-help { top: 62px; }
   .layers-toggle {
-    display: block; position: fixed; left: var(--gutter); top: 148px; height: 34px; padding: 0 12px;
+    display: block; position: fixed; left: var(--gutter); top: 164px; height: 34px; padding: 0 12px;
     border: 1px solid #4d4d4f; border-radius: var(--radius-md); background: var(--color-surface); font-weight: 600; cursor: pointer;
   }
-  .layers { top: 188px; width: calc(100% - 2 * var(--gutter)); max-width: 320px; display: none; }
+  .layers { top: 204px; width: calc(100% - 2 * var(--gutter)); max-width: 320px; display: none; }
   .layers.open { display: block; }
   .hint { bottom: 70px; width: calc(100% - 2 * var(--gutter)); text-align: center; }
   .credits { font-size: 11px; bottom: 8px; }
