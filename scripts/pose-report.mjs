@@ -42,6 +42,8 @@ for (const t of times) {
   // ostrzeżenia
   const warn = (m) => { warnings++; console.log(`        UWAGA: ${m}`); };
   for (const l of state.level) {
+    // przypięta stopa leży już dokładnie na podłożu, więc warunek liczony względem niej z pozy wyjściowej nie musi się zgadzać
+    if (Object.keys(state.plant || {}).length && /heel|ball|toe|feet|foot/.test(`${l.a} ${l.b}`)) continue;
     const ya = groupY(l.a), yb = groupY(l.b);
     if (Math.abs(ya - yb - l.offset) > 0.015) warn(`level ${l.a}/${l.b}: brak rozwiązania, różnica ${(100 * (ya - yb - l.offset)).toFixed(1)} cm (zmień kąty wyjściowe albo range)`);
   }

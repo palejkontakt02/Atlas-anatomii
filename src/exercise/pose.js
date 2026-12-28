@@ -51,15 +51,15 @@ export function createRig(rest) {
   const mid = (a, b) => a.clone().add(b).multiplyScalar(0.5);
   const pivot = {
     pelvis: hipMid, spl: mid(J.s1, J.l5), spu: mid(J.l4, J.l3), thorax: mid(J.l2, J.l1), neck: mid(J.c7, J.c7.clone().lerp(J.c3, -0.25)), head: mid(J.c3, J.c1),
-    girdlel: J.scl, girdler: J.scr,
+    girdlel: J.scl, girdler: J.scr, scapl: J.acromionl, scapr: J.acromionr,
     thighl: J.hipl, shankl: J.kneel, footl: J.anklel, thighr: J.hipr, shankr: J.kneer, footr: J.ankler,
     uarml: J.shoulderl, farml: J.elbowl, uarmr: J.shoulderr, farmr: J.elbowr,
     radl: J.elbowl, handl: J.wristl, radr: J.elbowr, handr: J.wristr,
   };
   for (const s of SIDES) for (const f of [2, 3, 4, 5]) { pivot[`f${f}a${s}`] = J[`mcp${f}${s}`]; pivot[`f${f}b${s}`] = J[`pip${f}${s}`]; }
   const parent = {
-    spl: 'pelvis', spu: 'spl', thorax: 'spu', neck: 'thorax', head: 'neck', girdlel: 'thorax', girdler: 'thorax',
-    uarml: 'girdlel', farml: 'uarml', uarmr: 'girdler', farmr: 'uarmr',
+    spl: 'pelvis', spu: 'spl', thorax: 'spu', neck: 'thorax', head: 'neck', girdlel: 'thorax', girdler: 'thorax', scapl: 'girdlel', scapr: 'girdler',
+    uarml: 'scapl', farml: 'uarml', uarmr: 'scapr', farmr: 'uarmr',
     radl: 'farml', handl: 'radl', radr: 'farmr', handr: 'radr',
     thighl: 'pelvis', shankl: 'thighl', footl: 'shankl', thighr: 'pelvis', shankr: 'thighr', footr: 'shankr',
   };
@@ -164,7 +164,15 @@ export function expandAngles(a) {
 }
 
 const _v = new THREE.Vector3(), _qa = new THREE.Quaternion(), _qb = new THREE.Quaternion();
-const SPINE_SHARE = [['spl', 0.3], ['spu', 0.35], ['thorax', 0.35]];
+// udział poziomów w zgięciu odcinka lędźwiowego: L4–S1, L2–L4, L1–L2 z przejściem piersiowo-lędźwiowym
+// (dolne segmenty ruszają się nieco bardziej: Pearcy 1984, doi:10.1097/00007632-198404000-00013; Breen 2021, doi:10.3389/fbioe.2021.745837)
+const SPINE_SHARE = [['spl', 0.36], ['spu', 0.4], ['thorax', 0.24]];
+// oś rotacji łopatki w górę: prostopadła do płaszczyzny łopatki, obróconej ok. 40° do przodu (Ludewig 2009, tab. I)
+const SCAP_AXIS = { l: new THREE.Vector3(-0.656, 0, 0.755), r: new THREE.Vector3(0.656, 0, 0.755) };
+const _qs = new THREE.Quaternion();
+// obojczyk: uniesienie do 12°; łopatka: 0,17° na 1° uniesienia ramienia, do 22°. Razem ok. 34° rotacji łopatki w górę
+// (pomiar: ok. 37°). Większy własny obrót łopatki wysuwa jej dolny kąt poza obrys tułowia, bo model nie ma skóry ani ślizgu po żebrach.
+const ELEV_K = 12, SCAP_K = 0.17, SCAP_MAX = 22;
 
 /** Obroty kości z pełnego zestawu kątów (bez ustawiania pozycji korzenia). */
 export function setRotations(rig, A) {
@@ -184,11 +192,17 @@ export function setRotations(rig, A) {
     const qT = setXZY(_qa, rad(-A[`shoulder_${s}`]), rad(m * A[`shoulderAbd_${s}`]), rad(m * A[`shoulderRot_${s}`]));
     _v.copy(rig.armDir[s]).applyQuaternion(qT);
     const up = Math.acos(THREE.MathUtils.clamp(-_v.y, -1, 1)); // 0 = ramię w dół, π = nad głową
-    const elev = THREE.MathUtils.clamp(26 * smooth(THREE.MathUtils.clamp((up - 0.5) / 2.1, 0, 1)) + A[`scapElev_${s}`], -10, 42);
-    const protr = THREE.MathUtils.clamp(14 * _v.z * Math.sin(up) + A[`scapProtr_${s}`], -25, 30);
+    // Rytm łopatkowo-ramienny z pomiarów na kościach (Ludewig 2009, doi:10.2106/JBJS.G.01483; 2009 JSES, doi:10.1016/j.jse.2009.02.001):
+    // obojczyk unosi się mało (ok. 6–15°) i cofa (ok. 16°), a łopatka obraca się w górę razem z ramieniem.
+    const sm = smooth(THREE.MathUtils.clamp((up - 0.35) / 2.2, 0, 1));
+    const elev = THREE.MathUtils.clamp(ELEV_K * sm + A[`scapElev_${s}`], -10, 35);
+    const protr = THREE.MathUtils.clamp(10 * _v.z * Math.sin(up) - 14 * sm * (1 - 0.6 * Math.max(0, _v.z)) + A[`scapProtr_${s}`], -25, 30);
+    const scapUp = THREE.MathUtils.clamp(SCAP_K * (THREE.MathUtils.radToDeg(up) - 20), 0, SCAP_MAX);
     qz.setFromAxisAngle(Z, rad(m * elev)); qy.setFromAxisAngle(Y, rad(-m * protr));
     b[`girdle${s}`].quaternion.copy(qz).multiply(qy);
-    b[`uarm${s}`].quaternion.copy(b[`girdle${s}`].quaternion).invert().multiply(qT);
+    b[`scap${s}`].quaternion.setFromAxisAngle(SCAP_AXIS[s], rad(m * scapUp));
+    _qs.copy(b[`girdle${s}`].quaternion).multiply(b[`scap${s}`].quaternion);
+    b[`uarm${s}`].quaternion.copy(_qs).invert().multiply(qT);
     b[`farm${s}`].quaternion.setFromAxisAngle(X, rad(-A[`elbow_${s}`]));
     b[`rad${s}`].quaternion.setFromAxisAngle(rig.twist[s], rad(m * Math.min(Math.max(A[`pronation_${s}`], -10), 175)));
     b[`hand${s}`].quaternion.setFromAxisAngle(X, rad(-A[`wrist_${s}`]));

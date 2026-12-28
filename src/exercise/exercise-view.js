@@ -1,6 +1,7 @@
 // Widok 3D ćwiczenia: kości i mięśnie z atlasu w ruchu, kolor mięśni z danych ćwiczenia.
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { tuneControls } from '../camera-controls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { fetchModel } from '../model-file.js';
@@ -55,8 +56,8 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
   const propsRoot = new THREE.Group();
   scene.add(propsRoot);
   const controls = new OrbitControls(camera, canvas);
-  controls.enableDamping = true;
   controls.target.set(0, 0.75, 0.05);
+  let nav = null;
 
   let player = createPlayer({ duration: exercise.duration });
   let support = null; // stan podparcia bieżącego ćwiczenia (pose.js)
@@ -123,9 +124,10 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     const cam = exercise.camera || {};
     controls.target.copy(cam.target ? camFrom.fromArray(cam.target) : c);
     // domyślnie widok z przodu z boku, lekko z góry; przy leżeniu trochę wyżej
-    const dir = cam.position ? camFrom.fromArray(cam.position).sub(controls.target) : camFrom.set(0.62, size.y < 0.8 ? 0.42 : 0.16, 0.68).normalize().multiplyScalar(r * 2.0 * Math.max(1, 0.85 / camera.aspect) * (camera.view ? Math.min(1.8, Math.max(1, size.y / 0.8)) : 1)); // telefon: wysoka poza musi zmieścić się nad panelem
+    const dir = cam.position ? camFrom.fromArray(cam.position).sub(controls.target) : camFrom.set(0.62, size.y < 0.8 ? 0.42 : 0.16, 0.68).normalize().multiplyScalar(r * 2.25 * Math.max(1, 0.85 / camera.aspect) * (camera.view ? Math.min(1.8, Math.max(1, size.y / 0.8)) : 1)); // telefon: wysoka poza musi zmieścić się nad panelem
     camera.position.copy(controls.target).add(dir);
     controls.update();
+    if (nav) nav.saveHome();
   }
 
   function setExercise(next) {
@@ -242,6 +244,7 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     raycaster.setFromCamera(ndc, camera);
     return raycaster.intersectObjects(meshes.filter(shown), false)[0] || null;
   }
+  nav = tuneControls(controls, camera, canvas, { raycastAt, onChange: () => markDirty(), active: () => document.body.dataset.mode === 'exercise' });
   let down = null;
   canvas.addEventListener('pointerdown', (e) => { down = e.isPrimary ? { x: e.clientX, y: e.clientY, t: performance.now() } : null; });
   canvas.addEventListener('pointerup', (e) => {
@@ -306,6 +309,7 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     cameraState: () => ({ position: camera.position.toArray(), target: controls.target.toArray(), t: player.progress() }),
     /** Ustawienie kamery (testy, zrzuty porównawcze). */
     setCamera(position, target) { camera.position.set(...position); controls.target.set(...target); controls.update(); markDirty(); },
+    resetView: () => nav.reset(),
     dispose() { running = false; renderer.dispose(); },
   };
 }

@@ -41,6 +41,9 @@ Zero wszystkich kątów to pozycja anatomiczna: stanie, ręce wzdłuż tułowia,
 | `elbow` | zgięcie łokcia |
 | `pronation` | obrót przedramienia: 0 = podchwyt (dłoń w przód), 90 = chwyt neutralny, 170 = nachwyt |
 | `wrist` | zgięcie dłoniowe; ujemne = wyprost (w podporze na dłoniach ok. -80) |
+| `scapElev` | uniesienie barku (wzruszenie) w stopniach; dodaje się do ruchu obręczy wyliczanego z uniesienia ramienia |
+| `scapProtr` | wysunięcie barku w przód; ujemne = ściągnięcie łopatki (np. -12 w końcowej fazie wiosłowania) |
+| `grip` | zaciśnięcie palców 0–1; bez klucza silnik zaciska dłoń na sprzęcie (`barbell`, `bar`, `dumbbells`, `kettlebell`, zwis), poza tym zostawia ją jak w spoczynku |
 
 Kolejność w barku i biodrze: najpierw zgięcie, potem odwiedzenie i rotacja w osiach już zgiętej kości.
 
@@ -145,8 +148,21 @@ Zwykle 6–12 wpisów na ćwiczenie: mięśnie główne, pomocnicze i stabilizat
 3. Kąty w skrajnych pozycjach są realistyczne (zakresy ruchu stawów), ruch zaczyna i kończy się tak samo.
 4. Nazwy i opisy po polsku i po angielsku, polskie znaki, bez myślników „—”.
 
+## Co silnik robi sam
+
+- **Krzywe.** Między klatkami prowadzi gładką krzywą bez przestrzeleń; ruch nie staje na każdej klatce. Zatrzymanie
+  wymaga dwóch klatek o tej samej wartości.
+- **Kręgosłup.** `lumbar*` rozkłada na trzy poziomy odcinka lędźwiowego, `neck*` na dwa poziomy szyi.
+- **Obręcz barkowa.** Obojczyk z łopatką unosi się, gdy ramię idzie w górę (do ok. 26° nad głową), wysuwa przy sięganiu
+  w przód i cofa przy ramieniu za tułowiem. Kąty `shoulder*` nadal opisują ramię względem klatki piersiowej.
+- **Stopy.** Stopa, która przez cały cykl stoi na podłożu (pięta i śródstopie na jednym poziomie, bez kroku ponad 30 cm),
+  jest przypięta do miejsca z t = 0 i leży płasko; kolano i biodro tej nogi dopasowują się do niej. Gdy stoi tylko jedna
+  stopa, a `pin` to `feet`, nieruchoma zostaje stojąca stopa. `"plant": false` w ćwiczeniu wyłącza przypinanie.
+- `node scripts/pose-audit.mjs` wypisuje dla wszystkich ćwiczeń przypięte stopy i miejsca, gdzie silnik nie spełnił warunków.
+
 ## Ograniczenia silnika
 
-Łopatka i obojczyk nie ruszają się osobno (brak wzruszeń barków, protrakcji), palce rąk i stóp są sztywne,
-kręgosłup zgina się w jednym miejscu (odcinek lędźwiowy) i w szyi. Ćwiczenie, którego nie da się pokazać
-uczciwie, lepiej pominąć i zgłosić.
+Żebra i odcinek piersiowy są jedną sztywną bryłą (brak zaokrąglenia pleców w odcinku piersiowym), kciuk i palce stóp
+są sztywne, łopatka nie obraca się niezależnie od obojczyka. Mięśnie są rozciągane między kośćmi, a nie symulowane:
+przy skrajnych zakresach mogą się nienaturalnie rozpłaszczać. Ćwiczenie, którego nie da się pokazać uczciwie, lepiej
+pominąć i zgłosić.

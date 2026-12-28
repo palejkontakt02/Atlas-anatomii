@@ -7,7 +7,7 @@ import * as THREE from 'three';
 // f{2..5}{a,b} = paliczek bliższy i paliczki dalsze palców II–V
 export const FINGER_SEGMENTS = ['l', 'r'].flatMap((s) => [2, 3, 4, 5].flatMap((f) => [`f${f}a${s}`, `f${f}b${s}`]));
 export const SEGMENTS = ['footl', 'shankl', 'thighl', 'pelvis', 'thorax', 'head', 'uarml', 'farml', 'uarmr', 'farmr', 'thighr', 'shankr', 'footr', 'radl', 'handl', 'radr', 'handr',
-  'spl', 'spu', 'neck', 'girdlel', 'girdler', ...FINGER_SEGMENTS];
+  'spl', 'spu', 'neck', 'girdlel', 'girdler', ...FINGER_SEGMENTS, 'scapl', 'scapr'];
 const IDX = Object.fromEntries(SEGMENTS.map((s, i) => [s, i]));
 
 /** Muscles that attach to the humerus, so their vertices may follow the upper arm. */
@@ -35,7 +35,8 @@ const RIGID = [
     [new RegExp(`^proximal_phalanx_of_${FINGERS[i]}_finger_of_hand__`), `f${f}a`],
     [new RegExp(`^(middle|distal)_phalanx_of_${FINGERS[i]}_finger_of_hand__`), `f${f}b`],
   ]),
-  [/^(clavicle|scapula)__/, 'girdle'],
+  [/^clavicle__/, 'girdle'],
+  [/^scapula__/, 'scap'],
   [/^(scaphoid_bone|lunate_bone|triquetrum_bone|pisiform_bone|trapezium_bone|trapezoid_bone|capitate_bone|hamate_bone|\w*metacarpal_bone|\w*_finger_of_hand|sesamoid_bones_of_hand)__/, 'hand'],
   [/^(hip_bone|sacrum|coccyx)/, 'pelvis', true],
   [/^vertebra_l[45]/, 'spl', true],
@@ -110,7 +111,8 @@ export function segmentLines(J) {
     pelvis: [hipMid, J.s1], spl: [J.l5, J.l4], spu: [J.l3, J.l2], thorax: [J.l1, J.c7], neck: [J.c7, J.c3],
     head: [J.c1, J.c1.clone().add(new THREE.Vector3(0, 0.16, 0.02))],
     ribs: [new THREE.Vector3(0, J.l1.y + 0.05, J.l1.z + 0.075), new THREE.Vector3(0, J.c7.y - 0.09, J.c7.z + 0.055)],
-    girdlel: [J.scl, J.acromionl, J.scapInfl], girdler: [J.scr, J.acromionr, J.scapInfr],
+    girdlel: [J.scl, J.acromionl], girdler: [J.scr, J.acromionr],
+    scapl: [J.acromionl, J.shoulderl, J.scapInfl], scapr: [J.acromionr, J.shoulderr, J.scapInfr],
     thighl: [J.hipl, J.kneel], shankl: [J.kneel, J.anklel], footl: [J.anklel, toe(J.anklel)],
     thighr: [J.hipr, J.kneer], shankr: [J.kneer, J.ankler], footr: [J.ankler, toe(J.ankler)],
     uarml: [J.shoulderl, J.elbowl], farml: [J.elbowl, J.wristl], uarmr: [J.shoulderr, J.elbowr], farmr: [J.elbowr, J.wristr],
@@ -165,8 +167,8 @@ export function skinWeights(vertices, ctx) {
     const s = ctx.side || (v.x >= 0 ? 'l' : 'r');
     const legOk = !armMesh && reachesThigh && Math.abs(v.x) < LEG_X;
     const armOk = armMesh || crossesShoulder;
-    const cand = ['pelvis', 'spl', 'spu', 'thorax', 'neck', 'head', `girdle${s}`, `thigh${s}`, `shank${s}`, `foot${s}`, `uarm${s}`, `farm${s}`, `hand${s}`]
-      .filter((k) => (/^(thigh|shank|foot)/.test(k) ? legOk : /arm|hand/.test(k) ? armOk : /^girdle/.test(k) ? scapular || toScapula
+    const cand = ['pelvis', 'spl', 'spu', 'thorax', 'neck', 'head', `girdle${s}`, `scap${s}`, `thigh${s}`, `shank${s}`, `foot${s}`, `uarm${s}`, `farm${s}`, `hand${s}`]
+      .filter((k) => (/^(thigh|shank|foot)/.test(k) ? legOk : /arm|hand/.test(k) ? armOk : /^(girdle|scap)/.test(k) ? scapular || toScapula
         : scapular ? false : armMesh ? k === 'thorax' : true))
       .map((k) => {
         let d = dist(v, ctx.lines[k]);

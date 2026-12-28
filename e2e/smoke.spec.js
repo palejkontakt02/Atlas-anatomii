@@ -92,3 +92,41 @@ test('quality: ?quality=low is honoured and renders without shader errors', asyn
   expect(await page.evaluate(() => window.__atlas.viewer.stats().quality)).toBe('low');
   expect(errors).toEqual([]);
 });
+
+test('view controls: wheel zooms in close, right drag pans, arrows orbit, 0 returns, help panel lists them', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.goto('/?quality=low');
+  await expect(page.getByTestId('layer-bones')).toHaveAttribute('data-status', 'ready', { timeout: 180_000 });
+  const cam = () => page.evaluate(() => window.__atlas.viewer.cameraState());
+  const dist = (c) => Math.hypot(...c.position.map((v, i) => v - c.target[i]));
+  const box = await page.locator('#scene').boundingBox();
+  const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
+  const home = await cam();
+
+  await page.mouse.move(cx, cy);
+  for (let i = 0; i < 40; i++) await page.mouse.wheel(0, -240);
+  await expect.poll(async () => dist(await cam()), { timeout: 60_000 }).toBeLessThan(dist(home) * 0.2);
+
+  await page.keyboard.press('0');
+  await expect.poll(async () => dist(await cam()), { timeout: 60_000 }).toBeCloseTo(dist(home), 2);
+
+  await page.mouse.move(cx, cy);
+  await page.mouse.down({ button: 'right' });
+  await page.mouse.move(cx + 120, cy - 90, { steps: 6 });
+  await page.mouse.up({ button: 'right' });
+  await expect.poll(async () => { const c = await cam(); return Math.abs(c.target[0] - home.target[0]) + Math.abs(c.target[1] - home.target[1]); }, { timeout: 60_000 }).toBeGreaterThan(0.05);
+
+  await page.keyboard.press('0');
+  for (let i = 0; i < 30; i++) await page.keyboard.press('ArrowDown'); // do samego spodu: widok od dołu
+  await expect.poll(async () => { const c = await cam(); return c.position[1] - c.target[1]; }, { timeout: 60_000 }).toBeLessThan(-dist(home) * 0.95);
+  for (let i = 0; i < 24; i++) await page.keyboard.press('ArrowRight'); // pół obrotu wokół osi pionowej
+  await page.keyboard.press('0');
+  await expect.poll(async () => (await cam()).position[2], { timeout: 60_000 }).toBeCloseTo(home.position[2], 2);
+
+  await page.getByTestId('nav-help').click();
+  await expect(page.getByTestId('nav-help-panel')).toContainText('Prawy przycisk');
+  await page.getByTestId('nav-reset').click();
+  await expect(page.getByTestId('nav-help-panel')).toBeHidden();
+  expect(errors).toEqual([]);
+});

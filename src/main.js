@@ -64,6 +64,7 @@ const ui = createUI({
     saveLang(lang);
     ui.setLang(lang);
     exUI?.setLang(lang);
+    renderNavHelp();
   },
   onHide() {
     viewer.hideSelected();
@@ -196,3 +197,33 @@ addEventListener('hashchange', () => {
 setMode(modeFromHash());
 
 for (const system of DEFAULT_ON) layers.setVisible(system, true);
+
+// ---- pomoc: sterowanie widokiem ----
+const navBtn = document.getElementById('nav-help-btn'), navPanel = document.getElementById('nav-help-panel');
+function renderNavHelp() {
+  const str = UI[ui.getLang() === 'en' ? 'en' : 'pl'];
+  const touch = matchMedia('(pointer: coarse)').matches;
+  navBtn.setAttribute('aria-label', str.navHelp);
+  navBtn.title = str.navHelp;
+  document.getElementById('nav-help-title').textContent = str.navHelp;
+  document.getElementById('nav-reset').textContent = str.navReset;
+  const list = document.getElementById('nav-help-list');
+  list.replaceChildren();
+  for (const [k, v] of touch ? str.navTouch : str.navMouse) {
+    const dt = document.createElement('dt'), dd = document.createElement('dd');
+    dt.textContent = k; dd.textContent = v;
+    list.append(dt, dd);
+  }
+}
+function setNavHelp(open) {
+  navPanel.hidden = !open;
+  navBtn.setAttribute('aria-expanded', String(open));
+}
+navBtn.addEventListener('click', () => setNavHelp(navPanel.hidden));
+document.getElementById('nav-reset').addEventListener('click', () => {
+  if (document.body.dataset.mode === 'exercise') exView?.resetView(); else viewer.resetView();
+  setNavHelp(false);
+});
+document.addEventListener('pointerdown', (e) => { if (!navPanel.hidden && !navPanel.contains(e.target) && !navBtn.contains(e.target)) setNavHelp(false); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setNavHelp(false); });
+renderNavHelp();

@@ -60,7 +60,7 @@ export function createProps(exercise, state) {
   for (const item of exercise.equipment || []) {
     const sides = item.side ? [item.side] : ['l', 'r'];
     if (item.type === 'barbell' || item.type === 'bar') {
-      const bar = item.type === 'bar' ? rod(0.014, item.length || 1.2, steel()) : barbell(); group.add(bar);
+      const bar = item.type === 'bar' ? new THREE.Group().add(rod(0.014, item.length || 1.2, steel())) : barbell(); group.add(bar);
       dynamic.push((rig) => {
         const at = item.at || 'hands';
         if (at === 'hands') {

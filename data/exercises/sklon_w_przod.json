@@ -121,51 +121,51 @@
   "lumbar": [
    [
     0,
-    0
+    0.0
    ],
    [
     0.08,
-    0
+    0.0
    ],
    [
     0.191,
-    10.5
+    24.6
    ],
    [
     0.302,
-    25.7
+    39.9
    ],
    [
     0.395,
-    40.5
+    46.6
    ],
    [
     0.45,
-    50
+    50.0
    ],
    [
     0.75,
-    50
+    50.0
    ],
    [
     0.775,
-    40.5
+    46.6
    ],
    [
     0.818,
-    25.7
+    39.9
    ],
    [
     0.869,
-    10.5
+    24.6
    ],
    [
     0.92,
-    0
+    0.0
    ],
    [
     1,
-    0
+    0.0
    ]
   ],
   "knee": [
@@ -287,19 +287,19 @@
    ],
    [
     0.395,
-    97.9
+    87.7
    ],
    [
     0.45,
-    107.6
+    93.0
    ],
    [
     0.75,
-    107.6
+    93.0
    ],
    [
     0.775,
-    97.9
+    87.7
    ],
    [
     0.818,
@@ -734,13 +734,20 @@
    "cite": "Olson M, Solomonow M, Li L. Flexion-relaxation response to gravity. J Biomech 2006;39(14):2545-2554.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/16256121/",
    "evidence": "n=13 (streszczenie, bez liczb): w głębokim skłonie ze stania prostownik grzbietu w odcinku lędźwiowym i mięśnie kulszowo-goleniowe milkną (zjawisko fleksji-relaksacji), a aktywne są mięśnie brzucha."
+  },
+  {
+   "id": "esola1996",
+   "cite": "Esola MA, McClure PW, Fitzgerald GK, Siegler S. Analysis of lumbar spine and hip motion during forward bending in subjects with and without a history of low back pain. Spine 1996;21(1):71-78.",
+   "url": "https://doi.org/10.1097/00007632-199601010-00017",
+   "evidence": "n=41, analiza ruchu 3D: pełny skłon 111°, z tego 41,6° z kręgosłupa lędźwiowego i 69,4° z bioder; stosunek zgięcia lędźwi do bioder 1,9 (0–30°), 0,9 (30–60°) i 0,4 (60–90°)."
   }
  ],
  "anglesNote": {
-  "pl": "Przyjęto ok. 85° zgięcia bioder i 50° zgięcia kręgosłupa (cały kręgosłup zgina się w silniku w jednym miejscu). Mullerpatan i in. podają dla tej pozycji 57,6° zgięcia kręgosłupa.",
-  "en": "About 85° of hip flexion and 50° of spinal flexion were assumed (the engine bends the whole spine at one point). Mullerpatan et al. report 57.6° of spinal flexion for this pose."
+  "pl": "Przyjęto ok. 85° zgięcia bioder i 50° zgięcia kręgosłupa. Mullerpatan i in. podają dla tej pozycji 57,6° zgięcia kręgosłupa. Kolejność ruchu według Esoli i in.: na początku skłonu zgina się głównie kręgosłup lędźwiowy (stosunek do bioder 1,9), w środku oba po równo (0,9), pod koniec głównie biodra (0,4).",
+  "en": "About 85° of hip flexion and 50° of spinal flexion were assumed. Mullerpatan et al. report 57.6° of spinal flexion for this pose. Timing follows Esola et al.: early in the bend the lumbar spine moves most (lumbar to hip ratio 1.9), in the middle both equally (0.9), late mostly the hips (0.4)."
  },
  "anglesSources": [
-  "mullerpatan2020"
+  "mullerpatan2020",
+  "esola1996"
  ]
 }

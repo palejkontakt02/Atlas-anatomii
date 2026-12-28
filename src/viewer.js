@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { tuneControls } from './camera-controls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 import { SYSTEMS, HIDDEN_TISSUES, colorFor } from './config.js';
@@ -28,10 +29,8 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
   const studio = createStudio(renderer, scene, camera);
 
   const controls = new OrbitControls(camera, canvas);
-  controls.enableDamping = true;
-  controls.dampingFactor = 0.12;
-  controls.screenSpacePanning = true;
   controls.target.set(0, 1, 0);
+  let nav = null; // sterowanie rozszerzone: podpinane po zdefiniowaniu raycastAt
 
   const loader = new GLTFLoader();
   loader.setMeshoptDecoder(MeshoptDecoder);
@@ -110,6 +109,7 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     controls.target.copy(center);
     camera.position.copy(center).addScaledVector(dir, Math.min(dist, 12));
     controls.update();
+    if (!framed && nav) nav.saveHome();
     requestRender();
   }
 
@@ -170,12 +170,14 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     return hits[0] || null;
   }
 
+  nav = tuneControls(controls, camera, canvas, { raycastAt, onChange: () => requestRender(), active: () => document.body.dataset.mode !== 'exercise' });
+
   let down = null;
   canvas.addEventListener('pointerdown', (e) => {
     down = e.isPrimary ? { x: e.clientX, y: e.clientY, t: performance.now() } : null;
   });
   canvas.addEventListener('pointerup', (e) => {
-    if (!down || !e.isPrimary) return;
+    if (!down || !e.isPrimary || e.button !== 0) return;
     const up = { x: e.clientX, y: e.clientY, t: performance.now() };
     const start = down;
     down = null;
@@ -232,6 +234,7 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
       requestRender();
     },
     cameraState: () => ({ position: camera.position.toArray(), target: controls.target.toArray() }),
+    resetView: () => nav.reset(),
     stats: () => ({ meshes: meshes.length, selected: selected.map((m) => m.name), quality, drawCalls: renderer.info.render.calls }),
   };
 }
