@@ -60,6 +60,7 @@ const ui = createUI({
   onMembranes: (on) => viewer.setTissueVisible(on),
   onSearch: (q) => searchStructures(structures.values(), q),
   onPick: (s) => pick(s),
+  onLookup: (id) => structures.get(id) || null,
   onLang(lang) {
     saveLang(lang);
     ui.setLang(lang);
@@ -90,11 +91,22 @@ fetch('data/structures.csv')
   })
   .catch((e) => console.warn('Brak nazw struktur:', e.message));
 
+// Opisy układu nerwowego i unerwienie mięśni: karta działa także bez nich.
+fetch('data/descriptions.json')
+  .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`descriptions.json: ${r.status}`))))
+  .then((d) => ui.setDescriptions(d))
+  .catch((e) => console.warn('Brak opisów struktur:', e.message));
+
 window.__atlas = { viewer, layers, exerciseLoads: 0 }; // do testów e2e i debugowania w konsoli
 
 // ---- zakładka „Ćwiczenia” ----
 let exUI = null;
 let exView = null;
+let backdrop = 'paper'; // domyślnie jasna plansza atlasu; ciemne studio do wyboru w panelu sterowania
+try {
+  const q = new URLSearchParams(location.search).get('tlo'), saved = localStorage.getItem('atlas-backdrop');
+  if (q === 'ciemne' || (q !== 'jasne' && saved === 'dark')) backdrop = 'dark';
+} catch { /* brak dostępu do pamięci */ }
 let exLoading = null;
 let exWasPlaying = true;
 let exPlaying = true;
@@ -157,6 +169,7 @@ function ensureExercise() {
       onFrame: (f) => { exPlaying = f.playing; if (f.exercise.id === exView.exerciseId()) exUI.render(f); },
       onSelect: (sel) => (sel ? exUI.showCard(sel.id, sel.side, sel.fallbackEn) : exUI.hideCard()),
     });
+    exView.setBackdrop(backdrop);
     window.__atlas.exercise = exView;
     // użytkownik mógł wyjść z zakładki, zanim widok powstał: nie animujemy w tle
     if (document.body.dataset.mode !== 'exercise') { exWasPlaying = true; exView.pause(); }
@@ -198,6 +211,13 @@ setMode(modeFromHash());
 
 for (const system of DEFAULT_ON) layers.setVisible(system, true);
 
+// ---- tło sceny: ciemne studio albo jasna plansza atlasu ----
+function applyBackdrop() {
+  document.body.dataset.backdrop = backdrop;
+  viewer.setBackdrop(backdrop);
+  exView?.setBackdrop(backdrop);
+}
+
 // ---- pomoc: sterowanie widokiem ----
 const navBtn = document.getElementById('nav-help-btn'), navPanel = document.getElementById('nav-help-panel');
 function renderNavHelp() {
@@ -207,6 +227,7 @@ function renderNavHelp() {
   navBtn.title = str.navHelp;
   document.getElementById('nav-help-title').textContent = str.navHelp;
   document.getElementById('nav-reset').textContent = str.navReset;
+  document.getElementById('backdrop-toggle').textContent = backdrop === 'paper' ? str.backdropDark : str.backdropPaper;
   const list = document.getElementById('nav-help-list');
   list.replaceChildren();
   for (const [k, v] of touch ? str.navTouch : str.navMouse) {
@@ -224,6 +245,13 @@ document.getElementById('nav-reset').addEventListener('click', () => {
   if (document.body.dataset.mode === 'exercise') exView?.resetView(); else viewer.resetView();
   setNavHelp(false);
 });
+document.getElementById('backdrop-toggle').addEventListener('click', () => {
+  backdrop = backdrop === 'paper' ? 'dark' : 'paper';
+  try { localStorage.setItem('atlas-backdrop', backdrop); } catch { /* brak dostępu do pamięci */ }
+  applyBackdrop();
+  renderNavHelp();
+});
 document.addEventListener('pointerdown', (e) => { if (!navPanel.hidden && !navPanel.contains(e.target) && !navBtn.contains(e.target)) setNavHelp(false); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setNavHelp(false); });
 renderNavHelp();
+applyBackdrop();

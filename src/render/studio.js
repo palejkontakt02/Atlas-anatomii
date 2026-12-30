@@ -3,12 +3,19 @@
 // więc każdy kąt widzenia ma pełny układ. ACES, ekspozycja 1.0.
 import * as THREE from 'three';
 
-function backgroundTexture() {
+// 'dark' = czerń Fitowa; 'paper' = kremowy papier planszy atlasu (jak w atlasie Sobotty).
+const BACKDROPS = {
+  dark: ['#3a3a3c', '#1f1f21', '#000000'],
+  paper: ['#efe6cf', '#e0d4b6', '#b9a880'],
+};
+
+function backgroundTexture(kind = 'dark') {
   const c = document.createElement('canvas');
   c.width = c.height = 512;
   const g = c.getContext('2d');
   const gr = g.createRadialGradient(256, 210, 10, 256, 256, 380);
-  gr.addColorStop(0, '#3a3a3c'); gr.addColorStop(0.45, '#1f1f21'); gr.addColorStop(1, '#000000'); // czerń Fitowa
+  const stops = BACKDROPS[kind] || BACKDROPS.dark;
+  gr.addColorStop(0, stops[0]); gr.addColorStop(0.45, stops[1]); gr.addColorStop(1, stops[2]);
   g.fillStyle = gr;
   g.fillRect(0, 0, 512, 512);
   const img = g.getImageData(0, 0, 512, 512); // szum ±2 przeciw pasmom gradientu
@@ -51,11 +58,11 @@ function studioScene() {
   return s;
 }
 
-/** Studio w scenie. Zwraca { update(target) } — wołać przed każdym renderem. */
-export function createStudio(renderer, scene, camera, { exposure = 1.0, envIntensity = 0.7 } = {}) {
+/** Studio w scenie. Zwraca { update(target), setBackdrop(kind) }; update wołać przed każdym renderem. */
+export function createStudio(renderer, scene, camera, { exposure = 1.0, envIntensity = 0.7, backdrop = 'paper' } = {}) {
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = exposure;
-  scene.background = backgroundTexture();
+  scene.background = backgroundTexture(backdrop);
   const pmrem = new THREE.PMREMGenerator(renderer);
   const envScene = studioScene();
   scene.environment = pmrem.fromScene(envScene, 0.03).texture;
@@ -64,15 +71,20 @@ export function createStudio(renderer, scene, camera, { exposure = 1.0, envInten
   envScene.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); o.material.dispose(); } });
   // [światło, przesunięcie w układzie kamery: x = prawo, y = góra, z = w stronę kamery]
   const rig = [
-    [new THREE.DirectionalLight(0xfff4ea, 2.4), [-1.6, 2.2, 1.8]],
-    [new THREE.DirectionalLight(0xdce8ff, 0.55), [2.4, 0.3, 1.2]],
-    [new THREE.DirectionalLight(0xeef4ff, 2.6), [-1.8, 1.4, -2.2]],
-    [new THREE.DirectionalLight(0xeef4ff, 2.0), [2.0, 1.0, -2.2]],
+    [new THREE.DirectionalLight(0xfff0dc, 2.6), [-1.6, 2.2, 1.8]],
+    [new THREE.DirectionalLight(0xfff2e0, 0.7), [2.4, 0.3, 1.2]],
+    [new THREE.DirectionalLight(0xfff6ea, 1.7), [-1.8, 1.4, -2.2]],
+    [new THREE.DirectionalLight(0xfff6ea, 1.3), [2.0, 1.0, -2.2]],
   ];
   for (const [l] of rig) scene.add(l, l.target);
-  scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x201a16, 0.25));
+  scene.add(new THREE.HemisphereLight(0xfff1e0, 0x2a2018, 0.35));
   const r = new THREE.Vector3(), up = new THREE.Vector3(0, 1, 0), f = new THREE.Vector3();
   return {
+    /** Tło 'dark' albo 'paper'; światła i materiały zostają te same. */
+    setBackdrop(kind) {
+      scene.background?.dispose?.();
+      scene.background = backgroundTexture(kind);
+    },
     update(target) {
       f.subVectors(camera.position, target).setY(0);
       if (f.lengthSq() < 1e-8) f.set(0, 0, 1);

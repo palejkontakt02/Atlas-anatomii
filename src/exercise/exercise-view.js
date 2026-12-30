@@ -38,7 +38,8 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
   const camera = new THREE.PerspectiveCamera(32, 1, 0.01, 50);
   camera.position.set(1.9, 1.0, 2.1);
   const studio = createStudio(renderer, scene, camera);
-  scene.add(createFloor());
+  const ground = createFloor();
+  scene.add(ground);
   // Miękki cień kontaktowy pod stopami zamiast mapy cieni: połowa kosztu rysowania na każdym urządzeniu.
   const blob = document.createElement('canvas');
   blob.width = blob.height = 128;
@@ -310,6 +311,7 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     /** Ustawienie kamery (testy, zrzuty porównawcze). */
     setCamera(position, target) { camera.position.set(...position); controls.target.set(...target); controls.update(); markDirty(); },
     resetView: () => nav.reset(),
+    setBackdrop(kind) { studio.setBackdrop(kind); ground.material.color.set(kind === 'paper' ? '#b9ab88' : '#22262d'); markDirty(); },
     dispose() { running = false; renderer.dispose(); },
   };
 }

@@ -8,7 +8,7 @@ const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>'
 /**
  * DOM side of the atlas. All behavior comes in through `handlers`:
  * onLayerToggle(system, on), onRetry(system), onMembranes(on), onSearch(query) -> Structure[],
- * onPick(structure), onLang(lang), onHide(), onIsolate(), onShowAll(), onClose().
+ * onPick(structure), onLookup(id) -> Structure, onLang(lang), onHide(), onIsolate(), onShowAll(), onClose().
  */
 export function createUI(handlers) {
   let lang = 'pl';
@@ -130,6 +130,73 @@ export function createUI(handlers) {
     }
     $('info-en').textContent = line('en');
     $('info-la').textContent = line('la');
+    renderDesc(s);
+  }
+
+  // ---- opis struktury: układ nerwowy i unerwienie mięśni (data/descriptions.json, treść po polsku) ----
+  let desc = null; // { nerves: {id: {...}}, innervation: {muscleId: {...}}, suppliedBy: Map<nerveId, muscleId[]> }
+  function setDescriptions(d) {
+    const suppliedBy = new Map();
+    for (const [mid, v] of Object.entries(d.innervation || {})) {
+      for (const nid of v.nerveIds || []) {
+        if (!suppliedBy.has(nid)) suppliedBy.set(nid, []);
+        suppliedBy.get(nid).push(mid);
+      }
+    }
+    desc = { nerves: d.nerves || {}, innervation: d.innervation || {}, suppliedBy };
+    renderInfo();
+  }
+  function renderDesc(s) {
+    const box = $('info-desc');
+    box.replaceChildren();
+    box.hidden = true;
+    if (!desc || !s) return;
+    const str = t();
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+    const row = (label, text) => {
+      if (!text) return;
+      const d = el('div', 'desc-row');
+      d.append(el('h3', '', label), el('p', '', text));
+      box.append(d);
+    };
+    const links = (label, ids) => {
+      const found = ids.map((id) => handlers.onLookup(id)).filter(Boolean);
+      if (!found.length) return;
+      const d = el('div', 'desc-row');
+      d.append(el('h3', '', label));
+      const ul = el('ul', 'desc-links');
+      for (const st of found.sort((a, b) => displayName(a, null, lang).localeCompare(displayName(b, null, lang), 'pl'))) {
+        const li = el('li'), b = el('button', '', displayName(st, null, lang));
+        b.type = 'button';
+        b.dataset.pick = st.id;
+        b.addEventListener('click', () => handlers.onPick(st));
+        li.append(b);
+        ul.append(li);
+      }
+      d.append(ul);
+      box.append(d);
+    };
+    const n = desc.nerves[s.id], m = desc.innervation[s.id];
+    if (n) {
+      if (n.typ) box.append(el('p', 'desc-type', n.typ));
+      if (n.opis) box.append(el('p', 'desc-text', n.opis));
+      row(str.descRoots, n.korzenie);
+      row(str.descFunction, n.funkcja);
+      row(str.descMotor, n.ruchowo);
+      links(str.descMuscles, desc.suppliedBy.get(s.id) || []);
+      row(str.descSensory, n.czuciowo);
+      row(str.descClinic, n.klinika);
+    } else if (m && !m.nieMiesien) {
+      box.append(el('p', 'desc-type', str.descInnervation));
+      box.append(el('p', 'desc-text', lang === 'en' && m.nerwEn ? m.nerwEn : m.nerw));
+      row(str.descRoots, m.korzenie);
+      row(str.descPlexus, m.splot);
+      links(str.descNerves, m.nerveIds || []);
+      row(str.descNotes, m.uwagi);
+    } else return;
+    box.append(el('p', 'desc-note', str.descStatus));
+    box.hidden = false;
+    box.scrollTop = 0;
   }
   function showInfo(structure, side, fallbackEn) {
     current = { structure, side, fallbackEn };
@@ -169,5 +236,5 @@ export function createUI(handlers) {
   }
   applyTexts();
 
-  return { renderLayerState, showInfo, hideInfo, setLang, getLang: () => lang };
+  return { renderLayerState, showInfo, hideInfo, setLang, setDescriptions, getLang: () => lang };
 }

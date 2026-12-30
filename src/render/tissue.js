@@ -15,19 +15,20 @@ float tsNoise(vec3 x){ vec3 i=floor(x), f=fract(x); f=f*f*(3.0-2.0*f);
 float tsFbm(vec3 p){ float a=0.5, s=0.0; for(int i=0;i<4;i++){ s+=a*tsNoise(p); p*=2.03; a*=0.5; } return s; }
 `;
 
-// Parametry z próby „materials”, rozjaśnione (mięsień był za ciemny i za czerwony).
+// Paleta wzorowana na planszach atlasu Sobotty z 1914 r. (domena publiczna, archive.org: atlastextbookofh01sobouoft):
+// mięsień ciepły, ceglasto-pomarańczowy (cień #b9502a, środek #e07f50, światło #f6b87c), ścięgna i powięzie kremowe (#f2e1b6 do #fef7d5).
 const PRESETS = {
   muscle: {
-    params: { roughness: 0.5, specularIntensity: 0.55, clearcoat: 0.25, clearcoatRoughness: 0.42, sheen: 0.2, sheenColor: '#c98070', sheenRoughness: 0.5 },
-    o: { wrap: 0.35, sss: '#b03c30', back: 0.2, ao: 0.85, aoColor: '#4e2228', shadowTint: '#ecdcdc', rim: '#a85a4a', rimPow: 2.5, junction: 0.55 },
+    params: { roughness: 0.58, specularIntensity: 0.45, clearcoat: 0.1, clearcoatRoughness: 0.5, sheen: 0.25, sheenColor: '#eaa880', sheenRoughness: 0.55 },
+    o: { wrap: 0.4, sss: '#cf4526', back: 0.2, ao: 0.95, aoColor: '#5e2414', shadowTint: '#f2e4d2', rim: '#d88a60', rimPow: 2.5, junction: 0.6 },
   },
   tendon: {
-    params: { roughness: 0.42, clearcoat: 0.6, clearcoatRoughness: 0.25, sheen: 0.3, sheenColor: '#c8d4ea', sheenRoughness: 0.4 },
-    o: { wrap: 0.25, sss: '#a8b4cc', back: 0.1, ao: 0.6, aoColor: '#8e96a8', shadowTint: '#d4dcec', rim: '#4a5a80', rimPow: 3 },
+    params: { roughness: 0.46, clearcoat: 0.35, clearcoatRoughness: 0.3, sheen: 0.3, sheenColor: '#fff2d0', sheenRoughness: 0.4 },
+    o: { wrap: 0.3, sss: '#e6c88c', back: 0.1, ao: 0.65, aoColor: '#b08e58', shadowTint: '#f4ead0', rim: '#c8a868', rimPow: 3 },
   },
   bone: {
     params: { roughness: 0.85, specularIntensity: 0.3 },
-    o: { wrap: 0.15, sss: '#c09878', ao: 0.7, aoColor: '#9c8a72', shadowTint: '#ebe8e2', pores: { freq: 900, bump: 0.012, rough: [0.65, 0.97], color: 0.22 } },
+    o: { wrap: 0.18, sss: '#d0a878', ao: 0.7, aoColor: '#a08a60', shadowTint: '#f0e8d8', pores: { freq: 900, bump: 0.012, rough: [0.65, 0.97], color: 0.22 } },
   },
   cartilage: {
     params: { roughness: 0.32, clearcoat: 0.6, clearcoatRoughness: 0.18 },
@@ -124,7 +125,7 @@ ${NOISE}`)
   tsCav = smoothstep( 0.05, 0.75, 1.0 - vAO );
   diffuseColor.rgb *= mix( vec3( 1.0 ), uAOCol, tsCav * uAO );
   // przy ścięgnie brzusiec jaśnieje i bieleje (przejście mięsień–ścięgno)
-  diffuseColor.rgb = mix( diffuseColor.rgb, diffuseColor.rgb * 0.55 + vec3( 0.42, 0.33, 0.30 ), uJunction * ( 1.0 - smoothstep( 0.0, 1.0, vTDist ) ) );
+  diffuseColor.rgb = mix( diffuseColor.rgb, diffuseColor.rgb * 0.5 + vec3( 0.47, 0.42, 0.30 ), uJunction * ( 1.0 - smoothstep( 0.0, 1.0, vTDist ) ) );
   float tsH = 0.5, tsFade = 0.0;
 #ifdef PORES
   {

@@ -4,7 +4,7 @@
   "description": "Tworzymy atlas do nauki anatomii",
   "scripts": {
     "test": "vitest run",
-    "copy-data": "node scripts/build-exercise-index.mjs && mkdir -p public/data/exercises && cp data/structures.csv public/data/structures.csv && cp data/exercises/*.json public/data/exercises/",
+    "copy-data": "node scripts/build-exercise-index.mjs && mkdir -p public/data/exercises && cp data/structures.csv public/data/structures.csv && cp data/descriptions.json public/data/descriptions.json && cp data/exercises/*.json public/data/exercises/",
     "predev": "npm run copy-data",
     "prebuild": "npm run copy-data",
     "dev": "vite",

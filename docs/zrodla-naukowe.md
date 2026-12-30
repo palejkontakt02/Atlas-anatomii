@@ -75,3 +75,34 @@ Otwarte nagrania ruchu (motion capture) pozwolą zastąpić kąty wpisane ręczn
 - Mięśnie zmieniają kształt tylko przez rozciąganie siatki: nie grubieją przy skurczu.
 - Kręgosłup piersiowy, kciuk i palce stóp są sztywne.
 - Liny, gumy i maszyny są uproszczone.
+
+## 5. Wygląd tkanek: plansze atlasu
+
+Wzorzec kolorów i tła to barwne plansze z atlasu: J. Sobotta, *Atlas and Text-book of Human Anatomy*, tom 1, 1914
+(domena publiczna, skan w Internet Archive, identyfikator `atlastextbookofh01sobouoft`). Z plansz mięśni tułowia i kończyny
+dolnej zmierzono średnie kolory:
+
+| Tkanka | Cień | Środek | Światło |
+|---|---|---|---|
+| Mięsień | `#b9502a` | `#e07f50` | `#f6b87c` |
+| Ścięgno, powięź | `#f0dfb5` | `#fef5d3` | `#fefadb` |
+
+Co z tego weszło do atlasu:
+
+- kolor bazowy mięśni, ścięgien, więzadeł, powięzi i kości (`src/config.js`),
+- barwa rozproszenia pod powierzchnią, cieni w szczelinach i przejścia mięsień–ścięgno (`src/render/tissue.js`),
+- cieplejsze światła studia (`src/render/studio.js`),
+- jasne tło w kolorze papieru planszy, domyślne; ciemne studio można włączyć w panelu sterowania widokiem.
+
+Czego to nie zmienia: kształty struktur nadal pochodzą z modelu Z-Anatomy / BodyParts3D. Z dwuwymiarowej planszy nie da się
+odtworzyć siatki 3D, więc plansze posłużyły tylko jako wzorzec barw i sposobu przedstawienia. Skany plansz nie są częścią
+repozytorium ani aplikacji.
+
+## 6. Opisy układu nerwowego i unerwienie mięśni
+
+`data/descriptions/` zawiera opisy 314 struktur warstwy nerwowej (przebieg, korzenie, unerwienie ruchowe i czuciowe, funkcja,
+objawy uszkodzenia) oraz unerwienie mięśni (nerw, segmenty, splot). `node scripts/build-descriptions.mjs` skleja części
+w `data/descriptions.json` i sprawdza identyfikatory. Treść opracowano na podstawie anatomii podręcznikowej (Bochenek
+i Reicher, *Anatomia człowieka*; *Gray's Anatomy*), bez cytowania pojedynczych stron. Status: do weryfikacji przez specjalistę,
+tak jak polskie nazwy.
+

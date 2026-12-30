@@ -244,7 +244,7 @@ export function fiberUniforms(tendon) {
     fiberScale: { value: tendon ? 330 : 190 },
     fiberDrift: { value: 1 },
     fiberDepth: { value: tendon ? 0.00025 : 0.0006 },
-    fiberContrast: { value: tendon ? 0.18 : 0.65 },
+    fiberContrast: { value: tendon ? 0.22 : 0.8 },
   };
 }
 
