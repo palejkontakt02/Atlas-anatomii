@@ -142,3 +142,27 @@ test('double click sets the pivot on the clicked bone', async ({ page }) => {
   await page.mouse.dblclick(x, y);
   await expect.poll(async () => (await cam()).target[1] - home.target[1], { timeout: 60_000 }).toBeGreaterThan(0.3);
 });
+
+test('karta: unerwienie mięśnia, przejście do nerwu, opis nerwu, tło', async ({ page }) => {
+  const errors = errorsOf(page);
+  await page.goto('/');
+  await expect(page.getByTestId('layer-bones')).toHaveAttribute('data-status', 'ready', { timeout: 30_000 });
+  await expect(page.locator('body')).toHaveAttribute('data-backdrop', 'paper');
+
+  await page.getByTestId('search-input').fill('Część barkowa mięśnia naramiennego');
+  await page.getByTestId('search-result').first().click();
+  const desc = page.getByTestId('info-desc');
+  await expect(desc).toBeVisible({ timeout: 60_000 });
+  await expect(desc).toContainText('nerw pachowy');
+  await expect(desc).toContainText('C5');
+
+  await desc.locator('button[data-pick="axillary_nerve"]').click();
+  await expect(page.getByTestId('info-main')).toContainText('Nerw pachowy', { timeout: 60_000 });
+  await expect(desc).toContainText('Unerwia czuciowo');
+  await expect(desc.locator('button[data-pick="teres_minor_muscle"]')).toBeVisible();
+
+  await page.getByTestId('nav-help').click();
+  await page.getByTestId('backdrop-toggle').click();
+  await expect(page.locator('body')).toHaveAttribute('data-backdrop', 'dark');
+  expect(errors).toEqual([]);
+});

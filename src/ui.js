@@ -194,7 +194,7 @@ export function createUI(handlers) {
       links(str.descNerves, m.nerveIds || []);
       row(str.descNotes, m.uwagi);
     } else return;
-    box.append(el('p', 'desc-note', str.descStatus));
+    box.append(el('p', 'desc-note', (n || m).pewnosc === 'niska' ? `${str.descLow} ${str.descStatus}` : str.descStatus));
     box.hidden = false;
     box.scrollTop = 0;
   }

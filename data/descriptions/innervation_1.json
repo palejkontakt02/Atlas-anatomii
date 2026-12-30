@@ -1,0 +1,1097 @@
+{
+ "abdominal_part_of_pectoralis_major_muscle": {
+  "nerw": "nerw piersiowy przyśrodkowy (najniższe włókna mięśnia)",
+  "nerwEn": "medial pectoral nerve (lowest fibres of the muscle)",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "medial_pectoral_nerve"
+  ],
+  "splot": "splot ramienny (pęczek przyśrodkowy)"
+ },
+ "abductor_digiti_minimi_of_foot": {
+  "nerw": "nerw podeszwowy boczny (gałąź nerwu piszczelowego)",
+  "nerwEn": "lateral plantar nerve (branch of the tibial nerve)",
+  "korzenie": "S1–S3",
+  "nerveIds": [
+   "lateral_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "abductor_digiti_minimi_of_hand": {
+  "nerw": "gałąź głęboka nerwu łokciowego",
+  "nerwEn": "deep branch of the ulnar nerve",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "deep_branch_of_ulnar_nerve",
+   "ulnar_nerve"
+  ],
+  "splot": "splot ramienny (pęczek przyśrodkowy)",
+  "uwagi": "Osłabienie odwodzenia palca V i zanik kłębika w uszkodzeniu nerwu łokciowego (np. w kanale Guyona)."
+ },
+ "abductor_hallucis": {
+  "nerw": "nerw podeszwowy przyśrodkowy (gałąź nerwu piszczelowego)",
+  "nerwEn": "medial plantar nerve (branch of the tibial nerve)",
+  "korzenie": "S1–S2",
+  "nerveIds": [
+   "medial_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "abductor_pollicis_brevis": {
+  "nerw": "nerw pośrodkowy (gałąź wsteczna do mięśni kłębu)",
+  "nerwEn": "median nerve (recurrent/thenar branch)",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "median_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny i przyśrodkowy)",
+  "uwagi": "Zanik i osłabienie tego mięśnia to czuły objaw zespołu cieśni nadgarstka."
+ },
+ "abductor_pollicis_longus": {
+  "nerw": "nerw międzykostny tylny przedramienia (przedłużenie gałęzi głębokiej nerwu promieniowego)",
+  "nerwEn": "posterior interosseous nerve (continuation of the deep branch of the radial nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "posterior_interosseous_nerve_of_forearm",
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "acromial_part_of_deltoid_muscle": {
+  "nerw": "nerw pachowy (gałąź przednia)",
+  "nerwEn": "axillary nerve (anterior branch)",
+  "korzenie": "C5–C6",
+  "nerveIds": [
+   "muscular_branches_of_axillary_nerve",
+   "axillary_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)",
+  "uwagi": "Uszkodzenie nerwu pachowego (zwichnięcie przednie stawu ramiennego, złamanie szyjki chirurgicznej) znosi odwodzenie ramienia i spłaszcza zarys barku."
+ },
+ "adductor_brevis": {
+  "nerw": "nerw zasłonowy (zwykle gałąź przednia, niekiedy tylna)",
+  "nerwEn": "obturator nerve (usually the anterior branch, sometimes the posterior)",
+  "korzenie": "L2–L3 (L4)",
+  "nerveIds": [
+   "anterior_branch_of_obturator_nerve",
+   "obturator_nerve"
+  ],
+  "splot": "splot lędźwiowy"
+ },
+ "adductor_longus": {
+  "nerw": "gałąź przednia nerwu zasłonowego",
+  "nerwEn": "anterior branch of the obturator nerve",
+  "korzenie": "L2–L4",
+  "nerveIds": [
+   "anterior_branch_of_obturator_nerve",
+   "obturator_nerve"
+  ],
+  "splot": "splot lędźwiowy"
+ },
+ "adductor_magnus": {
+  "nerw": "unerwienie podwójne: część przywodzicielska – gałąź tylna nerwu zasłonowego; część kulszowo-kłykciowa (tylna) – część piszczelowa nerwu kulszowego",
+  "nerwEn": "dual supply: adductor part – posterior branch of the obturator nerve; hamstring (ischiocondylar) part – tibial division of the sciatic nerve",
+  "korzenie": "L2–L4 (część kulszowa: L4)",
+  "nerveIds": [
+   "posterior_branch_of_obturator_nerve",
+   "obturator_nerve",
+   "sciatic_nerve"
+  ],
+  "splot": "splot lędźwiowy i splot krzyżowy",
+  "uwagi": "Dzięki podwójnemu unerwieniu przywodzenie uda jest częściowo zachowane po izolowanym uszkodzeniu nerwu zasłonowego."
+ },
+ "adductor_minimus": {
+  "nerw": "gałąź tylna nerwu zasłonowego",
+  "nerwEn": "posterior branch of the obturator nerve",
+  "korzenie": "L2–L4",
+  "nerveIds": [
+   "posterior_branch_of_obturator_nerve",
+   "obturator_nerve"
+  ],
+  "splot": "splot lędźwiowy",
+  "uwagi": "Jest to górna, odrębna część mięśnia przywodziciela wielkiego."
+ },
+ "anconeus_muscle": {
+  "nerw": "nerw promieniowy (gałąź do głowy przyśrodkowej mięśnia trójgłowego, przedłużająca się do mięśnia łokciowego)",
+  "nerwEn": "radial nerve (branch to the medial head of triceps continuing to anconeus)",
+  "korzenie": "C6–C8",
+  "nerveIds": [
+   "muscular_branches_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "anterior_belly_of_digastric_muscle": {
+  "nerw": "nerw żuchwowo-gnykowy (gałąź nerwu zębodołowego dolnego z nerwu żuchwowego V3)",
+  "nerwEn": "nerve to mylohyoid (branch of the inferior alveolar nerve, mandibular nerve V3)",
+  "korzenie": "n. V (V3)",
+  "nerveIds": [
+   "nerve_to_mylohyoid_muscle",
+   "inferior_alveolar_nerve",
+   "posterior_division_of_mandibular_nerve",
+   "trigeminal_nerve_v"
+  ],
+  "uwagi": "Brzusiec tylny unerwia nerw twarzowy – odmienne unerwienie wynika z pochodzenia z I i II łuku gardłowego."
+ },
+ "ary_epiglottic_part_of_oblique_arytenoid_muscle": {
+  "nerw": "nerw krtaniowy wsteczny (nerw krtaniowy dolny) – gałąź nerwu błędnego",
+  "nerwEn": "recurrent laryngeal nerve (inferior laryngeal nerve), branch of the vagus nerve",
+  "korzenie": "n. X",
+  "nerveIds": [
+   "vagus_nerve_x"
+  ],
+  "uwagi": "Jednostronne porażenie nerwu krtaniowego wstecznego (np. po operacji tarczycy) powoduje chrypkę, obustronne – duszność."
+ },
+ "ascending_part_of_trapezius_muscle": {
+  "nerw": "nerw dodatkowy (gałąź zewnętrzna) – włókna ruchowe; gałęzie splotu szyjnego C3–C4 – głównie włókna czuciowe (proprioceptywne)",
+  "nerwEn": "accessory nerve (spinal part) – motor; branches of the cervical plexus C3–C4 – mainly proprioceptive",
+  "korzenie": "n. XI; C3–C4",
+  "nerveIds": [
+   "accessory_nerve_xi"
+  ],
+  "splot": "splot szyjny (gałęzie do mięśnia czworobocznego)",
+  "uwagi": "Porażenie nerwu XI: opadnięcie barku, odstawanie łopatki i ograniczenie odwodzenia ramienia powyżej poziomu."
+ },
+ "brachialis_muscle": {
+  "nerw": "nerw mięśniowo-skórny; niewielka część boczno-dolna mięśnia – gałąź nerwu promieniowego",
+  "nerwEn": "musculocutaneous nerve; small inferolateral part – branch of the radial nerve",
+  "korzenie": "C5–C6 (nerw promieniowy: C7)",
+  "nerveIds": [
+   "musculocutaneous_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny; pęczek tylny)"
+ },
+ "brachioradialis_muscle": {
+  "nerw": "nerw promieniowy (gałąź odchodząca powyżej stawu łokciowego)",
+  "nerwEn": "radial nerve (branch arising above the elbow)",
+  "korzenie": "C5–C6",
+  "nerveIds": [
+   "muscular_branches_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)",
+  "uwagi": "Odruch ramienno-promieniowy bada segmenty C5–C6."
+ },
+ "bucinator": {
+  "nerw": "gałęzie policzkowe nerwu twarzowego",
+  "nerwEn": "buccal branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy",
+  "uwagi": "Nerw policzkowy (V3) przebija mięsień, lecz przewodzi tylko czucie; w porażeniu nerwu VII pokarm zalega w przedsionku jamy ustnej."
+ },
+ "clavicular_head_of_pectoralis_major_muscle": {
+  "nerw": "nerw piersiowy boczny",
+  "nerwEn": "lateral pectoral nerve",
+  "korzenie": "C5–C6",
+  "nerveIds": [
+   "lateral_pectoral_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny)"
+ },
+ "clavicular_part_of_deltoid_muscle": {
+  "nerw": "nerw pachowy (gałąź przednia)",
+  "nerwEn": "axillary nerve (anterior branch)",
+  "korzenie": "C5–C6",
+  "nerveIds": [
+   "muscular_branches_of_axillary_nerve",
+   "axillary_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "coccygeus_muscle": {
+  "nerw": "gałęzie mięśniowe splotu krzyżowego (gałęzie przednie nerwów krzyżowych)",
+  "nerwEn": "muscular branches of the sacral plexus (anterior rami of sacral nerves)",
+  "korzenie": "S4–S5 (S3)",
+  "nerveIds": [],
+  "splot": "splot krzyżowy"
+ },
+ "coracobrachialis_muscle": {
+  "nerw": "nerw mięśniowo-skórny",
+  "nerwEn": "musculocutaneous nerve",
+  "korzenie": "C5–C7",
+  "nerveIds": [
+   "musculocutaneous_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny)",
+  "uwagi": "Nerw mięśniowo-skórny przebija ten mięsień i może być w nim uciśnięty."
+ },
+ "corrugator_supercilii": {
+  "nerw": "gałęzie skroniowe nerwu twarzowego",
+  "nerwEn": "temporal branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy"
+ },
+ "deep_head_of_flexor_pollicis_brevis": {
+  "nerw": "gałąź głęboka nerwu łokciowego",
+  "nerwEn": "deep branch of the ulnar nerve",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "deep_branch_of_ulnar_nerve",
+   "ulnar_nerve"
+  ],
+  "splot": "splot ramienny (pęczek przyśrodkowy)",
+  "uwagi": "Głowę powierzchowną unerwia nerw pośrodkowy; zakres unerwienia obu głów jest zmienny."
+ },
+ "deep_head_of_pronator_teres": {
+  "nerw": "nerw pośrodkowy",
+  "nerwEn": "median nerve",
+  "korzenie": "C6–C7",
+  "nerveIds": [
+   "muscular_branches_of_median_nerve",
+   "median_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny)",
+  "uwagi": "Nerw pośrodkowy przechodzi między głową ramienną a łokciową – miejsce ucisku w zespole mięśnia nawrotnego obłego."
+ },
+ "deep_part_of_masseter": {
+  "nerw": "nerw żwaczowy (z części przedniej nerwu żuchwowego V3)",
+  "nerwEn": "masseteric nerve (anterior division of the mandibular nerve V3)",
+  "korzenie": "n. V (V3)",
+  "nerveIds": [
+   "anterior_division_of_mandibular_nerve",
+   "motor_root_of_trigeminal_nerve",
+   "trigeminal_nerve_v"
+  ]
+ },
+ "depressor_anguli_oris": {
+  "nerw": "gałąź brzeżna żuchwy i gałęzie policzkowe nerwu twarzowego",
+  "nerwEn": "marginal mandibular and buccal branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy"
+ },
+ "depressor_labii_inferioris": {
+  "nerw": "gałąź brzeżna żuchwy nerwu twarzowego",
+  "nerwEn": "marginal mandibular branch of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy",
+  "uwagi": "Uszkodzenie gałęzi brzeżnej żuchwy (np. przy zabiegach w okolicy podżuchwowej) daje asymetrię wargi dolnej."
+ },
+ "depressor_septi_nasi": {
+  "nerw": "gałęzie policzkowe (niekiedy jarzmowe) nerwu twarzowego",
+  "nerwEn": "buccal (sometimes zygomatic) branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy"
+ },
+ "descending_part_of_trapezius_muscle": {
+  "nerw": "nerw dodatkowy (gałąź zewnętrzna) – włókna ruchowe; gałęzie splotu szyjnego C3–C4 – głównie włókna czuciowe (proprioceptywne)",
+  "nerwEn": "accessory nerve (spinal part) – motor; branches of the cervical plexus C3–C4 – mainly proprioceptive",
+  "korzenie": "n. XI; C3–C4",
+  "nerveIds": [
+   "accessory_nerve_xi"
+  ],
+  "splot": "splot szyjny (gałęzie do mięśnia czworobocznego)",
+  "uwagi": "Nerw XI biegnie powierzchownie w trójkącie bocznym szyi i bywa uszkadzany jatrogennie (biopsja węzła chłonnego)."
+ },
+ "diaphragm": {
+  "nerw": "nerw przeponowy (ruchowo i czuciowo część środkowa); części obwodowe czuciowo – dolne nerwy międzyżebrowe (T5/6–T11) i nerw podżebrowy",
+  "nerwEn": "phrenic nerve (motor and central sensory); peripheral sensory supply – lower intercostal (T5/6–T11) and subcostal nerves",
+  "korzenie": "C3–C5 (głównie C4)",
+  "nerveIds": [],
+  "splot": "splot szyjny",
+  "uwagi": "Jednostronne porażenie nerwu przeponowego powoduje uniesienie i ruch paradoksalny kopuły przepony; ból z przepony rzutuje się na bark (C4)."
+ },
+ "dorsal_interossei_muscles_of_foot": {
+  "nerw": "gałąź głęboka nerwu podeszwowego bocznego (mięsień IV przestrzeni – gałąź powierzchowna); I i II mięsień otrzymują dodatkowo gałązki od nerwu strzałkowego głębokiego",
+  "nerwEn": "deep branch of the lateral plantar nerve (4th space – superficial branch); the 1st and 2nd also receive twigs from the deep fibular nerve",
+  "korzenie": "S2–S3",
+  "nerveIds": [
+   "lateral_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "dorsal_interossei_muscles_of_hand": {
+  "nerw": "gałąź głęboka nerwu łokciowego",
+  "nerwEn": "deep branch of the ulnar nerve",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "deep_branch_of_ulnar_nerve",
+   "ulnar_nerve"
+  ],
+  "splot": "splot ramienny (pęczek przyśrodkowy)",
+  "uwagi": "Zanik I mięśnia międzykostnego grzbietowego (zapadnięcie I przestrzeni) jest wczesnym objawem uszkodzenia nerwu łokciowego."
+ },
+ "dorsal_parts_of_lateral_intertransversarii_lumborum_muscles": {
+  "nerw": "gałęzie brzuszne (przednie) nerwów rdzeniowych lędźwiowych",
+  "nerwEn": "anterior (ventral) rami of the lumbar spinal nerves",
+  "korzenie": "L1–L4",
+  "nerveIds": [],
+  "uwagi": "W odróżnieniu od mięśni międzypoprzecznych przyśrodkowych (gałęzie grzbietowe) mięśnie boczne unerwiane są przez gałęzie brzuszne."
+ },
+ "extensor_carpi_radialis_brevis": {
+  "nerw": "gałąź głęboka nerwu promieniowego (niekiedy gałąź od pnia nerwu lub jego gałęzi powierzchownej)",
+  "nerwEn": "deep branch of the radial nerve (sometimes from the main trunk or its superficial branch)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "extensor_carpi_radialis_longus": {
+  "nerw": "nerw promieniowy (gałąź odchodząca powyżej stawu łokciowego)",
+  "nerwEn": "radial nerve (branch arising above the elbow)",
+  "korzenie": "C6–C7",
+  "nerveIds": [
+   "muscular_branches_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)",
+  "uwagi": "Zachowany w porażeniu nerwu międzykostnego tylnego – nadgarstek prostuje się wtedy z odchyleniem promieniowym."
+ },
+ "extensor_digiti_minimi": {
+  "nerw": "nerw międzykostny tylny przedramienia (przedłużenie gałęzi głębokiej nerwu promieniowego)",
+  "nerwEn": "posterior interosseous nerve (continuation of the deep branch of the radial nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "posterior_interosseous_nerve_of_forearm",
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "extensor_digitorum": {
+  "nerw": "nerw międzykostny tylny przedramienia (przedłużenie gałęzi głębokiej nerwu promieniowego)",
+  "nerwEn": "posterior interosseous nerve (continuation of the deep branch of the radial nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "posterior_interosseous_nerve_of_forearm",
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)",
+  "uwagi": "Porażenie nerwu międzykostnego tylnego: brak wyprostu w stawach śródręczno-paliczkowych bez ręki opadającej i bez zaburzeń czucia."
+ },
+ "extensor_digitorum_brevis": {
+  "nerw": "nerw strzałkowy głęboki (gałąź końcowa boczna)",
+  "nerwEn": "deep fibular nerve (lateral terminal branch)",
+  "korzenie": "L5–S1",
+  "nerveIds": [
+   "deep_fibular_nerve",
+   "common_fibular_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "extensor_digitorum_longus": {
+  "nerw": "nerw strzałkowy głęboki",
+  "nerwEn": "deep fibular nerve",
+  "korzenie": "L5–S1",
+  "nerveIds": [
+   "muscular_branches_of_deep_fibular_nerve",
+   "deep_fibular_nerve",
+   "common_fibular_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "extensor_hallucis_brevis": {
+  "nerw": "nerw strzałkowy głęboki (gałąź końcowa boczna)",
+  "nerwEn": "deep fibular nerve (lateral terminal branch)",
+  "korzenie": "L5–S1",
+  "nerveIds": [
+   "deep_fibular_nerve",
+   "common_fibular_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "extensor_hallucis_longus": {
+  "nerw": "nerw strzałkowy głęboki",
+  "nerwEn": "deep fibular nerve",
+  "korzenie": "L5 (S1)",
+  "nerveIds": [
+   "muscular_branches_of_deep_fibular_nerve",
+   "deep_fibular_nerve",
+   "common_fibular_nerve"
+  ],
+  "splot": "splot krzyżowy",
+  "uwagi": "Osłabienie wyprostu palucha jest typowym objawem uszkodzenia korzenia L5."
+ },
+ "extensor_indicis": {
+  "nerw": "nerw międzykostny tylny przedramienia (przedłużenie gałęzi głębokiej nerwu promieniowego)",
+  "nerwEn": "posterior interosseous nerve (continuation of the deep branch of the radial nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "posterior_interosseous_nerve_of_forearm",
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "extensor_pollicis_brevis": {
+  "nerw": "nerw międzykostny tylny przedramienia (przedłużenie gałęzi głębokiej nerwu promieniowego)",
+  "nerwEn": "posterior interosseous nerve (continuation of the deep branch of the radial nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "posterior_interosseous_nerve_of_forearm",
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "extensor_pollicis_longus": {
+  "nerw": "nerw międzykostny tylny przedramienia (przedłużenie gałęzi głębokiej nerwu promieniowego)",
+  "nerwEn": "posterior interosseous nerve (continuation of the deep branch of the radial nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "posterior_interosseous_nerve_of_forearm",
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "external_abdominal_oblique_muscle": {
+  "nerw": "nerwy międzyżebrowe T7–T11 (piersiowo-brzuszne) i nerw podżebrowy (T12)",
+  "nerwEn": "intercostal (thoraco-abdominal) nerves T7–T11 and the subcostal nerve (T12)",
+  "korzenie": "Th7–Th12",
+  "nerveIds": [
+   "intercostal_nerves"
+  ]
+ },
+ "external_anal_sphincter": {
+  "nerw": "nerwy odbytnicze dolne (z nerwu sromowego) oraz gałąź kroczowa nerwu S4",
+  "nerwEn": "inferior rectal (anal) nerves (from the pudendal nerve) and the perineal branch of S4",
+  "korzenie": "S2–S4 (głównie S4)",
+  "nerveIds": [
+   "pudendal_nerve"
+  ],
+  "splot": "splot krzyżowy (sromowy)",
+  "uwagi": "Uszkodzenie nerwu sromowego (np. okołoporodowe) prowadzi do nietrzymania stolca."
+ },
+ "external_intercostal_muscles": {
+  "nerw": "nerwy międzyżebrowe odpowiednich przestrzeni",
+  "nerwEn": "intercostal nerves of the corresponding spaces",
+  "korzenie": "Th1–Th11",
+  "nerveIds": [
+   "intercostal_nerves"
+  ]
+ },
+ "external_part_of_thyro_arytenoid_muscle": {
+  "nerw": "nerw krtaniowy wsteczny (nerw krtaniowy dolny) – gałąź nerwu błędnego",
+  "nerwEn": "recurrent laryngeal nerve (inferior laryngeal nerve), branch of the vagus nerve",
+  "korzenie": "n. X",
+  "nerveIds": [
+   "vagus_nerve_x"
+  ],
+  "uwagi": "Jednostronne porażenie nerwu krtaniowego wstecznego (np. po operacji tarczycy) powoduje chrypkę, obustronne – duszność."
+ },
+ "fibularis_brevis_muscle": {
+  "nerw": "nerw strzałkowy powierzchowny",
+  "nerwEn": "superficial fibular nerve",
+  "korzenie": "L5–S1",
+  "nerveIds": [
+   "superficial_fibular_nerve",
+   "common_fibular_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "fibularis_longus_muscle": {
+  "nerw": "nerw strzałkowy powierzchowny",
+  "nerwEn": "superficial fibular nerve",
+  "korzenie": "L5–S1",
+  "nerveIds": [
+   "superficial_fibular_nerve",
+   "common_fibular_nerve"
+  ],
+  "splot": "splot krzyżowy",
+  "uwagi": "Uszkodzenie nerwu znosi nawracanie (ewersję) stopy; nerw strzałkowy wspólny jest narażony na ucisk przy szyjce strzałki."
+ },
+ "fibularis_tertius_muscle": {
+  "nerw": "nerw strzałkowy głęboki",
+  "nerwEn": "deep fibular nerve",
+  "korzenie": "L5–S1",
+  "nerveIds": [
+   "muscular_branches_of_deep_fibular_nerve",
+   "deep_fibular_nerve",
+   "common_fibular_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "flexor_carpi_radialis": {
+  "nerw": "nerw pośrodkowy",
+  "nerwEn": "median nerve",
+  "korzenie": "C6–C7",
+  "nerveIds": [
+   "muscular_branches_of_median_nerve",
+   "median_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny)"
+ },
+ "flexor_digiti_minimi_of_foot": {
+  "nerw": "gałąź powierzchowna nerwu podeszwowego bocznego",
+  "nerwEn": "superficial branch of the lateral plantar nerve",
+  "korzenie": "S2–S3",
+  "nerveIds": [
+   "lateral_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "flexor_digiti_minimi_of_hand": {
+  "nerw": "gałąź głęboka nerwu łokciowego",
+  "nerwEn": "deep branch of the ulnar nerve",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "deep_branch_of_ulnar_nerve",
+   "ulnar_nerve"
+  ],
+  "splot": "splot ramienny (pęczek przyśrodkowy)"
+ },
+ "flexor_digitorum_brevis": {
+  "nerw": "nerw podeszwowy przyśrodkowy",
+  "nerwEn": "medial plantar nerve",
+  "korzenie": "S1–S2",
+  "nerveIds": [
+   "medial_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "flexor_digitorum_longus": {
+  "nerw": "nerw piszczelowy",
+  "nerwEn": "tibial nerve",
+  "korzenie": "L5–S2",
+  "nerveIds": [
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "flexor_digitorum_profundus": {
+  "nerw": "unerwienie podwójne: część boczna (palce II i III) – nerw międzykostny przedni przedramienia (z nerwu pośrodkowego); część przyśrodkowa (palce IV i V) – nerw łokciowy",
+  "nerwEn": "dual supply: lateral part (digits 2–3) – anterior interosseous nerve (median nerve); medial part (digits 4–5) – ulnar nerve",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "anterior_interosseous_nerve_of_forearm",
+   "median_nerve",
+   "muscular_branches_of_ulnar_nerve",
+   "ulnar_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny i przyśrodkowy)",
+  "uwagi": "Porażenie nerwu międzykostnego przedniego: brak zgięcia paliczka dalszego wskaziciela i kciuka (niemożność ułożenia znaku „OK”)."
+ },
+ "flexor_hallucis_longus": {
+  "nerw": "nerw piszczelowy",
+  "nerwEn": "tibial nerve",
+  "korzenie": "L5–S2 (głównie S1–S2)",
+  "nerveIds": [
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "flexor_pollicis_longus": {
+  "nerw": "nerw międzykostny przedni przedramienia (gałąź nerwu pośrodkowego)",
+  "nerwEn": "anterior interosseous nerve (branch of the median nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "anterior_interosseous_nerve_of_forearm",
+   "median_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny i przyśrodkowy)",
+  "uwagi": "Porażenie nerwu międzykostnego przedniego znosi zgięcie paliczka dalszego kciuka."
+ },
+ "frontalis_muscle": {
+  "nerw": "gałęzie skroniowe nerwu twarzowego",
+  "nerwEn": "temporal branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy",
+  "uwagi": "Zachowane marszczenie czoła przy niedowładzie dolnej części twarzy wskazuje na ośrodkowe (nadjądrowe) uszkodzenie nerwu VII."
+ },
+ "genioglossus_muscle": {
+  "nerw": "nerw podjęzykowy",
+  "nerwEn": "hypoglossal nerve",
+  "korzenie": "n. XII",
+  "nerveIds": [
+   "hypoglossal_nerve_xii"
+  ],
+  "uwagi": "Przy jednostronnym uszkodzeniu nerwu XII wysuwany język zbacza w stronę porażoną."
+ },
+ "geniohyoid_muscle": {
+  "nerw": "włókna gałęzi przedniej nerwu rdzeniowego C1 biegnące drogą nerwu podjęzykowego",
+  "nerwEn": "fibres of the anterior ramus of C1 travelling with the hypoglossal nerve",
+  "korzenie": "C1",
+  "nerveIds": [
+   "hypoglossal_nerve_xii"
+  ],
+  "splot": "splot szyjny"
+ },
+ "gluteus_maximus_muscle": {
+  "nerw": "nerw pośladkowy dolny",
+  "nerwEn": "inferior gluteal nerve",
+  "korzenie": "L5–S2",
+  "nerveIds": [],
+  "splot": "splot krzyżowy",
+  "uwagi": "Niedowład utrudnia wstawanie z siadu i wchodzenie po schodach."
+ },
+ "gluteus_medius_muscle": {
+  "nerw": "nerw pośladkowy górny",
+  "nerwEn": "superior gluteal nerve",
+  "korzenie": "L4–S1",
+  "nerveIds": [
+   "superior_gluteal_nerve"
+  ],
+  "splot": "splot krzyżowy",
+  "uwagi": "Uszkodzenie nerwu daje dodatni objaw Trendelenburga i chód kaczkowaty."
+ },
+ "gluteus_minimus_muscle": {
+  "nerw": "nerw pośladkowy górny",
+  "nerwEn": "superior gluteal nerve",
+  "korzenie": "L4–S1",
+  "nerveIds": [
+   "superior_gluteal_nerve"
+  ],
+  "splot": "splot krzyżowy",
+  "uwagi": "Uszkodzenie nerwu daje dodatni objaw Trendelenburga."
+ },
+ "gracilis_muscle": {
+  "nerw": "gałąź przednia nerwu zasłonowego",
+  "nerwEn": "anterior branch of the obturator nerve",
+  "korzenie": "L2–L3",
+  "nerveIds": [
+   "anterior_branch_of_obturator_nerve",
+   "obturator_nerve"
+  ],
+  "splot": "splot lędźwiowy"
+ },
+ "humeral_head_of_extensor_carpi_ulnaris": {
+  "nerw": "nerw międzykostny tylny przedramienia (przedłużenie gałęzi głębokiej nerwu promieniowego)",
+  "nerwEn": "posterior interosseous nerve (continuation of the deep branch of the radial nerve)",
+  "korzenie": "C7–C8",
+  "nerveIds": [
+   "posterior_interosseous_nerve_of_forearm",
+   "deep_branch_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "humeral_head_of_flexor_carpi_ulnaris": {
+  "nerw": "nerw łokciowy",
+  "nerwEn": "ulnar nerve",
+  "korzenie": "C7–Th1 (głównie C8–Th1)",
+  "nerveIds": [
+   "muscular_branches_of_ulnar_nerve",
+   "ulnar_nerve"
+  ],
+  "splot": "splot ramienny (pęczek przyśrodkowy)",
+  "uwagi": "Nerw łokciowy wchodzi na przedramię między głową ramienną a łokciową mięśnia (kanał nerwu łokciowego)."
+ },
+ "humero_ulnar_head_of_flexor_digitorum_superficialis": {
+  "nerw": "nerw pośrodkowy",
+  "nerwEn": "median nerve",
+  "korzenie": "C8–Th1 (C7)",
+  "nerveIds": [
+   "muscular_branches_of_median_nerve",
+   "median_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny i przyśrodkowy)",
+  "uwagi": "Nerw pośrodkowy przechodzi pod łukiem ścięgnistym między głowami mięśnia."
+ },
+ "hyoglossus_muscle": {
+  "nerw": "nerw podjęzykowy",
+  "nerwEn": "hypoglossal nerve",
+  "korzenie": "n. XII",
+  "nerveIds": [
+   "hypoglossal_nerve_xii"
+  ]
+ },
+ "iliacus_muscle": {
+  "nerw": "nerw udowy (gałęzie odchodzące w obrębie miednicy)",
+  "nerwEn": "femoral nerve (branches arising within the pelvis)",
+  "korzenie": "L2–L3",
+  "nerveIds": [
+   "femoral_nerve"
+  ],
+  "splot": "splot lędźwiowy"
+ },
+ "iliococcygeus_muscle": {
+  "nerw": "nerw do mięśnia dźwigacza odbytu (gałęzie bezpośrednie splotu krzyżowego) oraz gałązki nerwu sromowego (nerwy odbytnicze dolne / nerwy kroczowe)",
+  "nerwEn": "nerve to levator ani (direct branches of the sacral plexus) and twigs from the pudendal nerve (inferior rectal / perineal nerves)",
+  "korzenie": "S3–S4 (głównie S4)",
+  "nerveIds": [
+   "pudendal_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "iliocostalis_colli_muscle": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "dolne szyjne i górne piersiowe (segmentarnie)",
+  "nerveIds": []
+ },
+ "iliocostalis_lumborum_muscle": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "dolne piersiowe i lędźwiowe (segmentarnie)",
+  "nerveIds": []
+ },
+ "iliocostalis_thoracis_muscle": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "piersiowe (segmentarnie)",
+  "nerveIds": []
+ },
+ "inferior_gemellus_muscle": {
+  "nerw": "nerw do mięśnia czworobocznego uda",
+  "nerwEn": "nerve to quadratus femoris",
+  "korzenie": "L4–S1",
+  "nerveIds": [
+   "nerve_to_quadratus_femoris_muscle"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "inferior_head_of_lateral_pterygoid_muscle": {
+  "nerw": "nerw skrzydłowy boczny (z części przedniej nerwu żuchwowego V3, często wspólnie z nerwem policzkowym)",
+  "nerwEn": "nerve to lateral pterygoid (anterior division of the mandibular nerve V3, often with the buccal nerve)",
+  "korzenie": "n. V (V3)",
+  "nerveIds": [
+   "anterior_division_of_mandibular_nerve",
+   "motor_root_of_trigeminal_nerve",
+   "trigeminal_nerve_v"
+  ]
+ },
+ "inferior_oblique_muscle": {
+  "nerw": "nerw okoruchowy (gałąź dolna)",
+  "nerwEn": "oculomotor nerve (inferior division)",
+  "korzenie": "n. III",
+  "nerveIds": [
+   "oculomotor_nerve_iii"
+  ],
+  "uwagi": "Gałązka do tego mięśnia oddaje korzeń przywspółczulny do zwoju rzęskowego."
+ },
+ "inferior_pharyngeal_constrictor": {
+  "nerw": "splot gardłowy (włókna ruchowe nerwu błędnego); część pierścienno-gardłowa dodatkowo nerw krtaniowy wsteczny i gałąź zewnętrzna nerwu krtaniowego górnego",
+  "nerwEn": "pharyngeal plexus (motor fibres of the vagus nerve); cricopharyngeal part also recurrent laryngeal nerve and external branch of the superior laryngeal nerve",
+  "korzenie": "n. X",
+  "nerveIds": [
+   "vagus_nerve_x"
+  ],
+  "splot": "splot gardłowy"
+ },
+ "inferior_rectus_muscle": {
+  "nerw": "nerw okoruchowy (gałąź dolna)",
+  "nerwEn": "oculomotor nerve (inferior division)",
+  "korzenie": "n. III",
+  "nerveIds": [
+   "oculomotor_nerve_iii"
+  ]
+ },
+ "infraspinatus_muscle": {
+  "nerw": "nerw nadłopatkowy",
+  "nerwEn": "suprascapular nerve",
+  "korzenie": "C5–C6",
+  "nerveIds": [
+   "suprascapular_nerve"
+  ],
+  "splot": "splot ramienny (pień górny)",
+  "uwagi": "Ucisk nerwu we wcięciu panewkowo-grzebieniowym daje izolowany zanik mięśnia podgrzebieniowego (np. u siatkarzy)."
+ },
+ "innermost_intercostal_muscles": {
+  "nerw": "nerwy międzyżebrowe odpowiednich przestrzeni",
+  "nerwEn": "intercostal nerves of the corresponding spaces",
+  "korzenie": "Th1–Th11",
+  "nerveIds": [
+   "intercostal_nerves"
+  ]
+ },
+ "internal_abdominal_oblique_muscle": {
+  "nerw": "nerwy międzyżebrowe T7–T11, nerw podżebrowy (T12) oraz nerw biodrowo-podbrzuszny i biodrowo-pachwinowy (L1)",
+  "nerwEn": "intercostal nerves T7–T11, subcostal nerve (T12), iliohypogastric and ilio-inguinal nerves (L1)",
+  "korzenie": "Th7–L1",
+  "nerveIds": [
+   "intercostal_nerves",
+   "iliohypogastric_nerve",
+   "ilio_inguinal_nerve"
+  ],
+  "splot": "splot lędźwiowy (nerwy L1)"
+ },
+ "internal_intercostal_muscles": {
+  "nerw": "nerwy międzyżebrowe odpowiednich przestrzeni",
+  "nerwEn": "intercostal nerves of the corresponding spaces",
+  "korzenie": "Th1–Th11",
+  "nerveIds": [
+   "intercostal_nerves"
+  ]
+ },
+ "interspinales_colli_muscles": {
+  "nerw": "gałęzie przyśrodkowe gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "medial branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "C3–C8 (segmentarnie)",
+  "nerveIds": []
+ },
+ "interspinales_lumborum_muscles": {
+  "nerw": "gałęzie przyśrodkowe gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "medial branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "L1–L5 (segmentarnie)",
+  "nerveIds": []
+ },
+ "interspinales_thoracis_muscles": {
+  "nerw": "gałęzie przyśrodkowe gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "medial branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "piersiowe (segmentarnie; mięśnie niestałe)",
+  "nerveIds": []
+ },
+ "lateral_crico_arytenoid_muscle": {
+  "nerw": "nerw krtaniowy wsteczny (nerw krtaniowy dolny) – gałąź nerwu błędnego",
+  "nerwEn": "recurrent laryngeal nerve (inferior laryngeal nerve), branch of the vagus nerve",
+  "korzenie": "n. X",
+  "nerveIds": [
+   "vagus_nerve_x"
+  ],
+  "uwagi": "Jednostronne porażenie nerwu krtaniowego wstecznego (np. po operacji tarczycy) powoduje chrypkę, obustronne – duszność."
+ },
+ "lateral_head_of_flexor_hallucis_brevis": {
+  "nerw": "nerw podeszwowy przyśrodkowy",
+  "nerwEn": "medial plantar nerve",
+  "korzenie": "S1–S2",
+  "nerveIds": [
+   "medial_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy",
+  "uwagi": "Według części podręczników głowę boczną unerwia nerw podeszwowy boczny (zmienność)."
+ },
+ "lateral_head_of_gastrocnemius": {
+  "nerw": "nerw piszczelowy",
+  "nerwEn": "tibial nerve",
+  "korzenie": "S1–S2",
+  "nerveIds": [
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy",
+  "uwagi": "Odruch ze ścięgna Achillesa bada segmenty S1–S2."
+ },
+ "lateral_head_of_triceps_brachii": {
+  "nerw": "nerw promieniowy",
+  "nerwEn": "radial nerve",
+  "korzenie": "C6–C8",
+  "nerveIds": [
+   "muscular_branches_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)"
+ },
+ "lateral_rectus_muscle": {
+  "nerw": "nerw odwodzący",
+  "nerwEn": "abducens nerve",
+  "korzenie": "n. VI",
+  "nerveIds": [
+   "abducens_nerve_vi"
+  ],
+  "uwagi": "Porażenie nerwu VI: zez zbieżny i dwojenie przy patrzeniu w stronę porażoną."
+ },
+ "latissimus_dorsi_muscle": {
+  "nerw": "nerw piersiowo-grzbietowy",
+  "nerwEn": "thoracodorsal nerve",
+  "korzenie": "C6–C8",
+  "nerveIds": [
+   "thoracodorsal_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)",
+  "uwagi": "Nerw jest narażony na uszkodzenie podczas limfadenektomii pachowej."
+ },
+ "levator_anguli_oris": {
+  "nerw": "gałęzie jarzmowe i policzkowe nerwu twarzowego",
+  "nerwEn": "zygomatic and buccal branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy"
+ },
+ "levator_labii_superioris": {
+  "nerw": "gałęzie jarzmowe i policzkowe nerwu twarzowego",
+  "nerwEn": "zygomatic and buccal branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy"
+ },
+ "levator_nasolabialis": {
+  "nerw": "gałęzie jarzmowe i policzkowe nerwu twarzowego",
+  "nerwEn": "zygomatic and buccal branches of the facial nerve",
+  "korzenie": "n. VII",
+  "nerveIds": [
+   "facial_nerve_vii"
+  ],
+  "splot": "splot przyuszniczy"
+ },
+ "levator_palpebrae_superioris": {
+  "nerw": "nerw okoruchowy (gałąź górna); część gładka (mięsień tarczkowy górny) – włókna współczulne ze zwoju szyjnego górnego",
+  "nerwEn": "oculomotor nerve (superior division); smooth part (superior tarsal muscle) – sympathetic fibres from the superior cervical ganglion",
+  "korzenie": "n. III",
+  "nerveIds": [
+   "oculomotor_nerve_iii"
+  ],
+  "uwagi": "Porażenie nerwu III daje pełne opadnięcie powieki, uszkodzenie współczulne (zespół Hornera) – opadnięcie częściowe."
+ },
+ "levator_scapulae": {
+  "nerw": "gałęzie bezpośrednie splotu szyjnego (C3–C4) oraz nerw grzbietowy łopatki (C5)",
+  "nerwEn": "direct branches of the cervical plexus (C3–C4) and the dorsal scapular nerve (C5)",
+  "korzenie": "C3–C5",
+  "nerveIds": [
+   "dorsal_scapular_nerve"
+  ],
+  "splot": "splot szyjny i splot ramienny"
+ },
+ "levatores_breves_costarum": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych piersiowych (i C8)",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the thoracic spinal nerves (and C8)",
+  "korzenie": "C8–Th11",
+  "nerveIds": [],
+  "uwagi": "Część podręczników (m.in. Bochenek) podaje również udział nerwów międzyżebrowych."
+ },
+ "levatores_longi_costarum": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych piersiowych (i C8)",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the thoracic spinal nerves (and C8)",
+  "korzenie": "dolne piersiowe (w zakresie C8–Th11)",
+  "nerveIds": [],
+  "uwagi": "Część podręczników (m.in. Bochenek) podaje również udział nerwów międzyżebrowych."
+ },
+ "long_head_of_biceps_brachii": {
+  "nerw": "nerw mięśniowo-skórny",
+  "nerwEn": "musculocutaneous nerve",
+  "korzenie": "C5–C6",
+  "nerveIds": [
+   "musculocutaneous_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny)",
+  "uwagi": "Odruch z mięśnia dwugłowego bada segmenty C5–C6."
+ },
+ "long_head_of_biceps_femoris": {
+  "nerw": "część piszczelowa nerwu kulszowego",
+  "nerwEn": "tibial division of the sciatic nerve",
+  "korzenie": "L5–S2",
+  "nerveIds": [
+   "sciatic_nerve"
+  ],
+  "splot": "splot krzyżowy",
+  "uwagi": "Głowę krótką unerwia część strzałkowa nerwu kulszowego."
+ },
+ "long_head_of_triceps_brachii": {
+  "nerw": "nerw promieniowy (gałąź odchodząca w dole pachowym)",
+  "nerwEn": "radial nerve (branch arising in the axilla)",
+  "korzenie": "C6–C8",
+  "nerveIds": [
+   "muscular_branches_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)",
+  "uwagi": "Gałąź odchodzi przed bruzdą nerwu promieniowego, dlatego wyprost łokcia jest zachowany przy złamaniu trzonu kości ramiennej; opisywano też unerwienie od nerwu pachowego."
+ },
+ "longissimus_capitis_muscle": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "szyjne środkowe i dolne (segmentarnie)",
+  "nerveIds": []
+ },
+ "longissimus_colli_muscle": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "dolne szyjne i górne piersiowe (segmentarnie)",
+  "nerveIds": []
+ },
+ "longissimus_thoracis_muscle": {
+  "nerw": "gałęzie boczne gałęzi grzbietowych (tylnych) nerwów rdzeniowych",
+  "nerwEn": "lateral branches of the posterior (dorsal) rami of the spinal nerves",
+  "korzenie": "piersiowe i lędźwiowe (segmentarnie)",
+  "nerveIds": []
+ },
+ "longus_capitis_muscle": {
+  "nerw": "gałęzie mięśniowe gałęzi przednich (brzusznych) nerwów szyjnych",
+  "nerwEn": "muscular branches of the anterior rami of the cervical nerves",
+  "korzenie": "C1–C3",
+  "nerveIds": [],
+  "splot": "splot szyjny"
+ },
+ "longus_colli_muscle": {
+  "nerw": "gałęzie mięśniowe gałęzi przednich (brzusznych) nerwów szyjnych",
+  "nerwEn": "muscular branches of the anterior rami of the cervical nerves",
+  "korzenie": "C2–C6",
+  "nerveIds": [],
+  "splot": "splot szyjny i splot ramienny (gałęzie bezpośrednie)"
+ },
+ "lumbrical_muscles_of_foot": {
+  "nerw": "unerwienie podwójne: mięsień glistowaty I – nerw podeszwowy przyśrodkowy; II–IV – gałąź głęboka nerwu podeszwowego bocznego",
+  "nerwEn": "dual supply: 1st lumbrical – medial plantar nerve; 2nd–4th – deep branch of the lateral plantar nerve",
+  "korzenie": "S2–S3",
+  "nerveIds": [
+   "medial_plantar_nerve",
+   "lateral_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "lumbrical_muscles_of_hand": {
+  "nerw": "unerwienie podwójne: mięśnie glistowate I i II – nerw pośrodkowy (nerwy dłoniowe wspólne palców); III i IV – gałąź głęboka nerwu łokciowego",
+  "nerwEn": "dual supply: 1st and 2nd lumbricals – median nerve (common palmar digital nerves); 3rd and 4th – deep branch of the ulnar nerve",
+  "korzenie": "C8–Th1",
+  "nerveIds": [
+   "common_palmar_digital_branches_of_median_nerve",
+   "median_nerve",
+   "deep_branch_of_ulnar_nerve",
+   "ulnar_nerve"
+  ],
+  "splot": "splot ramienny (pęczek boczny i przyśrodkowy)",
+  "uwagi": "W uszkodzeniu nerwu łokciowego ręka szponowata dotyczy głównie palców IV i V, bo glistowate I i II pozostają czynne."
+ },
+ "medial_head_of_flexor_hallucis_brevis": {
+  "nerw": "nerw podeszwowy przyśrodkowy",
+  "nerwEn": "medial plantar nerve",
+  "korzenie": "S1–S2",
+  "nerveIds": [
+   "medial_plantar_nerve",
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "medial_head_of_gastrocnemius": {
+  "nerw": "nerw piszczelowy",
+  "nerwEn": "tibial nerve",
+  "korzenie": "S1–S2",
+  "nerveIds": [
+   "tibial_nerve"
+  ],
+  "splot": "splot krzyżowy"
+ },
+ "medial_head_of_triceps_brachii": {
+  "nerw": "nerw promieniowy (m.in. gałąź towarzysząca nerwowi łokciowemu – tzw. nerw poboczny łokciowy)",
+  "nerwEn": "radial nerve (including the ulnar collateral branch running with the ulnar nerve)",
+  "korzenie": "C6–C8 (głównie C7–C8)",
+  "nerveIds": [
+   "muscular_branches_of_radial_nerve",
+   "radial_nerve"
+  ],
+  "splot": "splot ramienny (pęczek tylny)",
+  "uwagi": "Odruch z mięśnia trójgłowego bada segment C7."
+ },
+ "medial_pterygoid_muscle": {
+  "nerw": "nerw skrzydłowy przyśrodkowy (z pnia nerwu żuchwowego V3)",
+  "nerwEn": "nerve to medial pterygoid (from the main trunk of the mandibular nerve V3)",
+  "korzenie": "n. V (V3)",
+  "nerveIds": [
+   "motor_root_of_trigeminal_nerve",
+   "trigeminal_nerve_v"
+  ],
+  "uwagi": "Ten sam nerw oddaje gałązki do mięśnia napinacza podniebienia miękkiego i napinacza błony bębenkowej."
+ }
+}

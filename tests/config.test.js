@@ -17,7 +17,7 @@ test('tissue overrides system color', () => {
   expect(colorFor('bones', 'bone-3', 'X')).toBe('#ecdfc0');
 });
 test('nerves vs brain tissue', () => {
-  expect(colorFor('nerves', 'nerve-5', 'X')).toBe('#e2c044');
+  expect(colorFor('nerves', 'nerve-5', 'X')).toBe('#d9a514');
   expect(colorFor('nerves', 'brain-inner', 'X')).toBe('#d6b8b0');
   expect(colorFor('nerves', 'white matter', 'X')).toBe('#d6b8b0');
 });

@@ -3,7 +3,7 @@ export const SYSTEMS = [
   { key: 'joints', color: '#b9c7cf', label: { pl: 'Stawy i więzadła', en: 'Joints & ligaments' } },
   { key: 'muscles', color: '#b9502f', label: { pl: 'Mięśnie', en: 'Muscles' } },
   { key: 'vessels', color: '#c0392b', label: { pl: 'Naczynia', en: 'Vessels' } },
-  { key: 'nerves', color: '#e2c044', label: { pl: 'Układ nerwowy i narządy zmysłów', en: 'Nervous system & sense organs' } },
+  { key: 'nerves', color: '#d9a514', label: { pl: 'Układ nerwowy i narządy zmysłów', en: 'Nervous system & sense organs' } },
   { key: 'organs', color: '#c98b78', label: { pl: 'Narządy wewnętrzne', en: 'Internal organs' } },
 ];
 
@@ -71,6 +71,7 @@ export const UI = {
     descClinic: 'Uszkodzenie',
     descNotes: 'Uwagi',
     descStatus: 'Opis do weryfikacji przez specjalistę.',
+    descLow: 'Nazwa struktury jest nietypowa, opis może być niedokładny.',
     missing: 'brak',
     noResults: 'Brak wyników',
     close: 'Zamknij',
@@ -137,6 +138,7 @@ export const UI = {
     descClinic: 'Injury',
     descNotes: 'Notes',
     descStatus: 'Description in Polish only, to be verified by a specialist.',
+    descLow: 'Unusual structure name, the description may be inaccurate.',
     missing: 'none',
     noResults: 'No results',
     close: 'Close',

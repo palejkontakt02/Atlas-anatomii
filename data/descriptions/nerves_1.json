@@ -1,0 +1,547 @@
+{
+ "abducens_nerve_vi": {
+  "typ": "nerw czaszkowy",
+  "opis": "Szósty nerw czaszkowy, czysto ruchowy. Wychodzi z pnia mózgu w bruździe między mostem a piramidą rdzenia przedłużonego, biegnie ku przodowi po stoku, przebija oponę twardą i przechodzi przez zatokę jamistą bocznie od tętnicy szyjnej wewnętrznej. Do oczodołu wchodzi przez szczelinę oczodołową górną, w obrębie pierścienia ścięgnistego wspólnego, i kończy się w mięśniu prostym bocznym.",
+  "ruchowo": "Mięsień prosty boczny gałki ocznej.",
+  "czuciowo": "brak",
+  "funkcja": "Włókna ruchowe somatyczne z jądra nerwu odwodzącego, położonego w moście pod wzgórkiem twarzowym dna komory czwartej. Odwodzi gałkę oczną.",
+  "klinika": "Porażenie daje zez zbieżny i dwojenie poziome nasilające się przy patrzeniu w stronę uszkodzenia. Długi przebieg wewnątrzczaszkowy czyni go wrażliwym na wzrost ciśnienia śródczaszkowego."
+ },
+ "accessory_nerve_xi": {
+  "typ": "nerw czaszkowy",
+  "opis": "Jedenasty nerw czaszkowy, ruchowy. Korzenie rdzeniowe odchodzą z segmentów C1–C5 (C6), łączą się w pień, który wstępuje w kanale kręgowym i wchodzi do czaszki przez otwór wielki, a opuszcza ją przez otwór szyjny. Gałąź zewnętrzna biegnie skośnie w dół, przebija lub mija od tyłu mięsień mostkowo-obojczykowo-sutkowy, przecina powierzchownie trójkąt boczny szyi i wchodzi pod mięsień czworoboczny. Korzenie czaszkowe z jądra dwuznacznego dołączają jako gałąź wewnętrzna do nerwu błędnego.",
+  "korzenie": "C1–C5 (korzenie rdzeniowe)",
+  "ruchowo": "Mięsień mostkowo-obojczykowo-sutkowy i mięsień czworoboczny. Włókna gałęzi wewnętrznej przez nerw błędny zaopatrują mięśnie podniebienia miękkiego, gardła i krtani.",
+  "czuciowo": "brak (czucie głębokie obu mięśni prowadzą gałęzie splotu szyjnego C2–C4)",
+  "funkcja": "Włókna ruchowe z jądra rdzeniowego nerwu dodatkowego (róg przedni C1–C5) oraz z jądra dwuznacznego. Zgina i obraca głowę, unosi bark, obraca łopatkę przy odwodzeniu ramienia powyżej poziomu.",
+  "klinika": "Często uszkadzany jatrogennie w trójkącie bocznym szyi (biopsja węzłów chłonnych). Objawy: opadnięcie barku, zanik mięśnia czworobocznego, odstawanie łopatki, ograniczenie odwodzenia ramienia powyżej 90 stopni, ból barku."
+ },
+ "accessory_nucleus_of_oculomotor_nerve": {
+  "typ": "jądro",
+  "opis": "Jądro przywspółczulne nerwu okoruchowego (jądro Edingera-Westphala). Leży w nakrywce śródmózgowia na poziomie wzgórków górnych, grzbietowo-przyśrodkowo od jądra ruchowego nerwu III, w pobliżu istoty szarej środkowej. Jego włókna przedzwojowe biegną z nerwem okoruchowym do zwoju rzęskowego w oczodole.",
+  "funkcja": "Źródło włókien przywspółczulnych dla mięśnia zwieracza źrenicy i mięśnia rzęskowego. Odpowiada za zwężenie źrenicy (odruch na światło) i akomodację.",
+  "klinika": "Uszkodzenie jądra lub włókien daje szeroką, niereagującą na światło źrenicę i zaburzenie akomodacji po stronie uszkodzenia."
+ },
+ "ampulla_of_lacrimal_canaliculus": {
+  "typ": "narząd zmysłu",
+  "opis": "Niewielkie rozszerzenie kanalika łzowego w miejscu zagięcia między jego krótką częścią pionową, rozpoczynającą się punktem łzowym, a dłuższą częścią poziomą biegnącą do woreczka łzowego. Leży w przyśrodkowej części brzegu powieki, górnej i dolnej.",
+  "funkcja": "Część dróg odprowadzających łzy: zbiera łzy z jeziorka łzowego i przekazuje je do woreczka łzowego, a dalej przewodem nosowo-łzowym do przewodu nosowego dolnego."
+ },
+ "amygdaloid_body": {
+  "typ": "struktura podkorowa",
+  "opis": "Zespół jąder istoty szarej położony w głębi przednio-przyśrodkowej części płata skroniowego, pod korą haka zakrętu przyhipokampowego. Leży ku przodowi od hipokampa i od końca rogu dolnego komory bocznej, łączy się z ogonem jądra ogoniastego. Dzieli się na grupy jąder: podstawno-boczną, korowo-przyśrodkową i środkową.",
+  "funkcja": "Część układu limbicznego. Nadaje bodźcom znaczenie emocjonalne, uczestniczy w reakcji lęku, pamięci emocjonalnej i uruchamianiu odpowiedzi autonomicznych i hormonalnych przez podwzgórze.",
+  "klinika": "Obustronne uszkodzenie osłabia reakcje lękowe i rozpoznawanie emocji (element zespołu Klüvera-Bucy'ego). Nadmierna aktywność wiąże się z lękiem i wzmacnianiem doznań bólowych w bólu przewlekłym."
+ },
+ "angular_gyrus": {
+  "typ": "kora mózgu",
+  "opis": "Zakręt płacika ciemieniowego dolnego, obejmujący łukiem tylny koniec bruzdy skroniowej górnej. Leży ku tyłowi od zakrętu nadbrzeżnego, na powierzchni górno-bocznej półkuli. Odpowiada polu 39 Brodmanna.",
+  "funkcja": "Kora kojarzeniowa łącząca informacje wzrokowe, słuchowe i czuciowe. W półkuli dominującej uczestniczy w czytaniu, pisaniu, liczeniu i rozumieniu znaczenia słów, w niedominującej w orientacji przestrzennej i uwadze.",
+  "klinika": "Uszkodzenie w półkuli dominującej daje zespół Gerstmanna: agrafię, akalkulię, agnozję palców i zaburzenie rozróżniania strony prawej i lewej. Uszkodzenie po stronie niedominującej sprzyja zespołowi zaniedbywania połowiczego."
+ },
+ "anterior_branch_of_medial_antebrachial_cutaneous_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Większa z dwóch gałęzi końcowych nerwu skórnego przyśrodkowego przedramienia (z pęczka przyśrodkowego splotu ramiennego). Nerw biegnie na ramieniu przyśrodkowo od tętnicy ramiennej, przebija powięź w rozworze odpiszczelowym razem z żyłą odłokciową i dzieli się na gałąź przednią i łokciową. Gałąź przednia przechodzi przed lub za żyłą pośrodkową łokcia i schodzi po przednio-przyśrodkowej stronie przedramienia do nadgarstka.",
+  "korzenie": "C8–Th1",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra przednio-przyśrodkowej powierzchni przedramienia aż do nadgarstka.",
+  "klinika": "Może zostać uszkodzona przy wkłuciach do żył zgięcia łokciowego i zabiegach w okolicy nadkłykcia przyśrodkowego, co daje drętwienie lub ból piekący przyśrodkowej strony przedramienia."
+ },
+ "anterior_branch_of_obturator_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Jedna z dwóch gałęzi końcowych nerwu zasłonowego, powstająca w kanale zasłonowym lub tuż po wyjściu z niego. Biegnie do przodu od mięśnia zasłaniacza zewnętrznego i przywodziciela krótkiego, a do tyłu od mięśnia grzebieniowego i przywodziciela długiego. Kończy się gałęzią skórną, która wychodzi między przywodzicielem długim a smukłym i łączy się z gałęziami nerwu udowego w splocie podkrawieckim.",
+  "korzenie": "L2–L4",
+  "ruchowo": "Mięsień przywodziciel długi, przywodziciel krótki, smukły, niestale mięsień grzebieniowy.",
+  "czuciowo": "Skóra dolnej części przyśrodkowej powierzchni uda (zmiennie), gałązki do stawu biodrowego.",
+  "klinika": "Ucisk nerwu zasłonowego (przepuklina zasłonowa, uraz miednicy, przeciążenia u sportowców) daje ból przyśrodkowej strony uda promieniujący do kolana (objaw Howshipa-Romberga) i osłabienie przywodzenia uda."
+ },
+ "anterior_chamber_of_eyeball": {
+  "typ": "narząd zmysłu",
+  "opis": "Przestrzeń gałki ocznej ograniczona od przodu tylną powierzchnią rogówki, a od tyłu przednią powierzchnią tęczówki i soczewką w obrębie źrenicy. Wypełnia ją ciecz wodnista, a przez źrenicę łączy się z komorą tylną. Na obwodzie leży kąt tęczówkowo-rogówkowy (kąt przesączania).",
+  "funkcja": "Zawiera ciecz wodnistą odżywiającą rogówkę i soczewkę. W kącie tęczówkowo-rogówkowym ciecz odpływa przez siateczkę beleczkową do zatoki żylnej twardówki, co reguluje ciśnienie wewnątrzgałkowe.",
+  "klinika": "Utrudnienie odpływu cieczy wodnistej podnosi ciśnienie wewnątrzgałkowe i prowadzi do jaskry."
+ },
+ "anterior_cochlear_nucleus": {
+  "typ": "jądro",
+  "opis": "Jedno z dwóch jąder ślimakowych (brzuszne), położone na pograniczu mostu i rdzenia przedłużonego, brzuszno-bocznie od konaru dolnego móżdżku. Kończą się w nim włókna nerwu ślimakowego ze zwoju spiralnego ślimaka. Jego aksony tworzą głównie ciało czworoboczne i biegną do jąder górnych oliwki obu stron oraz do wstęgi bocznej.",
+  "funkcja": "Pierwsza stacja przekaźnikowa drogi słuchowej w ośrodkowym układzie nerwowym. Przekazuje informację o czasie i natężeniu dźwięku potrzebną do lokalizacji jego źródła.",
+  "klinika": "Uszkodzenie jądra lub nerwu ślimakowego daje głuchotę jednostronną. Uszkodzenia powyżej jąder ślimakowych nie powodują pełnej głuchoty jednego ucha z powodu obustronnego przebiegu drogi słuchowej."
+ },
+ "anterior_commissure": {
+  "typ": "droga nerwowa",
+  "opis": "Zwarty pęczek włókien spoidłowych przechodzący poprzecznie przez linię pośrodkową w przedniej ścianie komory trzeciej, w blaszce krańcowej, tuż przed słupami sklepienia. Część przednia łączy struktury węchowe obu półkul, większa część tylna łączy przednie części płatów skroniowych (zakręty skroniowe środkowy i dolny, okolice ciała migdałowatego).",
+  "funkcja": "Łączy kresomózgowie węchowe oraz korę skroniową obu półkul, uzupełniając połączenia ciała modzelowatego."
+ },
+ "anterior_corticospinal_tract": {
+  "typ": "droga nerwowa",
+  "opis": "Nieskrzyżowana część drogi piramidowej, obejmująca około 10–15% jej włókien. Biegnie w sznurze przednim rdzenia kręgowego przy szczelinie pośrodkowej przedniej, głównie w odcinku szyjnym i górnym piersiowym. Większość włókien krzyżuje się na poziomie segmentu docelowego w spoidle białym przednim i kończy przy neuronach ruchowych przyśrodkowej części rogu przedniego.",
+  "funkcja": "Przewodzi impulsy ruchów dowolnych z kory ruchowej do neuronów ruchowych mięśni osiowych i ksobnych (szyi, tułowia, obręczy), często obustronnie.",
+  "klinika": "Dzięki obustronnemu zaopatrzeniu mięśni tułowia jednostronne uszkodzenie drogi piramidowej (np. udar) słabiej upośledza mięśnie osiowe niż mięśnie odsiebne kończyn."
+ },
+ "anterior_cutaneous_branches_of_femoral_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałęzie czuciowe nerwu udowego odchodzące w trójkącie udowym poniżej więzadła pachwinowego. Przebijają mięsień krawiecki lub biegną wzdłuż niego, następnie powięź szeroką na różnych wysokościach uda i schodzą w tkance podskórnej do kolana. Gałęzie przyśrodkowe biorą udział w tworzeniu splotu podkrawieckiego i splotu rzepkowego.",
+  "korzenie": "L2–L3",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra przedniej i przednio-przyśrodkowej powierzchni uda aż do kolana.",
+  "klinika": "Uszkodzenie (np. po zabiegach w obrębie uda i pachwiny) daje niedoczulicę lub parestezje przedniej powierzchni uda bez niedowładu."
+ },
+ "anterior_division_of_inferior_trunk_of_brachial_plexus": {
+  "typ": "splot",
+  "opis": "Przednia z dwóch części, na które dzieli się pień dolny splotu ramiennego za obojczykiem, przy wejściu do jamy pachowej. Przechodzi w całości w pęczek przyśrodkowy, leżący przyśrodkowo od tętnicy pachowej. Z pęczka odchodzą: nerw łokciowy, korzeń przyśrodkowy nerwu pośrodkowego, nerw skórny przyśrodkowy ramienia, nerw skórny przyśrodkowy przedramienia i nerw piersiowy przyśrodkowy.",
+  "korzenie": "C8–Th1",
+  "ruchowo": "Przez nerwy pęczka przyśrodkowego: mięśnie piersiowe (większy i mniejszy), część zginaczy przedramienia oraz większość mięśni krótkich ręki.",
+  "czuciowo": "Przez nerwy pęczka przyśrodkowego: skóra przyśrodkowej strony ramienia, przedramienia i ręki (strona łokciowa).",
+  "klinika": "Uszkodzenie dolnej części splotu (porażenie Klumpkego, zespół górnego otworu klatki piersiowej, guz szczytu płuca) daje niedowład mięśni krótkich ręki z ręką szponowatą i zaburzenia czucia po stronie łokciowej przedramienia i ręki."
+ },
+ "anterior_division_of_mandibular_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Mniejsza, głównie ruchowa część nerwu żuchwowego (V3), na którą dzieli się on w dole podskroniowym tuż poniżej otworu owalnego. Oddaje nerw żwaczowy (przechodzi przez wcięcie żuchwy), nerwy skroniowe głębokie, nerw skrzydłowy boczny oraz czuciowy nerw policzkowy.",
+  "ruchowo": "Mięsień żwacz, mięsień skroniowy, mięsień skrzydłowy boczny.",
+  "czuciowo": "Przez nerw policzkowy: skóra i błona śluzowa policzka, dziąsło policzkowe okolicy zębów trzonowych żuchwy. Gałązki nerwu żwaczowego do stawu skroniowo-żuchwowego.",
+  "klinika": "Uszkodzenie osłabia żucie i powoduje zbaczanie żuchwy w stronę porażoną przy otwieraniu ust (przewaga mięśnia skrzydłowego bocznego strony zdrowej). Istotny w terapii zaburzeń stawu skroniowo-żuchwowego."
+ },
+ "anterior_division_of_middle_trunk_of_brachial_plexus": {
+  "typ": "splot",
+  "opis": "Przednia z dwóch części pnia środkowego splotu ramiennego, powstająca za obojczykiem. Łączy się z częścią przednią pnia górnego, tworząc pęczek boczny, położony bocznie od tętnicy pachowej. Z pęczka bocznego odchodzą: nerw mięśniowo-skórny, korzeń boczny nerwu pośrodkowego i nerw piersiowy boczny.",
+  "korzenie": "C7",
+  "ruchowo": "Przez nerwy pęczka bocznego (wkład C7): mięsień piersiowy większy, mięsień kruczo-ramienny, część zginaczy przedramienia zaopatrywanych przez nerw pośrodkowy (m.in. nawrotny obły, zginacz promieniowy nadgarstka).",
+  "czuciowo": "Przez nerw pośrodkowy: skóra dłoniowej powierzchni ręki po stronie promieniowej, zwłaszcza palca środkowego (dermatom C7).",
+  "klinika": "Izolowane uszkodzenie jest rzadkie. Objawy odpowiadają uszkodzeniu C7 w zakresie zginaczy: osłabienie nawracania i zginania nadgarstka oraz zaburzenia czucia palca środkowego."
+ },
+ "anterior_division_of_superior_trunk_of_brachial_plexus": {
+  "typ": "splot",
+  "opis": "Przednia z dwóch części pnia górnego splotu ramiennego, powstająca za obojczykiem. Łączy się z częścią przednią pnia środkowego w pęczek boczny, leżący bocznie od tętnicy pachowej. Z pęczka bocznego odchodzą: nerw mięśniowo-skórny, korzeń boczny nerwu pośrodkowego i nerw piersiowy boczny.",
+  "korzenie": "C5–C6",
+  "ruchowo": "Przez nerwy pęczka bocznego: mięsień dwugłowy ramienia, ramienny, kruczo-ramienny, piersiowy większy (część obojczykowa), nawrotny obły, zginacz promieniowy nadgarstka.",
+  "czuciowo": "Przez nerw skórny boczny przedramienia i nerw pośrodkowy: skóra bocznej strony przedramienia oraz kciuka i wskaziciela.",
+  "klinika": "Uszkodzenie górnej części splotu (porażenie Erba-Duchenne'a, uraz z rozciągnięcia szyi i barku) daje osłabienie zginania łokcia i odwracania przedramienia, kończyna ustawia się w przywiedzeniu i rotacji wewnętrznej z nawróceniem przedramienia."
+ },
+ "anterior_fasciculus_proprius": {
+  "typ": "droga nerwowa",
+  "opis": "Wąskie pasmo istoty białej sznura przedniego rdzenia kręgowego, przylegające bezpośrednio do istoty szarej rogu przedniego. Tworzą je krótkie włókna wstępujące i zstępujące neuronów własnych rdzenia (droga rdzeniowo-rdzeniowa), łączące sąsiednie segmenty.",
+  "funkcja": "Zapewnia połączenia międzysegmentowe rdzenia kręgowego, koordynuje odruchy wielosegmentowe i współdziałanie grup mięśni, m.in. w rytmicznych ruchach lokomocyjnych.",
+  "klinika": "Zachowane połączenia własne rdzenia poniżej poziomu uszkodzenia są podłożem odruchów rdzeniowych i spastyczności po urazie rdzenia."
+ },
+ "anterior_horn_of_spinal_cord": {
+  "typ": "rdzeń kręgowy",
+  "opis": "Przednia, szersza część istoty szarej rdzenia kręgowego, na przekroju poprzecznym odpowiadająca słupowi przedniemu. Zawiera neurony ruchowe alfa i gamma oraz interneurony. Jest najsilniej rozwinięty w zgrubieniu szyjnym (C5–Th1) i lędźwiowo-krzyżowym (L2–S3), a aksony jego neuronów opuszczają rdzeń jako korzenie przednie.",
+  "funkcja": "Siedziba dolnego neuronu ruchowego: neurony alfa unerwiają włókna mięśni szkieletowych, neurony gamma wrzeciona mięśniowe. Grupy przyśrodkowe zaopatrują mięśnie osiowe, boczne mięśnie kończyn (ksobne bardziej przyśrodkowo, odsiebne bocznie).",
+  "klinika": "Uszkodzenie (poliomyelitis, stwardnienie zanikowe boczne, rdzeniowy zanik mięśni) daje niedowład wiotki, zanik mięśni, fascykulacje i zniesienie odruchów w zakresie zajętych segmentów, bez zaburzeń czucia."
+ },
+ "anterior_interosseous_nerve_of_forearm": {
+  "typ": "gałąź nerwu",
+  "opis": "Ruchowa gałąź nerwu pośrodkowego odchodząca od jego tylnej powierzchni w dole łokciowym, na wysokości przejścia między głowami mięśnia nawrotnego obłego. Schodzi po przedniej powierzchni błony międzykostnej przedramienia razem z tętnicą międzykostną przednią, między zginaczem długim kciuka a zginaczem głębokim palców. Kończy się pod mięśniem nawrotnym czworobocznym gałązkami do stawów nadgarstka.",
+  "korzenie": "C8–Th1 (C7–Th1)",
+  "ruchowo": "Mięsień zginacz długi kciuka, promieniowa część zginacza głębokiego palców (do palca II i III), mięsień nawrotny czworoboczny.",
+  "czuciowo": "Brak unerwienia skóry. Gałązki czuciowe do stawu promieniowo-nadgarstkowego, stawów nadgarstka, błony międzykostnej i okostnej kości przedramienia.",
+  "klinika": "Zespół nerwu międzykostnego przedniego (Kiloha-Nevina): brak zgięcia paliczka dalszego kciuka i wskaziciela, niemożność ułożenia palców w kółko (znak OK), osłabienie nawracania przy zgiętym łokciu, bez zaburzeń czucia skórnego. Ucisk zwykle pod mięśniem nawrotnym obłym lub łukiem zginacza powierzchownego palców."
+ },
+ "anterior_occipital_sulcus": {
+  "typ": "kora mózgu",
+  "opis": "Zmienna, pionowo biegnąca bruzda na powierzchni bocznej półkuli, na pograniczu płata skroniowego i potylicznego, powyżej wcięcia przedpotylicznego. Często stanowi wstępujące przedłużenie bruzdy skroniowej dolnej. Wyznacza umowną przednią granicę bocznej powierzchni płata potylicznego.",
+  "funkcja": "Punkt orientacyjny pogranicza skroniowo-potylicznego. W jej sąsiedztwie leży kora wzrokowa kojarzeniowa związana z analizą ruchu bodźców wzrokowych (okolica V5/MT).",
+  "pewnosc": "niska"
+ },
+ "anterior_quadrangular_lobule": {
+  "typ": "móżdżek",
+  "opis": "Płacik półkuli móżdżku na jej powierzchni górnej, należący do płata przedniego. Leży ku przodowi od szczeliny pierwszej i stanowi półkulowe przedłużenie szczytu robaka (płaciki IV–V).",
+  "funkcja": "Część móżdżku rdzeniowego (spinocerebellum). Otrzymuje informacje proprioceptywne drogami rdzeniowo-móżdżkowymi i reguluje napięcie mięśni oraz koordynację ruchów kończyn i chodu.",
+  "klinika": "Uszkodzenie płata przedniego (typowo w zwyrodnieniu alkoholowym) daje ataksję chodu i kończyn dolnych z chodem na szerokiej podstawie."
+ },
+ "anterior_root_of_posterior_femoral_cutaneous_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Jeden z korzeni, z których powstaje nerw skórny tylny uda, gałąź splotu krzyżowego. Nerw tworzą włókna z części tylnych gałęzi brzusznych S1–S2 oraz z części przednich gałęzi brzusznych S2–S3. Korzeń przedni odpowiada składowej z części przednich. Po połączeniu korzeni nerw opuszcza miednicę przez otwór podgruszkowy i schodzi pod mięśniem pośladkowym wielkim na tylną powierzchnię uda.",
+  "korzenie": "S2–S3",
+  "ruchowo": "brak",
+  "czuciowo": "Przez nerw skórny tylny uda: skóra tylnej powierzchni uda i dołu podkolanowego, dolnej części pośladka (gałęzie dolne pośladków) oraz gałęzie kroczowe do skóry krocza i tylnej części moszny lub warg sromowych.",
+  "klinika": "Ucisk nerwu skórnego tylnego uda (długotrwałe siedzenie, zmiany okolicy guza kulszowego) daje ból i parestezje tylnej powierzchni uda bez niedowładu, co wymaga różnicowania z rwą kulszową.",
+  "pewnosc": "niska"
+ },
+ "anterior_root_of_spinal_nerve": {
+  "typ": "nerw rdzeniowy",
+  "opis": "Korzeń ruchowy (brzuszny) nerwu rdzeniowego. Wychodzi nićmi korzeniowymi z bruzdy przednio-bocznej rdzenia kręgowego, biegnie przez przestrzeń podpajęczynówkową do otworu międzykręgowego i tam, tuż za zwojem rdzeniowym, łączy się z korzeniem tylnym w pień nerwu rdzeniowego. Zawiera aksony neuronów ruchowych rogu przedniego, a w segmentach C8–L2 i S2–S4 także włókna przedzwojowe autonomiczne.",
+  "ruchowo": "Mięśnie szkieletowe odpowiedniego miotomu. Włókna przedzwojowe współczulne (C8–L2) i przywspółczulne (S2–S4) dla narządów, naczyń i gruczołów.",
+  "czuciowo": "brak",
+  "klinika": "Ucisk korzenia (przepuklina jądra miażdżystego, zwężenie otworu międzykręgowego) daje niedowład wiotki, osłabienie odruchu i zanik mięśni w zakresie miotomu, np. opadanie stopy przy L5 lub osłabienie odruchu ze ścięgna Achillesa przy S1."
+ },
+ "anterior_segment_of_eyeball": {
+  "typ": "narząd zmysłu",
+  "opis": "Przednia część gałki ocznej położona do przodu od ciała szklistego. Obejmuje rogówkę, komorę przednią i tylną z cieczą wodnistą, tęczówkę, ciało rzęskowe oraz soczewkę z obwódką rzęskową.",
+  "funkcja": "Tworzy układ optyczny oka: rogówka i soczewka załamują światło, tęczówka reguluje jego ilość, ciało rzęskowe odpowiada za akomodację i wytwarzanie cieczy wodnistej.",
+  "klinika": "Choroby odcinka przedniego to m.in. zaćma (zmętnienie soczewki), jaskra i zapalenia rogówki."
+ },
+ "anterior_spinocerebellar_tract": {
+  "typ": "droga nerwowa",
+  "opis": "Droga wstępująca położona na obwodzie sznura bocznego rdzenia kręgowego, do przodu od drogi rdzeniowo-móżdżkowej tylnej. Rozpoczyna się w neuronach rogu tylnego i strefy pośredniej segmentów lędźwiowo-krzyżowych, większość włókien krzyżuje się w spoidle białym. Wstępuje przez rdzeń przedłużony i most, wchodzi do móżdżku przez konar górny, gdzie włókna krzyżują się ponownie i kończą w korze płata przedniego.",
+  "funkcja": "Przewodzi nieuświadamianą informację proprioceptywną z kończyny dolnej oraz informację o aktywności interneuronów rdzeniowych, co pozwala móżdżkowi korygować ruchy i postawę. Dzięki podwójnemu skrzyżowaniu kończy się po tej samej stronie, z której pochodzi.",
+  "klinika": "Uszkodzenie dróg rdzeniowo-móżdżkowych (np. w ataksji Friedreicha) daje ataksję chodu i niezborność kończyn dolnych po stronie uszkodzenia."
+ },
+ "anterior_spinothalamic_tract": {
+  "typ": "droga nerwowa",
+  "opis": "Droga wstępująca w sznurze przednim i przednio-bocznym rdzenia kręgowego. Drugi neuron leży w rogu tylnym, jego akson krzyżuje się w spoidle białym przednim w ciągu jednego do dwóch segmentów i wstępuje po stronie przeciwnej. Przez pień mózgu biegnie we wstędze rdzeniowej do jądra brzusznego tylno-bocznego wzgórza, skąd trzeci neuron dochodzi do kory zakrętu zaśrodkowego.",
+  "funkcja": "Przewodzi czucie dotyku słabo zróżnicowanego (protopatycznego) i ucisku z przeciwnej połowy ciała.",
+  "klinika": "Jednostronne uszkodzenie nie znosi czucia dotyku, ponieważ dotyk przewodzą także sznury tylne. W zespole Browna-Séquarda dotyk jest dlatego w dużej mierze zachowany mimo zniesienia bólu i temperatury po stronie przeciwnej."
+ },
+ "aqueduct_of_midbrain": {
+  "typ": "układ komorowy",
+  "opis": "Wąski kanał długości około 15–20 mm, biegnący przez śródmózgowie między pokrywą a nakrywką. Łączy komorę trzecią z komorą czwartą i jest otoczony istotą szarą środkową. To najwęższe miejsce układu komorowego.",
+  "funkcja": "Przeprowadza płyn mózgowo-rdzeniowy z komory trzeciej do czwartej.",
+  "klinika": "Zwężenie lub niedrożność wodociągu (wrodzone, guz, zrosty po zapaleniu) powoduje wodogłowie niekomunikujące z poszerzeniem komór bocznych i komory trzeciej."
+ },
+ "auditory_tube": {
+  "typ": "narząd zmysłu",
+  "opis": "Przewód długości około 35–40 mm łączący jamę bębenkową z częścią nosową gardła (trąbka Eustachiusza). Składa się z części kostnej (boczna 1/3, w kości skroniowej) i części chrzęstnej (przyśrodkowe 2/3), które łączą się w cieśni. Ujście gardłowe leży na bocznej ścianie gardła, za małżowiną nosową dolną.",
+  "funkcja": "Wyrównuje ciśnienie w jamie bębenkowej z ciśnieniem atmosferycznym i odprowadza wydzielinę ucha środkowego. Otwiera się przy połykaniu i ziewaniu dzięki mięśniowi napinaczowi podniebienia miękkiego, wspomaganemu przez dźwigacz podniebienia miękkiego.",
+  "klinika": "Niedrożność trąbki daje uczucie zatkania ucha, niedosłuch przewodzeniowy i sprzyja wysiękowemu zapaleniu ucha środkowego. U dzieci trąbka jest krótsza i bardziej pozioma, co ułatwia szerzenie zakażeń z gardła."
+ },
+ "axillary_nerve": {
+  "typ": "nerw rdzeniowy",
+  "opis": "Gałąź końcowa pęczka tylnego splotu ramiennego. Biegnie ku tyłowi po mięśniu podłopatkowym, przechodzi przez otwór czworoboczny razem z tętnicą okalającą ramię tylną, tuż pod torebką stawu ramiennego, i owija od tyłu szyjkę chirurgiczną kości ramiennej. Dzieli się na gałąź przednią, wnikającą od strony głębokiej w mięsień naramienny, i gałąź tylną, zaopatrującą mięsień obły mniejszy i tylną część naramiennego, która kończy się jako nerw skórny boczny górny ramienia.",
+  "korzenie": "C5–C6",
+  "ruchowo": "Mięsień naramienny i mięsień obły mniejszy.",
+  "czuciowo": "Skóra bocznej powierzchni barku i górnej części ramienia nad mięśniem naramiennym (nerw skórny boczny górny ramienia), torebka stawu ramiennego.",
+  "klinika": "Uszkadzany przy przednio-dolnym zwichnięciu stawu ramiennego, złamaniu szyjki chirurgicznej kości ramiennej i ucisku w otworze czworobocznym. Objawy: osłabienie odwodzenia ramienia, zanik mięśnia naramiennego ze spłaszczeniem barku, niedoczulica plamy skóry nad przyczepem naramiennego."
+ },
+ "base_of_peduncle": {
+  "typ": "pień mózgu",
+  "opis": "Brzuszna część konaru mózgu (odnoga mózgu), widoczna na podstawie śródmózgowia jako dwa grube pasma istoty białej rozdzielone dołem międzykonarowym. Od nakrywki oddziela ją istota czarna. Zawiera zstępujące włókna korowe: w środkowych 3/5 drogę korowo-rdzeniową i korowo-jądrową, przyśrodkowo włókna czołowo-mostowe, bocznie włókna ciemieniowo-skroniowo-potyliczno-mostowe.",
+  "funkcja": "Przeprowadza drogi ruchowe z kory mózgu do jąder ruchowych pnia mózgu, jąder mostu i rdzenia kręgowego.",
+  "klinika": "Uszkodzenie (np. zawał w zespole Webera) daje niedowład połowiczy przeciwstronny z niedowładem dolnej części twarzy, często wraz z porażeniem nerwu okoruchowego po stronie ogniska."
+ },
+ "biventral_lobule": {
+  "typ": "móżdżek",
+  "opis": "Płacik dolnej powierzchni półkuli móżdżku, należący do płata tylnego. Leży bocznie i ku przodowi od migdałka móżdżku, a poniżej płacika półksiężycowatego dolnego. Stanowi półkulowy odpowiednik piramidy robaka (płacik VIII).",
+  "funkcja": "Zawiera drugą reprezentację czuciowo-ruchową ciała w móżdżku. Uczestniczy w koordynacji ruchów kończyn po tej samej stronie.",
+  "klinika": "Uszkodzenie półkuli móżdżku daje po stronie ogniska ataksję kończyn, dysmetrię, drżenie zamiarowe i adiadochokinezę."
+ },
+ "buccal_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Czuciowa gałąź pnia przedniego nerwu żuchwowego (V3). Przechodzi między dwiema głowami mięśnia skrzydłowego bocznego, biegnie w dół i do przodu pod przednim brzegiem mięśnia żwacza i rozgałęzia się na powierzchni mięśnia policzkowego. Jego gałązki przebijają ten mięsień, nie unerwiając go ruchowo, i łączą się z gałęziami policzkowymi nerwu twarzowego.",
+  "ruchowo": "brak (mięsień policzkowy unerwia ruchowo nerw twarzowy)",
+  "czuciowo": "Skóra policzka, błona śluzowa policzka oraz dziąsło policzkowe w okolicy zębów trzonowych żuchwy.",
+  "klinika": "Znieczulany w stomatologii przy zabiegach w okolicy trzonowców. Uszkodzenie daje niedoczulicę błony śluzowej policzka bez zaburzeń mimiki."
+ },
+ "calcarine_sulcus": {
+  "typ": "kora mózgu",
+  "opis": "Głęboka bruzda na powierzchni przyśrodkowej płata potylicznego, biegnąca od okolicy bieguna potylicznego ku przodowi, gdzie łączy się z bruzdą ciemieniowo-potyliczną. Oddziela klinek (powyżej) od zakrętu językowatego (poniżej). Uwypukla ścianę rogu tylnego komory bocznej jako ostrogę ptasią.",
+  "funkcja": "W jej ścianach i wargach leży pierwszorzędowa kora wzrokowa (pole 17, kora prążkowana). Warga górna odbiera dolne kwadranty przeciwstronnego pola widzenia, warga dolna kwadranty górne, a plamka żółta jest reprezentowana przy biegunie potylicznym.",
+  "klinika": "Uszkodzenie (zwykle zawał w zakresie tętnicy tylnej mózgu) daje przeciwstronne niedowidzenie połowicze jednoimienne, często z zaoszczędzeniem widzenia plamkowego. Ubytek pola widzenia utrudnia naukę chodu i orientację w przestrzeni."
+ },
+ "cauda_equina": {
+  "typ": "rdzeń kręgowy",
+  "opis": "Pęk korzeni przednich i tylnych nerwów rdzeniowych lędźwiowych, krzyżowych i guzicznego, biegnących w kanale kręgowym poniżej stożka rdzeniowego (poziom L1–L2) do odpowiednich otworów międzykręgowych i krzyżowych. Leży w worku oponowym, w zbiorniku lędźwiowym wypełnionym płynem mózgowo-rdzeniowym, i otacza nić końcową.",
+  "korzenie": "L2–Co1",
+  "ruchowo": "Mięśnie kończyn dolnych, dna miednicy oraz zwieracze zewnętrzne cewki moczowej i odbytu. Włókna przywspółczulne S2–S4 dla pęcherza, odbytnicy i narządów płciowych.",
+  "czuciowo": "Skóra kończyn dolnych, pośladków, krocza i okolicy odbytu.",
+  "klinika": "Zespół ogona końskiego (masywna przepuklina krążka, guz, zwężenie kanału): obustronny ból korzeniowy, niedowład wiotki kończyn dolnych, niedoczulica okolicy krocza typu spodenek jeźdźca, zatrzymanie lub nietrzymanie moczu i stolca. To czerwona flaga wymagająca pilnej konsultacji chirurgicznej."
+ },
+ "caudate_nucleus": {
+  "typ": "struktura podkorowa",
+  "opis": "Jądro podstawne kresomózgowia w kształcie litery C, przylegające na całej długości do komory bocznej. Głowa uwypukla boczną ścianę rogu przedniego, trzon leży w dnie części środkowej, a ogon biegnie w stropie rogu dolnego do ciała migdałowatego. Od jądra soczewkowatego oddziela je odnoga przednia torebki wewnętrznej. Razem ze skorupą tworzy prążkowie.",
+  "funkcja": "Część wejściowa jąder podstawnych: odbiera projekcje z kory mózgu i istoty czarnej. Uczestniczy w planowaniu i wyborze ruchów, uczeniu się nawyków oraz w funkcjach poznawczych i motywacyjnych.",
+  "klinika": "Zanik jądra ogoniastego jest typowy dla choroby Huntingtona (ruchy pląsawicze, otępienie). Zaburzenia prążkowia leżą też u podłoża objawów choroby Parkinsona i dystonii."
+ },
+ "central_canal": {
+  "typ": "układ komorowy",
+  "opis": "Wąski kanał biegnący przez całą długość rdzenia kręgowego w spoidle szarym, wysłany ependymą. Ku górze przechodzi w dolnej części rdzenia przedłużonego w komorę czwartą, ku dołowi rozszerza się w stożku rdzeniowym w komorę końcową. U dorosłych bywa miejscami zarośnięty.",
+  "funkcja": "Pozostałość światła cewy nerwowej, zawiera płyn mózgowo-rdzeniowy.",
+  "klinika": "Poszerzenie kanału lub jama w jego sąsiedztwie (jamistość rdzenia) niszczy krzyżujące się włókna bólu i temperatury. Daje to rozszczepienne zaburzenia czucia w układzie pelerynowym na barkach i kończynach górnych, a później zaniki mięśni rąk."
+ },
+ "central_lobule": {
+  "typ": "móżdżek",
+  "opis": "Płacik robaka móżdżku w płacie przednim, położony między języczkiem a szczytem (płaciki II–III). Bocznie przechodzi w skrzydła płacika środkowego na półkulach.",
+  "funkcja": "Część móżdżku rdzeniowego. Odbiera informacje proprioceptywne z tułowia i kończyn, uczestniczy w regulacji napięcia mięśni, postawy i chodu.",
+  "klinika": "Uszkodzenie robaka płata przedniego daje ataksję tułowia i chodu z szerokim rozstawieniem stóp."
+ },
+ "central_sulcus": {
+  "typ": "kora mózgu",
+  "opis": "Bruzda Rolanda na powierzchni górno-bocznej półkuli. Biegnie od brzegu górnego półkuli, nieco za jego środkiem, skośnie w dół i do przodu w kierunku bruzdy bocznej, której zwykle nie osiąga. Oddziela płat czołowy od ciemieniowego oraz zakręt przedśrodkowy od zaśrodkowego.",
+  "funkcja": "Granica między pierwszorzędową korą ruchową (zakręt przedśrodkowy, pole 4) a pierwszorzędową korą czuciową (zakręt zaśrodkowy, pola 3, 1, 2). Obie okolice mają układ somatotopowy: kończyna dolna przy brzegu górnym i na powierzchni przyśrodkowej, twarz najniżej.",
+  "klinika": "Ogniska w okolicy bruzdy środkowej (udar, guz) dają przeciwstronny niedowład i zaburzenia czucia o rozkładzie zgodnym z somatotopią, np. przewaga niedowładu ręki i twarzy przy zawale w zakresie tętnicy środkowej mózgu."
+ },
+ "chorda_tympani": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałąź nerwu twarzowego (włókna nerwu pośredniego) odchodząca w kanale nerwu twarzowego tuż powyżej otworu rylcowo-sutkowego. Wchodzi do jamy bębenkowej, przebiega łukiem między rękojeścią młoteczka a odnogą długą kowadełka, opuszcza czaszkę przez szczelinę skalisto-bębenkową i w dole podskroniowym dołącza od tyłu do nerwu językowego.",
+  "ruchowo": "Brak włókien ruchowych somatycznych. Włókna przywspółczulne wydzielnicze dla ślinianki podżuchwowej i podjęzykowej.",
+  "czuciowo": "Czucie smaku z przednich 2/3 języka.",
+  "funkcja": "Prowadzi włókna smakowe (komórki w zwoju kolanka, zakończenie w jądrze pasma samotnego) oraz przedzwojowe włókna przywspółczulne z jądra ślinowego górnego do zwoju podżuchwowego.",
+  "klinika": "Uszkodzenie (zapalenie lub operacje ucha środkowego, porażenie nerwu twarzowego powyżej jej odejścia) zaburza smak na przednich 2/3 języka po tej samej stronie i zmniejsza wydzielanie śliny."
+ },
+ "choroid_plexus": {
+  "typ": "układ komorowy",
+  "opis": "Silnie unaczynione, kosmkowate fałdy opony miękkiej (tkanki naczyniówkowej) pokryte nabłonkiem ependymalnym, wpuklające się do światła komór mózgu. Występuje w części środkowej i rogu dolnym komór bocznych, w stropie komory trzeciej oraz w stropie komory czwartej. Sploty komór bocznych łączą się ze splotem komory trzeciej przez otwory międzykomorowe.",
+  "funkcja": "Wytwarza płyn mózgowo-rdzeniowy (około 500 ml na dobę) i tworzy barierę krew-płyn mózgowo-rdzeniowy.",
+  "klinika": "Zaburzenie równowagi między wytwarzaniem, krążeniem i wchłanianiem płynu prowadzi do wodogłowia."
+ },
+ "cingulate_gyrus_posteroventral_part": {
+  "typ": "kora mózgu",
+  "opis": "Tylno-brzuszna część zakrętu obręczy na powierzchni przyśrodkowej półkuli, zawijająca się wokół płata ciała modzelowatego. Przez cieśń zakrętu obręczy przechodzi w zakręt przyhipokampowy. Odpowiada głównie polu 23 Brodmanna i okolicy zapłatowej (pola 29, 30).",
+  "funkcja": "Część układu limbicznego i sieci stanu spoczynkowego. Uczestniczy w pamięci epizodycznej, orientacji przestrzennej i przetwarzaniu informacji odnoszących się do własnej osoby.",
+  "klinika": "Uszkodzenie okolicy zapłatowej daje zaburzenia pamięci i dezorientację topograficzną. Wczesny spadek metabolizmu tej okolicy jest typowy dla choroby Alzheimera."
+ },
+ "cingulate_gyrus_and_sulcus_middle_anterior_part": {
+  "typ": "kora mózgu",
+  "opis": "Przednia część środkowego odcinka zakrętu obręczy wraz z przylegającą bruzdą obręczy, na powierzchni przyśrodkowej półkuli nad trzonem ciała modzelowatego. Odpowiada przedniej korze środkowej obręczy (tylna część pola 24 i pole 32). W ścianach bruzdy leżą okolice ruchowe obręczy.",
+  "funkcja": "Łączy ocenę bodźców z wyborem i inicjowaniem działania: monitoruje konflikt i błędy, uczestniczy w emocjonalnej składowej bólu oraz w przygotowaniu ruchu przez okolice ruchowe obręczy.",
+  "klinika": "Obustronne uszkodzenie przedniej i środkowej części obręczy daje apatię, spadek napędu ruchowego i mowy, w skrajnej postaci mutyzm akinetyczny."
+ },
+ "cingulate_gyrus_and_sulcus_middle_posterior_part": {
+  "typ": "kora mózgu",
+  "opis": "Tylna część środkowego odcinka zakrętu obręczy wraz z przylegającą bruzdą obręczy, położona na powierzchni przyśrodkowej półkuli nad trzonem ciała modzelowatego, poniżej płacika okołośrodkowego. Odpowiada tylnej korze środkowej obręczy (tylna część pola 24).",
+  "funkcja": "Zawiera tylną okolicę ruchową obręczy z projekcjami do kory ruchowej i rdzenia kręgowego. Uczestniczy w orientowaniu ciała względem bodźców czuciowych i w odruchowych reakcjach ruchowych, także na ból.",
+  "klinika": "Uszkodzenia przyśrodkowej powierzchni płata czołowego obejmujące tę okolicę (zawał w zakresie tętnicy przedniej mózgu) zaburzają inicjowanie ruchu i dają niedowład z przewagą w kończynie dolnej."
+ },
+ "cingulate_gyrus_and_sulcus_posterior_dorsal_part": {
+  "typ": "kora mózgu",
+  "opis": "Grzbietowa część tylnego odcinka zakrętu obręczy wraz z przylegającym końcowym odcinkiem bruzdy obręczy, na powierzchni przyśrodkowej półkuli nad tylną częścią trzonu i płatem ciała modzelowatego. Graniczy od góry i tyłu z przedklinkiem. Odpowiada grzbietowej tylnej korze obręczy (pola 23d i 31).",
+  "funkcja": "Uczestniczy w orientacji wzrokowo-przestrzennej, kierowaniu uwagi i orientowaniu ciała w przestrzeni. Należy do sieci stanu spoczynkowego.",
+  "klinika": "Zaburzenia czynności tylnej kory obręczy wiążą się z upośledzeniem uwagi i orientacji przestrzennej, m.in. w chorobie Alzheimera i po urazach mózgu."
+ },
+ "cingulate_sulcus_marginal_part": {
+  "typ": "kora mózgu",
+  "opis": "Końcowa, wstępująca część bruzdy obręczy (gałąź brzeżna) na powierzchni przyśrodkowej półkuli. Odchodzi od bruzdy obręczy ku górze i tyłowi, dochodząc do brzegu górnego półkuli tuż za górnym końcem bruzdy środkowej. Oddziela płacik okołośrodkowy (z przodu) od przedklinka (z tyłu).",
+  "funkcja": "Punkt orientacyjny: wyznacza tylną granicę płacika okołośrodkowego, w którym leży reprezentacja ruchowa i czuciowa stopy i podudzia oraz ośrodki kontroli zwieraczy. Ułatwia identyfikację bruzdy środkowej w badaniach obrazowych.",
+  "klinika": "Uszkodzenie płacika okołośrodkowego leżącego przed tą bruzdą (zawał tętnicy przedniej mózgu, oponiak sierpa) daje przeciwstronny niedowład i zaburzenia czucia kończyny dolnej oraz zaburzenia mikcji."
+ },
+ "circular_sulcus_of_insula": {
+  "typ": "kora mózgu",
+  "opis": "Bruzda otaczająca wyspę na dnie dołu bocznego mózgu, przerwana jedynie w okolicy progu wyspy. Oddziela korę wyspy od pokrywających ją wieczek: czołowego, ciemieniowego i skroniowego. Wyróżnia się w niej odcinek przedni, górny i dolny.",
+  "funkcja": "Granica anatomiczna wyspy. Kora wyspy odpowiada za czucie trzewne i interocepcję, smak, emocjonalną składową bólu oraz regulację autonomiczną.",
+  "klinika": "Wyspa leży w obszarze unaczynienia tętnicy środkowej mózgu i często ulega uszkodzeniu w udarze, co wiąże się m.in. z zaburzeniami autonomicznymi, zaburzeniami połykania i zmienionym odczuwaniem bólu."
+ },
+ "cochlear_nerve": {
+  "typ": "nerw czaszkowy",
+  "opis": "Część ślimakowa nerwu przedsionkowo-ślimakowego (VIII). Tworzą ją wypustki ośrodkowe komórek dwubiegunowych zwoju spiralnego ślimaka, których wypustki obwodowe dochodzą do komórek rzęsatych narządu spiralnego (Cortiego). Biegnie przez wrzecionko i przewód słuchowy wewnętrzny razem z nerwem przedsionkowym i twarzowym, przechodzi przez kąt mostowo-móżdżkowy i wnika do pnia mózgu na pograniczu mostu i rdzenia przedłużonego.",
+  "ruchowo": "brak",
+  "czuciowo": "Brak czucia skórnego. Przewodzi bodźce słuchowe z narządu spiralnego ślimaka.",
+  "funkcja": "Włókna czuciowe swoiste (słuchowe) kończące się w jądrach ślimakowych przednim i tylnym. Zawiera też odśrodkowe włókna oliwkowo-ślimakowe regulujące czułość komórek rzęsatych.",
+  "klinika": "Uszkodzenie daje jednostronny niedosłuch odbiorczy i szumy uszne. Guz kąta mostowo-móżdżkowego (nerwiak nerwu VIII) dodatkowo powoduje zaburzenia równowagi i może uciskać nerw twarzowy."
+ },
+ "collateral_sulcus": {
+  "typ": "kora mózgu",
+  "opis": "Długa bruzda na powierzchni dolnej płata skroniowego i potylicznego, biegnąca strzałkowo od okolicy bieguna potylicznego ku przodowi. Oddziela zakręt przyhipokampowy i zakręt językowaty (przyśrodkowo) od zakrętu wrzecionowatego, czyli potyliczno-skroniowego (bocznie). Uwypukla dno rogu dolnego komory bocznej jako wyniosłość poboczną.",
+  "funkcja": "Granica między korą limbiczną zakrętu przyhipokampowego a korą wzrokową kojarzeniową. W jej sąsiedztwie leżą okolice rozpoznawania miejsc i scen (zakręt przyhipokampowy) oraz twarzy (zakręt wrzecionowaty).",
+  "klinika": "Uszkodzenia kory wokół bruzdy pobocznej (zawał tętnicy tylnej mózgu) mogą dawać dezorientację topograficzną i prozopagnozję."
+ },
+ "common_fibular_nerve": {
+  "typ": "nerw rdzeniowy",
+  "opis": "Boczna, mniejsza gałąź końcowa nerwu kulszowego, oddzielająca się zwykle w górnym kącie dołu podkolanowego. Biegnie wzdłuż przyśrodkowego brzegu mięśnia dwugłowego uda i jego ścięgna do głowy strzałki, owija od tyłu i boku szyjkę strzałki, leżąc tuż pod skórą i powięzią. Wchodzi w mięsień strzałkowy długi, gdzie dzieli się na nerw strzałkowy powierzchowny i głęboki. Wcześniej oddaje nerw skórny boczny łydki, gałąź łączącą strzałkową (do nerwu łydkowego) i gałązki do stawu kolanowego.",
+  "korzenie": "L4–S2",
+  "ruchowo": "Głowa krótka mięśnia dwugłowego uda (gałąź odchodząca jeszcze na udzie). Przez gałęzie końcowe: mięśnie grupy przedniej goleni i grzbietu stopy (nerw strzałkowy głęboki) oraz mięsień strzałkowy długi i krótki (nerw strzałkowy powierzchowny).",
+  "czuciowo": "Skóra bocznej powierzchni goleni (nerw skórny boczny łydki), przez gałęzie końcowe grzbiet stopy i palców, staw kolanowy i staw piszczelowo-strzałkowy.",
+  "klinika": "Najczęściej uszkadzany nerw kończyny dolnej. Ucisk przy szyjce strzałki (opatrunek gipsowy, orteza, zakładanie nogi na nogę, długie leżenie, złamanie strzałki) daje opadanie stopy, chód brodzący (koguci), niemożność chodzenia na piętach, osłabienie nawracania stopy oraz niedoczulicę bocznej powierzchni goleni i grzbietu stopy."
+ },
+ "common_palmar_digital_branches_of_median_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Trzy gałęzie końcowe nerwu pośrodkowego powstające po jego wyjściu z kanału nadgarstka, pod rozcięgnem dłoniowym i łukiem dłoniowym powierzchownym. Biegną ku przestrzeniom międzypalcowym I, II i III i dzielą się na nerwy dłoniowe właściwe palców. Trzeci nerw oddaje gałąź łączącą z nerwem łokciowym.",
+  "korzenie": "C6–Th1",
+  "ruchowo": "Mięśnie glistowate I i II.",
+  "czuciowo": "Skóra dłoniowej powierzchni kciuka, wskaziciela, palca środkowego i promieniowej połowy palca serdecznego oraz skóra grzbietowa paliczków dalszych (i częściowo środkowych) tych palców.",
+  "klinika": "W zespole kanału nadgarstka pojawiają się w ich zakresie drętwienie i parestezje, nasilone w nocy, przy zachowanym czuciu kłębu kciuka (gałąź dłoniowa odchodzi powyżej kanału)."
+ },
+ "common_palmar_digital_branches_of_ulnar_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałęzie gałęzi powierzchownej nerwu łokciowego, powstające na dłoni po wyjściu z kanału Guyona, pod mięśniem dłoniowym krótkim. Zwykle jest to jeden nerw dłoniowy wspólny, biegnący do IV przestrzeni międzypalcowej i dzielący się na nerwy dłoniowe właściwe dla zwróconych do siebie brzegów palca serdecznego i małego. Łączy się gałęzią łączącą z nerwem pośrodkowym. Osobny nerw dłoniowy właściwy zaopatruje brzeg łokciowy palca małego.",
+  "korzenie": "C8–Th1",
+  "ruchowo": "Brak (gałąź powierzchowna unerwia jedynie mięsień dłoniowy krótki).",
+  "czuciowo": "Skóra dłoniowej powierzchni palca małego i łokciowej połowy palca serdecznego oraz skóra grzbietowa ich paliczków dalszych.",
+  "klinika": "Ucisk w kanale Guyona (długotrwała jazda na rowerze, praca z narzędziami opartymi o kłębik, torbiel galaretowata) daje drętwienie palca małego i połowy serdecznego."
+ },
+ "common_plantar_digital_branches_of_lateral_plantar_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałęzie gałęzi powierzchownej nerwu podeszwowego bocznego na podeszwie stopy. Gałąź powierzchowna dzieli się na nerw podeszwowy właściwy dla bocznego brzegu palca V oraz nerw podeszwowy wspólny biegnący do IV przestrzeni międzypalcowej. Ten dzieli się na nerwy podeszwowe właściwe dla zwróconych do siebie brzegów palców IV i V i łączy się z trzecim nerwem wspólnym od nerwu podeszwowego przyśrodkowego.",
+  "korzenie": "S1–S2",
+  "ruchowo": "Gałąź dla bocznego brzegu palca V oddaje gałązki do mięśnia zginacza krótkiego palca małego oraz mięśni międzykostnych IV przestrzeni (podeszwowy III i grzbietowy IV).",
+  "czuciowo": "Skóra podeszwowej powierzchni palca V i bocznej połowy palca IV wraz z okolicą paznokci tych palców.",
+  "klinika": "Ucisk nerwów palcowych wspólnych między głowami kości śródstopia daje metatarsalgię Mortona z piekącym bólem i drętwieniem sąsiednich palców, zwykle w III, rzadziej w IV przestrzeni."
+ },
+ "common_plantar_digital_branches_of_medial_plantar_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Trzy gałęzie końcowe nerwu podeszwowego przyśrodkowego, biegnące na podeszwie między rozcięgnem podeszwowym a mięśniem zginaczem krótkim palców ku przestrzeniom międzypalcowym I, II i III. Każda dzieli się na dwa nerwy podeszwowe właściwe dla zwróconych do siebie brzegów palców I–IV. Przyśrodkowy brzeg palucha zaopatruje osobny nerw podeszwowy właściwy.",
+  "korzenie": "L4–L5 (S1)",
+  "ruchowo": "Mięsień glistowaty I (od pierwszego nerwu wspólnego).",
+  "czuciowo": "Skóra podeszwowej powierzchni palców I–III i przyśrodkowej połowy palca IV wraz z okolicą paznokci.",
+  "klinika": "Trzeci nerw wspólny, wzmocniony gałęzią łączącą od nerwu podeszwowego bocznego, jest typowym miejscem nerwiaka Mortona: ból przodostopia w III przestrzeni nasilany przez wąskie obuwie i ucisk poprzeczny stopy."
+ },
+ "communicating_branch_of_median_nerve_with_ulnar_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałąź łącząca na dłoni, biegnąca skośnie pod rozcięgnem dłoniowym, powierzchownie od ścięgien zginaczy, między trzecim nerwem dłoniowym wspólnym nerwu pośrodkowego a nerwem dłoniowym wspólnym nerwu łokciowego (do IV przestrzeni). Wymienia włókna czuciowe między oboma nerwami. Niezależnie od niej na przedramieniu występuje niestałe połączenie ruchowe od nerwu pośrodkowego lub międzykostnego przedniego do nerwu łokciowego (zespolenie Martina-Grubera).",
+  "korzenie": "C7–Th1",
+  "ruchowo": "brak (gałąź dłoniowa jest czuciowa)",
+  "czuciowo": "Skóra zwróconych do siebie brzegów palca środkowego i serdecznego, o zmiennym udziale obu nerwów.",
+  "klinika": "Tłumaczy zmienność granicy czucia na palcu serdecznym i nietypowe obrazy uszkodzeń nerwu pośrodkowego i łokciowego. Narażona na przecięcie przy operacyjnym odbarczaniu kanału nadgarstka.",
+  "pewnosc": "niska"
+ },
+ "cornea": {
+  "typ": "narząd zmysłu",
+  "opis": "Przezroczysta, beznaczyniowa przednia część błony włóknistej gałki ocznej, obejmująca około 1/6 jej powierzchni. Na obwodzie przechodzi w twardówkę w rąbku rogówki. Składa się z nabłonka przedniego, blaszki granicznej przedniej, istoty właściwej, blaszki granicznej tylnej i śródbłonka.",
+  "funkcja": "Główny element załamujący światło w oku (około 43 dioptrii) i osłona przedniego odcinka gałki. Odżywia się z cieczy wodnistej, filmu łzowego i naczyń rąbka.",
+  "czuciowo": "Bardzo bogate unerwienie czuciowe przez nerwy rzęskowe długie od nerwu nosowo-rzęskowego (V1).",
+  "klinika": "Odruch rogówkowy (ramię dośrodkowe: nerw oczny V1, ramię odśrodkowe: nerw twarzowy) służy do oceny pnia mózgu. Przy porażeniu nerwu twarzowego niedomykanie powiek grozi wysychaniem i owrzodzeniem rogówki."
+ },
+ "corpus_callosum": {
+  "typ": "droga nerwowa",
+  "opis": "Największe spoidło mózgu, szeroka płyta istoty białej na dnie szczeliny podłużnej, łącząca korę obu półkul. Wyróżnia się dziób, kolano, pień (trzon) i płat. Tworzy strop komór bocznych, a jego włókna rozchodzą się w półkulach jako promienistość ciała modzelowatego z kleszczami mniejszymi (czołowymi) i większymi (potylicznymi).",
+  "funkcja": "Włókna spoidłowe łączą odpowiadające sobie okolice kory obu półkul, umożliwiając przekaz informacji czuciowych, ruchowych i poznawczych oraz koordynację oburęczną.",
+  "klinika": "Przecięcie lub uszkodzenie daje zespół rozłączenia półkul, m.in. apraksję i zaburzenia nazywania przedmiotów trzymanych w lewej ręce oraz trudności w czynnościach oburęcznych."
+ },
+ "culmen": {
+  "typ": "móżdżek",
+  "opis": "Najwyżej położony płacik robaka móżdżku, należący do płata przedniego (płaciki IV–V). Leży między płacikiem środkowym a szczeliną pierwszą, która oddziela go od spadzistości. Bocznie przechodzi w płaciki czworokątne przednie półkul.",
+  "funkcja": "Część móżdżku rdzeniowego. Odbiera informacje proprioceptywne głównie z kończyn dolnych i tułowia, reguluje napięcie mięśni, postawę i chód.",
+  "klinika": "Zanik górnej części robaka płata przedniego (typowy dla przewlekłego nadużywania alkoholu) daje ataksję chodu i tułowia przy stosunkowo dobrej koordynacji kończyn górnych."
+ },
+ "cuneate_fasciculus": {
+  "typ": "droga nerwowa",
+  "opis": "Boczna część sznura tylnego rdzenia kręgowego, położona między pęczkiem smukłym a rogiem tylnym, obecna od poziomu około Th6 ku górze. Tworzą ją nieskrzyżowane wypustki ośrodkowe komórek zwojów rdzeniowych z górnej części tułowia, kończyny górnej i szyi. Kończy się w jądrze klinowatym rdzenia przedłużonego, skąd drugi neuron przechodzi na stronę przeciwną i biegnie we wstędze przyśrodkowej do wzgórza.",
+  "funkcja": "Przewodzi czucie dotyku precyzyjnego, wibracji oraz uświadamiane czucie głębokie (ułożenia i ruchu) z kończyny górnej i górnej połowy tułowia po tej samej stronie.",
+  "klinika": "Uszkodzenie daje po stronie ogniska zniesienie czucia wibracji i ułożenia, astereognozję i ataksję czuciową ręki nasilającą się po zamknięciu oczu. Występuje m.in. w mielopatii szyjnej, stwardnieniu rozsianym i niedoborze witaminy B12."
+ },
+ "cuneus": {
+  "typ": "kora mózgu",
+  "opis": "Klinowaty zakręt na powierzchni przyśrodkowej płata potylicznego. Od przodu ogranicza go bruzda ciemieniowo-potyliczna, od dołu bruzda ostrogowa, od góry brzeg górny półkuli. Obejmuje górną wargę bruzdy ostrogowej (pole 17) oraz pola 18 i 19.",
+  "funkcja": "Zawiera część pierwszorzędowej kory wzrokowej odbierającą dolny kwadrant przeciwstronnego pola widzenia oraz korę wzrokową kojarzeniową.",
+  "klinika": "Izolowane uszkodzenie daje przeciwstronne niedowidzenie kwadrantowe dolne jednoimienne."
+ },
+ "declive": {
+  "typ": "móżdżek",
+  "opis": "Płacik robaka móżdżku w płacie tylnym (płacik VI), położony na powierzchni górnej tuż za szczeliną pierwszą, między szczytem a liściem robaka. Bocznie przechodzi w płaciki czworokątne tylne (płaciki proste) półkul.",
+  "funkcja": "Część robaka uczestnicząca w kontroli ruchów gałek ocznych (sakkady, ruchy śledzenia) oraz ruchów głowy, twarzy i artykulacji.",
+  "klinika": "Uszkodzenie tylnej części robaka daje dysmetrię sakkad i zaburzenia śledzenia wzrokiem, a także mowę skandowaną."
+ },
+ "deep_branch_of_radial_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Ruchowa gałąź końcowa nerwu promieniowego, powstająca w dole łokciowym na wysokości nadkłykcia bocznego kości ramiennej, między mięśniem ramiennym a ramienno-promieniowym. Owija szyjkę kości promieniowej, przechodząc przez mięsień odwracacz (kanał mięśnia odwracacza) między jego warstwą powierzchowną a głęboką. Na tylnej stronie przedramienia biegnie między warstwą powierzchowną a głęboką prostowników i przedłuża się w nerw międzykostny tylny przedramienia, który dochodzi do stawów nadgarstka.",
+  "korzenie": "C7–C8 (C6–C8)",
+  "ruchowo": "Mięsień prostownik promieniowy krótki nadgarstka, odwracacz, prostownik palców, prostownik palca małego, prostownik łokciowy nadgarstka, odwodziciel długi kciuka, prostownik krótki kciuka, prostownik długi kciuka, prostownik wskaziciela.",
+  "czuciowo": "Brak unerwienia skóry. Gałązki czuciowe do stawu promieniowo-nadgarstkowego i stawów nadgarstka.",
+  "klinika": "Ucisk w kanale mięśnia odwracacza, pod jego ścięgnistym brzegiem (arkada Frohsego), daje zespół nerwu międzykostnego tylnego: opadanie palców i kciuka w stawach śródręczno-paliczkowych bez opadania nadgarstka, zbaczanie promieniowe ręki przy prostowaniu, bez zaburzeń czucia. Postać bólowa (zespół kanału promieniowego) naśladuje łokieć tenisisty."
+ },
+ "deep_branch_of_ulnar_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Ruchowa gałąź końcowa nerwu łokciowego, powstająca w kanale Guyona przy kości grochowatej. Wnika w głąb między mięśniem odwodzicielem a zginaczem krótkim palca małego, przebija mięsień przeciwstawiacz palca małego i okrąża haczyk kości haczykowatej. Biegnie łukiem w stronę promieniową na mięśniach międzykostnych, pod ścięgnami zginaczy, razem z łukiem dłoniowym głębokim, i kończy się w mięśniu przywodzicielu kciuka.",
+  "korzenie": "C8–Th1",
+  "ruchowo": "Mięśnie kłębika (odwodziciel, zginacz krótki i przeciwstawiacz palca małego), wszystkie mięśnie międzykostne dłoniowe i grzbietowe, mięśnie glistowate III i IV, przywodziciel kciuka, głowa głęboka zginacza krótkiego kciuka.",
+  "czuciowo": "Brak unerwienia skóry. Gałązki do stawów nadgarstka i śródręcza.",
+  "klinika": "Ucisk w kanale Guyona lub przy haczyku kości haczykowatej (kolarze, praca z młotem, torbiel) daje zanik mięśni międzykostnych i kłębika, rękę szponiastą w zakresie palców IV i V, osłabienie chwytu szczypcowego z dodatnim objawem Fromenta, bez zaburzeń czucia."
+ },
+ "deep_fibular_nerve": {
+  "typ": "nerw rdzeniowy",
+  "opis": "Gałąź końcowa nerwu strzałkowego wspólnego, powstająca w obrębie mięśnia strzałkowego długiego przy szyjce strzałki. Przebija przegrodę międzymięśniową przednią goleni i mięsień prostownik długi palców, schodzi po błonie międzykostnej razem z tętnicą piszczelową przednią, między mięśniem piszczelowym przednim a prostownikiem długim palucha. Przechodzi pod troczkami prostowników na grzbiet stopy, gdzie dzieli się na gałąź boczną (ruchową) i przyśrodkową (czuciową).",
+  "korzenie": "L4–S1",
+  "ruchowo": "Mięsień piszczelowy przedni, prostownik długi palców, prostownik długi palucha, strzałkowy trzeci, prostownik krótki palców, prostownik krótki palucha.",
+  "czuciowo": "Skóra pierwszej przestrzeni międzypalcowej na grzbiecie stopy (zwrócone do siebie brzegi palucha i palca II), staw skokowy i stawy stopy.",
+  "klinika": "Uszkodzenie (zespół ciasnoty przedziału przedniego goleni, ucisk przy szyjce strzałki) daje opadanie stopy i chód brodzący z niedoczulicą pierwszej przestrzeni międzypalcowej. Ucisk pod troczkiem dolnym prostowników (zespół przedniego kanału stępu, ciasne obuwie) daje ból i drętwienie grzbietu stopy z zanikiem prostownika krótkiego palców."
+ },
+ "dorsal_branch_of_ulnar_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Czuciowa gałąź nerwu łokciowego odchodząca w dolnej 1/3 przedramienia. Kieruje się ku tyłowi między ścięgnem mięśnia zginacza łokciowego nadgarstka a kością łokciową, przebija powięź i przechodzi na grzbiet ręki w okolicy głowy kości łokciowej. Dzieli się na nerwy grzbietowe palców i oddaje gałąź łączącą z gałęzią powierzchowną nerwu promieniowego.",
+  "korzenie": "C8–Th1",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra łokciowej połowy grzbietu ręki oraz grzbietowej powierzchni palca małego, serdecznego i łokciowej połowy środkowego (na palcach III i IV do poziomu paliczka bliższego lub środkowego).",
+  "klinika": "Zachowane czucie na grzbiecie ręki po stronie łokciowej przy niedoczulicy dłoniowej wskazuje na ucisk nerwu łokciowego w kanale Guyona, a nie w rowku nerwu łokciowego. Gałąź bywa uszkadzana przy urazach i operacjach dalszego końca kości łokciowej."
+ },
+ "dorsal_digital_branches_of_deep_fibular_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Dwa nerwy grzbietowe palców stopy będące zakończeniem gałęzi przyśrodkowej nerwu strzałkowego głębokiego. Gałąź ta biegnie na grzbiecie stopy wzdłuż tętnicy grzbietowej stopy do pierwszej przestrzeni międzykostnej, gdzie dzieli się na nerw grzbietowy boczny palucha i nerw grzbietowy przyśrodkowy palca II. Łączy się z gałęziami nerwu strzałkowego powierzchownego.",
+  "korzenie": "L4–L5",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra zwróconych do siebie brzegów palucha i palca II oraz pierwszej przestrzeni międzypalcowej na grzbiecie stopy.",
+  "klinika": "Niedoczulica pierwszej przestrzeni międzypalcowej jest prostym testem czucia nerwu strzałkowego głębokiego, m.in. przy podejrzeniu zespołu ciasnoty przedziału przedniego goleni."
+ },
+ "dorsal_digital_branches_of_radial_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałęzie końcowe gałęzi powierzchownej nerwu promieniowego. Gałąź powierzchowna w dolnej 1/3 przedramienia przechodzi pod ścięgnem mięśnia ramienno-promieniowego na stronę grzbietową, krzyżuje tabakierkę anatomiczną i dzieli się zwykle na pięć nerwów grzbietowych palców. Łączą się one z gałęzią grzbietową nerwu łokciowego i z nerwem skórnym bocznym przedramienia.",
+  "korzenie": "C6–C7 (C8)",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra promieniowej połowy grzbietu ręki oraz grzbietowej powierzchni kciuka, wskaziciela i promieniowej połowy palca środkowego do poziomu stawów międzypaliczkowych bliższych (paliczki dalsze zaopatruje nerw pośrodkowy).",
+  "klinika": "Ucisk gałęzi powierzchownej nerwu promieniowego nad nadgarstkiem (ciasna bransoleta, zegarek, kajdanki, opatrunek gipsowy; zespół Wartenberga) daje ból, pieczenie i drętwienie grzbietu kciuka i ręki bez niedowładu."
+ },
+ "dorsal_digital_branches_of_superficial_fibular_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałęzie końcowe nerwu strzałkowego powierzchownego na grzbiecie stopy. Nerw przebija powięź goleni w jej dolnej 1/3 i dzieli się na nerw skórny grzbietowy przyśrodkowy i pośredni. Pierwszy oddaje nerw grzbietowy dla przyśrodkowego brzegu palucha i dla zwróconych do siebie brzegów palców II i III, drugi dla zwróconych do siebie brzegów palców III i IV oraz IV i V.",
+  "korzenie": "L4–S1",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra grzbietu stopy i grzbietowej powierzchni palców, z wyjątkiem pierwszej przestrzeni międzypalcowej (nerw strzałkowy głęboki) i bocznego brzegu palca V (nerw łydkowy). Paliczki dalsze zaopatrują od strony podeszwowej nerwy podeszwowe.",
+  "klinika": "Gałęzie biegną powierzchownie przed kostką boczną i ulegają rozciągnięciu przy skręceniu stawu skokowego w inwersji oraz uciskowi przez obuwie, co daje ból i drętwienie grzbietu stopy."
+ },
+ "dorsal_digital_branches_of_ulnar_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Gałęzie końcowe gałęzi grzbietowej nerwu łokciowego na grzbiecie ręki. Zwykle są to trzy gałęzie: do łokciowego brzegu palca małego, do zwróconych do siebie brzegów palca małego i serdecznego oraz do zwróconych do siebie brzegów palca serdecznego i środkowego. Ostatnia łączy się z gałęziami nerwu promieniowego.",
+  "korzenie": "C8–Th1",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra grzbietowej powierzchni palca małego, serdecznego i łokciowej połowy środkowego. Na palcu małym sięgają dalej ku obwodowi, na serdecznym i środkowym do paliczka bliższego lub środkowego (dalsze paliczki zaopatrują nerwy dłoniowe właściwe).",
+  "klinika": "Zaburzenia czucia w ich zakresie świadczą o uszkodzeniu nerwu łokciowego powyżej nadgarstka (np. w rowku nerwu łokciowego) lub samej gałęzi grzbietowej."
+ },
+ "dorsal_scapular_nerve": {
+  "typ": "nerw rdzeniowy",
+  "opis": "Gałąź części nadobojczykowej splotu ramiennego, odchodząca od gałęzi brzusznej C5 tuż po jej wyjściu z otworu międzykręgowego. Przebija mięsień pochyły środkowy, biegnie ku tyłowi i w dół pod mięśniem dźwigaczem łopatki, a następnie wzdłuż brzegu przyśrodkowego łopatki po przedniej powierzchni mięśni równoległobocznych, razem z gałęzią głęboką tętnicy poprzecznej szyi (tętnicą grzbietową łopatki).",
+  "korzenie": "C5 (C4–C5)",
+  "ruchowo": "Mięsień równoległoboczny większy i mniejszy, częściowo mięsień dźwigacz łopatki.",
+  "czuciowo": "brak",
+  "klinika": "Ucisk w mięśniu pochyłym środkowym lub rozciągnięcie nerwu daje ból przy brzegu przyśrodkowym łopatki i między łopatkami, osłabienie przyciągania łopatki do kręgosłupa oraz niewielkie odstawanie jej brzegu przyśrodkowego z bocznym przesunięciem kąta dolnego."
+ },
+ "facial_nerve_vii": {
+  "typ": "nerw czaszkowy",
+  "opis": "Siódmy nerw czaszkowy, mieszany. Wychodzi w kącie mostowo-móżdżkowym razem z nerwem pośrednim, wchodzi do przewodu słuchowego wewnętrznego, a następnie do kanału nerwu twarzowego w kości skroniowej, gdzie tworzy kolanko ze zwojem kolanka. W kanale oddaje nerw skalisty większy, nerw strzemiączkowy i strunę bębenkową. Opuszcza czaszkę przez otwór rylcowo-sutkowy, oddaje nerw uszny tylny i gałęzie do mięśnia dwubrzuścowego i rylcowo-gnykowego, wnika w śliniankę przyuszną i tworzy splot przyuszniczy z gałęziami skroniowymi, jarzmowymi, policzkowymi, brzeżną żuchwy i szyjną.",
+  "ruchowo": "Mięśnie wyrazowe twarzy (m.in. okrężny oka, okrężny ust, policzkowy, potyliczno-czołowy), mięsień szeroki szyi, mięsień strzemiączkowy, brzusiec tylny mięśnia dwubrzuścowego, mięsień rylcowo-gnykowy.",
+  "czuciowo": "Smak z przednich 2/3 języka (struna bębenkowa). Niewielki obszar skóry małżowiny usznej i przewodu słuchowego zewnętrznego.",
+  "funkcja": "Włókna ruchowe z jądra nerwu twarzowego w moście. Włókna przywspółczulne z jądra ślinowego górnego: przez nerw skalisty większy i zwój skrzydłowo-podniebienny do gruczołu łzowego, gruczołów nosa i podniebienia, przez strunę bębenkową i zwój podżuchwowy do ślinianki podżuchwowej i podjęzykowej. Włókna smakowe kończą się w jądrze pasma samotnego, czuciowe ogólne w jądrze rdzeniowym nerwu trójdzielnego.",
+  "klinika": "Porażenie obwodowe (np. porażenie Bella) obejmuje całą połowę twarzy: wygładzenie czoła, niedomykanie powieki, opadnięcie kącika ust, a zależnie od poziomu także zaburzenia smaku, łzawienia i nadwrażliwość na dźwięki. W porażeniu ośrodkowym (udar) czoło i zamykanie oka są zaoszczędzone, niedowład dotyczy dolnej części twarzy po stronie przeciwnej do ogniska."
+ },
+ "falx_cerebri": {
+  "typ": "opony",
+  "opis": "Sierpowaty fałd opony twardej wnikający w szczelinę podłużną mózgu między półkule. Z przodu przyczepia się do grzebienia koguciego, z tyłu do guzowatości potylicznej wewnętrznej i górnej powierzchni namiotu móżdżku. W brzegu górnym przebiega zatoka strzałkowa górna, w wolnym brzegu dolnym (nad ciałem modzelowatym) zatoka strzałkowa dolna, a wzdłuż połączenia z namiotem zatoka prosta.",
+  "funkcja": "Rozdziela półkule mózgu, stabilizuje mózgowie w jamie czaszki i ogranicza jego przemieszczenia. Zawiera zatoki żylne opony twardej.",
+  "czuciowo": "Opona twarda sierpa jest unerwiona czuciowo głównie przez gałęzie oponowe nerwu trójdzielnego (zwłaszcza nerwu ocznego) i jest wrażliwa na ból.",
+  "klinika": "Przy jednostronnym wzroście ciśnienia (krwiak, guz, obrzęk po udarze) zakręt obręczy wgłabia się pod wolny brzeg sierpa i może ucisnąć tętnicę przednią mózgu, dając niedowład kończyny dolnej. Z sierpa wyrastają oponiaki przystrzałkowe."
+ },
+ "femoral_branch_of_genitofemoral_nerve": {
+  "typ": "gałąź nerwu",
+  "opis": "Boczna gałąź końcowa nerwu płciowo-udowego (splot lędźwiowy), który przebija mięsień lędźwiowy większy i schodzi po jego przedniej powierzchni. Gałąź udowa biegnie bocznie od tętnicy biodrowej zewnętrznej, przechodzi pod więzadłem pachwinowym przez rozstęp naczyń, bocznie od tętnicy udowej, i przebija przednią ścianę pochewki udowej oraz powięź szeroką w okolicy rozworu odpiszczelowego.",
+  "korzenie": "L1–L2",
+  "ruchowo": "brak",
+  "czuciowo": "Skóra górnej części trójkąta udowego, tuż poniżej więzadła pachwinowego.",
+  "klinika": "Uszkodzenie lub usidlenie w bliźnie po operacji przepukliny pachwinowej, zabiegach w miednicy lub w obrębie mięśnia lędźwiowego daje piekący ból i parestezje w pachwinie i górno-przedniej części uda."
+ },
+ "femoral_nerve": {
+  "typ": "nerw rdzeniowy",
+  "opis": "Największy nerw splotu lędźwiowego. Powstaje w obrębie mięśnia lędźwiowego większego, wychodzi spod jego brzegu bocznego i biegnie w bruździe między nim a mięśniem biodrowym. Przechodzi pod więzadłem pachwinowym przez rozstęp mięśni, bocznie od tętnicy udowej, i w trójkącie udowym, kilka centymetrów poniżej więzadła, rozpada się na gałęzie mięśniowe, gałęzie skórne przednie i nerw udowo-goleniowy. Ten ostatni biegnie w kanale przywodzicieli, a następnie wzdłuż żyły odpiszczelowej po przyśrodkowej stronie goleni do przyśrodkowego brzegu stopy.",
+  "korzenie": "L2–L4",
+  "ruchowo": "Mięsień biodrowy, grzebieniowy, krawiecki, czworogłowy uda (prosty uda, obszerny boczny, przyśrodkowy i pośredni), mięsień stawowy kolana.",
+  "czuciowo": "Skóra przedniej i przednio-przyśrodkowej powierzchni uda (gałęzie skórne przednie), przyśrodkowej powierzchni kolana, goleni i przyśrodkowego brzegu stopy (nerw udowo-goleniowy), staw biodrowy i kolanowy.",
+  "klinika": "Uszkodzenie (krwiak w mięśniu biodrowo-lędźwiowym, zabiegi w miednicy i na stawie biodrowym, ucisk pod więzadłem pachwinowym, neuropatia cukrzycowa) daje osłabienie prostowania kolana i zginania biodra, zanik mięśnia czworogłowego, zniesienie odruchu kolanowego, uginanie się kolana przy chodzeniu po schodach oraz niedoczulicę przedniej powierzchni uda i przyśrodkowej goleni."
+ },
+ "flocculus": {
+  "typ": "móżdżek",
+  "opis": "Mały płacik półkuli móżdżku położony na jej powierzchni przednio-dolnej, przy konarze środkowym móżdżku, w kącie mostowo-móżdżkowym, w sąsiedztwie nerwów VII i VIII. Konarem kłaczka łączy się z grudką robaka, z którą tworzy płat kłaczkowo-grudkowy (płacik X), oddzielony szczeliną tylno-boczną.",
+  "funkcja": "Część móżdżku przedsionkowego (vestibulocerebellum). Współpracuje z jądrami przedsionkowymi w utrzymaniu równowagi, stabilizacji spojrzenia (odruch przedsionkowo-oczny) i płynnych ruchach śledzenia.",
+  "klinika": "Uszkodzenie płata kłaczkowo-grudkowego daje zaburzenia równowagi z ataksją tułowia, chód na szerokiej podstawie, oczopląs i zawroty głowy."
+ },
+ "folium_of_vermis": {
+  "typ": "móżdżek",
+  "opis": "Wąski, cienki płacik robaka móżdżku w płacie tylnym (płacik VIIA), położony na tylnym brzegu robaka między spadzistością a guzem robaka. Bocznie przechodzi w płaciki półksiężycowate górne półkul.",
+  "funkcja": "Wraz ze spadzistością i guzem tworzy okoruchową część robaka, uczestniczącą w kontroli dokładności sakkad i ruchów śledzenia gałek ocznych.",
+  "klinika": "Uszkodzenie tylnej części robaka daje dysmetrię sakkad (ruchy gałek ocznych za krótkie lub za długie względem celu)."
+ },
+ "fornix": {
+  "typ": "droga nerwowa",
+  "opis": "Łukowate pasmo istoty białej układu limbicznego. Rozpoczyna się strzępkiem hipokampa, który przechodzi w odnogę sklepienia. Obie odnogi łączą się pod płatem ciała modzelowatego (spoidło sklepienia) w trzon, biegnący pod ciałem modzelowatym w stropie komory trzeciej. Ku przodowi trzon dzieli się na dwa słupy, które ograniczają od przodu otwory międzykomorowe, zstępują za spoidłem przednim i kończą się głównie w ciałach suteczkowatych.",
+  "funkcja": "Główna droga odprowadzająca hipokampa do ciał suteczkowatych, jąder przegrody i jąder przednich wzgórza. Część kręgu Papeza, niezbędna do utrwalania pamięci deklaratywnej.",
+  "klinika": "Obustronne uszkodzenie (guzy okolicy komory trzeciej, zabiegi chirurgiczne, niedobór tiaminy z uszkodzeniem ciał suteczkowatych) daje niepamięć następczą, czyli niezdolność zapamiętywania nowych informacji."
+ },
+ "fourth_ventricle": {
+  "typ": "układ komorowy",
+  "opis": "Komora tyłomózgowia położona między mostem i rdzeniem przedłużonym od przodu a móżdżkiem od tyłu. Dno tworzy dół równoległoboczny, strop zasłona rdzeniowa górna i dolna z tkanką naczyniówkową. U góry łączy się z wodociągiem śródmózgowia, u dołu z kanałem środkowym. Z przestrzenią podpajęczynówkową łączą ją otwór pośrodkowy (Magendiego) i dwa otwory boczne (Luschki).",
+  "funkcja": "Część drogi krążenia płynu mózgowo-rdzeniowego: przez jej otwory płyn wypływa z układu komorowego do zbiorników podpajęczynówkowych. Pod dnem leżą jądra nerwów czaszkowych V–XII oraz ośrodek wymiotny (pole najdalsze).",
+  "klinika": "Guzy komory czwartej i móżdżku lub krwawienie zamykają odpływ płynu, powodując wodogłowie z bólem głowy, wymiotami i zaburzeniami równowagi."
+ },
+ "ganglia_of_sympathetic_trunk": {
+  "typ": "układ autonomiczny",
+  "opis": "Zwoje przykręgowe ułożone łańcuchem po obu stronach kręgosłupa od podstawy czaszki do kości guzicznej, połączone gałęziami międzyzwojowymi w pień współczulny. Wyróżnia się 3 zwoje szyjne (górny, środkowy, dolny, często zrośnięty z pierwszym piersiowym w zwój gwiaździsty), 10–12 piersiowych, 4–5 lędźwiowych, 4–5 krzyżowych i zwój nieparzysty. Włókna przedzwojowe z jądra pośrednio-bocznego rdzenia dochodzą do nich gałęziami łączącymi białymi, a włókna zazwojowe wracają do nerwów rdzeniowych gałęziami łączącymi szarymi.",
+  "korzenie": "C8–L2 (neurony przedzwojowe)",
+  "funkcja": "Miejsce przełączania włókien współczulnych. Włókna zazwojowe zaopatrują naczynia krwionośne, gruczoły potowe i mięśnie przywłosowe całego ciała, a przez nerwy sercowe i trzewne serce, płuca i narządy jamy brzusznej i miednicy (część włókien trzewnych przełącza się dopiero w zwojach przedkręgowych).",
+  "klinika": "Uszkodzenie odcinka szyjnego pnia lub zwoju gwiaździstego (guz szczytu płuca, uraz, zabieg) daje zespół Hornera: zwężenie źrenicy, opadnięcie powieki i brak potliwości połowy twarzy. Nadmierna aktywność współczulna odgrywa rolę w zespole wieloobjawowego bólu miejscowego (CRPS) po urazach kończyn."
+ }
+}
