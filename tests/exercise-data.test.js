@@ -74,7 +74,7 @@ test('real przysiad.json is valid against structures.csv', () => {
   expect(validateExercise(ex, structures)).toEqual([]);
   expect(ex.muscles.every((m) => m.sources.length > 0)).toBe(true);
   expect(ex.muscles.filter((m) => m.curve === null).every((m) => m.estimate)).toBe(true);
-  expect(sampleAngles(ex, 0.54)).toMatchObject({ knee: 120, ankle: 30, trunk: 34 });
+  expect(sampleAngles(ex, 0.54)).toMatchObject({ knee: 123.9, ankle: 31.2, trunk: 31.6 });
 });
 
 import { poseAngles, shownAngles, entryFor } from '../src/exercise/exercise-data.js';
@@ -86,10 +86,10 @@ test('poseAngles: the hip follows the trunk lean, so both feet stay flat', () =>
     expect(a.ankle_l - a.knee_l + a.hip_l + a.lumbar).toBeCloseTo(a.trunk, 6);
     expect(a.hip_r).toBeCloseTo(a.hip_l, 6);
   }
-  expect(poseAngles(ex, 0.54).hip_l).toBeCloseTo(114, 0);
+  expect(poseAngles(ex, 0.54).hip_l).toBeCloseTo(96, 0);
   const shown = shownAngles(ex, poseAngles(ex, 0.54));
   expect(shown.map((x) => x.key)).toEqual(['hip', 'knee', 'ankle', 'trunk']);
-  expect(Math.round(shown[1].value)).toBe(120);
+  expect(Math.round(shown[1].value)).toBe(124);
 });
 
 test('side entries: the same muscle may appear once per side', () => {

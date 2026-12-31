@@ -106,3 +106,33 @@ w `data/descriptions.json` i sprawdza identyfikatory. Treść opracowano na pods
 i Reicher, *Anatomia człowieka*; *Gray's Anatomy*), bez cytowania pojedynczych stron. Status: do weryfikacji przez specjalistę,
 tak jak polskie nazwy.
 
+## 7. Pomiary ruchu wpisane do ćwiczeń (UI-PRMD)
+
+Zbiór: Vakanski A, Jun HP, Paul D, Baker R. *A Data Set of Human Body Movements for Physical Rehabilitation Exercises.*
+Data 2018;3(1):2, https://doi.org/10.3390/data3010002. Licencja PDDL 1.0 (domena publiczna). Pomiar optyczny Vicon, 10 zdrowych
+osób, poprawne wykonania; do średnich weszły 3 powtórzenia każdej osoby.
+
+`scripts/mocap/ui_prmd.py` liczy średnie krzywe (21 punktów, zmiana względem pozycji wyjściowej, odchylenie między osobami)
+i zapisuje je w `data/mocap/ui-prmd.json`. `scripts/mocap/apply_ui_prmd.py` wpisuje je do ćwiczeń.
+
+| Ruch w zbiorze | Zmierzone szczyty (średnia ± SD) | Ćwiczenie w atlasie | Co wpisano |
+|---|---|---|---|
+| Głęboki przysiad (m01) | kolano 122° ± 13°, biodro 96° ± 14°, staw skokowy 30° ± 5°, tułów 32° ± 8°, klatka względem miednicy 28° ± 15° | `przysiad` | pełne krzywe kolana, stawu skokowego, tułowia i zgięcia lędźwiowego |
+| Odwodzenie barku stojąc (m07) | uniesienie ramienia o 125° ± 12°, linia barków przechyla się o 11° ± 3° | `wznosy_bokiem` | przebieg w czasie; zakres zostaje z opisu techniki (do poziomu barków) |
+| Wznos w płaszczyźnie łopatki (m10) | uniesienie o 70° ± 21°, płaszczyzna ok. 40° od czołowej | `wznosy_w_plaszczyznie_lopatki` | przebieg w czasie; zakres z opisu techniki |
+| Wykrok w linii (m03) | kolano przednie 86° ± 20°, tylne 80° ± 17°, tułów pionowo (2° ± 2°) | `wykrok` | nic; ręczne kąty (86° i 91°) mieszczą się w pomiarze |
+| Wykrok boczny (m04) | kolano 78° ± 11°, biodro 73° ± 10°, tułów 28° ± 6° | `wykrok_boczny` | nic; ręczne kąty (85°, 94°, 34°) są wyższe od średniej, do poprawy razem z ustawieniem stóp |
+
+Ograniczenia: kolumny kątów Vicon zidentyfikowano na danych przysiadu, bo tabela w publikacji jest przesunięta względem plików.
+Kąty barku w zapisie Eulera są w tym zbiorze niestabilne, więc uniesienie ramienia liczone jest z położeń znaczników
+(bark, łokieć). Pozostałe 116 ćwiczeń nadal ma kąty z opisów techniki. Otwartych pomiarów optycznych dla martwego ciągu,
+wyciskania, podciągania i podporów nie znaleziono; zbiór MM-Fit obejmuje część z nich, ale nie ma licencji.
+
+## 8. Dokładniejszy model 3D: stan
+
+Najlepszy kandydat to Open3Dmodel (AnatomyTool, konsorcjum anatomów z Holandii i Belgii; licencja CC BY-SA 4.0): wersja modelu
+Z-Anatomy z poprawionymi siatkami, kośćmi z rzeźbą powierzchni i teksturami oraz poprawionymi ścięgnami i więzadłami kończyn.
+Pliki (kościec, kręgi, kończyna górna, ręka, kończyna dolna) leżą na `caskanatomy.info`. W grudniu 2026 serwer ten przedstawiał
+wygasły certyfikat, więc plików nie pobrano. Nazwy struktur w pliku pokazowym zgadzają się z nazwami Z-Anatomy, co ułatwi podmianę.
+Tułów, głowa i narządy nie mają jeszcze opublikowanych plików źródłowych.
+

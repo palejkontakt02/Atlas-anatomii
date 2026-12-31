@@ -24,7 +24,7 @@ test('exercise: phases, angles, muscles now, cards with estimate and source', as
   await seek(page, 700);
   await expect(page.getByTestId('ex-phase')).toContainText('Wstawanie', slow);
   await seek(page, 540);
-  await expect(page.getByTestId('ex-angles')).toContainText('Kolano 120°', slow);
+  await expect(page.getByTestId('ex-angles')).toContainText('Kolano 124°', slow);
   const first = page.getByTestId('ex-now-item').first();
   await expect(first).toContainText('obszerny', slow);
   await expect(first).toContainText('%', slow);

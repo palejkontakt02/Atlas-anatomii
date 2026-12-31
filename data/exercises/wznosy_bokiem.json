@@ -88,16 +88,20 @@
     6.0
    ],
    [
-    0.2,
-    24.5
+    0.18,
+    16.1
    ],
    [
-    0.3,
-    43.0
+    0.26,
+    39.8
    ],
    [
-    0.4,
-    61.5
+    0.34,
+    62.5
+   ],
+   [
+    0.42,
+    76.1
    ],
    [
     0.5,
@@ -108,16 +112,20 @@
     80.0
    ],
    [
-    0.66,
-    61.5
+    0.644,
+    74.3
    ],
    [
-    0.74,
-    43.0
+    0.708,
+    57.2
    ],
    [
-    0.82,
-    24.5
+    0.772,
+    32.6
+   ],
+   [
+    0.836,
+    12.5
    ],
    [
     0.9,
@@ -138,16 +146,20 @@
     4.0
    ],
    [
-    0.2,
-    5.5
+    0.18,
+    4.8
    ],
    [
-    0.3,
-    7.0
+    0.26,
+    6.7
    ],
    [
-    0.4,
-    8.5
+    0.34,
+    8.6
+   ],
+   [
+    0.42,
+    9.7
    ],
    [
     0.5,
@@ -158,16 +170,20 @@
     10.0
    ],
    [
-    0.66,
-    8.5
+    0.644,
+    9.5
    ],
    [
-    0.74,
-    7.0
+    0.708,
+    8.1
    ],
    [
-    0.82,
-    5.5
+    0.772,
+    6.2
+   ],
+   [
+    0.836,
+    4.5
    ],
    [
     0.9,
@@ -198,16 +214,20 @@
     95.0
    ],
    [
-    0.2,
-    96.2
+    0.18,
+    95.7
    ],
    [
-    0.3,
-    97.5
+    0.26,
+    97.3
    ],
    [
-    0.4,
+    0.34,
     98.8
+   ],
+   [
+    0.42,
+    99.7
    ],
    [
     0.5,
@@ -218,16 +238,20 @@
     100.0
    ],
    [
-    0.66,
-    98.8
+    0.644,
+    99.6
    ],
    [
-    0.74,
-    97.5
+    0.708,
+    98.5
    ],
    [
-    0.82,
-    96.2
+    0.772,
+    96.8
+   ],
+   [
+    0.836,
+    95.4
    ],
    [
     0.9,
@@ -280,8 +304,8 @@
   ]
  },
  "anglesNote": {
-  "pl": "Zakres do poziomu barków (ok. 80° odwiedzenia w silniku, bo ramię w spoczynku wisi lekko odwiedzione), łokieć stale ugięty ok. 12°. Badanie Coratelli: unoszenie do 90°, siedząc.",
-  "en": "Range up to shoulder height (about 80° of abduction in the engine, because the resting arm hangs slightly abducted), elbow held at about 12°. Coratella et al.: raise to 90°, seated."
+  "pl": "Zakres do poziomu barków (ok. 80° odwiedzenia w silniku, bo ramię w spoczynku wisi lekko odwiedzione), łokieć stale ugięty ok. 12°. Badanie Coratelli: unoszenie do 90°, siedząc. Przebieg unoszenia w czasie według pomiaru Vicon 10 osób (UI-PRMD, standing shoulder abduction); zakres ruchu według opisu techniki.",
+  "en": "Range up to shoulder height (about 80° of abduction in the engine, because the resting arm hangs slightly abducted), elbow held at about 12°. Coratella et al.: raise to 90°, seated. Timing of the raise follows a Vicon measurement of 10 people (UI-PRMD, standing shoulder abduction); the range follows the technique description."
  },
  "muscles": [
   {
@@ -603,6 +627,14 @@
    "cite": "Andersen LL, Kjaer M, Andersen CH, Hansen PB, Zebis MK, Hansen K, Sjøgaard G. Muscle activation during selected strength exercises in women with chronic neck muscle pain. Phys Ther 2008;88(6):703–711.",
    "url": "https://doi.org/10.2522/ptj.20070304",
    "evidence": "Abstract: 12 women with trapezius myalgia, loads 3–10 kg; trapezius EMG in the lateral raise 97 ± 6% of MVC (shrug 102 ± 11%, upright row 85 ± 5%)."
+  },
+  {
+   "id": "vakanski2018",
+   "cite": "Vakanski A, Jun HP, Paul D, Baker R. A Data Set of Human Body Movements for Physical Rehabilitation Exercises. Data 2018;3(1):2. Zbiór UI-PRMD, pomiar Vicon, 10 osób.",
+   "url": "https://doi.org/10.3390/data3010002"
   }
+ ],
+ "anglesSources": [
+  "vakanski2018"
  ]
 }

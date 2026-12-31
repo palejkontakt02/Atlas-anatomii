@@ -85,36 +85,44 @@
     2.5
    ],
    [
-    0.2,
-    16.1
+    0.17,
+    17.1
    ],
    [
-    0.3,
-    35.5
+    0.24,
+    46.6
+   ],
+   [
+    0.31,
+    76.6
    ],
    [
     0.38,
-    67.0
+    89.8
    ],
    [
     0.45,
-    90.0
+    88.5
    ],
    [
     0.55,
-    90.0
+    88.5
    ],
    [
     0.62,
-    67.0
+    78.9
    ],
    [
-    0.7,
-    35.5
+    0.69,
+    54.4
    ],
    [
-    0.8,
-    16.1
+    0.76,
+    25.3
+   ],
+   [
+    0.83,
+    7.0
    ],
    [
     0.9,
@@ -135,36 +143,44 @@
     4.3
    ],
    [
-    0.2,
-    25.7
+    0.17,
+    13.6
    ],
    [
-    0.3,
-    45.2
+    0.24,
+    32.4
+   ],
+   [
+    0.31,
+    51.5
    ],
    [
     0.38,
-    57.9
+    59.9
    ],
    [
     0.45,
-    60.0
+    59.0
    ],
    [
     0.55,
-    60.0
+    59.0
    ],
    [
     0.62,
-    57.9
+    53.0
    ],
    [
-    0.7,
-    45.2
+    0.69,
+    37.3
    ],
    [
-    0.8,
-    25.7
+    0.76,
+    18.8
+   ],
+   [
+    0.83,
+    7.1
    ],
    [
     0.9,
@@ -217,11 +233,12 @@
   ]
  },
  "anglesSources": [
-  "reinold2007"
+  "reinold2007",
+  "vakanski2018"
  ],
  "anglesNote": {
-  "pl": "Zakres 0–90° uniesienia w płaszczyźnie 30° do przodu od czołowej, z rotacją zewnętrzną ramienia, jak w ćwiczeniu full can u Reinolda i in. Kąty zgięcia i odwiedzenia są przeliczone tak, żeby ramię szło po tej płaszczyźnie. Model nie pokazuje rotacji łopatki ku górze, która w rzeczywistości towarzyszy unoszeniu.",
-  "en": "0–90° of elevation in a plane 30° forward of the frontal plane with the arm externally rotated, as in the full can exercise of Reinold et al. Flexion and abduction angles are computed so the arm follows that plane. The model does not show the upward rotation of the scapula that accompanies the lift in reality."
+  "pl": "Zakres 0–90° uniesienia w płaszczyźnie 30° do przodu od czołowej, z rotacją zewnętrzną ramienia, jak w ćwiczeniu full can u Reinolda i in. Kąty zgięcia i odwiedzenia są przeliczone tak, żeby ramię szło po tej płaszczyźnie. Model nie pokazuje rotacji łopatki ku górze, która w rzeczywistości towarzyszy unoszeniu. Przebieg unoszenia w czasie według pomiaru Vicon 10 osób (UI-PRMD, standing shoulder scaption); zakres ruchu według opisu techniki.",
+  "en": "0–90° of elevation in a plane 30° forward of the frontal plane with the arm externally rotated, as in the full can exercise of Reinold et al. Flexion and abduction angles are computed so the arm follows that plane. The model does not show the upward rotation of the scapula that accompanies the lift in reality. Timing of the raise follows a Vicon measurement of 10 people (UI-PRMD, standing shoulder scaption); the range follows the technique description."
  },
  "muscles": [
   {
@@ -503,6 +520,11 @@
    "cite": "Escamilla RF, Yamashiro K, Paulos L, Andrews JR. Shoulder muscle activity and function in common shoulder rehabilitation exercises. Sports Med 2009;39(8):663–685.",
    "url": "https://doi.org/10.2165/00007256-200939080-00004",
    "evidence": "Przegląd: w odwodzeniu w płaszczyźnie łopatki podgrzebieniowy i podłopatkowy wytwarzają siły 2–3 razy większe niż nadgrzebieniowy; zębaty przedni odpowiada za rotację łopatki ku górze; szacowany udział w momencie odwodzącym: naramienny środkowy 35–65%, podłopatkowy 30%, nadgrzebieniowy 25%."
+  },
+  {
+   "id": "vakanski2018",
+   "cite": "Vakanski A, Jun HP, Paul D, Baker R. A Data Set of Human Body Movements for Physical Rehabilitation Exercises. Data 2018;3(1):2. Zbiór UI-PRMD, pomiar Vicon, 10 osób.",
+   "url": "https://doi.org/10.3390/data3010002"
   }
  ]
 }
