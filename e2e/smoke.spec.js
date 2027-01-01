@@ -213,3 +213,50 @@ test('przytrzymanie i przeciągnięcie przesuwa obraz, przycisk trybu zamienia p
   expect(Math.hypot(...s3.target.map((v, i) => v - s2.target[i]))).toBeGreaterThan(0.05);
   expect(errors).toEqual([]);
 });
+
+test('narzędzia: wycinanie odsłania głębiej, zaznaczanie barwi, rysowanie zostawia kreskę, zapis daje PNG', async ({ page }) => {
+  const errors = errorsOf(page);
+  await page.goto('/');
+  await expect(page.getByTestId('layer-bones')).toHaveAttribute('data-status', 'ready', { timeout: 30_000 });
+  const box = await page.locator('#scene').boundingBox();
+  const cx = box.x + box.width / 2, cy = box.y + box.height * 0.45;
+  const stats = () => page.evaluate(() => window.__atlas.viewer.stats());
+
+  await page.getByTestId('tool-cut').click();
+  await expect(page.getByTestId('tools-hint')).toContainText('wyciąć');
+  await page.mouse.click(cx, cy);
+  await expect.poll(async () => (await stats()).hidden).toBeGreaterThan(0);
+  await expect(page.getByTestId('info-panel')).toBeHidden();
+  await page.mouse.click(cx, cy); // drugie kliknięcie wycina to, co było pod spodem
+  const two = (await stats()).hidden;
+  await page.getByTestId('tool-undo').click();
+  expect((await stats()).hidden).toBeLessThan(two);
+  await page.getByTestId('tool-clear').click();
+  expect((await stats()).hidden).toBe(0);
+
+  await page.getByTestId('tool-mark').click();
+  await page.mouse.click(cx, cy);
+  await expect.poll(async () => (await stats()).marked).toBeGreaterThan(0);
+  await page.getByTestId('tool-clear').click();
+  expect((await stats()).marked).toBe(0);
+
+  await page.getByTestId('tool-draw').click();
+  const before = await page.evaluate(() => window.__atlas.viewer.cameraState());
+  await page.mouse.move(cx - 80, cy);
+  await page.mouse.down();
+  await page.mouse.move(cx + 80, cy + 40, { steps: 8 });
+  await page.mouse.up();
+  expect(await page.evaluate(() => window.__atlas.drawCount())).toBe(1);
+  expect(await page.evaluate(() => window.__atlas.viewer.cameraState())).toEqual(before); // rysowanie nie rusza kamery
+  const inked = await page.evaluate(() => { const c = document.getElementById('draw-layer'); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i]) n++; return n; });
+  expect(inked).toBeGreaterThan(100);
+
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByTestId('tool-save').click()]);
+  expect(download.suggestedFilename()).toBe('fitowa-atlas.png');
+
+  await page.keyboard.press('Escape');
+  await expect(page.getByTestId('tool-select')).toHaveAttribute('aria-pressed', 'true');
+  await page.mouse.click(cx, cy);
+  await expect(page.getByTestId('info-panel')).toBeVisible();
+  expect(errors).toEqual([]);
+});

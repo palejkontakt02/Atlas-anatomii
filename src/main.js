@@ -1,3 +1,4 @@
+import { createDrawLayer } from './draw.js';
 import { DEFAULT_ON, UI } from './config.js';
 import { latestOnly } from './latest.js';
 import { LayerManager } from './layers.js';
@@ -97,7 +98,7 @@ fetch('data/descriptions.json')
   .then((d) => ui.setDescriptions(d))
   .catch((e) => console.warn('Brak opisów struktur:', e.message));
 
-window.__atlas = { viewer, layers, exerciseLoads: 0 }; // do testów e2e i debugowania w konsoli
+window.__atlas = { viewer, layers, exerciseLoads: 0, drawCount: () => drawLayer.count() }; // do testów e2e i debugowania w konsoli
 
 // ---- zakładka „Ćwiczenia” ----
 let exUI = null;
@@ -213,6 +214,66 @@ setMode(modeFromHash());
 for (const system of DEFAULT_ON) layers.setVisible(system, true);
 
 // ---- tło sceny: ciemne studio albo jasna plansza atlasu ----
+// ---- narzędzia: wskazywanie, wycinanie, zaznaczanie kolorem, rysowanie, zapis obrazu ----
+const TOOL_COLORS = ['#e5342a', '#1f6fe0', '#1f9d55', '#f2c200', '#111111'];
+const drawLayer = createDrawLayer(document.getElementById('draw-layer'));
+let tool = 'select', toolColor = TOOL_COLORS[0];
+const toolStr = () => UI[ui.getLang() === 'en' ? 'en' : 'pl'];
+function applyTools() {
+  const str = toolStr();
+  document.getElementById('tools').setAttribute('aria-label', str.tools);
+  const names = { select: str.toolSelect, cut: str.toolCut, mark: str.toolMark, draw: str.toolDraw };
+  for (const b of document.querySelectorAll('#tools [data-tool]')) {
+    b.title = names[b.dataset.tool]; b.setAttribute('aria-label', b.title);
+    b.setAttribute('aria-pressed', String(b.dataset.tool === tool));
+  }
+  const save = document.getElementById('tool-save');
+  save.title = str.toolSave; save.setAttribute('aria-label', str.toolSave);
+  document.getElementById('tools-sub').hidden = tool === 'select';
+  document.getElementById('tools-hint').textContent = { cut: str.toolCutHint, mark: str.toolMarkHint, draw: str.toolDrawHint }[tool] || '';
+  const colors = document.getElementById('tools-colors');
+  colors.hidden = tool === 'cut';
+  colors.setAttribute('aria-label', str.toolColor);
+  colors.replaceChildren(...TOOL_COLORS.map((c) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'swatch'; b.style.background = c; b.dataset.color = c;
+    b.setAttribute('aria-label', `${str.toolColor} ${c}`); b.setAttribute('aria-pressed', String(c === toolColor));
+    return b;
+  }));
+  document.getElementById('tool-undo').textContent = str.toolUndo;
+  document.getElementById('tool-clear').textContent = { cut: str.toolRestore, mark: str.toolClearMarks, draw: str.toolClearDraw }[tool] || '';
+  document.body.dataset.tool = tool;
+}
+function setTool(next) {
+  tool = next;
+  viewer.setTool(tool === 'draw' ? 'select' : tool);
+  drawLayer.setEnabled(tool === 'draw');
+  if (tool !== 'select') { viewer.clearSelection(); ui.hideInfo(); }
+  applyTools();
+}
+document.getElementById('tools').addEventListener('click', (e) => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.tool) setTool(b.dataset.tool === tool && tool !== 'select' ? 'select' : b.dataset.tool);
+  else if (b.dataset.color) { toolColor = b.dataset.color; viewer.setMarkColor(toolColor); drawLayer.setColor(toolColor); applyTools(); }
+  else if (b.id === 'tool-undo') ({ cut: viewer.undoCut, mark: viewer.undoMark, draw: drawLayer.undo })[tool]?.();
+  else if (b.id === 'tool-clear') ({ cut: viewer.restoreCuts, mark: viewer.clearMarks, draw: drawLayer.clear })[tool]?.();
+  else if (b.id === 'tool-save') saveImage();
+});
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && tool !== 'select') setTool('select'); });
+/** Obraz sceny razem z rysunkiem jako plik PNG. */
+function saveImage() {
+  const shot = viewer.snapshot();
+  drawLayer.paintOn(shot.getContext('2d'), shot.width, shot.height);
+  shot.toBlob((blob) => {
+    if (!blob) return;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = 'fitowa-atlas.png';
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }, 'image/png');
+}
+
 let dragMode = 'rotate';
 function applyDragMode() {
   viewer.setDragMode(dragMode);
@@ -240,6 +301,7 @@ function renderNavHelp() {
   document.getElementById('nav-help-title').textContent = str.navHelp;
   document.getElementById('nav-reset').textContent = str.navReset;
   applyDragMode();
+  applyTools();
   document.getElementById('backdrop-toggle').textContent = backdrop === 'paper' ? str.backdropDark : str.backdropPaper;
   const list = document.getElementById('nav-help-list');
   list.replaceChildren();

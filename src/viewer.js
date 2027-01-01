@@ -18,7 +18,7 @@ import { currentQuality } from './render/quality.js';
  * 3D scene: on-demand layers, tap-to-select with tolerance, highlight, hide/isolate.
  * onSelect({id, side, fallbackEn, system}) or onSelect(null) for a tap on empty space.
  */
-export function createViewer(canvas, { onSelect = () => {} } = {}) {
+export function createViewer(canvas, { onSelect = () => {}, onTool = () => {} } = {}) {
   const quality = currentQuality();
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, quality === 'low' ? 1.5 : 2));
@@ -140,8 +140,27 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     return root;
   }
 
+  // ---- narzędzia: wskazywanie, wycinanie (ukrywanie kliknięciem), zaznaczanie kolorem ----
+  let tool = 'select', markColor = '#e5342a';
+  const cutStack = []; // kolejne wycięcia: listy siatek
+  const markStack = []; // kolejne zaznaczenia: { list, previous: kolory sprzed zmiany }
+  const markMaterials = new Map();
+  function markMaterial(color) {
+    let m = markMaterials.get(color);
+    if (!m) {
+      m = new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.35, roughness: 0.55, side: THREE.DoubleSide });
+      markMaterials.set(color, m);
+    }
+    return m;
+  }
+  const restMaterial = (m) => (m.userData.markColor ? markMaterial(m.userData.markColor) : m.userData.baseMaterial);
+  function toolChanged() {
+    onTool({ tool, cuts: cutStack.length, marks: meshes.filter((m) => m.userData.markColor).length });
+    requestRender();
+  }
+
   function setHighlight(list) {
-    for (const m of selected) m.material = m.userData.baseMaterial;
+    for (const m of selected) m.material = restMaterial(m);
     selected = list;
     for (const m of selected) m.material = highlight;
     requestRender();
@@ -185,12 +204,30 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     const radius = e.pointerType === 'touch' ? 18 : 8;
     const hit = pickWithTolerance(raycastAt, up.x, up.y, radius);
     if (!hit) {
+      if (tool !== 'select') return; // wycinanie i zaznaczanie: pudło nic nie zmienia
       setHighlight([]);
       onSelect(null);
       return;
     }
     const info = describe(hit.object);
-    setHighlight(meshesOf(info.id, info.side)); // wszystkie części struktury (brzusiec i ścięgno)
+    const list = meshesOf(info.id, info.side); // wszystkie części struktury (brzusiec i ścięgno)
+    if (tool === 'cut') {
+      setHighlight([]);
+      onSelect(null);
+      for (const m of list) visibility.hide(meshes, m);
+      cutStack.push(list);
+      return toolChanged();
+    }
+    if (tool === 'mark') {
+      setHighlight([]);
+      onSelect(null);
+      const previous = list.map((m) => m.userData.markColor || null);
+      const same = previous.every((c) => c === markColor);
+      for (const m of list) { m.userData.markColor = same ? null : markColor; m.material = restMaterial(m); }
+      markStack.push({ list, previous });
+      return toolChanged();
+    }
+    setHighlight(list);
     onSelect(info);
   });
 
@@ -219,7 +256,39 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     },
     showAll() {
       visibility.showAll(meshes);
-      requestRender();
+      cutStack.length = 0;
+      toolChanged();
+    },
+    /** Narzędzie kliknięcia: 'select' (nazwa), 'cut' (ukrywa strukturę), 'mark' (barwi strukturę). */
+    setTool(next) { tool = ['cut', 'mark'].includes(next) ? next : 'select'; toolChanged(); },
+    setMarkColor(color) { markColor = color; },
+    undoCut() {
+      const list = cutStack.pop();
+      if (list) visibility.reveal(meshes, list);
+      toolChanged();
+    },
+    restoreCuts() {
+      while (cutStack.length) visibility.reveal(meshes, cutStack.pop());
+      toolChanged();
+    },
+    undoMark() {
+      const last = markStack.pop();
+      if (last) last.list.forEach((m, i) => { m.userData.markColor = last.previous[i]; if (!selected.includes(m)) m.material = restMaterial(m); });
+      toolChanged();
+    },
+    clearMarks() {
+      markStack.length = 0;
+      for (const m of meshes) if (m.userData.markColor) { m.userData.markColor = null; if (!selected.includes(m)) m.material = restMaterial(m); }
+      toolChanged();
+    },
+    /** Obraz sceny jako płótno (do zapisu PNG): render i odczyt w tej samej klatce. */
+    snapshot() {
+      studio.update(controls.target);
+      renderer.render(scene, camera);
+      const c = document.createElement('canvas');
+      c.width = canvas.width; c.height = canvas.height;
+      c.getContext('2d').drawImage(canvas, 0, 0);
+      return c;
     },
     setTissueVisible(shown) {
       visibility.setTissuesVisible(meshes, shown);
@@ -237,6 +306,6 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     resetView: () => nav.reset(),
     setDragMode: (mode) => nav.setDragMode(mode),
     setBackdrop(kind) { studio.setBackdrop(kind); requestRender(); },
-    stats: () => ({ meshes: meshes.length, selected: selected.map((m) => m.name), quality, drawCalls: renderer.info.render.calls }),
+    stats: () => ({ meshes: meshes.length, selected: selected.map((m) => m.name), hidden: meshes.filter((m) => m.userData.hiddenByUser).length, marked: meshes.filter((m) => m.userData.markColor).length, tool, quality, drawCalls: renderer.info.render.calls }),
   };
 }
