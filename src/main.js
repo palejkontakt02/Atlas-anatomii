@@ -170,6 +170,7 @@ function ensureExercise() {
       onSelect: (sel) => (sel ? exUI.showCard(sel.id, sel.side, sel.fallbackEn) : exUI.hideCard()),
     });
     exView.setBackdrop(backdrop);
+    exView.setDragMode(dragMode);
     window.__atlas.exercise = exView;
     // użytkownik mógł wyjść z zakładki, zanim widok powstał: nie animujemy w tle
     if (document.body.dataset.mode !== 'exercise') { exWasPlaying = true; exView.pause(); }
@@ -212,6 +213,17 @@ setMode(modeFromHash());
 for (const system of DEFAULT_ON) layers.setVisible(system, true);
 
 // ---- tło sceny: ciemne studio albo jasna plansza atlasu ----
+let dragMode = 'rotate';
+function applyDragMode() {
+  viewer.setDragMode(dragMode);
+  exView?.setDragMode(dragMode);
+  const b = document.getElementById('drag-mode-btn'), str = UI[ui.getLang() === 'en' ? 'en' : 'pl'];
+  b.setAttribute('aria-pressed', String(dragMode === 'pan'));
+  b.title = dragMode === 'pan' ? str.dragPan : str.dragRotate;
+  b.setAttribute('aria-label', b.title);
+}
+document.getElementById('drag-mode-btn').addEventListener('click', () => { dragMode = dragMode === 'pan' ? 'rotate' : 'pan'; applyDragMode(); });
+
 function applyBackdrop() {
   document.body.dataset.backdrop = backdrop;
   viewer.setBackdrop(backdrop);
@@ -227,6 +239,7 @@ function renderNavHelp() {
   navBtn.title = str.navHelp;
   document.getElementById('nav-help-title').textContent = str.navHelp;
   document.getElementById('nav-reset').textContent = str.navReset;
+  applyDragMode();
   document.getElementById('backdrop-toggle').textContent = backdrop === 'paper' ? str.backdropDark : str.backdropPaper;
   const list = document.getElementById('nav-help-list');
   list.replaceChildren();

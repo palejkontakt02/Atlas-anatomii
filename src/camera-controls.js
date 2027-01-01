@@ -7,6 +7,8 @@ import * as THREE from 'three';
  * Klawiatura (gdy kursor jest nad sceną albo scena ma fokus): strzałki obracają, Shift + strzałki przesuwają,
  * + i − przybliżają, 0 albo Home wraca do widoku wyjściowego.
  * Dotyk: jeden palec obraca, dwa palce przesuwają i przybliżają.
+ * Przytrzymanie: lewy przycisk albo palec przytrzymany w miejscu przez chwilę zamienia to przeciągnięcie w przesuwanie.
+ * Tryb przeciągania (setDragMode): 'pan' zamienia role, lewy przycisk i jeden palec przesuwają, prawy i dwa palce obracają.
  */
 export function tuneControls(controls, camera, canvas, { raycastAt, onChange = () => {}, home = null, active = () => true } = {}) {
   controls.enableDamping = true;
@@ -88,6 +90,66 @@ export function tuneControls(controls, camera, canvas, { raycastAt, onChange = (
   }
   window.addEventListener('keydown', onKey);
 
+  // ---- tryb przeciągania ----
+  let dragMode = 'rotate';
+  function setDragMode(mode) {
+    dragMode = mode === 'pan' ? 'pan' : 'rotate';
+    const pan = dragMode === 'pan';
+    controls.mouseButtons = { LEFT: pan ? THREE.MOUSE.PAN : THREE.MOUSE.ROTATE, MIDDLE: THREE.MOUSE.PAN, RIGHT: pan ? THREE.MOUSE.ROTATE : THREE.MOUSE.PAN };
+    controls.touches = { ONE: pan ? THREE.TOUCH.PAN : THREE.TOUCH.ROTATE, TWO: pan ? THREE.TOUCH.DOLLY_ROTATE : THREE.TOUCH.DOLLY_PAN };
+    canvas.style.cursor = pan ? 'grab' : '';
+  }
+
+  // ---- przytrzymanie w miejscu: to przeciągnięcie przesuwa obraz ----
+  const HOLD_MS = 320, HOLD_SLOP = 7;
+  let hold = null; // { id, x, y, timer, panning }
+  const pointers = new Set();
+  /** Przesunięcie o piksele ekranu: punkt pod palcem zostaje pod palcem (na głębokości środka obrotu). */
+  function panPixels(dxPx, dyPx) {
+    const dist = camera.position.distanceTo(controls.target);
+    const perPx = (2 * dist * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2)) / Math.max(1, canvas.clientHeight);
+    right.setFromMatrixColumn(camera.matrix, 0); up.setFromMatrixColumn(camera.matrix, 1);
+    d.copy(right).multiplyScalar(-dxPx * perPx).addScaledVector(up, dyPx * perPx);
+    camera.position.add(d); controls.target.add(d);
+    done();
+  }
+  function endHold() {
+    if (!hold) return;
+    clearTimeout(hold.timer);
+    if (hold.panning) {
+      controls.enabled = true;
+      canvas.style.cursor = dragMode === 'pan' ? 'grab' : '';
+      delete canvas.dataset.holdPan;
+    }
+    hold = null;
+  }
+  canvas.addEventListener('pointerdown', (e) => {
+    pointers.add(e.pointerId);
+    endHold();
+    if (pointers.size !== 1 || e.button !== 0 || e.shiftKey || e.ctrlKey || e.metaKey || dragMode === 'pan') return;
+    hold = { id: e.pointerId, x: e.clientX, y: e.clientY, panning: false };
+    hold.timer = setTimeout(() => {
+      if (!hold) return;
+      hold.panning = true;
+      controls.enabled = false; // to przeciągnięcie obsługujemy sami
+      canvas.style.cursor = 'grabbing';
+      canvas.dataset.holdPan = '1';
+      navigator.vibrate?.(12);
+    }, HOLD_MS);
+  });
+  canvas.addEventListener('pointermove', (e) => {
+    if (!hold || e.pointerId !== hold.id) return;
+    if (hold.panning) {
+      panPixels(e.clientX - hold.x, e.clientY - hold.y);
+      hold.x = e.clientX; hold.y = e.clientY;
+      e.preventDefault();
+    } else if (Math.hypot(e.clientX - hold.x, e.clientY - hold.y) > HOLD_SLOP) endHold(); // zwykłe przeciągnięcie: obrót
+  });
+  const release = (e) => { pointers.delete(e.pointerId); if (hold && e.pointerId === hold.id) endHold(); };
+  canvas.addEventListener('pointerup', release);
+  canvas.addEventListener('pointercancel', release);
+  canvas.addEventListener('lostpointercapture', release);
+
   if (raycastAt) {
     // dwuklik albo dwa stuknięcia: liczone z pointerów, bo dblclick nie wszędzie działa na dotyku
     let start = null, lastTap = null;
@@ -104,5 +166,5 @@ export function tuneControls(controls, camera, canvas, { raycastAt, onChange = (
       } else lastTap = { x: e.clientX, y: e.clientY, t: now };
     });
   }
-  return { rotate, pan, zoom, reset, focus, saveHome, dispose: () => window.removeEventListener('keydown', onKey) };
+  return { rotate, pan, zoom, reset, focus, saveHome, setDragMode, dragMode: () => dragMode, dispose: () => window.removeEventListener('keydown', onKey) };
 }

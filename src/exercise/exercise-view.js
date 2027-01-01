@@ -311,6 +311,7 @@ export function createExerciseView(canvas, { exercise: firstExercise, onSelect =
     /** Ustawienie kamery (testy, zrzuty porównawcze). */
     setCamera(position, target) { camera.position.set(...position); controls.target.set(...target); controls.update(); markDirty(); },
     resetView: () => nav.reset(),
+    setDragMode: (mode) => nav.setDragMode(mode),
     setBackdrop(kind) { studio.setBackdrop(kind); ground.material.color.set(kind === 'paper' ? '#b9ab88' : '#22262d'); markDirty(); },
     dispose() { running = false; renderer.dispose(); },
   };

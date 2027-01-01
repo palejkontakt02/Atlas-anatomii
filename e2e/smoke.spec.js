@@ -166,3 +166,50 @@ test('karta: unerwienie mięśnia, przejście do nerwu, opis nerwu, tło', async
   await expect(page.locator('body')).toHaveAttribute('data-backdrop', 'dark');
   expect(errors).toEqual([]);
 });
+
+test('przytrzymanie i przeciągnięcie przesuwa obraz, przycisk trybu zamienia przeciąganie na przesuwanie', async ({ page }) => {
+  const errors = errorsOf(page);
+  await page.goto('/');
+  await expect(page.getByTestId('layer-bones')).toHaveAttribute('data-status', 'ready', { timeout: 30_000 });
+  const box = await page.locator('#scene').boundingBox();
+  const cx = box.x + box.width / 2, cy = box.y + box.height / 2;
+  const state = () => page.evaluate(() => window.__atlas.viewer.cameraState());
+  const offset = (s) => s.position.map((v, i) => v - s.target[i]);
+  const close = (a, b) => a.every((v, i) => Math.abs(v - b[i]) < 1e-3);
+
+  // przytrzymanie w miejscu, potem ruch: środek obrotu się przesuwa, kierunek patrzenia zostaje
+  const s0 = await state();
+  await page.mouse.move(cx, cy);
+  await page.mouse.down();
+  await page.waitForTimeout(500);
+  await page.mouse.move(cx + 120, cy - 60, { steps: 6 });
+  await page.mouse.up();
+  await page.waitForTimeout(400);
+  const s1 = await state();
+  expect(close(offset(s0), offset(s1))).toBe(true);
+  expect(Math.hypot(...s1.target.map((v, i) => v - s0.target[i]))).toBeGreaterThan(0.05);
+  expect(s1.target[1]).toBeLessThan(s0.target[1]); // obraz w górę = cel kamery w dół
+  await expect(page.getByTestId('info-panel')).toBeHidden(); // przytrzymanie nie zaznacza struktury
+
+  // szybkie przeciągnięcie nadal obraca
+  await page.mouse.move(cx, cy);
+  await page.mouse.down();
+  await page.mouse.move(cx + 120, cy, { steps: 6 });
+  await page.mouse.up();
+  await page.waitForTimeout(600);
+  const s2 = await state();
+  expect(close(offset(s1), offset(s2))).toBe(false);
+  expect(Math.hypot(...s2.target.map((v, i) => v - s1.target[i]))).toBeLessThan(0.02);
+
+  // tryb przesuwania: zwykłe przeciągnięcie przesuwa
+  await page.getByTestId('drag-mode').click();
+  await expect(page.getByTestId('drag-mode')).toHaveAttribute('aria-pressed', 'true');
+  await page.mouse.move(cx, cy);
+  await page.mouse.down();
+  await page.mouse.move(cx - 100, cy, { steps: 6 });
+  await page.mouse.up();
+  await page.waitForTimeout(600);
+  const s3 = await state();
+  expect(Math.hypot(...s3.target.map((v, i) => v - s2.target[i]))).toBeGreaterThan(0.05);
+  expect(errors).toEqual([]);
+});

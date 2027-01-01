@@ -235,6 +235,7 @@ export function createViewer(canvas, { onSelect = () => {} } = {}) {
     },
     cameraState: () => ({ position: camera.position.toArray(), target: controls.target.toArray() }),
     resetView: () => nav.reset(),
+    setDragMode: (mode) => nav.setDragMode(mode),
     setBackdrop(kind) { studio.setBackdrop(kind); requestRender(); },
     stats: () => ({ meshes: meshes.length, selected: selected.map((m) => m.name), quality, drawCalls: renderer.info.render.calls }),
   };
