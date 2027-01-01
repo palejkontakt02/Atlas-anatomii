@@ -260,3 +260,34 @@ test('narzędzia: wycinanie odsłania głębiej, zaznaczanie barwi, rysowanie zo
   await expect(page.getByTestId('info-panel')).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test.describe('telefon: przesuwanie palcem', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  test('rączka: przeciągnięcie jednym palcem przesuwa cały model w poziomie i w pionie', async ({ page }) => {
+    const errors = errorsOf(page);
+    await page.goto('/');
+    await expect(page.getByTestId('layer-bones')).toHaveAttribute('data-status', 'ready', { timeout: 30_000, });
+    const state = () => page.evaluate(() => window.__atlas.viewer.cameraState());
+    const offset = (s) => s.position.map((v, i) => v - s.target[i]);
+    const swipe = async (x0, y0, x1, y1) => {
+      const client = await page.context().newCDPSession(page);
+      const pt = (x, y) => [{ x, y, id: 1 }];
+      await client.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: pt(x0, y0) });
+      for (let i = 1; i <= 8; i++) await client.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: pt(x0 + ((x1 - x0) * i) / 8, y0 + ((y1 - y0) * i) / 8) });
+      await client.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+      await page.waitForTimeout(600);
+    };
+    await page.getByTestId('tool-pan').tap();
+    await expect(page.getByTestId('tools-hint')).toContainText('przesunąć');
+    const s0 = await state();
+    await swipe(195, 420, 315, 420); // w prawo
+    const s1 = await state();
+    expect(Math.abs(s1.target[0] - s0.target[0])).toBeGreaterThan(0.1); // model pojechał w bok
+    expect(Math.abs(s1.target[1] - s0.target[1])).toBeLessThan(0.02);
+    offset(s0).forEach((v, i) => expect(offset(s1)[i]).toBeCloseTo(v, 3)); // bez obrotu
+    await swipe(195, 420, 195, 520); // w dół
+    const s2 = await state();
+    expect(Math.abs(s2.target[1] - s1.target[1])).toBeGreaterThan(0.1);
+    expect(errors).toEqual([]);
+  });
+});

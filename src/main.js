@@ -222,7 +222,7 @@ const toolStr = () => UI[ui.getLang() === 'en' ? 'en' : 'pl'];
 function applyTools() {
   const str = toolStr();
   document.getElementById('tools').setAttribute('aria-label', str.tools);
-  const names = { select: str.toolSelect, cut: str.toolCut, mark: str.toolMark, draw: str.toolDraw };
+  const names = { select: str.toolSelect, pan: str.toolPan, cut: str.toolCut, mark: str.toolMark, draw: str.toolDraw };
   for (const b of document.querySelectorAll('#tools [data-tool]')) {
     b.title = names[b.dataset.tool]; b.setAttribute('aria-label', b.title);
     b.setAttribute('aria-pressed', String(b.dataset.tool === tool));
@@ -230,9 +230,10 @@ function applyTools() {
   const save = document.getElementById('tool-save');
   save.title = str.toolSave; save.setAttribute('aria-label', str.toolSave);
   document.getElementById('tools-sub').hidden = tool === 'select';
-  document.getElementById('tools-hint').textContent = { cut: str.toolCutHint, mark: str.toolMarkHint, draw: str.toolDrawHint }[tool] || '';
+  document.getElementById('tools-hint').textContent = { pan: str.toolPanHint, cut: str.toolCutHint, mark: str.toolMarkHint, draw: str.toolDrawHint }[tool] || '';
   const colors = document.getElementById('tools-colors');
-  colors.hidden = tool === 'cut';
+  colors.hidden = tool === 'cut' || tool === 'pan';
+  document.querySelector('.tools-actions').hidden = tool === 'pan';
   colors.setAttribute('aria-label', str.toolColor);
   colors.replaceChildren(...TOOL_COLORS.map((c) => {
     const b = document.createElement('button');
@@ -246,7 +247,9 @@ function applyTools() {
 }
 function setTool(next) {
   tool = next;
-  viewer.setTool(tool === 'draw' ? 'select' : tool);
+  viewer.setTool(tool === 'cut' || tool === 'mark' ? tool : 'select');
+  dragMode = tool === 'pan' ? 'pan' : 'rotate';
+  applyDragMode();
   drawLayer.setEnabled(tool === 'draw');
   if (tool !== 'select') { viewer.clearSelection(); ui.hideInfo(); }
   applyTools();
@@ -261,12 +264,28 @@ document.getElementById('tools').addEventListener('click', (e) => {
   else if (b.id === 'tool-save') saveImage();
 });
 window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && tool !== 'select') setTool('select'); });
+/** Obraz na całą stronę, do zapisania z menu przeglądarki (tam, gdzie pobieranie plików jest zablokowane). */
+function showImage(url) {
+  const str = toolStr();
+  const box = document.createElement('div');
+  box.className = 'shot'; box.dataset.testid = 'shot';
+  const img = new Image(); img.src = url; img.alt = str.toolSave;
+  const note = document.createElement('p'); note.textContent = str.toolSaveNote;
+  const close = document.createElement('button'); close.type = 'button'; close.textContent = str.toolClose;
+  close.addEventListener('click', () => { box.remove(); URL.revokeObjectURL(url); });
+  box.append(img, note, close);
+  document.body.append(box);
+  close.focus();
+}
 /** Obraz sceny razem z rysunkiem jako plik PNG. */
 function saveImage() {
   const shot = viewer.snapshot();
   drawLayer.paintOn(shot.getContext('2d'), shot.width, shot.height);
   shot.toBlob((blob) => {
     if (!blob) return;
+    let framed = false;
+    try { framed = window.top !== window.self; } catch { framed = true; }
+    if (framed) return showImage(URL.createObjectURL(blob)); // osadzony podgląd nie pozwala pobierać plików
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob); a.download = 'fitowa-atlas.png';
     document.body.append(a); a.click(); a.remove();
@@ -283,7 +302,9 @@ function applyDragMode() {
   b.title = dragMode === 'pan' ? str.dragPan : str.dragRotate;
   b.setAttribute('aria-label', b.title);
 }
-document.getElementById('drag-mode-btn').addEventListener('click', () => { dragMode = dragMode === 'pan' ? 'rotate' : 'pan'; applyDragMode(); });
+document.getElementById('drag-mode-btn').addEventListener('click', () => {
+  if (document.body.dataset.mode === 'exercise') { dragMode = dragMode === 'pan' ? 'rotate' : 'pan'; applyDragMode(); } else setTool(tool === 'pan' ? 'select' : 'pan');
+});
 
 function applyBackdrop() {
   document.body.dataset.backdrop = backdrop;
