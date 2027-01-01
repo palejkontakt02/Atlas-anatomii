@@ -8,6 +8,7 @@ import { MeshoptDecoder } from 'meshoptimizer';
 await MeshoptDecoder.ready;
 const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.decoder': MeshoptDecoder });
 const doc = await io.read('public/models/bones.glb');
+const BONE = /^atlas:bones?(-\d+)?$/; // sama kość: chrząstki stawowe tej samej struktury nie są celem dopasowania
 const index = [], chunks = [], tris = [];
 let offset = 0, triOffset = 0;
 for (const node of doc.getRoot().listNodes()) {
@@ -16,7 +17,9 @@ for (const node of doc.getRoot().listNodes()) {
   const M = node.getWorldMatrix();
   const parts = [], idx = [];
   let base = 0;
-  for (const prim of mesh.listPrimitives()) {
+  const bonePrims = mesh.listPrimitives().filter((p) => BONE.test(p.getMaterial()?.getName() || ''));
+  if (!bonePrims.length) continue; // sama chrząstka albo zęby
+  for (const prim of bonePrims) {
     const a = prim.getAttribute('POSITION'), n = a.getCount(), out = new Float32Array(n * 3), v = [0, 0, 0];
     for (let i = 0; i < n; i++) {
       a.getElement(i, v);
@@ -31,7 +34,7 @@ for (const node of doc.getRoot().listNodes()) {
     base += n;
   }
   const count = parts.reduce((s, p) => s + p.length / 3, 0);
-  index.push({ name: node.getName(), offset, count, triOffset, triCount: idx.length / 3, prims: mesh.listPrimitives().length, material: mesh.listPrimitives()[0].getMaterial()?.getName() || '', extras: node.getExtras() });
+  index.push({ name: node.getName(), offset, count, triOffset, triCount: idx.length / 3, prims: bonePrims.length, extras: node.getExtras() });
   for (const p of parts) { chunks.push(Buffer.from(p.buffer)); offset += p.length / 3; }
   tris.push(Buffer.from(Uint32Array.from(idx).buffer)); triOffset += idx.length / 3;
 }

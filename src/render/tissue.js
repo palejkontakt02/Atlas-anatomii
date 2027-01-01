@@ -28,7 +28,7 @@ const PRESETS = {
   },
   bone: {
     params: { roughness: 0.85, specularIntensity: 0.3 },
-    o: { wrap: 0.18, sss: '#d0a878', ao: 0.7, aoColor: '#a08a60', shadowTint: '#f0e8d8', pores: { freq: 900, bump: 0.012, rough: [0.65, 0.97], color: 0.22 } },
+    o: { wrap: 0.18, sss: '#d0a878', ao: 0.7, aoColor: '#a08a60', shadowTint: '#f0e8d8', pores: { freq: 380, bump: 0.0006, rough: [0.6, 0.82], color: 0.05 } },
   },
   cartilage: {
     params: { roughness: 0.32, clearcoat: 0.6, clearcoatRoughness: 0.18 },
@@ -134,6 +134,10 @@ ${NOISE}`)
     tsH = mix( 0.5, tsFbm( q ), tsFade );
     float spot = smoothstep( 0.55, 0.8, tsNoise( vObjPos * uPoreFreq * 0.11 ) );
     diffuseColor.rgb *= 1.0 - uPoreCol * ( 0.6 * ( 0.5 - tsH ) + 0.35 * spot * tsFade );
+    // kość sucha: kość słoniowa z łagodnymi, dużymi plamami cieplejszego tonu; w zagłębieniach żółknie
+    float mot = tsFbm( vObjPos * 21.0 );
+    diffuseColor.rgb *= mix( vec3( 0.90, 0.85, 0.74 ), vec3( 1.05, 1.03, 0.99 ), smoothstep( 0.25, 0.7, mot ) );
+    diffuseColor.rgb *= mix( vec3( 1.0 ), vec3( 0.93, 0.84, 0.66 ), tsCav * 0.6 );
   }
 #endif`)
     .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>

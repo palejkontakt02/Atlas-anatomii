@@ -6,6 +6,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { NodeIO } from '@gltf-transform/core';
 import { ALL_EXTENSIONS } from '@gltf-transform/extensions';
 import { MeshoptDecoder, MeshoptEncoder } from 'meshoptimizer';
+import { Matrix4, Vector3 } from 'three';
 import { ambientOcclusion, buildBvh, normalsPointInward } from '../../pipeline/vertex-lib.mjs';
 
 const [dir, out] = process.argv.slice(2);
@@ -38,13 +39,19 @@ for (const node of doc.getRoot().listNodes()) {
   const mesh = node.getMesh();
   if (!mesh) continue;
   const M = node.getWorldMatrix();
-  const identity = M.every((v, i) => Math.abs(v - (i % 5 === 0 ? 1 : 0)) < 1e-9);
   const file = `${dir}/${node.getName()}`;
-  if (existsSync(`${file}.pos`) && identity) {
+  // kość parzysta tylko razem z drugą stroną: szkielet ma zostać symetryczny w szczegółowości
+  const twin = node.getName().replace(/__(l|r)$/, (_, side) => `__${side === 'l' ? 'r' : 'l'}`);
+  if (existsSync(`${file}.pos`) && existsSync(`${dir}/${twin}.pos`)) {
     const pb = readFileSync(`${file}.pos`), ib = readFileSync(`${file}.idx`);
     const pos = new Float32Array(pb.buffer.slice(pb.byteOffset, pb.byteOffset + pb.byteLength));
     const idx = new Uint32Array(ib.buffer.slice(ib.byteOffset, ib.byteOffset + ib.byteLength));
-    const [first, ...rest] = mesh.listPrimitives();
+    // skan jest w układzie świata; węzeł ma własne przekształcenie (dekwantyzacja), więc wracamy do układu węzła
+    const inv = new Matrix4().fromArray(M).invert(), v3 = new Vector3();
+    for (let i = 0; i < pos.length; i += 3) { v3.set(pos[i], pos[i + 1], pos[i + 2]).applyMatrix4(inv); pos[i] = v3.x; pos[i + 1] = v3.y; pos[i + 2] = v3.z; }
+    // wymieniamy tylko kość; chrząstki stawowe i krążki tej samej struktury (osobne materiały) zostają
+    const bone = mesh.listPrimitives().filter((p) => /^atlas:bones?(-\d+)?$/.test(p.getMaterial()?.getName() || ''));
+    const [first, ...rest] = bone;
     for (const p of rest) mesh.removePrimitive(p);
     for (const s of first.listSemantics()) first.setAttribute(s, null);
     first.setAttribute('POSITION', doc.createAccessor().setType('VEC3').setArray(pos).setBuffer(buffer));

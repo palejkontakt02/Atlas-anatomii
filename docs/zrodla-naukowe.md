@@ -130,9 +130,46 @@ wyciskania, podciągania i podporów nie znaleziono; zbiór MM-Fit obejmuje czę
 
 ## 8. Dokładniejszy model 3D: stan
 
-Najlepszy kandydat to Open3Dmodel (AnatomyTool, konsorcjum anatomów z Holandii i Belgii; licencja CC BY-SA 4.0): wersja modelu
-Z-Anatomy z poprawionymi siatkami, kośćmi z rzeźbą powierzchni i teksturami oraz poprawionymi ścięgnami i więzadłami kończyn.
-Pliki (kościec, kręgi, kończyna górna, ręka, kończyna dolna) leżą na `caskanatomy.info`. W grudniu 2026 serwer ten przedstawiał
-wygasły certyfikat, więc plików nie pobrano. Nazwy struktur w pliku pokazowym zgadzają się z nazwami Z-Anatomy, co ułatwi podmianę.
-Tułów, głowa i narządy nie mają jeszcze opublikowanych plików źródłowych.
+**Kości: zrobione.** 97 kości ma teraz kształt ze skanów tomografii komputerowej: zbiór *Visible Human Full-Skeleton
+3D Bone Models* (BoneHub, CC BY 4.0, <https://huggingface.co/datasets/BoneHub/visible-human-3d-models>), osoba „Male”
+z Visible Human Project. Skan kości udowej ma 217 tys. trójkątów; w atlasie było ich 2,4 tys., po podmianie jest 19 tys.
 
+Jak to działa (`scripts/bones/`):
+
+1. `export-atlas-bones.mjs` zrzuca kości atlasu (samą kość, bez chrząstek stawowych tej samej struktury).
+2. `fit_all.py` pobiera STL, upraszcza siatkę (350 tys. trójkątów na m², od 3 do 24 tys. na kość) i dopasowuje ją
+   do kości atlasu: ustawienie osiami głównymi, ICP z podobieństwem, na końcu przekształcenie afiniczne.
+   Skan pochodzi od innej osoby, więc kość dostaje położenie i proporcje kości atlasu; dzięki temu mięśnie, więzadła
+   i chrząstki atlasu nadal do niej pasują. Średnia odległość powierzchni po dopasowaniu: 1,7 mm.
+3. `replace-bones.mjs` wymienia geometrię w `public/models/bones.glb` (nazwy, materiały i chrząstki zostają)
+   i liczy od nowa okluzję; potem kompresja Meshopt bez upraszczania.
+
+Co zostało z atlasu i dlaczego:
+
+- czaszka, mostek, paliczki: skan ma je jako jedną bryłę, atlas jako osobne kości z nazwami;
+- kość ramienna, promieniowa i łokciowa: po dopasowaniu końce stawowe rozmijały się z chrząstkami łokcia;
+- 17 kości odrzuconych automatycznie (za duży błąd albo rozciągnięcie ponad 45%): m.in. skokowa, łódeczkowata,
+  czworoboczna mniejsza, żebra I i XII; kość parzysta jest wymieniana tylko razem z drugą stroną.
+
+Plik kości urósł z 3,4 do 4,5 MB, liczba trójkątów warstwy z 477 do 717 tys.
+
+Materiał kości (`src/render/tissue.js`): usunięte ciemne „ziarno” (wypukłości z szumu o dużej częstotliwości),
+gładka powierzchnia w kolorze kości słoniowej z łagodnymi plamami i ciepłym tonem w zagłębieniach.
+
+**Mięśnie, ścięgna, więzadła: bez zmian.** Open3Dmodel (AnatomyTool, CC BY-SA 4.0) pozostaje najlepszym kandydatem,
+ale serwer plików `caskanatomy.info` ma wygasły certyfikat TLS i plików nie pobrano. Skanów całego ciała z nazwanymi
+mięśniami w otwartej licencji nie znaleziono.
+
+## 9. SAME-Limb: sprawdzenie kątów, bez zmian w ćwiczeniach
+
+Zbiór SAME-Limb (CC BY 4.0, <https://doi.org/10.57967/hf/9950>; 30 osób, optyczny pomiar ruchu) podaje tylko kąt kolana
+i stawu skokowego, liczony z trzech znaczników, a nie w układzie klinicznym. Policzone szczyty (10 osób, po 2 próby):
+
+| Ruch w zbiorze | Kolano | Staw skokowy | W atlasie |
+|---|---|---|---|
+| „Deadlift” | 85° ± 5° | zgięcie grzbietowe 35° ± 4° | martwy ciąg: kolano 80° (zgodne); staw skokowy 14° |
+| Heel raise | 3° ± 2° | zgięcie podeszwowe 25° ± 12° | wspięcia na palce: 35° (w rozrzucie), kolano 3° (zgodne) |
+| Vertical jump | 38° ± 14° | 23° grzbietowo, 39° podeszwowo | brak odpowiednika (przysiad z wyskokiem to inny ruch) |
+
+Kolano potwierdza wartości z atlasu. Kąta stawu skokowego nie przeniesiono: kąt z trzech znaczników (goleń, kostka,
+palce) rośnie też przy zgięciu palców i uniesieniu pięty, więc zawyża zgięcie grzbietowe. Ćwiczeń nie zmieniono.

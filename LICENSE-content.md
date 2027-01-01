@@ -9,6 +9,8 @@ Model 3D (`public/models/*.glb`) i dane z nazwami (`data/structures.csv`) są ud
   CC BY-SA 4.0. Źródło: <https://github.com/Z-Anatomy/Models-of-human-anatomy>, commit `e3cf19896db825a5c8a9df461e3cd74c96f94ec3`.
 - **BodyParts3D**, © The Database Center for Life Science, CC BY-SA 2.1 Japan.
   <https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html>
+- **Visible Human Full-Skeleton 3D Bone Models**, BoneHub, CC BY 4.0: siatki 97 kości z tomografii komputerowej
+  (Visible Human Project, U.S. National Library of Medicine; osoba „Male”). <https://huggingface.co/datasets/BoneHub/visible-human-3d-models>
 - **Cranial Nerves and Foramina**, University of Dundee, CAHID, CC BY 4.0 (w ramach Z-Anatomy).
 - **Brainder** i **White matter**, University of Washington (w ramach Z-Anatomy).
 - Nazwy łacińskie i angielskie: **Terminologia Anatomica 2**, w wersji z pliku `TA2.csv` projektu Z-Anatomy.
@@ -18,6 +20,9 @@ Model 3D (`public/models/*.glb`) i dane z nazwami (`data/structures.csv`) są ud
 
 Model został podzielony na warstwy (kości, stawy i więzadła, mięśnie, naczynia, układ nerwowy i narządy zmysłów,
 narządy wewnętrzne), spłaszczony, uproszczony i skompresowany (Meshopt). Usunięto obiekty pomocnicze etykiet.
+
+Kości ze zbioru BoneHub zostały uproszczone i każda osobno dopasowana przekształceniem afinicznym do kości atlasu
+(`scripts/bones/`), więc mają jej położenie i proporcje, a nie wymiary osoby ze skanu.
 
 ## Wykluczone modele
 
