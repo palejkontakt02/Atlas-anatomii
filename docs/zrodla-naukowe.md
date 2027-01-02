@@ -173,3 +173,33 @@ i stawu skokowego, liczony z trzech znaczników, a nie w układzie klinicznym. P
 
 Kolano potwierdza wartości z atlasu. Kąta stawu skokowego nie przeniesiono: kąt z trzech znaczników (goleń, kostka,
 palce) rośnie też przy zgięciu palców i uniesieniu pięty, więc zawyża zgięcie grzbietowe. Ćwiczeń nie zmieniono.
+
+## 10. Generator styków (`scripts/conform/`)
+
+Cel: usunąć odstępy na połączeniach struktur (chrząstka a kość, więzadło a kość, ścięgno a kość), zwłaszcza po wymianie
+kości na skany.
+
+Pomiar (`conform.py`, raport): dla każdego wierzchołka leżącego do 8 mm od kości liczony jest lokalny odstęp, czyli
+najmniejsza odległość do kości w promieniu 6 mm w obrębie tej samej części. Przed poprawką odstęp ponad 1 mm miało:
+chrząstki 32%, więzadła 46%, torebki stawowe 37%, ścięgna 39%, brzuśce mięśni 45% takich wierzchołków.
+
+Jak działa:
+
+1. **Podążanie za kością.** Każdy punkt starej powierzchni wymienionej kości dostaje przesunięcie do najbliższego punktu
+   nowej powierzchni tej samej kości. Tkanki przy kości przesuwają się razem z nią (pełna waga do 4 mm, zanik do 20 mm).
+2. **Domykanie styków.** Fragment więzadła, ścięgna, torebki albo brzuśca, który leży przy kości lub chrząstce, ale jej
+   nie dotyka (odstęp do 3 mm, brzuśce do 2 mm), przesuwa się o ten odstęp i zostaje 0,4 mm nad powierzchnią.
+   Chrząstek ten krok nie rusza: dociągane z dwóch stron (łąkotki) traciły kształt.
+3. **Wygładzenie pola przesunięć** w obrębie części (5 przebiegów po 14 sąsiadach), żeby sąsiednie wierzchołki szły razem.
+
+Po poprawce odstęp ponad 1 mm ma: chrząstki 23%, więzadła 25%, torebki 25%, ścięgna 25%, brzuśce 33% wierzchołków
+przy kości. Reszta to odstępy większe niż próg, czyli struktury, które w modelu źródłowym biegną obok kości, a nie do niej.
+
+Pierwsza wersja (dociąganie do 5 mm, bez wygładzania, z chrząstkami) dawała 5–7%, ale rwała więzadła kolana
+i kręgosłupa i zniekształcała łąkotki; została odrzucona po obejrzeniu zrzutów.
+
+Ograniczenie: generator nie tworzy geometrii ze zdjęć. Przesuwa istniejące siatki; kształt kości pochodzi ze skanów
+tomografii, a kolory z plansz atlasu (rozdz. 5).
+
+Uruchomienie: `export-layer.mjs` (kości sprzed podmiany, kości, stawy, mięśnie) → `conform.py` → `import-layer.mjs`
+→ kompresja `gltf-transform optimize --compress meshopt --simplify false`.
